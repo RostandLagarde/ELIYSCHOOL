@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">ELIYSCHOOL</string>
+    <string name="nav_learn">Learn</string>
+    <string name="nav_exams">Exams</string>
+    <string name="nav_groups">Study Hub</string>
+    <string name="nav_progress">Progress</string>
+    <string name="offline_ready_badge">100% Offline Ready</string>
+    <string name="independent_curriculum_note">Independent educational study aid aligned with the Cameroon Anglophone syllabus (Class 1 to Upper Sixth). Not affiliated with any government agency.</string>
+</resources>

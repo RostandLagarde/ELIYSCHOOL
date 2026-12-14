@@ -1,0 +1,559 @@
+@SUBJECT f1_math | FORM_1 | Mathematics | math | Number bases, integers, algebra basics, angles & sets. | Secondary Foundation
+@LESSON Directed numbers (integers) | 25
+OBJ: Add, subtract, multiply and divide positive and negative numbers
+CONCEPT:
+Integers include negative numbers, zero and positive numbers: … −3, −2, −1, 0, 1, 2, 3 …
+Adding a negative = subtracting: 5 + (−3) = 2. Subtracting a negative = adding: 5 − (−3) = 8.
+Multiplying/dividing: same signs → positive; different signs → negative.
+EXAMPLE:
+Temperature on Mount Cameroon summit is −2 °C and in Buea it is 22 °C. Difference = 22 − (−2) = 24 °C.
+(−4) × (−6) = 24; (−20) ÷ 5 = −4.
+KEY: Use a number line to check addition and subtraction.
+MEM: + × + = +; − × − = +; + × − = −; − × + = −.
+PQ: (−7) − (−3) = ?
+PO: −10 | −4 | 4 | 10
+PA: 1
+PE: −7 − (−3) = −7 + 3 = −4.
+
+@LESSON Algebraic expressions | 25
+OBJ: Simplify expressions and substitute values
+CONCEPT:
+In algebra, letters stand for unknown numbers. Like terms have the same letters and powers (3x and 5x); only like terms can be added.
+Expanding brackets: a(b + c) = ab + ac.
+Substitution: replace the letter by its value.
+EXAMPLE:
+Simplify 4x + 3y − x + 2y = 3x + 5y.
+Expand 3(2a − 5) = 6a − 15.
+If x = 2, y = −1: 3x² − 2y = 3(4) − 2(−1) = 12 + 2 = 14.
+KEY: x² and x are NOT like terms.
+MEM: a(b + c) = ab + ac. Collect like terms only.
+PQ: Simplify 5a − 2b + 3a + 4b.
+PO: 8a + 2b | 8a − 6b | 2a + 2b | 10ab
+PA: 0
+PE: 5a + 3a = 8a; −2b + 4b = 2b.
+
+@LESSON Simple equations | 25
+OBJ: Solve linear equations in one unknown
+CONCEPT:
+An equation is a balance: whatever you do to one side, do to the other. Aim: get the unknown alone.
+EXAMPLE:
+Solve 3x + 7 = 22: subtract 7 → 3x = 15; divide by 3 → x = 5.
+Solve (x − 4)/2 = 6: multiply by 2 → x − 4 = 12 → x = 16.
+Word problem: A number doubled plus 9 is 25. 2n + 9 = 25 → n = 8.
+KEY: Always check by substituting your answer back.
+MEM: Do the same operation to both sides.
+PQ: Solve 5x − 3 = 17.
+PO: 2.8 | 4 | 5 | 14
+PA: 1
+PE: 5x = 20, x = 4.
+
+@LESSON Angles and parallel lines | 25
+OBJ: Use angle facts to find unknown angles
+CONCEPT:
+Angles on a straight line add up to 180°. Angles at a point add up to 360°. Vertically opposite angles are equal.
+With parallel lines cut by a transversal: corresponding angles are equal (F-shape), alternate angles are equal (Z-shape), co-interior angles add to 180° (C/U-shape).
+Angles in a triangle add up to 180°.
+EXAMPLE:
+A triangle has angles 47° and 68°. Third angle = 180 − 47 − 68 = 65°.
+KEY: Always give a reason for each angle in a proof.
+MEM: Straight line 180°; point 360°; triangle 180°; quadrilateral 360°.
+MEM: Corresponding = equal (F); Alternate = equal (Z); Co-interior = 180° (C).
+PQ: Two angles on a straight line are 3x and 2x. Find x.
+PO: 30° | 36° | 45° | 72°
+PA: 1
+PE: 5x = 180°, x = 36°.
+
+@Q CLASS_QUIZ | Form 1 Practice | Standard
+T: Solve 2(x + 3) = 14.
+O: 4 | 5.5 | 7 | 8
+A: 0
+S: Expand: 2x + 6 = 14.
+S: 2x = 8 → x = 4.
+TIP: Or divide both sides by 2 first: x + 3 = 7.
+@Q CLASS_QUIZ | Form 1 Practice | Standard
+T: Evaluate 2a² − 3b when a = −3 and b = 4.
+O: 6 | −30 | 30 | 24
+A: 0
+S: a² = 9, so 2a² = 18.
+S: 3b = 12.
+S: 18 − 12 = 6.
+TIP: Square a negative number in brackets: (−3)² = 9.
+@Q CLASS_QUIZ | Form 1 Practice | Standard
+T: Angles in a quadrilateral are 90°, 85°, 110° and x. Find x.
+O: 65° | 75° | 85° | 95°
+A: 1
+S: Sum = 360°.
+S: x = 360 − 285 = 75°.
+TIP: Quadrilateral angles add up to 360°.
+@Q CLASS_QUIZ | Form 1 Practice | Standard
+T: (−3) × (−5) − 20 = ?
+O: −35 | −5 | 5 | 35
+A: 1
+S: (−3) × (−5) = 15.
+S: 15 − 20 = −5.
+TIP: Multiply before subtracting (BODMAS).
+
+@SUBJECT f1_eng | FORM_1 | English Language | english | Parts of speech, sentence types, summary & guided writing. | Secondary Foundation
+@LESSON The eight parts of speech | 25
+OBJ: Classify words by their function
+CONCEPT:
+1 Noun – names (Bamenda, honesty). 2 Pronoun – replaces a noun (she, them). 3 Verb – action/state (run, is). 4 Adjective – describes a noun (bright). 5 Adverb – describes a verb, adjective or adverb (quickly, very). 6 Preposition – shows relationship (in, on, under, between). 7 Conjunction – joins (and, although). 8 Interjection – exclamation (Oh! Wow!).
+A word's part of speech depends on how it is used: "fast" can be an adjective (a fast car) or adverb (he runs fast).
+EXAMPLE:
+"Wow! The very tall student quickly walked into the hall and sat beside us."
+Wow (interjection), tall (adjective), very (adverb), quickly (adverb), walked (verb), into (preposition), and (conjunction), us (pronoun).
+KEY: Many adverbs end in -ly, but not all (fast, well, often).
+MEM: Noun, Pronoun, Verb, Adjective, Adverb, Preposition, Conjunction, Interjection.
+PQ: In "She sings beautifully", "beautifully" is a/an ...
+PO: adjective | adverb | verb | noun
+PA: 1
+PE: It describes how she sings – the verb – so it is an adverb.
+
+@LESSON Kinds of sentences | 20
+OBJ: Identify simple, compound and complex sentences
+CONCEPT:
+By function: declarative (statement), interrogative (question), imperative (command), exclamatory (strong feeling).
+By structure: Simple – one main clause. Compound – two main clauses joined by a coordinating conjunction (and, but, or, so). Complex – a main clause + a subordinate clause (because, when, although, if, which, who).
+EXAMPLE:
+Simple: The rain fell. Compound: The rain fell, so the match was cancelled. Complex: Although the rain fell, the match continued.
+KEY: A subordinate clause cannot stand alone.
+MEM: Simple = 1 clause; Compound = 2 main clauses; Complex = main + subordinate.
+PQ: "When the bell rang, the pupils ran out." This sentence is ...
+PO: simple | compound | complex | imperative
+PA: 2
+PE: "When the bell rang" is a subordinate clause.
+
+@LESSON Summary writing | 25
+OBJ: Write a concise summary in your own words
+CONCEPT:
+Steps: 1) Read the passage twice. 2) Underline points that answer the question. 3) Remove examples, repetitions and illustrations. 4) Write the points in your own words in continuous prose. 5) Respect the word limit.
+EXAMPLE:
+Question: In not more than 50 words, state the advantages of farming mentioned in the passage. Answer: Farming provides food for families, raw materials for industries, employment for youths and income from exports. It also reduces rural-urban migration.
+KEY: Marks are for relevant points and language; copying loses marks.
+MEM: Read → select → remove examples → rewrite → count words.
+PQ: In summary writing you should leave out ...
+PO: main points | examples and repetitions | the question | your own words
+PA: 1
+PE: Examples and repetitions are not main points.
+
+@Q CLASS_QUIZ | Form 1 Practice | Standard
+T: Identify the preposition: "The cat is under the table."
+O: cat | is | under | table
+A: 2
+S: "under" shows the relationship between the cat and table.
+TIP: Prepositions show position, time or direction.
+@Q CLASS_QUIZ | Form 1 Practice | Standard
+T: Which is a compound sentence?
+O: I ate. | I ate because I was hungry. | I ate, and then I slept. | Eating rice.
+A: 2
+S: Two main clauses joined by "and".
+TIP: "because" makes a complex sentence.
+@Q CLASS_QUIZ | Form 1 Practice | Standard
+T: Choose the correct sentence.
+O: Between you and I, he is lazy. | Between you and me, he is lazy. | Between you and myself, he is lazy. | Between yourself and I, he is lazy.
+A: 1
+S: After a preposition use the object pronoun "me".
+TIP: Prepositions take object pronouns.
+
+@SUBJECT f1_fr | FORM_1 | French | french | Present tense (all groups), articles, descriptions & dialogues. | Bilingual Core
+@LESSON Les trois groupes de verbes au présent | 25
+OBJ: Conjugate verbs of the 1st, 2nd and 3rd groups
+CONCEPT:
+1er groupe (-er): parler → je parle … nous parlons.
+2e groupe (-ir with -issons): finir → je finis, tu finis, il finit, nous finissons, vous finissez, ils finissent.
+3e groupe (irregular): être (suis, es, est, sommes, êtes, sont), avoir (ai, as, a, avons, avez, ont), aller (vais, vas, va, allons, allez, vont), faire (fais, fais, fait, faisons, faites, font).
+EXAMPLE:
+Nous finissons nos exercices. Ils vont à Limbé. Vous faites vos devoirs.
+KEY: être, avoir, aller and faire must be known by heart.
+MEM: être: suis, es, est, sommes, êtes, sont.
+MEM: avoir: ai, as, a, avons, avez, ont.
+PQ: Ils ___ (être) contents.
+PO: est | sont | ont | sommes
+PA: 1
+PE: ils sont.
+
+@LESSON Se présenter et décrire | 20
+OBJ: Introduce yourself and describe people
+CONCEPT:
+Je m'appelle … J'ai … ans. J'habite à … Je suis en sixième/Form One. Mon plat préféré est …
+Description: Il est grand / petit, mince / gros, gentil / méchant. Elle a les cheveux courts et les yeux noirs.
+EXAMPLE:
+Je m'appelle Brenda. J'ai douze ans. J'habite à Bamenda. Ma sœur est grande et gentille.
+KEY: Age uses avoir: J'ai 12 ans (not je suis 12 ans).
+MEM: Je m'appelle … / J'ai … ans / J'habite à …
+PQ: "I am 13 years old" in French is ...
+PO: Je suis 13 ans | J'ai 13 ans | Je fais 13 ans | J'habite 13 ans
+PA: 1
+PE: French uses avoir for age.
+
+@Q CLASS_QUIZ | Form 1 Practice | Standard
+T: Nous ___ (finir) la leçon.
+O: finons | finissons | finissez | finissent
+A: 1
+S: 2nd group: nous finissons.
+TIP: -iss- appears in plural forms.
+@Q CLASS_QUIZ | Form 1 Practice | Standard
+T: Vous ___ (faire) du sport.
+O: faisez | faites | font | fais
+A: 1
+S: faire is irregular: vous faites.
+TIP: Also: vous êtes, vous dites.
+@Q CLASS_QUIZ | Form 1 Practice | Easy
+T: Ma mère ___ (aller) au marché.
+O: va | vais | vont | allons
+A: 0
+S: elle/il → va.
+TIP: aller: vais, vas, va, allons, allez, vont.
+
+@SUBJECT f1_phys | FORM_1 | Physics | phys | Measurement, SI units, density, forces & energy forms. | Secondary Foundation
+@LESSON Measurement and SI units | 25
+OBJ: State SI units and use measuring instruments
+CONCEPT:
+Physics measures physical quantities. Base SI units: length – metre (m); mass – kilogram (kg); time – second (s); temperature – kelvin (K); electric current – ampere (A).
+Instruments: metre rule (to 1 mm), vernier calipers (0.1 mm), micrometer screw gauge (0.01 mm), measuring cylinder (volume – read the bottom of the meniscus), stopwatch, beam/electronic balance.
+EXAMPLE:
+To find the thickness of one page, measure 100 pages with a ruler (e.g. 8 mm) and divide: 0.08 mm per page.
+KEY: Avoid parallax error: read with your eye level with the mark.
+MEM: Length m, mass kg, time s, current A, temperature K.
+MEM: Prefixes: kilo (10³), centi (10⁻²), milli (10⁻³), micro (10⁻⁶), mega (10⁶).
+PQ: The SI unit of mass is the ...
+PO: gram | kilogram | newton | pound
+PA: 1
+PE: Mass is measured in kilograms (kg).
+
+@LESSON Density | 25
+OBJ: Calculate density and predict floating
+CONCEPT:
+Density = mass ÷ volume (ρ = m/V). Units: kg/m³ or g/cm³. Water: 1 g/cm³ = 1 000 kg/m³.
+An object floats in a liquid if its density is less than that of the liquid.
+Volume of an irregular solid: displacement method with a measuring cylinder.
+EXAMPLE:
+A stone of mass 60 g raises water in a cylinder from 50 cm³ to 74 cm³. V = 24 cm³; ρ = 60/24 = 2.5 g/cm³. It sinks in water.
+KEY: Ice (0.92 g/cm³) floats on water.
+MEM: ρ = m / V; 1 g/cm³ = 1 000 kg/m³.
+PQ: A block has mass 200 g and volume 250 cm³. What is its density?
+PO: 0.8 g/cm³ | 1.25 g/cm³ | 50 g/cm³ | 450 g/cm³
+PA: 0
+PE: 200 ÷ 250 = 0.8 g/cm³ – it floats on water.
+
+@LESSON Forces | 25
+OBJ: Describe effects of forces and calculate weight
+CONCEPT:
+A force is a push or pull, measured in newtons (N) with a spring balance. Forces can change shape, speed or direction of motion.
+Weight is the force of gravity on a mass: W = mg, with g ≈ 10 N/kg on Earth.
+Friction opposes motion; it is useful (walking, brakes) but wastes energy (wears tyres) – reduced by lubrication, rollers and streamlining.
+EXAMPLE:
+A bag of rice of mass 25 kg weighs 25 × 10 = 250 N.
+KEY: Mass stays constant everywhere; weight changes with gravity (e.g. on the Moon).
+MEM: W = mg; g ≈ 10 N/kg; unit of force = newton (N).
+PQ: What is the weight of a 4 kg mass on Earth?
+PO: 0.4 N | 4 N | 40 N | 400 N
+PA: 2
+PE: W = 4 × 10 = 40 N.
+
+@Q CLASS_QUIZ | Form 1 Practice | Standard
+T: Which instrument measures the diameter of a thin wire most accurately?
+O: Metre rule | Vernier calipers | Micrometer screw gauge | Tape measure
+A: 2
+S: The micrometer reads to 0.01 mm.
+TIP: Smaller object → more precise instrument.
+@Q CLASS_QUIZ | Form 1 Practice | Standard
+T: Convert 2.5 km to metres.
+O: 25 m | 250 m | 2 500 m | 25 000 m
+A: 2
+S: 1 km = 1 000 m.
+S: 2.5 × 1 000 = 2 500 m.
+TIP: kilo = × 1 000.
+@Q CLASS_QUIZ | Form 1 Practice | Standard
+T: An object of density 1.2 g/cm³ is placed in water. It will ...
+O: float | sink | rise | dissolve
+A: 1
+S: 1.2 g/cm³ > 1.0 g/cm³ (water).
+TIP: Denser than the liquid → sinks.
+
+@SUBJECT f1_chem | FORM_1 | Chemistry | chem | Matter, lab safety, separation techniques & elements. | Secondary Foundation
+@LESSON Laboratory safety and apparatus | 20
+OBJ: Follow lab rules and name common apparatus
+CONCEPT:
+Rules: no eating or drinking, wear a lab coat and goggles, tie long hair, never taste chemicals, point test tubes away when heating, report accidents.
+Apparatus: beaker, conical flask, test tube, Bunsen burner, burette, pipette, measuring cylinder, funnel, evaporating dish, tripod and gauze.
+Hazard symbols: flammable, corrosive, toxic, oxidising, irritant.
+EXAMPLE:
+To heat a liquid safely, fill the test tube only one-third and heat gently with the mouth pointing away from people.
+KEY: A luminous (yellow) flame is sooty; a non-luminous (blue) flame is hotter and used for heating.
+MEM: Burette – accurate variable volume; Pipette – fixed accurate volume.
+PQ: Which flame is used for heating in the lab?
+PO: Luminous yellow | Non-luminous blue | Red | Any colour
+PA: 1
+PE: The blue flame (air hole open) is hotter and clean.
+
+@LESSON Separation of mixtures | 25
+OBJ: Choose a method to separate a mixture
+CONCEPT:
+Filtration – insoluble solid from liquid (sand + water). Evaporation – soluble solid from solution (salt from salt water). Crystallisation – obtain pure crystals. Simple distillation – solvent from solution (pure water from sea water). Fractional distillation – miscible liquids with different boiling points (ethanol + water; crude oil). Chromatography – coloured dyes (ink). Separating funnel – immiscible liquids (oil + water). Magnet – iron filings. Decantation, sieving, winnowing.
+EXAMPLE:
+To get salt from rock salt: dissolve in water → filter out sand → evaporate the filtrate → salt crystals.
+KEY: Distillation collects the liquid; evaporation keeps the solid.
+MEM: Sand/water – filtration; Salt/water – evaporation; Water from sea water – distillation; Ink dyes – chromatography; Oil/water – separating funnel.
+PQ: Which method separates kerosene and water?
+PO: Filtration | Separating funnel | Chromatography | Evaporation
+PA: 1
+PE: They are immiscible liquids that form two layers.
+
+@LESSON Elements, compounds and mixtures | 20
+OBJ: Distinguish elements, compounds and mixtures
+CONCEPT:
+Element – one kind of atom; cannot be broken down chemically (oxygen O, iron Fe, carbon C).
+Compound – two or more elements chemically combined in fixed proportions (water H₂O, salt NaCl). Properties differ from its elements.
+Mixture – substances physically mixed, not chemically combined, any proportion (air, palm wine, soil); separated physically.
+EXAMPLE:
+Iron + sulphur mixed: a magnet removes the iron (mixture). Heated, they form iron(II) sulphide FeS – a compound not attracted by a magnet.
+KEY: Compounds have fixed composition; mixtures do not.
+MEM: Symbols: H, He, C, N, O, Na (sodium), Mg, Al, S, Cl, K (potassium), Ca, Fe (iron), Cu (copper), Zn, Ag (silver), Au (gold), Pb (lead).
+PQ: Which is a compound?
+PO: Air | Sea water | Carbon dioxide | Brass
+PA: 2
+PE: CO₂ is carbon and oxygen chemically combined.
+
+@Q CLASS_QUIZ | Form 1 Practice | Standard
+T: The chemical symbol for sodium is ...
+O: S | So | Na | Sd
+A: 2
+S: Sodium comes from Latin "natrium" → Na.
+TIP: Also K (kalium), Fe (ferrum), Pb (plumbum).
+@Q CLASS_QUIZ | Form 1 Practice | Standard
+T: Which method obtains pure water from salt water?
+O: Filtration | Simple distillation | Chromatography | Decantation
+A: 1
+S: Water boils, vapour condenses and is collected; salt remains.
+TIP: Filtration can't remove dissolved salt.
+@Q CLASS_QUIZ | Form 1 Practice | Easy
+T: Air is a ...
+O: element | compound | mixture | metal
+A: 2
+S: Air contains nitrogen, oxygen, argon, CO₂ etc. not chemically combined.
+TIP: Its composition can vary.
+
+@SUBJECT f1_bio | FORM_1 | Biology | bio | Characteristics of life, cells, classification & microscope. | Secondary Foundation
+@LESSON Characteristics of living things | 20
+OBJ: State the seven characteristics of living organisms
+CONCEPT:
+All living things carry out: Movement, Respiration, Sensitivity, Growth, Reproduction, Excretion, Nutrition.
+EXAMPLE:
+A plant shows sensitivity when its shoot bends towards light (phototropism); it excretes oxygen during photosynthesis.
+KEY: Respiration releases energy from food – it is not the same as breathing.
+MEM: MRS GREN: Movement, Respiration, Sensitivity, Growth, Reproduction, Excretion, Nutrition.
+PQ: The release of energy from food in cells is called ...
+PO: breathing | respiration | excretion | nutrition
+PA: 1
+PE: Respiration is a chemical process in cells.
+
+@LESSON The cell | 25
+OBJ: Compare plant and animal cells
+CONCEPT:
+The cell is the basic unit of life. Both plant and animal cells have: cell membrane (controls entry/exit), cytoplasm (reactions), nucleus (controls the cell, contains DNA), mitochondria (respiration).
+Plant cells also have: cellulose cell wall (support), chloroplasts (photosynthesis), large permanent vacuole with cell sap.
+Levels: cell → tissue → organ → organ system → organism.
+EXAMPLE:
+Onion epidermis cells under the microscope show a cell wall and nucleus but no chloroplasts (they are not green).
+KEY: Magnification = eyepiece × objective (10 × 40 = 400×).
+MEM: Plant-only: cell wall, chloroplast, large vacuole.
+PQ: Which structure is found in plant cells but not in animal cells?
+PO: Nucleus | Cell membrane | Chloroplast | Cytoplasm
+PA: 2
+PE: Chloroplasts trap light for photosynthesis.
+
+@LESSON Classification of living things | 20
+OBJ: Classify organisms into kingdoms
+CONCEPT:
+Five kingdoms: Monera/Prokaryotes (bacteria), Protoctista (amoeba, algae), Fungi (mushrooms, yeast), Plantae, Animalia.
+Hierarchy: Kingdom → Phylum → Class → Order → Family → Genus → Species.
+Binomial naming: Genus + species, e.g. Homo sapiens, Zea mays (maize).
+Vertebrates: fish, amphibians, reptiles, birds, mammals.
+EXAMPLE:
+A toad is an amphibian: moist skin, lays eggs in water, tadpole larva.
+KEY: Write the genus with a capital letter, the species in lowercase, both italicised/underlined.
+MEM: King Philip Came Over For Good Soup (Kingdom, Phylum, Class, Order, Family, Genus, Species).
+PQ: Mushrooms belong to the kingdom ...
+PO: Plantae | Fungi | Animalia | Monera
+PA: 1
+PE: Mushrooms are fungi – no chlorophyll, feed saprophytically.
+
+@Q CLASS_QUIZ | Form 1 Practice | Standard
+T: Which organelle controls the activities of the cell?
+O: Vacuole | Nucleus | Cell wall | Ribosome
+A: 1
+S: The nucleus contains DNA which controls the cell.
+TIP: Nucleus = control centre.
+@Q CLASS_QUIZ | Form 1 Practice | Standard
+T: A microscope has a ×10 eyepiece and ×40 objective. Total magnification?
+O: ×50 | ×400 | ×4 | ×30
+A: 1
+S: Multiply: 10 × 40 = 400.
+TIP: Multiply, never add.
+@Q CLASS_QUIZ | Form 1 Practice | Standard
+T: Which group of vertebrates has feathers?
+O: Reptiles | Birds | Mammals | Fish
+A: 1
+S: Only birds have feathers.
+TIP: Mammals – hair/fur and mammary glands.
+
+@SUBJECT f1_ict | FORM_1 | Computer Science | ict | Computer system, hardware, software, OS & safe computer use. | Secondary Foundation
+@LESSON The computer system | 25
+OBJ: Describe the components of a computer system
+CONCEPT:
+A computer accepts data (input), processes it, stores it and gives information (output). IPO: Input → Process → Output, with Storage.
+CPU components: Control Unit (directs operations), ALU (Arithmetic Logic Unit – calculations and comparisons), registers.
+Memory: RAM (volatile, temporary working memory) and ROM (non-volatile, holds start-up instructions/BIOS).
+Secondary storage: HDD, SSD, flash drive, optical discs.
+EXAMPLE:
+When you type a document, it is held in RAM; if power goes off before saving, it is lost. Saving writes it to the SSD/hard disk.
+KEY: Data = raw facts; information = processed, meaningful data.
+MEM: CPU = Control Unit + ALU + registers. RAM volatile; ROM non-volatile.
+PQ: Which memory loses its content when power is switched off?
+PO: ROM | RAM | Hard disk | Flash drive
+PA: 1
+PE: RAM is volatile.
+
+@LESSON Software and operating systems | 20
+OBJ: Classify software and state OS functions
+CONCEPT:
+System software: operating systems (Windows, Linux, macOS, Android), utilities (antivirus, disk cleanup), drivers.
+Application software: word processors, spreadsheets, browsers, games.
+OS functions: manages hardware, memory and files; provides user interface (GUI or command line); runs programs; security (user accounts).
+EXAMPLE:
+Android manages your phone's memory and battery and lets you install apps from a store.
+KEY: Without an OS, application software cannot run.
+MEM: OS functions: resource management, file management, user interface, security.
+PQ: Which is a utility program?
+PO: Microsoft Excel | Antivirus | Chrome | Windows
+PA: 1
+PE: Utilities maintain the system; antivirus protects it.
+
+@Q CLASS_QUIZ | Form 1 Practice | Standard
+T: Which part of the CPU performs calculations?
+O: Control Unit | ALU | RAM | Register
+A: 1
+S: The Arithmetic Logic Unit does arithmetic and logic operations.
+TIP: Control Unit directs; ALU calculates.
+@Q CLASS_QUIZ | Form 1 Practice | Standard
+T: Raw facts that have not been processed are called ...
+O: information | data | software | output
+A: 1
+S: Data becomes information after processing.
+TIP: Data in, information out.
+@Q CLASS_QUIZ | Form 1 Practice | Easy
+T: Which is an operating system?
+O: Linux | Word | WhatsApp | Excel
+A: 0
+S: Linux is an operating system.
+TIP: Others are application software.
+
+@SUBJECT f1_hist | FORM_1 | History & Citizenship | history | Sources of history, early man, Cameroon peoples & civic values. | Secondary Foundation
+@LESSON Sources of history | 20
+OBJ: Identify oral, written and archaeological sources
+CONCEPT:
+History is the study of past human activities. Sources: Oral (traditions, songs, proverbs, griots, elders), Written (books, letters, newspapers, archives such as the Buea National Archives), Archaeological (artefacts, fossils, ruins, pottery), plus linguistics and anthropology.
+EXAMPLE:
+Elders in the Bamenda Grassfields narrate migration stories of their Fondoms – an oral source.
+KEY: Oral sources can be distorted over time; written sources can be biased.
+MEM: Oral, written, archaeological sources.
+PQ: Which of these is an archaeological source?
+PO: A proverb | Pottery remains | A newspaper | A song
+PA: 1
+PE: Archaeology studies physical remains like pottery.
+
+@LESSON Peoples of Cameroon and their migrations | 25
+OBJ: Name major ethnic groups of Cameroon
+CONCEPT:
+Cameroon has over 250 ethnic groups. Main groups: Semi-Bantu/Grassfields (Tikar, Bamileke, Bamum, Nso, Bali), Bantu (Duala, Bakweri, Bassa, Beti, Bulu), Sudanic (Sara, Kotoko, Mafa), Fulani/Fulbe (northern Cameroon, 19th-century jihad by Modibo Adama), and Pygmies/Baka (forest – earliest inhabitants).
+EXAMPLE:
+The Bakweri live around Mount Cameroon; their famous resistance against the Germans was led by Kuva Likenye (1891–1894).
+KEY: The Baka (Pygmies) are considered the earliest inhabitants.
+MEM: Grassfields: Tikar, Bamileke, Bamum, Nso. Coastal Bantu: Duala, Bakweri. North: Fulani, Kotoko, Mafa.
+PQ: Which group are regarded as the earliest inhabitants of Cameroon?
+PO: Fulani | Baka (Pygmies) | Duala | Bamileke
+PA: 1
+PE: The forest Baka are the oldest known inhabitants.
+
+@Q CLASS_QUIZ | Form 1 Practice | Standard
+T: Who led the Fulani jihad in northern Cameroon in the 19th century?
+O: Modibo Adama | King Njoya | Rudolf Duala Manga Bell | Kuva Likenye
+A: 0
+S: Modibo Adama founded the Adamawa emirate.
+TIP: Adamawa region is named after him.
+@Q CLASS_QUIZ | Form 1 Practice | Standard
+T: King Njoya of the Bamum is famous for inventing ...
+O: a script (writing system) | the drum | the plough | iron smelting
+A: 0
+S: Sultan Ibrahim Njoya created the Bamum script (Shü-mom).
+TIP: He also built a palace at Foumban.
+@Q CLASS_QUIZ | Form 1 Practice | Easy
+T: Which is a written source of history?
+O: Fossils | Diaries | Folk songs | Ruins
+A: 1
+S: Diaries are written records.
+TIP: Written = documents.
+
+@SUBJECT f1_geo | FORM_1 | Geography | geo | The earth, maps & map reading, weather & Cameroon's relief. | Secondary Foundation
+@LESSON The earth and its movements | 25
+OBJ: Explain rotation and revolution and their effects
+CONCEPT:
+The earth rotates on its axis from west to east once every 24 hours – causing day and night and the apparent movement of the sun.
+It revolves around the sun in 365¼ days – with the tilted axis (23½°), causing seasons and varying day length.
+Latitude: imaginary lines parallel to the Equator (0°). Longitude: lines from pole to pole; Prime Meridian 0° at Greenwich. Each 15° longitude = 1 hour time difference.
+EXAMPLE:
+When it is 12 noon at Greenwich (0°), at 45°E it is 12 + 45/15 = 3 pm.
+KEY: Places east of Greenwich are ahead in time ("East gains").
+MEM: Rotation 24 h → day & night. Revolution 365¼ days → seasons. 15° = 1 hour.
+PQ: What causes day and night?
+PO: Revolution | Rotation | Tilt of the axis | The moon
+PA: 1
+PE: As the earth rotates, each side faces the sun then turns away.
+
+@LESSON Map reading: scale and grid references | 25
+OBJ: Use scale and six-figure grid references
+CONCEPT:
+Scale shows the ratio of map distance to ground distance: statement (1 cm represents 1 km), representative fraction (1:50 000), or linear scale.
+Grid references: Eastings first (read along the bottom – "along the corridor"), then Northings ("up the stairs"). Four-figure locates a square; six-figure locates a point.
+EXAMPLE:
+On a 1:50 000 map, 4 cm = 4 × 50 000 = 200 000 cm = 2 km.
+KEY: Always convert cm to km: divide by 100 000.
+MEM: Along the corridor, then up the stairs (Eastings then Northings).
+PQ: On a 1:25 000 map, 8 cm represents ...
+PO: 2 km | 20 km | 0.2 km | 200 km
+PA: 0
+PE: 8 × 25 000 = 200 000 cm = 2 km.
+
+@LESSON Relief regions of Cameroon | 20
+OBJ: Describe the main relief units
+CONCEPT:
+Coastal lowlands (Douala basin, Rio del Rey), the Cameroon (volcanic) Line from Mount Cameroon to the Bamenda Highlands and Mandara Mountains, the Adamawa Plateau (water tower of Cameroon – source of many rivers), the South Cameroon Plateau, and the Chad Basin (lowlands in the Far North).
+EXAMPLE:
+Lake Nyos in the Cameroon Volcanic Line released carbon dioxide gas in 1986, killing about 1 700 people.
+KEY: The Adamawa Plateau is the "water tower" of Cameroon.
+MEM: Highest peak Mount Cameroon ~4 040 m; Adamawa = water tower; Lake Nyos disaster 1986.
+PQ: Which relief region is called the "water tower" of Cameroon?
+PO: Coastal lowlands | Adamawa Plateau | Chad Basin | Mandara Mountains
+PA: 1
+PE: Many rivers (Benue, Sanaga tributaries, Vina) rise there.
+
+@Q CLASS_QUIZ | Form 1 Practice | Standard
+T: How long does the earth take to revolve round the sun?
+O: 24 hours | 7 days | 30 days | 365¼ days
+A: 3
+S: One revolution = one year = 365¼ days.
+TIP: The ¼ day gives a leap year every 4 years.
+@Q CLASS_QUIZ | Form 1 Practice | Standard
+T: The line of 0° latitude is the ...
+O: Prime Meridian | Equator | Tropic of Cancer | Arctic Circle
+A: 1
+S: The Equator is 0° latitude.
+TIP: Prime Meridian is 0° longitude.
+@Q CLASS_QUIZ | Form 1 Practice | Hard
+T: If it is 10 am at Greenwich, what time is it at 30°W?
+O: 8 am | 12 noon | 10 am | 7 am
+A: 0
+S: 30° ÷ 15° = 2 hours.
+S: West loses time: 10 am − 2 h = 8 am.
+TIP: East gains, West loses.

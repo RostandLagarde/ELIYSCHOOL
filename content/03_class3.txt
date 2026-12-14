@@ -1,0 +1,340 @@
+@SUBJECT c3_math | CLASS_3 | Mathematics | math | Hundreds, multiplication, division & simple fractions. | Primary Intermediate
+@LESSON Hundreds, tens and units | 20
+OBJ: Read, write and expand three-digit numbers
+CONCEPT:
+Three-digit numbers have Hundreds, Tens and Units (H T U).
+Expanded form shows the value of each digit.
+EXAMPLE:
+482 = 4 hundreds + 8 tens + 2 units = 400 + 80 + 2. In words: four hundred and eighty-two.
+Compare: 509 > 490 because 5 hundreds is more than 4 hundreds.
+KEY: Compare numbers from the biggest place first.
+MEM: H T U: 100s, 10s, 1s. 10 units = 1 ten; 10 tens = 1 hundred.
+PQ: What is 300 + 60 + 7?
+PO: 3607 | 367 | 376 | 637
+PA: 1
+PE: 3 hundreds, 6 tens and 7 units make 367.
+
+@LESSON Multiplication and division | 25
+OBJ: Multiply a 2-digit number by a 1-digit number
+OBJ: Share equally (division)
+CONCEPT:
+Division is sharing equally or grouping. It is the opposite of multiplication: 6 × 4 = 24 so 24 ÷ 4 = 6.
+To multiply 23 × 4: multiply units then tens: 3×4 = 12 (write 2, carry 1); 2×4 = 8, +1 = 9 → 92.
+EXAMPLE:
+A teacher shares 36 pencils equally among 4 pupils: 36 ÷ 4 = 9 pencils each.
+A crate holds 12 bottles. 6 crates hold 12 × 6 = 72 bottles.
+KEY: Check division by multiplying back.
+MEM: 6×: 6,12,18,24,30,36,42,48,54,60
+MEM: 7×: 7,14,21,28,35,42,49,56,63,70
+MEM: 8×: 8,16,24,32,40,48,56,64,72,80
+MEM: 9×: 9,18,27,36,45,54,63,72,81,90
+PQ: 45 ÷ 5 = ?
+PO: 8 | 9 | 40 | 50
+PA: 1
+PE: 5 × 9 = 45, so 45 ÷ 5 = 9.
+
+@LESSON Simple fractions | 20
+OBJ: Recognise halves, quarters and thirds
+CONCEPT:
+A fraction is a part of a whole that has been divided into equal parts. The bottom number (denominator) shows how many equal parts; the top number (numerator) shows how many parts we take.
+EXAMPLE:
+A loaf cut into 4 equal pieces; you eat 1 → you ate 1/4 (one quarter).
+1/2 of 10 oranges = 10 ÷ 2 = 5 oranges.
+KEY: Parts must be EQUAL to be fractions.
+MEM: 1/2 = half; 1/3 = one third; 1/4 = one quarter.
+MEM: To find a fraction of a number: divide by the bottom, multiply by the top.
+PQ: What is 1/4 of 20?
+PO: 4 | 5 | 10 | 80
+PA: 1
+PE: 20 ÷ 4 = 5.
+
+@Q CLASS_QUIZ | Class 3 Practice | Standard
+T: 27 × 3 = ?
+O: 61 | 81 | 72 | 91
+A: 1
+S: 7 × 3 = 21: write 1, carry 2.
+S: 2 × 3 = 6, plus 2 = 8.
+S: Answer: 81.
+TIP: Never forget the carried number.
+@Q CLASS_QUIZ | Class 3 Practice | Standard
+T: What is 1/3 of 18?
+O: 3 | 6 | 9 | 54
+A: 1
+S: 18 ÷ 3 = 6.
+TIP: Divide by the denominator.
+@Q CLASS_QUIZ | Class 3 Practice | Easy
+T: In 715, the value of 1 is ...
+O: 1 | 10 | 100 | 15
+A: 1
+S: 1 is in the tens place → 10.
+TIP: Write H T U above the digits.
+
+@SUBJECT c3_eng | CLASS_3 | English Language | english | Adjectives, tenses, punctuation & reading comprehension. | Primary Intermediate
+@LESSON Adjectives | 20
+OBJ: Use describing words
+CONCEPT:
+An adjective describes a noun: its size, colour, shape, number or quality.
+Comparing: tall → taller → tallest; good → better → best; bad → worse → worst.
+EXAMPLE:
+"The tall boy wore a red shirt." Adjectives: tall, red.
+Mount Cameroon is the highest mountain in West Africa.
+KEY: Use -er to compare two things and -est for three or more.
+MEM: good–better–best; bad–worse–worst; many–more–most; little–less–least.
+PQ: Choose the correct word: "Ade is ___ than Musa."
+PO: tall | taller | tallest | more tall
+PA: 1
+PE: We compare two people, so we use the -er form: taller.
+
+@LESSON Present, past and future tense | 20
+OBJ: Change verbs between tenses
+CONCEPT:
+Tense tells WHEN an action happens.
+Present: I walk / She walks (now or always). Past: I walked (already happened). Future: I will walk (later).
+Many past tenses add -ed. Irregular verbs change: go–went, eat–ate, see–saw, come–came, write–wrote, run–ran, take–took.
+EXAMPLE:
+Today I go to school. Yesterday I went to school. Tomorrow I will go to school.
+KEY: Words like "yesterday" signal past tense.
+MEM: go–went, eat–ate, see–saw, come–came, write–wrote, run–ran, take–took, buy–bought, bring–brought.
+PQ: Yesterday, we ___ to Limbe beach.
+PO: go | goes | went | will go
+PA: 2
+PE: "Yesterday" shows the past tense: went.
+
+@LESSON Punctuation | 15
+OBJ: Use capital letters, full stops, question marks and commas
+CONCEPT:
+Capital letters start sentences and proper nouns. A full stop (.) ends a statement. A question mark (?) ends a question. An exclamation mark (!) shows strong feeling. Commas (,) separate items in a list.
+EXAMPLE:
+Where is Bamenda? I bought rice, beans, oil and salt. What a lovely day!
+KEY: No comma before "and" in simple primary lists.
+MEM: . statement  ? question  ! strong feeling  , list
+PQ: Which sentence is correctly punctuated?
+PO: where are you going? | Where are you going? | Where are you going. | where are you going
+PA: 1
+PE: It starts with a capital letter and ends with a question mark.
+
+@Q CLASS_QUIZ | Class 3 Practice | Standard
+T: The past tense of "write" is ...
+O: writed | wrote | written | writes
+A: 1
+S: write is irregular: write – wrote – written.
+TIP: "written" needs has/have.
+@Q CLASS_QUIZ | Class 3 Practice | Easy
+T: Identify the adjective: "She has a beautiful voice."
+O: She | has | beautiful | voice
+A: 2
+S: beautiful describes the noun voice.
+TIP: Adjectives describe nouns.
+@Q CLASS_QUIZ | Class 3 Practice | Standard
+T: This is the ___ book in the library.
+O: good | better | best | gooder
+A: 2
+S: Comparing among many books uses the superlative: best.
+TIP: good–better–best.
+
+@SUBJECT c3_sci | CLASS_3 | General Science | science | States of matter, soil types & keeping food safe. | Primary Intermediate
+@LESSON States of matter | 20
+OBJ: Name the three states of matter and changes between them
+CONCEPT:
+Matter is anything that has weight and takes up space. It exists as solid (fixed shape), liquid (flows, takes shape of container) and gas (spreads everywhere).
+Changes: melting (solid → liquid), freezing (liquid → solid), evaporation (liquid → gas), condensation (gas → liquid).
+EXAMPLE:
+Ice melts into water in the sun. Wet clothes dry because water evaporates. Water drops form on a cold bottle because of condensation.
+KEY: Heating causes melting and evaporation; cooling causes freezing and condensation.
+MEM: Solid–liquid–gas. Melting, freezing, evaporation, condensation.
+PQ: When water turns into vapour, it is called ...
+PO: freezing | melting | evaporation | condensation
+PA: 2
+PE: Liquid to gas is evaporation.
+
+@LESSON Types of soil | 20
+OBJ: Compare sandy, clay and loamy soils
+CONCEPT:
+Sandy soil: large particles, drains water quickly, poor for most crops.
+Clay soil: tiny particles, holds water, sticky when wet, used for pots and bricks.
+Loamy soil: mixture of sand, clay and humus (decayed matter); best for farming.
+EXAMPLE:
+Farmers in the West Region grow maize and beans in fertile loamy volcanic soil. Potters use clay soil.
+KEY: Loamy soil is best for crops.
+MEM: Sand – drains fast; Clay – holds water; Loam – best for farming.
+PQ: Which soil is best for growing crops?
+PO: Sandy | Clay | Loamy | Stony
+PA: 2
+PE: Loamy soil has humus and holds just enough water and air.
+
+@LESSON Keeping food safe | 15
+OBJ: State ways of preserving food
+CONCEPT:
+Food spoils because of germs (bacteria and moulds). Ways to preserve food: drying (fish, cocoa, maize), smoking (fish, meat), salting, refrigeration, canning, covering food from flies.
+EXAMPLE:
+Fishermen in Limbe and Idenau smoke fish to keep it for weeks.
+KEY: Cover food to keep flies away – flies carry germs.
+MEM: Preserve: dry, smoke, salt, cool, can.
+PQ: Smoking fish is a way of ...
+PO: cooking only | preserving it | colouring it | selling it
+PA: 1
+PE: Smoke and heat dry the fish and stop germs growing.
+
+@Q CLASS_QUIZ | Class 3 Practice | Standard
+T: Which change happens when ice becomes water?
+O: Freezing | Melting | Condensation | Evaporation
+A: 1
+S: Solid to liquid is melting.
+TIP: Melting needs heat.
+@Q CLASS_QUIZ | Class 3 Practice | Easy
+T: Which soil is used to make pots?
+O: Sand | Clay | Loam | Gravel
+A: 1
+S: Clay is sticky and holds its shape when moulded.
+TIP: Clay → pots and bricks.
+@Q CLASS_QUIZ | Class 3 Practice | Easy
+T: Which state of matter has a fixed shape?
+O: Solid | Liquid | Gas | Steam
+A: 0
+S: Solids keep their own shape.
+TIP: Liquids and gases take the shape of their container.
+
+@SUBJECT c3_fr | CLASS_3 | French | french | Months, telling time & short French dialogues. | Bilingual Core
+@LESSON Les mois de l'année | 15
+OBJ: Name the months in French
+CONCEPT:
+janvier, février, mars, avril, mai, juin, juillet, août, septembre, octobre, novembre, décembre.
+Dates: le 20 mai, le 1er janvier.
+EXAMPLE:
+La fête nationale du Cameroun est le 20 mai. La rentrée scolaire est en septembre.
+KEY: Use "le premier" for the 1st: le 1er octobre.
+MEM: janvier, février, mars, avril, mai, juin, juillet, août, septembre, octobre, novembre, décembre.
+PQ: "Août" is ...
+PO: April | August | October | June
+PA: 1
+PE: août = August.
+
+@LESSON Quelle heure est-il ? | 20
+OBJ: Tell the time in French
+CONCEPT:
+Il est une heure (1:00). Il est deux heures (2:00). et quart (:15), et demie (:30), moins le quart (:45). midi = 12 noon, minuit = midnight.
+EXAMPLE:
+3:30 → Il est trois heures et demie. 7:45 → Il est huit heures moins le quart.
+KEY: "moins le quart" = quarter TO the next hour.
+MEM: et quart = :15, et demie = :30, moins le quart = :45.
+PQ: "Il est six heures et quart" =
+PO: 6:15 | 6:30 | 5:45 | 6:45
+PA: 0
+PE: et quart = a quarter past → 6:15.
+
+@Q CLASS_QUIZ | Class 3 Practice | Easy
+T: Which month is "juillet"?
+O: June | July | January | March
+A: 1
+S: juin = June, juillet = July.
+TIP: juin and juillet are easy to mix up.
+@Q CLASS_QUIZ | Class 3 Practice | Standard
+T: 9:30 in French is ...
+O: neuf heures et quart | neuf heures et demie | dix heures moins le quart | neuf heures
+A: 1
+S: :30 = et demie.
+TIP: demie = half.
+@Q CLASS_QUIZ | Class 3 Practice | Easy
+T: "Midi" means ...
+O: midnight | 12 noon | morning | evening
+A: 1
+S: midi = 12 noon; minuit = midnight.
+TIP: mi-di (middle of the day).
+
+@SUBJECT c3_soc | CLASS_3 | History, Geo & Citizenship | geo | Cameroon's 10 regions, mountains & local communities. | Primary Intermediate
+@LESSON The 10 regions of Cameroon | 25
+OBJ: Name the regions of Cameroon and their headquarters
+CONCEPT:
+Cameroon is divided into 10 regions, each with a regional headquarters. The North West and South West are the two English-speaking (Anglophone) regions.
+EXAMPLE:
+If you live in Kumba, you are in the South West Region whose headquarters is Buea.
+KEY: Regions are divided into divisions and sub-divisions.
+MEM: Adamawa–Ngaoundéré; Centre–Yaoundé; East–Bertoua; Far North–Maroua; Littoral–Douala; North–Garoua; North West–Bamenda; West–Bafoussam; South–Ebolowa; South West–Buea.
+PQ: What is the headquarters of the North West Region?
+PO: Buea | Bamenda | Bafoussam | Garoua
+PA: 1
+PE: Bamenda is the North West regional headquarters.
+
+@LESSON Relief: mountains, rivers and the coast | 20
+OBJ: Name major relief features of Cameroon
+CONCEPT:
+Mount Cameroon (Fako) near Buea is the highest mountain in Cameroon and West Africa (about 4,040 m). It is an active volcano.
+Major rivers: Sanaga (longest in Cameroon), Wouri, Nyong, Benue, Logone. Lake Chad is in the Far North.
+The coast lies along the Atlantic Ocean (Gulf of Guinea): Limbe, Douala, Kribi.
+EXAMPLE:
+The Mount Cameroon Race of Hope is run every year up the mountain.
+KEY: Cameroon is called "Africa in miniature" because it has almost all of Africa's landscapes and climates.
+MEM: Highest: Mount Cameroon (~4,040 m). Longest river: Sanaga.
+PQ: Which is the highest mountain in Cameroon?
+PO: Mount Oku | Mount Cameroon | Manengouba | Mandara
+PA: 1
+PE: Mount Cameroon, about 4,040 m high.
+
+@Q CLASS_QUIZ | Class 3 Practice | Standard
+T: How many regions does Cameroon have?
+O: 8 | 10 | 12 | 2
+A: 1
+S: Cameroon has 10 regions.
+TIP: Learn each region with its headquarters.
+@Q CLASS_QUIZ | Class 3 Practice | Standard
+T: Buea is the headquarters of ...
+O: Littoral Region | South West Region | Centre Region | West Region
+A: 1
+S: Buea – South West Region.
+TIP: Douala is in the Littoral.
+@Q CLASS_QUIZ | Class 3 Practice | Easy
+T: Cameroon is often called ...
+O: Africa in miniature | The Gold Coast | The Rainbow Nation | The Horn of Africa
+A: 0
+S: Its varied landscapes and climates represent most of Africa.
+TIP: Africa in miniature.
+
+@SUBJECT c3_ict | CLASS_3 | ICT & Health | ict | Input/output devices, malaria prevention & first aid. | Primary Intermediate
+@LESSON Input and output devices | 15
+OBJ: Classify devices as input or output
+CONCEPT:
+Input devices send information INTO the computer: keyboard, mouse, microphone, scanner, webcam.
+Output devices give information OUT of the computer: monitor, printer, speakers, projector.
+EXAMPLE:
+When you speak into a microphone (input), your voice can be heard through speakers (output).
+KEY: A touchscreen is both input and output.
+MEM: Input – keyboard, mouse, microphone, scanner. Output – monitor, printer, speaker.
+PQ: Which is an output device?
+PO: Keyboard | Mouse | Printer | Scanner
+PA: 2
+PE: A printer puts information out on paper.
+
+@LESSON Malaria prevention and first aid | 20
+OBJ: Explain how malaria spreads and how to prevent it
+OBJ: Give simple first aid
+CONCEPT:
+Malaria is caused by a tiny parasite (Plasmodium) passed by the bite of the female Anopheles mosquito. Signs: fever, headache, shivering, vomiting.
+Prevention: sleep under an insecticide-treated mosquito net, clear bushes, drain stagnant water, close windows at dusk. Go to the hospital quickly if sick.
+First aid for a small cut: wash with clean water, apply antiseptic, cover with a clean plaster.
+EXAMPLE:
+Old tins and car tyres hold rainwater where mosquitoes breed. Turning them over prevents breeding.
+KEY: Mosquitoes breed in stagnant water.
+MEM: Malaria: female Anopheles mosquito → Plasmodium parasite. Sleep under a treated net.
+PQ: Which insect spreads malaria?
+PO: Housefly | Female Anopheles mosquito | Tsetse fly | Cockroach
+PA: 1
+PE: The female Anopheles mosquito carries the malaria parasite.
+
+@Q CLASS_QUIZ | Class 3 Practice | Easy
+T: Which is an input device?
+O: Monitor | Microphone | Speaker | Printer
+A: 1
+S: A microphone sends sound into the computer.
+TIP: Input = into.
+@Q CLASS_QUIZ | Class 3 Practice | Standard
+T: The best way to prevent malaria at night is to ...
+O: drink cold water | sleep under a treated mosquito net | sleep outside | eat sweets
+A: 1
+S: The net stops mosquitoes from biting you while you sleep.
+TIP: Insecticide-treated nets save lives.
+@Q CLASS_QUIZ | Class 3 Practice | Easy
+T: Mosquitoes lay eggs in ...
+O: dry sand | stagnant water | hot fire | clean air
+A: 1
+S: Mosquito larvae live in still water.
+TIP: Drain and cover containers.
