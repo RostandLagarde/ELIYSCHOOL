@@ -1,0 +1,331 @@
+# Class 1 Vocational Studies
+@W 1
+C: We keep our home clean by sweeping, dusting, mopping and removing rubbish.
+E: Every morning Ebai sweeps the compound and his sister dusts the chairs.
+M: Sweep the floor and the compound.
+M: Dust chairs and tables.
+M: Throw rubbish in the dustbin.
+X: What do we use to sweep? >> broom
+X: Name one way to clean the home. >> sweeping (or dusting, mopping)
+X: Why do we clean the home? >> to stay healthy
+Q: We remove dust from tables by | dusting | painting | cooking | sleeping
+@W 2
+C: Kitchen tools help us prepare food: pot, knife, spoon, ladle, grinding stone, mortar and pestle.
+E: Mama pounds cocoyam with a mortar and pestle and stirs soup with a ladle.
+M: Pot – cook food.
+M: Knife – cut; ladle/spoon – stir and serve.
+M: Mortar and pestle – pound.
+X: Which tool do we cook food in? >> pot
+X: Which tools pound food? >> mortar and pestle
+X: Which tool cuts vegetables? >> knife
+Q: We pound achu in a | mortar | cup | plate | bucket
+@W 3
+C: We wash dishes with clean water and soap, then rinse and dry them.
+E: Scrape food into the bin, wash with soapy water, rinse in clean water, put on the rack to dry.
+M: Scrape leftover food first.
+M: Wash with soap, rinse with clean water.
+M: Dry on a rack in the sun.
+X: What do we do first before washing a plate? >> scrape off leftover food
+X: What do we wash plates with? >> soap and water
+X: Where do we put plates to dry? >> on a rack
+Q: After washing with soap we | rinse with clean water | eat from it dirty | throw it | hide it
+@W 4
+C: We fold clothes neatly so they stay clean and do not crease.
+E: Lay the shirt flat, fold the sleeves to the back, then fold it in half.
+M: Lay clothes flat before folding.
+M: Fold sleeves first, then fold in half.
+M: Keep folded clothes in a box or cupboard.
+X: What do we do first when folding a shirt? >> lay it flat
+X: Where do we keep folded clothes? >> in a cupboard (or box)
+X: Why fold clothes? >> to keep them neat
+Q: Folded clothes are kept in a | cupboard | pot | dustbin | garden
+@W 5
+C: We make our bed every morning: shake the sheet, spread it, tuck it in and arrange the pillow.
+E: Bih wakes up, shakes her sheet, spreads it flat and puts the pillow at the top.
+M: Make your bed every morning.
+M: Shake, spread and tuck in the sheet.
+M: Put the pillow at the top.
+X: When do we make our bed? >> every morning
+X: Where does the pillow go? >> at the top of the bed
+X: What do we do to the sheet first? >> shake it
+Q: A tidy bed has the pillow at the | top | floor | bottom | kitchen
+@W 6
+C: Food must be covered and stored well so flies and dirt do not spoil it.
+E: Cover the pot of soup with a lid. Keep bread in a clean container.
+M: Cover food to keep flies away.
+M: Store food in clean containers.
+M: Flies carry germs that cause sickness.
+X: Why do we cover food? >> to keep flies and dirt away
+X: What do flies carry? >> germs
+X: What covers a pot? >> a lid
+Q: We cover food to protect it from | flies | sunlight only | music | rain only
+@W 7
+C: We can fold paper to make simple shapes like a fan, a boat or a hat.
+E: Fold a paper backwards and forwards in strips to make a fan.
+M: Fold along straight lines.
+M: Press the fold firmly.
+M: A fan is made by folding forward and back.
+X: Name one thing we can make by folding paper. >> fan (or boat, hat)
+X: How should we press a fold? >> firmly
+X: How do we fold a fan? >> forward and back in strips
+Q: Folding paper back and forth makes a | fan | ball | pot | stone
+@W 8
+C: We cut paper carefully along lines using safe, round-tipped scissors.
+E: Hold the scissors with the thumb in the small hole and cut along the dotted line.
+M: Use round-tipped scissors.
+M: Cut along the line slowly.
+M: Keep fingers away from the blades.
+X: What kind of scissors do children use? >> round-tipped scissors
+X: How should we cut? >> slowly along the line
+X: Where should fingers be? >> away from the blades
+Q: When cutting paper we follow the | line | teacher's shoes | window | floor
+@W 9
+C: A collage is a picture made by gluing different materials onto paper.
+E: Glue leaves, seeds, sand and cloth to make a picture of a farm.
+M: Collage = picture made from glued materials.
+M: Local materials: leaves, seeds, sand, cloth, bottle tops.
+M: Use a little glue.
+X: What is a collage? >> a picture made by gluing materials
+X: Name two local materials for a collage. >> leaves and seeds
+X: What do we use to stick materials? >> glue
+Q: A picture made by gluing seeds and leaves is a | collage | song | dance | poem
+@W 10
+C: Clay is soft earth we can shape into objects like pots, balls and animals. It hardens when it dries.
+E: Roll clay into a ball, press your thumb in the middle and shape a small pot.
+M: Clay is soft when wet and hard when dry.
+M: We can roll, pinch and press clay.
+M: Pots are made from clay.
+X: What happens to clay when it dries? >> it becomes hard
+X: Name one thing made from clay. >> pot
+X: Name one way to shape clay. >> roll (or pinch, press)
+Q: Pots are made from | clay | glass | paper | cloth
+@W 11
+C: We string beads onto a thread to make necklaces and bracelets.
+E: Tie a knot at the end of the thread, push beads on one by one, then tie the ends.
+M: Tie a knot at the end first.
+M: Add beads one by one.
+M: Patterns: red, blue, red, blue.
+X: What do we tie first? >> a knot at the end of the thread
+X: Name one thing made with beads. >> necklace (or bracelet)
+X: Continue the pattern: red, yellow, red, ? >> yellow
+Q: Beads are put on a | thread | spoon | plate | pot
+@W 13
+C: The school garden is where we grow crops and flowers and learn about farming.
+E: Our school garden has maize, beans, huckleberry and flowers.
+M: The school garden is for learning to farm.
+M: We grow food crops and flowers.
+M: Everyone helps to care for the garden.
+X: What do we grow in the school garden? >> crops and flowers
+X: Who cares for the garden? >> all pupils
+X: Name a crop in a school garden. >> maize (or beans)
+Q: In the school garden we learn | farming | swimming | driving | typing
+@W 14
+C: Farmers use tools such as the hoe, cutlass, rake, spade and watering can.
+E: We dig with a hoe, clear grass with a cutlass and water with a watering can.
+M: Hoe – dig and make ridges.
+M: Cutlass – clear grass.
+M: Watering can – water plants.
+X: Which tool clears grass? >> cutlass
+X: Which tool waters plants? >> watering can
+X: Which tool digs and makes ridges? >> hoe
+Q: Ridges are made with a | hoe | spoon | pen | broom
+@W 15
+C: A seedbed is soft, clean soil where we plant small seeds.
+E: Clear the grass, dig the soil, remove stones, break the clods and level it.
+M: Clear grass and remove stones.
+M: Dig and break the soil to make it soft.
+M: Level the bed with a rake.
+X: What do we remove from a seedbed? >> grass and stones
+X: Why do we dig the soil? >> to make it soft
+X: Which tool levels the soil? >> rake
+Q: A seedbed should have | soft soil | big stones | grass | water only
+@W 16
+C: We plant vegetable seeds in rows on the seedbed and cover them lightly with soil.
+E: Plant huckleberry and tomato seeds in rows, cover them and water them.
+M: Plant seeds in straight rows.
+M: Cover seeds lightly with soil.
+M: Water after planting.
+X: How do we plant seeds? >> in rows
+X: What do we do after planting? >> water them
+X: Name a vegetable we can plant. >> huckleberry (or tomato)
+Q: After planting vegetables we | water them | step on them | burn them | dig them out
+@W 17
+C: Plants need water and space. Weeds are unwanted plants that take food and water from crops.
+E: Water plants in the morning or evening and pull out weeds by their roots.
+M: Water plants in the morning or evening.
+M: Weeds are unwanted plants.
+M: Pull weeds out with their roots.
+X: What are weeds? >> unwanted plants
+X: When do we water plants? >> morning or evening
+X: Why remove weeds? >> they take water and food from crops
+Q: Unwanted plants in a garden are | weeds | crops | flowers | seeds
+@W 18
+C: A trade is a skilled job. Trades in our community include tailoring, carpentry, hairdressing and mechanics.
+E: The tailor sews clothes, the hairdresser plaits hair and the carpenter makes chairs.
+M: Tailoring – sewing clothes.
+M: Carpentry – making things from wood.
+M: Hairdressing – doing hair.
+X: Who makes chairs from wood? >> carpenter
+X: Who plaits hair? >> hairdresser
+X: Name one trade. >> tailoring (or carpentry)
+Q: A person who sews clothes is a | tailor | carpenter | mechanic | farmer
+@W 19
+C: To sew, we thread a needle and make running stitches: in and out along a line.
+E: Push the thread through the needle's eye, knot it, then sew in and out on card.
+M: Thread goes through the eye of the needle.
+M: Tie a knot at the end.
+M: Running stitch: in, out, in, out.
+X: Where does the thread go? >> through the eye of the needle
+X: What is the in-and-out stitch called? >> running stitch
+X: Why tie a knot? >> so the thread does not pull out
+Q: The hole in a needle is called the | eye | mouth | nose | ear
+@W 20
+C: Weaving means passing strips over and under each other to make a mat or basket.
+E: Weave paper strips: over, under, over, under. Next row: under, over.
+M: Weaving: over, under, over, under.
+M: Raffia and palm leaves are used for mats and baskets.
+M: Push rows close together.
+X: What is the pattern in weaving? >> over, under
+X: Name a material for weaving. >> raffia (or palm leaves)
+X: Name something that is woven. >> mat (or basket)
+Q: Baskets are made by | weaving | cooking | painting | singing
+@W 21
+C: We can make simple useful products such as a bookmark.
+E: Cut a card strip, decorate it with colours and a pattern, and punch a hole for a ribbon.
+M: A bookmark keeps your page in a book.
+M: Use card, colours and a ribbon.
+M: Work neatly and carefully.
+X: What is a bookmark for? >> to keep your page
+X: Name a material for a bookmark. >> card
+X: How can you decorate it? >> with colours (patterns)
+Q: A bookmark is used in a | book | pot | bed | garden
+@W 22
+C: Selling means giving goods for money. A seller shows the product, gives the price and collects money.
+E: "Good morning, this bookmark is 50 F." The buyer pays 50 F and says thank you.
+M: Seller sells; buyer buys.
+M: Say the price clearly.
+M: Count the money and say thank you.
+X: Who buys goods? >> buyer
+X: What must a seller say? >> the price
+X: What do we say after selling? >> thank you
+Q: A person who sells is a | seller | buyer | patient | pupil
+@W 23
+C: In a workshop, a skilled worker makes or repairs things. We watch quietly and safely.
+E: At the carpenter's workshop we see a saw, hammer, nails and planks.
+M: Workshops have tools and machines.
+M: Stay away from dangerous tools.
+M: Ask questions politely.
+X: What do we see at a carpenter's workshop? >> saw, hammer, nails, planks
+X: How should we behave in a workshop? >> quietly and safely
+X: Name a tool in a workshop. >> hammer (or saw)
+Q: In a workshop we must | stay safe | touch every tool | run around | shout
+@W 25
+C: Food is put into groups: energy foods, body-building foods and protective foods.
+E: Energy: rice, cassava, plantain. Body-building: beans, fish, eggs. Protective: fruits, vegetables.
+M: Energy foods: rice, garri, plantain, yam.
+M: Body-building foods: beans, fish, meat, eggs.
+M: Protective foods: fruits and vegetables.
+X: Name an energy food. >> rice (or plantain, yam)
+X: Name a body-building food. >> fish (or beans, eggs)
+X: Name a protective food. >> orange (or vegetables)
+Q: Which is a body-building food? | beans | rice | sugar | oil
+@W 26
+C: A fruit salad is a mixture of cut fruits. We wash hands and fruits first.
+E: Wash pawpaw, pineapple, banana and orange; peel, cut into pieces, mix in a clean bowl.
+M: Wash hands and fruits first.
+M: Peel and cut fruits into small pieces.
+M: Mix in a clean bowl and eat fresh.
+X: What do we do before cutting fruits? >> wash hands and fruits
+X: Name three fruits for a salad. >> pawpaw, pineapple, banana
+X: Where do we mix the fruits? >> in a clean bowl
+Q: The first step in making fruit salad is | washing hands | eating | cutting fingers | sleeping
+@W 27
+C: Kitchen hygiene keeps food safe: clean hands, clean tools, clean surfaces and covered food.
+E: Wash hands with soap, wipe the table and keep pots covered.
+M: Wash hands before cooking.
+M: Use clean pots, plates and spoons.
+M: Keep the kitchen free from flies and rubbish.
+X: What do we do before cooking? >> wash our hands
+X: Why keep food covered? >> to keep flies away
+X: Name one rule of kitchen hygiene. >> use clean tools
+Q: Before cooking we must | wash our hands | play football | sleep | run
+@W 28
+C: Good table manners: wash hands, wait for everyone, eat with mouth closed, do not talk with food in your mouth and say thank you.
+E: At dinner Ebot waits for his father to pray, eats quietly and says "Thank you, Mama".
+M: Wash hands before eating.
+M: Chew with your mouth closed.
+M: Say thank you after the meal.
+X: What do we do before eating? >> wash our hands
+X: Should we talk with food in our mouth? >> No
+X: What do we say after eating? >> Thank you
+Q: Good table manners include | chewing with mouth closed | shouting | throwing food | eating with dirty hands
+@W 29
+C: Before a trip we pack what we need: clothes, toothbrush, soap, towel and water.
+E: For a weekend in the village, Ngum packs 2 dresses, a towel, soap, a toothbrush and a bottle of water.
+M: Make a list before packing.
+M: Pack clothes, toiletries and water.
+M: Do not pack too much.
+X: What should you make before packing? >> a list
+X: Name two things to pack. >> toothbrush and towel
+X: Why carry water? >> to drink on the way
+Q: Which item is needed for washing on a trip? | soap | stone | spoon only | radio
+@W 30
+C: We wash clothes with soap and water, rinse them and dry them in the sun.
+E: Soak, scrub with soap, rinse in clean water, spread on a line to dry, then fold.
+M: Soak, wash with soap, rinse.
+M: Dry clothes in the sun.
+M: Fold or iron dry clothes.
+X: What do we wash clothes with? >> soap and water
+X: Where do we dry clothes? >> in the sun (on a line)
+X: What do we do after rinsing? >> spread them to dry
+Q: After washing clothes we | rinse them | burn them | bury them | eat them
+@W 31
+C: We can make toys from waste materials such as bottles, tins, bottle tops and paper.
+E: Make a toy car with a plastic bottle, four bottle tops for wheels and sticks.
+M: Waste materials can be reused.
+M: Bottles, tins and bottle tops make toys.
+M: Clean materials before using them.
+X: Name a waste material for toys. >> bottle (or tin, bottle tops)
+X: What can we use for wheels? >> bottle tops
+X: Why reuse waste? >> to keep the environment clean
+Q: Reusing waste to make toys keeps our surroundings | clean | dirty | wet | dark
+@W 32
+C: A greeting card carries a kind message for a birthday, Christmas, Mother's Day or Sallah.
+E: Fold a card in half, draw a flower on the front, write "Happy Birthday, Mama!" inside.
+M: Fold the card in half.
+M: Decorate the front.
+M: Write a short message inside and sign your name.
+X: Name one occasion for a card. >> birthday (or Christmas)
+X: Where do we write the message? >> inside the card
+X: What do we add at the end? >> our name
+Q: A card for Mama's birthday says | Happy Birthday | Good night | Go away | Sorry
+@W 33
+C: We harvest crops when they are ripe. We use clean baskets and handle crops gently.
+E: Pick ripe huckleberry leaves and maize cobs and put them in a basket.
+M: Harvest when crops are ripe.
+M: Use clean baskets.
+M: Share or sell the harvest.
+X: When do we harvest? >> when crops are ripe
+X: What do we carry the harvest in? >> a basket
+X: What can we do with the harvest? >> eat, share or sell it
+Q: We harvest crops when they are | ripe | small | dry seeds | planted
+@W 34
+C: We present our project by showing it and explaining how we made it.
+E: "This is my toy car. I used a bottle and bottle tops."
+M: Show your work clearly.
+M: Say the materials you used.
+M: Say the steps you followed.
+X: What do you say first? >> what you made
+X: Name what else you explain. >> the materials (or steps)
+X: How should you speak? >> clearly
+Q: When presenting a project we | explain how we made it | hide it | stay silent | laugh
+@W 35
+C: This year we learnt cleaning, kitchen work, crafts, gardening, trades, food groups and making products.
+E: Hoe – dig; cutlass – clear grass; watering can – water plants.
+M: Energy, body-building and protective foods.
+M: Weaving: over and under.
+M: Wash hands before cooking and eating.
+X: Name a farm tool. >> hoe (or cutlass)
+X: Name a body-building food. >> beans (or fish)
+X: Name a trade. >> tailoring (or carpentry)
+Q: Fruits and vegetables are | protective foods | energy foods only | weeds | tools

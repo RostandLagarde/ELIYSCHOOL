@@ -1,0 +1,331 @@
+# Class 1 ICTs
+@W 1
+C: Technology helps us at home. Devices like the phone, television and radio use electricity or batteries.
+E: Papa calls with his phone. We watch cartoons on TV. Grandma listens to the radio.
+M: Devices at home: phone, TV, radio.
+M: Some devices use electricity; some use batteries.
+M: Devices must be used carefully.
+X: Name a device at home. >> phone (or TV, radio)
+X: What does a radio need to work? >> electricity or batteries
+X: Which device shows pictures? >> television
+Q: Which is a device at home? | radio | spoon | broom | mat
+@W 2
+C: Each device has a use: phones to call and send messages, TV to watch, radio to listen.
+E: We use the phone to call Grandma in the village.
+M: Phone: call and send messages.
+M: Television: watch news and programmes.
+M: Radio: listen to news and music.
+X: What do we use to call people? >> phone
+X: What do we use to listen to news only? >> radio
+X: What can a phone send? >> messages
+Q: We watch news on the | television | radio only | bucket | table
+@W 3
+C: A computer is a machine that helps us write, draw, count, play and learn.
+E: In the computer room we see desktop computers. Some people have laptops they can carry.
+M: A computer is an electronic machine.
+M: Desktop computers stay on a table; laptops can be carried.
+M: Computers help us learn, write and draw.
+X: Name two kinds of computers. >> desktop and laptop
+X: Which computer can you carry? >> laptop
+X: Name one thing we do with a computer. >> write (or draw, play)
+Q: A computer we can carry is a | laptop | desktop | radio | television
+@W 4
+C: The main parts of a computer are the monitor, keyboard, mouse and system unit.
+E: We see pictures on the monitor. We type with the keyboard. We point and click with the mouse.
+M: Monitor – shows pictures (screen).
+M: Keyboard – for typing.
+M: Mouse – for pointing and clicking.
+X: Which part shows pictures? >> monitor
+X: Which part do we type with? >> keyboard
+X: Which part do we click with? >> mouse
+Q: We type letters with the | keyboard | mouse | monitor | speaker
+@W 5
+C: We switch a computer on with the power button and switch it off properly using Shut Down.
+E: Press the power button, wait for it to start. To switch off: Start → Power → Shut down.
+M: Switch on with the power button.
+M: Wait for the computer to start.
+M: Switch off with Shut down, not by pulling the plug.
+X: Which button switches on the computer? >> power button
+X: How do we switch off a computer properly? >> Start, then Shut down
+X: Should we pull the plug to switch off? >> No
+Q: The correct way to switch off a computer is | Shut down | pull the plug | pour water | hit it
+@W 6
+C: Devices are expensive and delicate. We handle them with clean, dry hands and keep them away from water and food.
+E: Do not eat or drink near the computer. Do not bang the keyboard.
+M: Use clean, dry hands.
+M: No food or drinks near devices.
+M: Do not drop or bang devices.
+X: Should we drink near a computer? >> No
+X: What kind of hands should touch a computer? >> clean, dry hands
+X: Name one way to care for devices. >> keep them away from water
+Q: Near the computer we should not | eat or drink | sit well | use clean hands | be careful
+@W 7
+C: We hold the mouse with the palm on top, the index finger on the left button and the middle finger on the right button.
+E: Rest your hand gently on the mouse and move it on the mouse pad.
+M: Palm rests on the mouse.
+M: Index finger on the left button.
+M: Move the mouse gently on a flat surface.
+X: Which finger goes on the left button? >> index finger
+X: Where do we move the mouse? >> on a mouse pad (flat surface)
+X: Should we hold the mouse very tightly? >> No, gently
+Q: The index finger rests on the | left button | right button | screen | keyboard
+@W 8
+C: To click, we press and release the left mouse button once.
+E: Point at the picture and click once to select it.
+M: Click = press and release the left button once.
+M: Point the arrow before clicking.
+M: Clicking selects things.
+X: How many times do you press to click? >> once
+X: Which button do we usually click? >> left button
+X: What does clicking do? >> selects something
+Q: To click means to | press the left button once | shake the mouse | type a letter | switch off
+@W 9
+C: To double-click, we press the left button twice quickly. It opens programs and files.
+E: Double-click the Paint icon to open Paint.
+M: Double-click = click twice quickly.
+M: Double-click opens icons.
+M: Keep the mouse still while double-clicking.
+X: How many clicks in a double-click? >> two
+X: What does double-click do to an icon? >> opens it
+X: Should the mouse move while double-clicking? >> No
+Q: To open an icon we | double-click | right-click once | drag | type
+@W 10
+C: To drag, we hold down the left button and move the mouse, then release.
+E: Drag the picture of a ball into the box.
+M: Drag = hold the left button and move.
+M: Release the button to drop.
+M: Dragging moves objects.
+X: What do you hold to drag? >> the left button
+X: What do you do to drop the object? >> release the button
+X: What does dragging do? >> moves objects
+Q: Moving an object while holding the button is | dragging | clicking | typing | shutting down
+@W 11
+C: Paint is a program for drawing. We choose a tool and a colour, then drag the mouse to draw.
+E: Choose the brush, pick red, and drag to draw a flower.
+M: Paint is a drawing program.
+M: Choose a tool (pencil, brush, shapes).
+M: Choose a colour from the palette.
+X: Name a program for drawing. >> Paint
+X: How do we draw a line in Paint? >> drag the mouse
+X: Where do we choose colours? >> the colour palette
+Q: Paint is used to | draw | call | cook | sweep
+@W 13
+C: The keyboard has letter keys, number keys and special keys.
+E: The letter keys are in three rows: QWERTY... The numbers are on the top row.
+M: Letter keys A to Z.
+M: Number keys 0 to 9 on the top row.
+M: Find a letter by looking carefully.
+X: Find the key for the first letter of your name. >> (your letter)
+X: Where are the number keys? >> on the top row
+X: How many letter keys are there? >> 26
+Q: Number keys are found on the | top row | mouse | screen | bottom of the table
+@W 14
+C: We can type our name using the keyboard. Use Shift for a capital letter.
+E: To type "Ali": hold Shift and press A, then press l and i.
+M: Press each key once.
+M: Use Shift for capital letters.
+M: Your name starts with a capital letter.
+X: Which key makes a capital letter? >> Shift
+X: Should your name begin with a capital letter? >> Yes
+X: Type your name. >> (your name)
+Q: For a capital letter we hold | Shift | Enter | Space | Delete
+@W 15
+C: The space bar makes a space between words. The Enter key starts a new line.
+E: Type "I am Ben", pressing the space bar between words. Press Enter to go to the next line.
+M: Space bar – space between words.
+M: Enter – new line.
+M: The space bar is the longest key.
+X: Which key is the longest? >> space bar
+X: Which key starts a new line? >> Enter
+X: What do we put between words? >> a space
+Q: The longest key on the keyboard is the | space bar | Enter | Shift | A
+@W 16
+C: We type simple words letter by letter, then check for mistakes.
+E: Type: cat, dog, sun, mat.
+M: Look at each letter as you type.
+M: Use Backspace to remove a mistake.
+M: Put a space between words.
+X: Which key removes a mistake? >> Backspace
+X: Type the word "sun". >> sun
+X: What separates words? >> a space
+Q: To delete a wrong letter we use | Backspace | Enter | Shift | Space
+@W 17
+C: Typing games help us find keys quickly and type faster.
+E: In a typing game, letters fall and we press the right key before they reach the bottom.
+M: Games help us learn keys.
+M: Use both hands.
+M: Practise to become faster.
+X: Why do we play typing games? >> to type faster
+X: How many hands should we use? >> both hands
+X: What makes us faster? >> practice
+Q: Typing games help us | type faster | sleep | cook | sweep
+@W 18
+C: Many workers use computers: bank staff, shopkeepers, doctors, teachers and secretaries.
+E: The cashier in a supermarket uses a computer to count what we buy.
+M: Banks, shops, hospitals and offices use computers.
+M: Secretaries type letters on computers.
+M: Computers make work faster.
+X: Name a worker who uses a computer. >> secretary (or cashier, bank worker)
+X: Why do workers use computers? >> to work faster
+X: What does a secretary type? >> letters
+Q: Who uses a computer to type letters? | secretary | fisherman | hunter | carpenter
+@W 19
+C: Phones can be used to send and receive money. This is called mobile money. Only grown-ups should use it.
+E: Mama pays the school fees with mobile money from her phone.
+M: Mobile money = paying with a phone.
+M: Only grown-ups should use mobile money.
+M: Never tell anyone a secret PIN code.
+X: What is mobile money? >> paying or sending money with a phone
+X: Who should use mobile money? >> grown-ups
+X: Should you tell anyone a PIN code? >> No
+Q: Mobile money is used to | pay with a phone | cook food | sweep | sing
+@W 20
+C: Learning apps help us read, count and play learning games on a phone, tablet or computer.
+E: ELIYSCHOOL is a learning app with lessons and quizzes.
+M: An app is a program on a phone or tablet.
+M: Learning apps teach reading and counting.
+M: Use apps with a grown-up's permission.
+X: What is an app? >> a program on a phone or tablet
+X: Name one thing a learning app teaches. >> reading (or counting)
+X: Whose permission do you need? >> a grown-up's
+Q: A learning app helps us to | learn | fight | sleep | waste time
+@W 21
+C: A tablet or phone has a camera. We open the camera, point and tap the button to take a photo.
+E: Hold the tablet still, point it at a flower and tap the round button.
+M: Open the camera app.
+M: Hold the device still.
+M: Ask permission before taking a photo of a person.
+X: Which app takes photos? >> camera
+X: What should you do before photographing a person? >> ask permission
+X: Why hold the tablet still? >> so the photo is clear
+Q: Before taking someone's photo you should | ask permission | run | hide | shout
+@W 22
+C: We share photos and work only with permission and only with people we know and trust.
+E: Ask your teacher before sending a photo of your class.
+M: Ask before you share.
+M: Share only with people you know.
+M: Never share your address or school with strangers online.
+X: Should you share photos with strangers? >> No
+X: Whom do you ask before sharing? >> a parent or teacher
+X: Name one thing you must not share online. >> your address
+Q: Before sharing a photo online you should | ask a grown-up | share with everyone | post your address | hide it
+@W 23
+C: Computers are used in many places: shops, banks, offices, hospitals, schools and airports.
+E: At the bank, computers keep records of people's money.
+M: Shops use computers to count sales.
+M: Banks use computers for money records.
+M: Schools use computers to teach.
+X: Name two places that use computers. >> bank and school
+X: What does a bank use computers for? >> to keep money records
+X: Do hospitals use computers? >> Yes
+Q: Computers in banks keep records of | money | food | animals | rain
+@W 25
+C: Screen time is the time we spend looking at phones, TVs and computers. Too much is bad for our eyes and health.
+E: After one hour of cartoons, Ndi switches off the TV and plays outside.
+M: Limit screen time.
+M: Rest your eyes and play outside.
+M: No screens just before sleeping.
+X: What is screen time? >> time spent looking at screens
+X: What can too much screen time hurt? >> our eyes (health)
+X: What should you do instead? >> play outside (read a book)
+Q: Too much screen time is bad for our | eyes | hair | shoes | books
+@W 26
+C: We sit up straight at the computer, feet flat on the floor, with the screen in front of our eyes.
+E: Sit back on the chair, keep your back straight, do not bend close to the screen.
+M: Sit up straight.
+M: Feet flat on the floor.
+M: Keep a good distance from the screen.
+X: How should your back be? >> straight
+X: Where should your feet be? >> flat on the floor
+X: Should you put your face very close to the screen? >> No
+Q: At the computer we should sit | up straight | lying down | standing on the chair | bending close
+@W 27
+C: If something online makes us scared, sad or worried, we stop and tell a grown-up.
+E: A pop-up asks Lum for her name and address. She tells her teacher.
+M: Tell a grown-up if something online worries you.
+M: Never give your name, address or password to strangers.
+M: Do not click on strange pop-ups.
+X: What should you do if something online scares you? >> tell a grown-up
+X: Should you give your address online? >> No
+X: Should you click on strange pop-ups? >> No
+Q: If something online worries you, you should | tell a grown-up | keep it secret | click more | cry alone
+@W 28
+C: Electricity is useful but dangerous. We use plugs and sockets carefully.
+E: Never touch sockets with wet hands. Never push objects into sockets.
+M: Never touch electricity with wet hands.
+M: Do not put objects into sockets.
+M: Hold the plug, not the wire, to remove it.
+X: Should you touch a socket with wet hands? >> No
+X: How do we remove a plug? >> hold the plug, not the wire
+X: Is electricity dangerous? >> Yes
+Q: To unplug a device we hold the | plug | wire | socket hole | screen
+@W 29
+C: Saving keeps our work so we can open it later. In Paint we click File → Save and type a name.
+E: Ema draws a house, clicks File → Save, types "house" and clicks Save.
+M: Save your work so you do not lose it.
+M: Click File, then Save.
+M: Give your file a name.
+X: Why do we save work? >> so we do not lose it
+X: Which menu has Save? >> File
+X: What do you type when saving? >> a name for the file
+Q: To keep our drawing we | save it | delete it | close without saving | switch off
+@W 30
+C: We open saved work with File → Open, then choose the file and click Open.
+E: Ema clicks File → Open, chooses "house" and her drawing appears.
+M: Click File, then Open.
+M: Choose your file by its name.
+M: Double-click a file to open it.
+X: Which menu do we use to open a file? >> File
+X: How do we find our file? >> by its name
+X: What else opens a file? >> double-clicking it
+Q: To open saved work we click | File then Open | File then Exit | Shut down | Delete
+@W 31
+C: We can make a digital picture in Paint using shapes, lines, colours and the fill tool.
+E: Draw a house with a rectangle and a triangle; fill the roof red and the walls yellow.
+M: Use shapes to draw.
+M: Use the fill (bucket) tool to colour shapes.
+M: Save your picture.
+X: Which tool colours a whole shape? >> fill (bucket) tool
+X: Which shapes make a house? >> rectangle and triangle
+X: What must you do when you finish? >> save it
+Q: The fill tool looks like a | bucket | pencil | ruler | spoon
+@W 32
+C: A computer follows instructions step by step. We practise by giving clear steps in order (unplugged coding).
+E: Steps to plant a seed: 1 dig a hole, 2 put the seed, 3 cover with soil, 4 water it.
+M: Instructions must be in the right order.
+M: Each step must be clear.
+M: Computers follow steps exactly.
+X: Order the steps: water it, dig a hole, put the seed. >> dig a hole, put the seed, water it
+X: Do computers follow steps exactly? >> Yes
+X: What do we call a list of steps? >> instructions (an algorithm)
+Q: Instructions for a computer must be | in order | mixed up | secret | very long
+@W 33
+C: We can program a toy robot or a character with commands like forward, back, turn left and turn right.
+E: To reach the star: forward 2, turn right, forward 1.
+M: Commands: forward, back, turn left, turn right.
+M: A program is a list of commands.
+M: Test and fix your program.
+X: Name two commands for a robot. >> forward and turn left
+X: What is a program? >> a list of commands
+X: If the robot goes wrong, what do you do? >> fix the program
+Q: A list of commands for a robot is a | program | picture | song | game only
+@W 34
+C: We present our digital work by showing it and saying what we made and how.
+E: "This is my house. I used a rectangle and a triangle. I coloured it with the fill tool."
+M: Say what you made.
+M: Say how you made it.
+M: Speak clearly and listen to others.
+X: What do you say first when presenting? >> what you made
+X: Should you listen to others? >> Yes
+X: Name one tool you used. >> e.g. fill tool
+Q: When presenting work we should | speak clearly | shout | hide it | laugh at others
+@W 35
+C: This year we learnt about devices, computer parts, using the mouse and keyboard, drawing, saving and safety.
+E: Monitor shows; keyboard types; mouse points. Save with File → Save.
+M: Monitor, keyboard, mouse, system unit.
+M: Click, double-click, drag.
+M: Tell a grown-up if something online worries you.
+X: Which part do we type with? >> keyboard
+X: How do we open an icon? >> double-click
+X: Which key makes a space? >> space bar
+Q: Which part shows pictures? | monitor | keyboard | mouse | plug

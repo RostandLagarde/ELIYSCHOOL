@@ -1,0 +1,331 @@
+# Class 1 Physical Education and Sports
+@W 1
+C: Walking and running are basic movements. We swing our arms and look ahead to keep control.
+E: Walk round the field, then run slowly, then stop when the whistle blows.
+M: Swing arms when you walk or run.
+M: Look ahead, not down.
+M: Stop on the signal (whistle).
+X: What do you do when the whistle blows? >> stop
+X: Where should you look when running? >> ahead
+X: What do arms do when running? >> swing
+Q: When the whistle blows we | stop | run faster | sit down and sleep | shout
+@W 2
+C: When we jump we push off with both feet and land softly on both feet with bent knees.
+E: Jump forward over a line and land softly like a cat.
+M: Push off with both feet.
+M: Land on both feet.
+M: Bend your knees when landing.
+X: How do you land safely? >> on both feet with bent knees
+X: What do you push off with? >> both feet
+X: Should landing be loud or soft? >> soft
+Q: To land safely we | bend our knees | keep legs stiff | land on our head | close our eyes
+@W 3
+C: Hopping is jumping on one foot. Skipping is a step and a hop on alternate feet.
+E: Hop five times on your right foot. Skip across the field.
+M: Hop = jump on one foot.
+M: Skip = step-hop, step-hop.
+M: Change feet when tired.
+X: How many feet do you use to hop? >> one
+X: What is skipping? >> step and hop on alternate feet
+X: Hop 3 times on your left foot. How many hops? >> 3
+Q: Jumping on one foot is | hopping | walking | rolling | sitting
+@W 4
+C: Balance is keeping steady without falling. We can balance on one foot by keeping still and stretching our arms.
+E: Stand on one foot, arms out like an aeroplane, and count to 10.
+M: Keep your eyes on one spot.
+M: Stretch your arms out.
+M: Keep your body still.
+X: What do you do with your arms to balance? >> stretch them out
+X: How long can you balance? (count) >> e.g. 10 seconds
+X: Where do you look? >> at one spot
+Q: To balance on one foot, we stretch our | arms | ears | fingers only | hair
+@W 5
+C: Good posture means sitting and standing straight. It keeps our back healthy.
+E: Sit with your back against the chair and feet flat. Stand tall with shoulders back.
+M: Sit with a straight back.
+M: Stand tall, shoulders back.
+M: Carry your bag on both shoulders.
+X: How should your back be when sitting? >> straight
+X: How should you carry a school bag? >> on both shoulders
+X: Where should your feet be when sitting? >> flat on the floor
+Q: Good posture means | sitting straight | bending low | lying on the desk | slouching
+@W 6
+C: A warm-up prepares our body for exercise and prevents injuries.
+E: Jog slowly for 2 minutes, swing arms, roll shoulders and stretch legs.
+M: Always warm up before exercise.
+M: Jog slowly, then stretch.
+M: Warm-up prevents injuries.
+X: When do we warm up? >> before exercise
+X: Name a warm-up activity. >> slow jogging (or arm swings)
+X: Why warm up? >> to prevent injuries
+Q: Before sport we should | warm up | eat a lot | sleep | sit still
+@W 7
+C: In tag, one player chases and touches others. We touch gently and play within the boundaries.
+E: The tagger touches Ewo's shoulder; now Ewo is the tagger.
+M: Touch gently, do not push.
+M: Stay inside the playing area.
+M: Look out for other players.
+X: How should you tag someone? >> touch gently
+X: Where must you play? >> inside the boundaries
+X: Should you push others? >> No
+Q: In tag we touch players | gently | hard | with a stick | on the face
+@W 8
+C: Underarm throwing: swing your arm back and forward low, and let the ball go towards your target.
+E: Stand facing your partner, swing your arm low, release the ball at waist height.
+M: Look at your target.
+M: Swing your arm back, then forward low.
+M: Step with the opposite foot.
+X: Where should you look when throwing? >> at the target
+X: Is underarm throwing low or high? >> low
+X: Which foot steps forward when you throw with your right hand? >> left foot
+Q: Underarm throwing starts with the arm | low | above the head | behind the back | not moving
+@W 9
+C: To catch a ball, watch it, put your hands out and pull it into your body.
+E: Make a cup with your hands, watch the ball, catch and hug it to your chest.
+M: Watch the ball all the time.
+M: Hands ready, fingers spread.
+M: Pull the ball into your body.
+X: What must you watch? >> the ball
+X: Where do you pull the ball? >> into your body
+X: How should your fingers be? >> spread
+Q: When catching we should | watch the ball | close our eyes | turn away | sit down
+@W 10
+C: We kick a ball with the inside of the foot for control or the top of the foot for power.
+E: Put your standing foot beside the ball and kick with the inside of the other foot.
+M: Standing foot beside the ball.
+M: Inside of the foot for a pass.
+M: Look at the ball when kicking.
+X: Which part of the foot passes the ball? >> the inside
+X: Where is the standing foot? >> beside the ball
+X: Where do you look when kicking? >> at the ball
+Q: For a short pass we kick with the | inside of the foot | heel | knee | toes only
+@W 11
+C: In a team game we play together, pass the ball and help our teammates.
+E: In a passing game, the team passes the ball 5 times without dropping it.
+M: Work together as a team.
+M: Pass to your teammates.
+M: Encourage each other.
+X: What do team members do? >> play together (pass, help)
+X: Name a team game. >> football (or handball)
+X: How do you encourage a teammate? >> say "well done"
+Q: In a team game we | work together | play alone | fight | refuse to pass
+@W 13
+C: Traditional games are played in our communities. Hopscotch is hopping through squares drawn on the ground.
+E: Throw a stone into square 1, hop over it through the squares and back, picking up the stone.
+M: Hopscotch: hop through squares.
+M: Do not step on lines.
+M: Take turns.
+X: In hopscotch, how do you move? >> hop
+X: Should you step on lines? >> No
+X: What do you throw into the squares? >> a stone
+Q: In hopscotch we move by | hopping | swimming | crawling | rolling
+@W 14
+C: Circle games are played with children standing in a circle, singing and passing or chasing.
+E: "Drop the handkerchief": one child walks round the circle, drops a cloth behind someone and runs.
+M: Stand in a circle.
+M: Follow the song and the rules.
+M: Take turns.
+X: In what shape do we stand? >> a circle
+X: Name a circle game. >> drop the handkerchief
+X: Why take turns? >> to be fair
+Q: In a circle game players stand in a | circle | line | square | heap
+@W 15
+C: To skip with a rope, swing it over your head and jump as it passes under your feet.
+E: Swing, jump, swing, jump. Count how many skips you do without stopping.
+M: Swing the rope with your wrists.
+M: Jump when the rope reaches your feet.
+M: Land on your toes.
+X: When do you jump? >> when the rope reaches your feet
+X: What swings the rope? >> the wrists
+X: How do you land? >> on your toes
+Q: In rope skipping we jump when the rope | reaches our feet | is above our head | is on the floor still | breaks
+@W 16
+C: In a race we start at the signal, run in our lane and finish past the line.
+E: "On your marks, get set, go!" Run fast to the finish line.
+M: Start on the signal "Go!".
+M: Stay in your lane.
+M: Run past the finish line.
+X: What signal starts a race? >> Go! (or whistle)
+X: Where must you run? >> in your lane
+X: Where does the race end? >> the finish line
+Q: A race starts with | On your marks, get set, go | Goodbye | Sit down | Stop
+@W 17
+C: In a relay, team members run in turns and pass a baton to the next runner.
+E: Runner 1 runs and gives the baton to runner 2, who runs to runner 3.
+M: Each runner runs part of the race.
+M: Pass the baton carefully.
+M: The whole team wins together.
+X: What do relay runners pass? >> a baton
+X: How many runners in a relay team? >> usually 4
+X: Who wins in a relay? >> the whole team
+Q: In a relay race we pass a | baton | ball | rope | hat
+@W 18
+C: Strength exercises make our muscles strong: push-ups against a wall, squats and sit-ups.
+E: Do 5 wall push-ups and 5 squats.
+M: Exercise makes muscles strong.
+M: Do exercises slowly and correctly.
+M: Rest between exercises.
+X: Name a strength exercise. >> squats (or push-ups)
+X: What does exercise make strong? >> muscles
+X: Should you rest? >> Yes, between exercises
+Q: Squats make our | legs strong | hair long | eyes red | teeth white
+@W 19
+C: Endurance means keeping going for a long time. We run slowly and steadily for 3 minutes.
+E: Jog round the field at an easy pace without stopping.
+M: Run slowly and steadily.
+M: Breathe in and out regularly.
+M: Endurance makes the heart strong.
+X: How long do we run? >> 3 minutes
+X: How should we run? >> slowly and steadily
+X: What does endurance running make strong? >> the heart
+Q: For a long run we should run | steadily | very fast at first | backwards | with eyes closed
+@W 20
+C: Flexibility is how far we can bend and stretch. We stretch slowly and never bounce.
+E: Sit, stretch your legs, reach for your toes and hold for 10 seconds.
+M: Stretch slowly.
+M: Hold the stretch; do not bounce.
+M: Stretch after warming up.
+X: How should we stretch? >> slowly
+X: Should we bounce while stretching? >> No
+X: How long do we hold a stretch? >> about 10 seconds
+Q: When stretching we should | hold still | bounce hard | jump | run
+@W 21
+C: A log roll is rolling sideways with the body straight like a log, on a soft mat or grass.
+E: Lie down, arms above your head, and roll sideways to the end of the mat.
+M: Keep your body straight.
+M: Arms above your head.
+M: Roll on a soft surface.
+X: What do we roll like? >> a log
+X: Where should we roll? >> on a mat or grass
+X: Where are the arms? >> above the head
+Q: A log roll is done on | a soft mat | the road | a table | stairs
+@W 22
+C: We climb carefully using hands and feet, holding firmly and with a teacher watching.
+E: Climb the climbing frame: three points always holding on.
+M: Hold firmly with your hands.
+M: Climb slowly.
+M: Climb only when a teacher is watching.
+X: How should we climb? >> slowly and carefully
+X: Who should watch? >> a teacher
+X: Should we push others while climbing? >> No
+Q: We climb safely by | holding firmly | jumping off | pushing others | climbing fast
+@W 23
+C: Dribbling means moving with the ball using small touches of the feet.
+E: Dribble the ball round cones with small touches, keeping it close.
+M: Use small touches.
+M: Keep the ball close.
+M: Look up to see where you go.
+X: What is dribbling? >> moving with the ball using small touches
+X: Where should the ball be? >> close to your feet
+X: Why look up? >> to see where you are going
+Q: When dribbling, the ball stays | close to the feet | far away | in the hands | in the air
+@W 25
+C: Exercise keeps our heart, lungs, muscles and bones healthy and makes us happy.
+E: After a game we feel strong and happy, and we sleep well.
+M: Exercise makes the heart strong.
+M: Exercise builds muscles and bones.
+M: Exercise every day.
+X: Name one way exercise helps us. >> strong heart (or muscles)
+X: How often should we exercise? >> every day
+X: Does exercise help us sleep? >> Yes
+Q: Exercise makes our heart | strong | weak | sick | small
+@W 26
+C: When we exercise, we sweat and lose water. We must drink clean water after exercise.
+E: After the race the children drink water from their bottles.
+M: Drink water after exercise.
+M: Sweat makes us lose water.
+M: Drink clean water, not soda.
+X: Why do we drink water after exercise? >> to replace lost water
+X: What do we lose when we sweat? >> water
+X: What is the best drink after sport? >> clean water
+Q: After exercise we should drink | clean water | nothing | very cold soda only | dirty water
+@W 27
+C: We play safely by following rules, playing in safe places and looking out for others.
+E: Do not play near roads, broken bottles or deep water.
+M: Play in a safe place.
+M: Follow the rules of the game.
+M: Wear suitable clothes and shoes.
+X: Name a dangerous place to play. >> road (or near deep water)
+X: Why follow rules? >> to stay safe
+X: What should we wear? >> suitable clothes and shoes
+Q: A safe place to play is | the school field | the road | a building site | a river
+@W 28
+C: If we get hurt, we stop playing and tell a teacher or adult at once.
+E: Bih falls and cuts her knee. She tells the teacher, who cleans it and puts a plaster.
+M: Stop playing when hurt.
+M: Tell a teacher or adult.
+M: Do not touch blood of others.
+X: What do you do when you are hurt? >> stop and tell an adult
+X: Who cleans a small cut at school? >> the teacher
+X: Should you touch someone else's blood? >> No
+Q: If you are hurt while playing you should | tell an adult | hide it | keep playing | cry alone
+@W 29
+C: An obstacle course has things to go over, under, through and around.
+E: Jump over a rope, crawl under a bench, run round cones and walk on a line.
+M: Over, under, through, around.
+M: Move carefully at each obstacle.
+M: Wait for your turn.
+X: Name one movement in an obstacle course. >> crawl under (or jump over)
+X: Should you push others? >> No, wait for your turn
+X: How do you go under a bench? >> crawl
+Q: In an obstacle course we crawl | under | over the clouds | into a river | on the road
+@W 30
+C: A cool-down helps the body rest slowly after exercise.
+E: Walk slowly, breathe deeply and stretch gently.
+M: Cool down after exercise.
+M: Walk slowly and breathe deeply.
+M: Stretch gently.
+X: When do we cool down? >> after exercise
+X: Name a cool-down activity. >> slow walking (or gentle stretching)
+X: Why cool down? >> to help the body rest
+Q: After sport we | cool down | sprint again | sleep on the field | eat sweets
+@W 31
+C: Fair play means following rules, respecting others and accepting results.
+E: After losing, Tabi shakes hands with the winners and says "Well played".
+M: Follow the rules.
+M: Respect teammates, opponents and the referee.
+M: Win or lose, shake hands.
+X: What do we do after a game? >> shake hands
+X: Who controls a football match? >> the referee
+X: What do we say to winners? >> Well played
+Q: Fair play means | respecting rules and others | cheating | fighting | shouting at the referee
+@W 32
+C: We practise sports day events: races, relays, sack race and egg-and-spoon race.
+E: In the egg-and-spoon race we walk fast while keeping the egg on the spoon.
+M: Practise each event.
+M: Listen to the starter.
+M: Do your best.
+X: Name a sports day event. >> sack race (or relay)
+X: What do you carry in the egg-and-spoon race? >> an egg on a spoon
+X: Who starts the race? >> the starter
+Q: In a sack race we | jump in a sack | swim | ride a bike | sing
+@W 33
+C: On inter-house sports day, houses compete in events. Everyone takes part and supports their house.
+E: Red House wins the relay and Blue House wins the sack race.
+M: Each house has a colour.
+M: Take part and cheer your house.
+M: Respect other houses.
+X: How are houses named? >> by colours
+X: What do supporters do? >> cheer
+X: Should you insult other houses? >> No
+Q: On sports day, pupils compete in | houses | classes only | markets | churches
+@W 34
+C: We talk about our favourite sport: its name, how it is played and why we like it.
+E: "My favourite sport is football. Two teams kick a ball into a goal. I like it because it is fun."
+M: Say the name of the sport.
+M: Say how it is played.
+M: Say why you like it.
+X: Name a sport. >> football (or handball, athletics)
+X: How do you score in football? >> kick the ball into the goal
+X: Complete: I like it because … >> e.g. it is fun
+Q: In football we score by kicking the ball into the | goal | basket | net only in volleyball | sky
+@W 35
+C: This year we learnt running, jumping, throwing, catching, kicking, games, safety and fair play.
+E: Warm-up → activity → cool-down. Drink water after exercise.
+M: Warm up before, cool down after.
+M: Land with bent knees.
+M: Fair play: respect rules and others.
+X: What do we do before exercise? >> warm up
+X: How do we catch a ball? >> watch it and pull it in
+X: What do we drink after exercise? >> water
+Q: Before exercise we | warm up | cool down | sleep | eat a lot

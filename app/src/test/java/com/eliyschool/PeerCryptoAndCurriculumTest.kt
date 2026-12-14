@@ -81,5 +81,12 @@ class PeerCryptoAndCurriculumTest {
             assertTrue("Bad answer index in ${q.id}", q.correctIndex in q.optionsList().indices)
         }
         assertNotNull(bundle.subjects.find { it.classLevel == ClassLevel.UPPER_SIXTH.name })
+        // Primary lessons from the MINEDUB scheme carry points to memorise and an exercise with answers.
+        val class1 = bundle.subjects.filter { it.classLevel == ClassLevel.CLASS_1.name }.map { it.id }.toSet()
+        assertEquals(10, class1.size)
+        bundle.lessons.filter { it.subjectId in class1 }.forEach { lesson ->
+            assertTrue("No memorise points in ${lesson.id}", lesson.memoriseList().isNotEmpty())
+            assertTrue("No exercise in ${lesson.id}", lesson.exerciseList().all { it.second.isNotBlank() } && lesson.exerciseList().isNotEmpty())
+        }
     }
 }

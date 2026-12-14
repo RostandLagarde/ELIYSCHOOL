@@ -256,6 +256,52 @@ fun LessonReaderScreen(
                     }
                 }
 
+                // Exercise with answers
+                if (lesson.exerciseList().isNotEmpty()) {
+                    item {
+                        var showAnswers by remember(lesson.id) { mutableStateOf(false) }
+                        VibrantCard(
+                            borderColor = MaterialTheme.colorScheme.tertiary.copy(alpha = 0.55f)
+                        ) {
+                            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                                Text(
+                                    text = "Exercise",
+                                    style = MaterialTheme.typography.titleLarge,
+                                    color = MaterialTheme.colorScheme.onSurface
+                                )
+                                Text(
+                                    text = "Write your answers in your exercise book, then check them.",
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                                )
+                                lesson.exerciseList().forEachIndexed { idx, (q, a) ->
+                                    Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                                        Text(
+                                            text = "${idx + 1}. $q",
+                                            style = MaterialTheme.typography.bodyLarge,
+                                            color = MaterialTheme.colorScheme.onSurface
+                                        )
+                                        AnimatedVisibility(visible = showAnswers) {
+                                            Text(
+                                                text = "Answer: $a",
+                                                style = MaterialTheme.typography.bodyMedium,
+                                                fontWeight = FontWeight.SemiBold,
+                                                color = MaterialTheme.colorScheme.tertiary
+                                            )
+                                        }
+                                    }
+                                }
+                                Button(
+                                    onClick = { showAnswers = !showAnswers },
+                                    modifier = Modifier.testTag("toggle_exercise_answers")
+                                ) {
+                                    Text(if (showAnswers) "Hide answers" else "Show answers")
+                                }
+                            }
+                        }
+                    }
+                }
+
                 // Interactive Practice Check
                 item {
                     VibrantCard(

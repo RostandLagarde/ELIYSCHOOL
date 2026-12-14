@@ -6,7 +6,8 @@ import json, sys, glob, os, random, hashlib
 COLORS = {"math":0xFF3B82F6,"english":0xFFF43F5E,"science":0xFF10B981,"french":0xFF0EA5E9,
           "history":0xFFF59E0B,"ict":0xFF14B8A6,"geo":0xFF84CC16,"phys":0xFF6366F1,
           "chem":0xFFA855F7,"bio":0xFF22C55E,"econ":0xFFEAB308,"lit":0xFFEC4899,
-          "rel":0xFFF97316,"civic":0xFFEF4444,"commerce":0xFF06B6D4}
+          "rel":0xFFF97316,"civic":0xFFEF4444,"commerce":0xFF06B6D4,
+          "voc":0xFFB45309,"art":0xFFD946EF,"sport":0xFF16A34A,"culture":0xFF7C3AED}
 LEVELS = ["CLASS_1","CLASS_2","CLASS_3","CLASS_4","CLASS_5","CLASS_6","FORM_1","FORM_2","FORM_3",
           "FORM_4","FORM_5","LOWER_SIXTH","UPPER_SIXTH"]
 BLOCK = {"CONCEPT","EXAMPLE"}
@@ -89,6 +90,104 @@ def parse(path):
     close()
     return subjects, lessons, questions
 
+
+# ---------------------------------------------------------------------------
+# Primary (Class 1-6) content keyed to the MINEDUB scheme in content/primary/curriculum_cm.csv.
+# One file per class and subject: content/primary/CL1/MTH.txt, blocks:
+#   @W <week>          C: concept          E: example (" / " = new line)
+#   M: point to memorise (repeat)          X: exercise question >> answer (repeat)
+#   Q: quiz question | correct | wrong | wrong | wrong
+# Evaluation weeks are generated from the term's lessons.
+# ---------------------------------------------------------------------------
+import csv
+PRIMARY_SUBJ = {"ENG":("eng","english"),"MTH":("math","math"),"SCT":("sci","science"),"FRA":("fr","french"),
+                "SST":("soc","history"),"VOC":("voc","voc"),"ART":("art","art"),"PES":("pes","sport"),
+                "NLC":("nlc","culture"),"ICT":("ict","ict")}
+SUBJ_ORDER = ["ENG","MTH","SCT","FRA","SST","ICT","VOC","ART","PES","NLC"]
+FOCUS = {1:"Primary Foundation",2:"Primary Foundation",3:"Primary Intermediate",4:"Primary Intermediate",5:"Pre-FSLC",6:"FSLC Exam Year"}
+
+def parse_primary(path):
+    out = {}; cur = None
+    with open(path, encoding="utf-8") as fh:
+        for n, raw in enumerate(fh, 1):
+            s = raw.strip()
+            if not s or s.startswith("#"): continue
+            if s.startswith("@W"):
+                w = int(s[2:].strip())
+                if w in out: fail(path, n, f"week {w} twice")
+                cur = out[w] = dict(line=n, c=[], e=[], m=[], x=[], q=None); continue
+            tag, sep, rest = s.partition(":")
+            rest = rest.strip()
+            if cur is None or not sep or tag not in ("C","E","M","X","Q"): fail(path, n, f"unexpected line: {s[:60]}")
+            if tag == "C": cur["c"].append(rest)
+            elif tag == "E": cur["e"].append(rest.replace(" / ", "\n"))
+            elif tag == "M": cur["m"].append(rest)
+            elif tag == "X":
+                if ">>" not in rest: fail(path, n, "X needs 'question >> answer'")
+                q, a = rest.split(">>", 1); cur["x"].append((q.strip(), a.strip()))
+            elif tag == "Q":
+                parts = [x.strip() for x in rest.split("|")]
+                if len(parts) < 3: fail(path, n, "Q needs question | correct | wrong ...")
+                cur["q"] = parts
+    for w, b in out.items():
+        for k in ("c","e","m","x","q"):
+            if not b[k]: fail(path, b["line"], f"week {w} missing {k.upper()}")
+    return out
+
+def build_primary(src):
+    csvp = os.path.join(src, "primary", "curriculum_cm.csv")
+    if not os.path.exists(csvp): return [], [], [], set()
+    rows = list(csv.DictReader(open(csvp, encoding="utf-8")))
+    S, L, Q, levels = [], [], [], set()
+    for lv in range(1, 7):
+        code = f"CL{lv}"; d = os.path.join(src, "primary", code)
+        if not os.path.isdir(d): continue
+        levels.add(f"CLASS_{lv}")
+        for sc in SUBJ_ORDER:
+            f = os.path.join(d, f"{sc}.txt")
+            if not os.path.exists(f): sys.exit(f"missing {f}")
+            body = parse_primary(f)
+            sr = sorted([r for r in rows if r["level_code"] == code and r["subject_code"] == sc], key=lambda r: int(r["week"]))
+            short, icon = PRIMARY_SUBJ[sc]; sid = f"c{lv}_{short}"
+            units = []
+            for r in sr:
+                if r["lesson_type"] == "Teaching" and r["unit_title"] not in units: units.append(r["unit_title"])
+            S.append(dict(id=sid, classLevel=f"CLASS_{lv}", name=sr[0]["subject_name"], iconKey=icon, colorHex=COLORS[icon],
+                          description="; ".join(u.split(":")[0] for u in units), examFocus=FOCUS[lv]))
+            term_lessons = {}
+            for r in sr:
+                w = int(r["week"]); lid = f"{sid}_w{w:02d}"
+                info = [f"Term: {r['term']} · Week {w}", f"Unit: {r['unit_title']}", f"Strand: {r['strand']}",
+                        f"Key words: {r['vocabulary']}", f"Assessment: {r['assessment']}"]
+                ob = " " + r["objective"].rstrip(".") + " "
+                for a, b in ((" themselves ", " myself "), (" their ", " my "), (" they ", " I "), (" them ", " them ")):
+                    ob = ob.replace(a, b)
+                objs = [f"I can {ob.strip()}."]
+                if r["lesson_type"] == "Teaching":
+                    b = body.get(w)
+                    if b is None: sys.exit(f"{f}: no content for week {w} ({r['lesson_title']})")
+                    q = b["q"]
+                    les = dict(id=lid, subjectId=sid, orderIndex=w, title=r["lesson_title"], minutes=int(r["minutes_per_period"] or 40),
+                               objs=objs, concept="\n".join(b["c"]), example="\n".join(b["e"]), keys=info, mems=b["m"],
+                               ex=b["x"], pq=q[0], po=q[1:], pa=0, pe=f"The correct answer is: {q[1]}.")
+                    term_lessons.setdefault(r["term"], []).append(les)
+                    Q.append(dict(id=f"{sid}_q{w:02d}", subjectId=sid, classLevel=f"CLASS_{lv}",
+                                  board="FSLC" if lv == 6 else "CLASS_QUIZ", year=f"{r['term']} · Wk {w}", diff="Easy" if lv <= 2 else "Standard",
+                                  t=q[0], o=q[1:], a=0, s=[f"Lesson: {r['lesson_title']}.", f"Answer: {q[1]}."], tip=b["m"][0]))
+                else:
+                    tl = term_lessons.get(r["term"], [])
+                    if not tl: sys.exit(f"{f}: evaluation week {w} has no lessons before it")
+                    first = tl[0]
+                    les = dict(id=lid, subjectId=sid, orderIndex=w, title=r["lesson_title"], minutes=int(r["minutes_per_period"] or 40),
+                               objs=objs, concept="Revise every lesson of this term. Read the points to memorise aloud, then do the exercise without looking at your notes.\nLessons covered: " + ", ".join(x["title"] for x in tl) + ".",
+                               example="\n".join(f"Week {x['orderIndex']} – {x['title']}: {x['mems'][0]}" for x in tl[:4]),
+                               keys=info, mems=[x["mems"][0] for x in tl], ex=[x["ex"][0] for x in tl],
+                               pq=first["pq"], po=list(first["po"]), pa=0, pe=first["pe"])
+                L.append(les)
+            extra = set(body) - {int(r["week"]) for r in sr if r["lesson_type"] == "Teaching"}
+            if extra: sys.exit(f"{f}: content for unknown weeks {sorted(extra)}")
+    return S, L, Q, levels
+
 def shuffle(opts, correct, key):
     """Deterministically shuffle answer options so the correct answer isn't always in the same place."""
     rng = random.Random(int(hashlib.sha1(key.encode()).hexdigest()[:8], 16))
@@ -98,9 +197,11 @@ def shuffle(opts, correct, key):
 
 def main():
     src, out = sys.argv[1], sys.argv[2]
-    S, L, Q = [], [], []
+    S, L, Q, plevels = build_primary(src)
     for f in sorted(glob.glob(os.path.join(src, "*.txt"))):
-        s, l, q = parse(f); S += s; L += l; Q += q
+        s, l, q = parse(f)
+        if s and all(x["classLevel"] in plevels for x in s): continue  # replaced by content/primary
+        S += s; L += l; Q += q
     for x in L: x["po"], x["pa"] = shuffle(x["po"], x["pa"], x["id"])
     for x in Q: x["o"], x["a"] = shuffle(x["o"], x["a"], x["id"])
     ids = [x["id"] for x in S]
@@ -111,6 +212,7 @@ def main():
       "lessons": [dict(id=x["id"], subjectId=x["subjectId"], orderIndex=x["orderIndex"], title=x["title"],
                   durationMinutes=x["minutes"], objectives="\n".join(x["objs"]), conceptBody=x["concept"],
                   workedExample=x["example"], keyTakeaways="\n".join(x["keys"]), mustMemorise="\n".join(x["mems"]),
+                  exercise="\n".join(f"{a}|||{b}" for a, b in x.get("ex", [])),
                   practicePrompt=x["pq"], practiceOptions="|||".join(x["po"]), practiceCorrectIndex=x["pa"],
                   practiceExplanation=x["pe"], xpReward=35) for x in L],
       "questions": [dict(id=x["id"], subjectId=x["subjectId"], classLevel=x["classLevel"], examBoard=x["board"],

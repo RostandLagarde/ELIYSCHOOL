@@ -1,0 +1,331 @@
+# Class 1 English Language and Literature
+@W 1
+C: We greet people politely and introduce ourselves in full sentences.
+E: "Good morning, teacher." / "Good morning, Mary. What is your name?" / "My name is Mary. I am six years old."
+M: Good morning (before noon), good afternoon, good evening.
+M: My name is … / I am … years old.
+M: Say "please", "thank you" and "sorry".
+X: What do you say to your teacher in the morning? >> Good morning, teacher.
+X: Complete: My … is Tabi. >> name
+X: Complete: I am six years … >> old
+Q: In the evening we say | Good evening | Good morning | Goodbye morning | Good night morning
+@W 2
+C: Each letter of the alphabet has a name and a sound. There are 26 letters.
+E: a says /a/ as in apple; b says /b/ as in ball; c says /k/ as in cat.
+M: The alphabet has 26 letters.
+M: Vowels: a, e, i, o, u.
+M: The other letters are consonants.
+X: How many letters are in the alphabet? >> 26
+X: Name the five vowels. >> a, e, i, o, u
+X: What sound does "m" make, as in mat? >> /m/
+Q: Which letter is a vowel? | e | b | t | s
+@W 3
+C: CVC words have a consonant, a vowel and a consonant. We say each sound, then blend them together.
+E: p-o-t = pot; b-e-d = bed; m-a-t = mat.
+M: CVC = consonant – vowel – consonant.
+M: Say each sound, then blend.
+M: pot, bed, mat, cup, pan are CVC words.
+X: Blend: c-u-p >> cup
+X: Blend: p-a-n >> pan
+X: What is the middle sound in "bed"? >> e
+Q: b-e-d spells | bed | bad | bid | bud
+@W 4
+C: Family words name the people in a family.
+E: My father, my mother, my brother, my sister, my grandmother, my grandfather.
+M: father, mother, brother, sister.
+M: grandfather, grandmother.
+M: uncle, aunt, cousin.
+X: Your mother's mother is your … >> grandmother
+X: A boy in your family who is your parents' son is your … >> brother
+X: Write the word: m-o-t-h-e-r >> mother
+Q: Your father's brother is your | uncle | aunt | sister | cousin
+@W 5
+C: We describe our home by saying what it is made of, its rooms and who lives there.
+E: My home is big. It has three rooms. I live with my parents and my sister.
+M: A sentence begins with a capital letter.
+M: Use describing words: big, small, new, old.
+M: My home has … rooms.
+X: Complete: My home is … (big/small) >> big (or small)
+X: Name two rooms in a home. >> kitchen and bedroom
+X: Write one sentence about your home. >> e.g. My home has two rooms.
+Q: Which sentence is correct? | My home is big. | my home is big | home my big is. | Big is home my
+@W 6
+C: Sight words are common words we read quickly without sounding out.
+E: the, is, a, I, you, and, to, it, in, he, she, we, my, go, see.
+M: Read sight words quickly: the, is, and, to, in.
+M: I is always a capital letter.
+M: Practise sight words every day.
+X: Read: I see the cat. >> I see the cat.
+X: Fill in: The dog … big. (is/in) >> is
+X: Fill in: I go … school. (to/the) >> to
+Q: Which is a sight word? | the | hippopotamus | elephant | umbrella
+@W 7
+C: Classroom words name things in our classroom.
+E: board, chalk, desk, chair, book, pencil, ruler, door, window.
+M: The teacher writes on the board with chalk.
+M: We sit on a bench or chair at a desk.
+M: We write in a book with a pencil.
+X: What does the teacher write on? >> the board
+X: What do we write with? >> a pencil
+X: Spell: d-e-s-k >> desk
+Q: The teacher writes on the board with | chalk | spoon | broom | cup
+@W 8
+C: A sentence begins with a capital letter and ends with a full stop.
+E: The sun is hot. Ali is my friend.
+M: Begin a sentence with a capital letter.
+M: End a statement with a full stop (.).
+M: Names of people begin with capital letters.
+X: Correct: the cat is black >> The cat is black.
+X: Correct: my name is ndi >> My name is Ndi.
+X: What ends a sentence? >> a full stop
+Q: Which is written correctly? | Bih is my sister. | bih is my sister | Bih is my sister | bih Is my sister.
+@W 9
+C: We can write short sentences about our school.
+E: My school is GS Bonaberi. I like my teacher.
+M: Use capital letters and full stops.
+M: Name your school with capital letters.
+M: Write I with a capital letter.
+X: Complete: My school is … >> (name of your school)
+X: Complete: I like my … >> teacher (or friends)
+X: Write a sentence about school. >> e.g. We play football at school.
+Q: Choose the best sentence. | I like my school. | i like my school | I like my school | like school I
+@W 10
+C: We read a short story carefully and answer questions about who, what and where.
+E: "Ema has a red ball. She plays in the yard. The ball rolls into the bush." Who has a ball? Ema.
+M: Read slowly and carefully.
+M: Who = a person; where = a place; what = a thing.
+M: Look back in the story for the answer.
+X: In the story, what colour is the ball? >> red
+X: Where does Ema play? >> in the yard
+X: Where does the ball roll? >> into the bush
+Q: In the story, who has the ball? | Ema | Tom | the teacher | the dog
+@W 11
+C: Good handwriting is neat and easy to read. We sit well, hold the pencil properly and form letters correctly.
+E: Tall letters: b, d, h, k, l, t. Letters with tails: g, j, p, q, y.
+M: Sit up straight and hold the pencil lightly.
+M: Write on the line.
+M: Leave a space between words.
+X: Name a tall letter. >> b (or d, h, k, l, t)
+X: Name a letter with a tail. >> g (or j, p, q, y)
+X: What do we leave between words? >> a space
+Q: Good handwriting is | neat | dirty | very big | upside down
+@W 13
+C: Naming words (nouns) name people, places, animals and things.
+E: People: mother, doctor. Places: market, school. Things: pot, ball.
+M: A noun is a naming word.
+M: Nouns name people, places, animals and things.
+M: Names of particular people and places begin with capitals: Buea, Ali.
+X: Find the noun: The goat eats. >> goat
+X: Is "market" a person or a place? >> a place
+X: Name a person noun. >> teacher (or mother, doctor)
+Q: Which is a noun? | market | run | big | quickly
+@W 14
+C: Action words (verbs) tell what someone or something does.
+E: run, jump, eat, sing, sweep, read, write.
+M: A verb is an action word.
+M: Verbs tell what we do: I run, I sing.
+M: Every sentence needs a verb.
+X: Find the verb: Bob runs fast. >> runs
+X: Find the verb: Mama cooks rice. >> cooks
+X: Give an action word. >> jump (or sing, eat)
+Q: Which is an action word? | jump | table | red | school
+@W 15
+C: Plural means more than one. We add -s to many naming words.
+E: one cat – two cats; one book – three books.
+M: Singular = one; plural = more than one.
+M: Add -s to make many plurals: pen – pens.
+M: Some words change: child – children, man – men.
+X: Plural of "goat" >> goats
+X: Plural of "pen" >> pens
+X: Plural of "child" >> children
+Q: The plural of "cup" is | cups | cupes | cup | cupss
+@W 16
+C: Describing words (adjectives) tell us more about nouns: size, colour, shape or feeling.
+E: The market is big and busy. The tomatoes are red. The pineapple is sweet.
+M: An adjective describes a noun.
+M: Colours, sizes and feelings are adjectives.
+M: big, small, busy, red, sweet, noisy.
+X: Find the adjective: a busy market >> busy
+X: Describe a mango with one word. >> sweet (or yellow)
+X: Complete: The market is … (noisy/run) >> noisy
+Q: Which word describes? | busy | market | buy | go
+@W 17
+C: A folktale is an old story told by elders. It often has animals and teaches a lesson.
+E: The Tortoise wanted all the wisdom for himself, but he dropped it, so wisdom spread to everyone.
+M: A folktale is a traditional story.
+M: Folktales often teach a lesson (moral).
+M: Retell a story in order: beginning, middle, end.
+X: Who tells folktales in the village? >> elders (grandparents)
+X: What does a folktale often teach? >> a lesson (moral)
+X: Name a clever animal in our stories. >> tortoise
+Q: A folktale usually teaches | a lesson | numbers | colours | maps
+@W 18
+C: Job words name the work people do.
+E: farmer, teacher, doctor, nurse, driver, tailor, trader.
+M: A farmer grows crops.
+M: A teacher teaches; a doctor treats the sick.
+M: A tailor sews clothes.
+X: Who sews clothes? >> tailor
+X: Who drives a car? >> driver
+X: Spell: n-u-r-s-e >> nurse
+Q: A person who grows crops is a | farmer | tailor | driver | nurse
+@W 19
+C: We ask questions with what, where and who. A question ends with a question mark (?).
+E: What is your name? Where is the market? Who is your teacher?
+M: What asks about a thing.
+M: Where asks about a place.
+M: Who asks about a person.
+X: … is your teacher? (who/where) >> Who
+X: … do you live? (what/where) >> Where
+X: … is in your bag? (who/what) >> What
+Q: ___ is the hospital? | Where | Who | What | Why
+@W 20
+C: Pronouns take the place of names: I, you, he, she.
+E: Ali is tall. He is tall. Mary sings. She sings.
+M: I = me (myself).
+M: He = a boy or man; she = a girl or woman.
+M: You = the person I talk to.
+X: Replace: Ben is happy. >> He is happy.
+X: Replace: Mama cooks. >> She cooks.
+X: Complete: … am a pupil. >> I
+Q: Joy is kind. ___ is kind. | She | He | I | It
+@W 21
+C: We read short texts to get information. We look for key words.
+E: "Mr Fon is a farmer. He grows maize and beans. He sells them at the market."
+M: Read the text twice.
+M: Look for names, places and actions.
+M: Answer in full sentences.
+X: What is Mr Fon's job? >> He is a farmer.
+X: What does he grow? >> maize and beans
+X: Where does he sell them? >> at the market
+Q: In the text, Mr Fon sells crops at the | market | school | hospital | church
+@W 22
+C: We write three sentences about a job: who, what they do, where they work.
+E: A nurse works in a hospital. She cares for sick people. She wears a white uniform.
+M: Sentence 1: name the worker.
+M: Sentence 2: say what they do.
+M: Sentence 3: say where they work.
+X: Where does a teacher work? >> in a school
+X: What does a mechanic do? >> repairs cars
+X: Write one sentence about a farmer. >> e.g. A farmer grows food.
+Q: A doctor works in a | hospital | market | farm | garage
+@W 23
+C: An ambition is the job you want to do when you grow up. We say what and why.
+E: I want to be a doctor because I want to help sick people.
+M: I want to be a … because …
+M: "Because" gives a reason.
+M: Speak clearly and confidently.
+X: Complete: I want to be a … >> (any job)
+X: Which word gives a reason? >> because
+X: Say why you want that job. >> e.g. because I want to help people
+Q: Which word gives a reason? | because | and | the | is
+@W 25
+C: Transport words name ways we travel.
+E: car, bus, taxi, bike (motorbike), boat, canoe, train, aeroplane.
+M: Road: car, bus, taxi, motorbike.
+M: Water: boat, canoe, ship.
+M: Air: aeroplane.
+X: Which flies in the sky? >> aeroplane
+X: Which moves on water? >> boat (or canoe)
+X: Spell: t-a-x-i >> taxi
+Q: Which travels on water? | canoe | bus | bicycle | train
+@W 26
+C: Present tense verbs tell what happens now or every day. With he/she we add -s.
+E: I walk to school. She walks to school. They play football.
+M: I/you/we/they walk.
+M: He/she/it walks (add -s).
+M: Present tense = now or always.
+X: She … (sing) every day. >> sings
+X: They … (play) football. >> play
+X: He … (eat) rice. >> eats
+Q: Tom ___ to school every day. | walks | walk | walked | walking
+@W 27
+C: The past tense tells what already happened. Many verbs add -ed.
+E: Yesterday I played. She cooked rice. We jumped.
+M: Add -ed for the past: walk – walked.
+M: Use the past for yesterday and last week.
+M: play – played, cook – cooked, jump – jumped.
+X: Past of "jump" >> jumped
+X: Yesterday I … (wash) my clothes. >> washed
+X: Past of "play" >> played
+Q: Yesterday, we ___ football. | played | play | plays | playing
+@W 28
+C: Health words name body parts and things that keep us healthy.
+E: head, stomach, teeth, hands; soap, clean water, doctor, medicine.
+M: Brush your teeth; wash your hands.
+M: A doctor or nurse helps when we are sick.
+M: stomach ache, headache, fever.
+X: What do we brush? >> teeth
+X: Who gives medicine? >> doctor or nurse
+X: Spell: s-o-a-p >> soap
+Q: We wash our hands with | soap | sand | oil | salt
+@W 29
+C: Instructions tell how to do something step by step. We use order words: first, next, then, finally.
+E: First, wet your hands. Next, rub with soap. Then, rinse. Finally, dry your hands.
+M: Instructions are steps in order.
+M: Order words: first, next, then, finally.
+M: Begin each step with an action word.
+X: What is the first step in handwashing? >> Wet your hands.
+X: Which order word comes last? >> finally
+X: Write the step after "rub with soap". >> Rinse with clean water.
+Q: Which word starts instructions? | First | Finally | Because | Yesterday
+@W 30
+C: A question asks something and ends with a question mark (?).
+E: Are you hungry? Where is my book? Can I go out?
+M: A question ends with a question mark (?).
+M: Questions often start with what, where, who, when, can, is.
+M: A statement ends with a full stop.
+X: Add the mark: Where is the ball >> Where is the ball?
+X: Add the mark: I like rice >> I like rice.
+X: Write a question to your friend. >> e.g. What is your name?
+Q: Which is a question? | Is the door open? | The door is open. | Open the door. | door open
+@W 31
+C: To explain a game we say the name, the players, the rules and how to win.
+E: "Hide and seek: one child counts to 20, the others hide. The counter finds them. The first found counts next."
+M: Say the name of the game.
+M: Explain the rules in order.
+M: Say how a player wins.
+X: How many players count in hide and seek? >> one
+X: What do the other players do? >> hide
+X: What word tells the order of steps? >> first (next, then)
+Q: Rules of a game tell us | how to play | the weather | our names | the time
+@W 32
+C: A poem uses rhythm and rhyme. We recite it clearly with actions.
+E: "Twinkle, twinkle, little star, how I wonder what you are."
+M: Rhyming words end with the same sound: star – are, cat – hat.
+M: Recite clearly with a loud voice.
+M: Learn a poem line by line.
+X: What rhymes with "cat": hat or dog? >> hat
+X: What rhymes with "sun": fun or sky? >> fun
+X: What do we call words that end with the same sound? >> rhyming words
+Q: Which word rhymes with "ball"? | tall | bell | bowl | bill
+@W 33
+C: A short letter or note to a friend has a greeting, a message and an ending with your name.
+E: Dear Ewo, / Come and play with me on Saturday. / Your friend, Lum.
+M: Start with "Dear …,".
+M: Write your message.
+M: End with "Your friend," and your name.
+X: How does a letter begin? >> Dear …
+X: How do you end a note to a friend? >> Your friend, (name)
+X: Write one message line. >> e.g. Thank you for the pencil.
+Q: A letter to a friend begins with | Dear | Goodbye | Finally | Yesterday
+@W 34
+C: Reading for pleasure means reading books we enjoy. Pictures help us understand the story.
+E: Look at the cover, read the title, look at pictures and read page by page.
+M: Read the title and look at the cover first.
+M: Use pictures to understand.
+M: Read a little every day.
+X: What is the name of a book called? >> the title
+X: What helps you understand a picture book? >> the pictures
+X: When should you read? >> every day
+Q: The name of a book is its | title | page | picture | cover colour
+@W 35
+C: This year we learnt sounds, sight words, nouns, verbs, adjectives, plurals, tenses, questions and letters.
+E: The big dog runs. (adjective: big, noun: dog, verb: runs)
+M: Noun = naming word; verb = action word; adjective = describing word.
+M: Capital letter at the start, full stop or ? at the end.
+M: Past tense often adds -ed.
+X: Find the verb: The baby cries. >> cries
+X: Plural of "book" >> books
+X: Past of "walk" >> walked
+Q: Which is a describing word? | tall | run | goat | the

@@ -1,0 +1,331 @@
+# Class 1 National Languages and Cultures
+@W 1
+C: Cameroon has many national languages. We learn to greet in one of them, as our teacher chooses.
+E: In Fulfulde we greet "Jam na?" and answer "Jam." In Ewondo, "Mbembe kidi" means good morning.
+M: Greeting shows respect.
+M: Greet elders first.
+M: Learn the greeting in your national language.
+X: Why do we greet people? >> to show respect
+X: Whom do we greet first? >> elders
+X: Say "good morning" in your national language. >> (answer in your language)
+Q: In Fulfulde, the reply to "Jam na?" is | Jam | Bonjour | Hello | Mbolo
+@W 2
+C: We name family members in our national language: father, mother, brother, sister, grandparents.
+E: Ask your parents: How do we say "father" and "mother" in our language?
+M: Every language has words for family.
+M: Learn family words from your parents and elders.
+M: Use them when you talk at home.
+X: Say "father" in your national language. >> (answer in your language)
+X: Say "mother" in your national language. >> (answer in your language)
+X: Who can teach you these words? >> parents and elders
+Q: The best people to teach us our language are | parents and elders | strangers | the radio only | nobody
+@W 3
+C: We learn to count from 1 to 10 in our national language.
+E: Fulfulde: go'o (1), ɗiɗi (2), tati (3), nayi (4), jowi (5).
+M: Practise counting every day.
+M: Count objects in your language.
+M: Fulfulde 1 to 3: go'o, ɗiɗi, tati.
+X: Count 1 to 5 in your national language. >> (answer in your language)
+X: In Fulfulde, what is "tati"? >> 3
+X: Count 3 pencils in your language. >> (answer in your language)
+Q: In Fulfulde "go'o" means | 1 | 2 | 5 | 10
+@W 4
+C: We name parts of the body in our national language: head, eyes, mouth, hand, leg.
+E: Touch your head and say its name in your language.
+M: Point and say the body part.
+M: Head, eyes, ears, mouth, hand, leg.
+M: Songs help us remember body parts.
+X: Say "head" in your national language. >> (answer in your language)
+X: Say "hand" in your national language. >> (answer in your language)
+X: How can we remember body parts? >> by singing songs
+Q: A good way to learn body parts is to | point and say them | sleep | hide | write in sand only
+@W 5
+C: We name objects at home in our national language: pot, bed, chair, mat, lamp.
+E: Show a pot and say its name; show a mat and say its name.
+M: Name objects you use every day.
+M: Use the words at home.
+M: Ask elders for the right word.
+X: Say "pot" in your national language. >> (answer in your language)
+X: Say "chair" in your national language. >> (answer in your language)
+X: Whom do you ask for the right word? >> an elder
+Q: Learning home words helps us | speak our language at home | forget it | fight | sleep
+@W 6
+C: Courtesy words show good manners: please, thank you, sorry, excuse me.
+E: In many Cameroonian languages there is a special way to thank an elder, often with both hands.
+M: Say please when you ask.
+M: Say thank you when you receive.
+M: Receive gifts from elders with both hands.
+X: When do we say thank you? >> when we receive something
+X: How do we receive from elders in many cultures? >> with both hands
+X: Say "thank you" in your national language. >> (answer in your language)
+Q: When you receive a gift you say | thank you | go away | no | nothing
+@W 7
+C: Children's songs in our language teach words and are fun to sing in play.
+E: Moonlight play songs are sung while clapping and dancing in a circle.
+M: Songs help us learn words.
+M: Sing together and clap the beat.
+M: Many songs teach lessons.
+X: When are moonlight songs sung? >> in the evening while playing
+X: Name one thing songs teach. >> words (or lessons)
+X: What do we do while singing? >> clap (dance)
+Q: Children's songs help us | learn words | forget words | sleep in class | fight
+@W 8
+C: A rhyme is a short verse we recite. Rhymes in our language have rhythm and repeat sounds.
+E: Learn a short rhyme from your teacher and recite it with actions.
+M: Recite clearly.
+M: Use actions.
+M: Learn a rhyme line by line.
+X: How do we recite a rhyme? >> clearly with actions
+X: How do we learn a long rhyme? >> line by line
+X: Recite a rhyme in your language. >> (recite)
+Q: Rhymes are learned | line by line | in one second | by sleeping | backwards
+@W 9
+C: We name colours in our national language: red, white, black, green, yellow.
+E: Point to the flag and name its colours in your language.
+M: Colours: red, white, black, green, yellow.
+M: Many traditional cloths use black, white and red.
+M: Practise by naming colours around you.
+X: Say "red" in your national language. >> (answer in your language)
+X: Name the colours of the flag in English. >> green, red, yellow
+X: Say "white" in your national language. >> (answer in your language)
+Q: Naming colours around us helps us | practise our language | waste time | forget | sleep
+@W 10
+C: We name the days of the week in our national language. Some villages also have their own market days.
+E: Ask: what is the name of the market day in our village?
+M: A week has 7 days.
+M: Villages have traditional market days.
+M: Some villages have country Sundays (rest days).
+X: How many days are in a week? >> 7
+X: What special day do villages have? >> market day (country Sunday)
+X: Say "Monday" in your national language. >> (answer in your language)
+Q: A week has | 7 days | 5 days | 10 days | 3 days
+@W 11
+C: We name classroom objects in our national language: book, pencil, chair, door, board.
+E: Show the board and say its name in your language.
+M: Name what you see in class.
+M: Some objects borrow words from English or French.
+M: Use the words in short sentences.
+X: Say "book" in your national language. >> (answer in your language)
+X: Say "door" in your national language. >> (answer in your language)
+X: Do some languages borrow words from English? >> Yes
+Q: Many languages borrow words like "book" from | English or French | nowhere | animals | numbers
+@W 13
+C: We describe our village in our language: its name, its chief, its river, its market.
+E: "My village is Bali. It has a Fon. It has a big market."
+M: Say the name of your village.
+M: Say who leads it.
+M: Name an important place in it.
+X: What is the name of your village? >> (your village)
+X: Who leads the village? >> the Fon or chief
+X: Name one important place in your village. >> market (or palace, church)
+Q: A village is led by the | chief or Fon | pupil | trader | driver
+@W 14
+C: Cameroon has many traditional foods: achu, ndolé, koki, eru, kwacoco, couscous and sanga.
+E: Achu with yellow soup is from the North West. Ndolé is from the Littoral. Eru is from the South West.
+M: Achu and yellow soup – North West.
+M: Ndolé – Littoral (Douala area).
+M: Eru and kwacoco – South West.
+X: Name a traditional food. >> achu (or ndolé, koki, eru)
+X: Which region is famous for achu? >> North West
+X: Which food is from the South West? >> eru (or kwacoco)
+Q: Ndolé is a famous food of the | Littoral | Far North | Adamawa | East only
+@W 15
+C: Traditional dress shows our culture. The toghu is from the Grassfields; the kaba is a long loose gown.
+E: At festivals men wear the embroidered toghu. Women in the coast often wear the kaba ngondo.
+M: Toghu – embroidered dress of the Grassfields.
+M: Kaba – long loose gown.
+M: Gandoura – long gown worn in the North.
+X: Name a traditional dress. >> toghu (or kaba)
+X: Where is the toghu from? >> the Grassfields (North West/West)
+X: When do people wear traditional dress? >> at festivals and ceremonies
+Q: The embroidered dress of the Grassfields is the | toghu | jeans | suit | uniform
+@W 16
+C: Folktales are stories told by elders, often at night around the fire. They teach lessons.
+E: Many tales tell of the clever tortoise who tricks bigger animals.
+M: Folktales are told by elders.
+M: They teach good behaviour.
+M: The tortoise is a common clever character.
+X: Who tells folktales? >> elders
+X: When are folktales often told? >> at night around the fire
+X: Which animal is clever in many tales? >> tortoise
+Q: Folktales teach us | good behaviour | how to fight | to lie | to be lazy
+@W 17
+C: Traditional rulers are greeted in special respectful ways, often bowing or clapping hands.
+E: In many Grassfields kingdoms people clap their cupped hands and bow before the Fon.
+M: Show respect to traditional rulers.
+M: Follow the special greeting of your village.
+M: Do not turn your back rudely on a Fon.
+X: Who is a traditional ruler? >> Fon or chief
+X: How do people greet a Fon in many villages? >> clap hands and bow
+X: Why do we greet rulers specially? >> to show respect
+Q: Before the Fon, people often | bow and clap | shout | run | laugh
+@W 18
+C: We learn farming words in our language: farm, hoe, seed, plant, harvest, maize, cassava.
+E: Say the words while acting: dig with a hoe, plant a seed, harvest maize.
+M: Farming is important in our villages.
+M: Learn the words for tools and crops.
+M: Use them in songs and stories.
+X: Say "farm" in your national language. >> (answer in your language)
+X: Say "maize" in your national language. >> (answer in your language)
+X: Name a farm tool in English. >> hoe
+Q: A hoe is used on the | farm | road | bed | table
+@W 19
+C: Crafts are things made by hand: weaving baskets, carving wood and making pottery.
+E: The Bamum and Bamileke are famous for carvings and beadwork. Pots are made by potters.
+M: Weaving – baskets and mats.
+M: Carving – stools, masks, statues.
+M: Pottery – clay pots.
+X: Name a craft. >> weaving (or carving, pottery)
+X: What is made by carving? >> stools (or masks)
+X: What is pottery? >> making clay pots
+Q: Making things from clay is | pottery | weaving | carving | singing
+@W 20
+C: Many villages have market days when people buy and sell local goods.
+E: On market day women sell vegetables, palm oil and kola nuts; men sell goats.
+M: Market days happen on fixed days.
+M: People buy and sell local goods.
+M: Market day is also a day to meet people.
+X: What happens on market day? >> people buy and sell
+X: Name one thing sold on market day. >> palm oil (or vegetables)
+X: Say "market" in your national language. >> (answer in your language)
+Q: On market day people | buy and sell | sleep all day | go to school only | stay indoors
+@W 21
+C: Traditional music uses drums, rattles, balafons, flutes and voices.
+E: Listen to a traditional song and clap the beat.
+M: Traditional instruments: drum, rattle, balafon, flute.
+M: Music is played at ceremonies.
+M: Listen quietly and clap the beat.
+X: Name a traditional instrument. >> drum (or balafon)
+X: When is traditional music played? >> at ceremonies (festivals)
+X: What do we clap? >> the beat
+Q: A balafon is a | wooden xylophone | drum | flute | rattle
+@W 22
+C: A proverb is a wise short saying from our elders.
+E: "One finger cannot pick up a stone" – we need others to succeed.
+M: Proverbs are wise sayings.
+M: Elders use proverbs to teach.
+M: Think about the meaning.
+X: What is a proverb? >> a wise short saying
+X: Who uses proverbs to teach? >> elders
+X: What does "one finger cannot pick up a stone" mean? >> we need to work together
+Q: "One finger cannot pick up a stone" teaches us | to work together | to fight | to sleep | to be lazy
+@W 23
+C: Work songs are sung while working together on the farm or building a house, to make work easier.
+E: Women sing while weeding; men sing while carrying a heavy log.
+M: Work songs help people work together.
+M: They keep the rhythm of the work.
+M: They make hard work feel lighter.
+X: When are work songs sung? >> while working together
+X: Why sing while working? >> to make work easier
+X: Name a work where people sing. >> farming (or building)
+Q: Work songs make hard work | easier | harder | boring | stop
+@W 25
+C: We learn transport words in our language: car, motorbike, road, canoe, journey.
+E: Say: "I go to the market by motorbike" in your language.
+M: Learn words for transport and journeys.
+M: Use them in short sentences.
+M: Some words come from English or French.
+X: Say "car" in your national language. >> (answer in your language)
+X: Say "road" in your national language. >> (answer in your language)
+X: Name one form of transport in English. >> car (or canoe)
+Q: A canoe travels on | water | road | air | rails
+@W 26
+C: We learn health words in our language: sick, medicine, doctor, water, clean, wash.
+E: Say: "I wash my hands" in your language.
+M: Learn words to say you are sick.
+M: Learn the word for medicine.
+M: Traditional healers also use plants.
+X: Say "sick" in your national language. >> (answer in your language)
+X: Say "wash" in your national language. >> (answer in your language)
+X: What do traditional healers use? >> plants (herbs)
+Q: Traditional healers often use | plants | phones | cars | books only
+@W 27
+C: Respect for elders is very important in our cultures.
+E: Children greet elders first, give them a seat, and do not interrupt them.
+M: Greet elders first.
+M: Give your seat to an elder.
+M: Do not interrupt elders.
+X: Who greets first: the child or the elder? >> the child
+X: What do you do if an elder has no seat? >> give your seat
+X: Should you interrupt an elder? >> No
+Q: When an elder comes in, a polite child | greets and gives a seat | ignores them | laughs | runs away
+@W 28
+C: Cultural festivals celebrate our traditions: Ngondo (Sawa, Douala), Nguon (Bamum, Foumban) and Lela (Bali).
+E: During Ngondo the Sawa people hold ceremonies on the Wouri River.
+M: Ngondo – Sawa people, Douala.
+M: Nguon – Bamum people, Foumban.
+M: Lela – Bali Nyonga.
+X: Name a cultural festival. >> Ngondo (or Nguon, Lela)
+X: Which people celebrate Nguon? >> the Bamum
+X: Where is Ngondo held? >> Douala (Wouri River)
+Q: The Ngondo festival belongs to the | Sawa people | Bamum | Fulani | Bali
+@W 29
+C: Cultural games are traditional games played by children, like hopscotch, songo (mancala) and circle games.
+E: Songo is played with seeds in holes on a wooden board.
+M: Traditional games teach counting and teamwork.
+M: Songo is played with seeds and holes.
+M: Learn games from elders.
+X: Name a cultural game. >> songo (or hopscotch)
+X: What do we use to play songo? >> seeds and a board with holes
+X: What do traditional games teach? >> counting and teamwork
+Q: Songo is played with | seeds | a ball | a rope | a bat
+@W 30
+C: Riddles are puzzles we answer. They make us think quickly.
+E: "I have a head but no hair, I have a bottom but no legs. What am I?" – A pot (or a nail).
+M: Riddles make us think.
+M: Listen carefully to the clues.
+M: Riddles are told in the evenings.
+X: Why do we tell riddles? >> to make us think
+X: What should you listen to? >> the clues
+X: Tell a riddle in your language. >> (tell one)
+Q: Riddles help us to | think | sleep | fight | forget
+@W 31
+C: We retell a folktale in order: beginning, middle and end.
+E: Beginning: Tortoise wanted all the wisdom. Middle: he hid it in a pot. End: the pot broke and wisdom spread.
+M: Retell in order: beginning, middle, end.
+M: Name the characters.
+M: Say the lesson.
+X: What are the three parts of a story? >> beginning, middle, end
+X: Who are characters? >> people or animals in the story
+X: What do we say at the end? >> the lesson
+Q: The first part of a story is the | beginning | end | middle | lesson
+@W 32
+C: Cultural songs are sung at festivals, ceremonies and gatherings to celebrate our identity.
+E: Sing a cultural song from your area with your class.
+M: Cultural songs show who we are.
+M: Sing with respect and joy.
+M: Learn the meaning of the words.
+X: When are cultural songs sung? >> at festivals and ceremonies
+X: What do cultural songs show? >> our identity (who we are)
+X: Should we know the meaning of the words? >> Yes
+Q: Cultural songs show our | identity | weight | height | age
+@W 33
+C: Cameroon has more than 200 national languages, plus English and French as official languages.
+E: Examples: Duala, Ewondo, Fulfulde, Bassa, Mungaka, Lamnso, Bakweri, Ghomala.
+M: Cameroon has over 200 national languages.
+M: English and French are official languages.
+M: Every language is valuable.
+X: About how many national languages does Cameroon have? >> over 200
+X: Name two national languages. >> Duala and Fulfulde
+X: Name the official languages. >> English and French
+Q: Cameroon has about | 200+ national languages | 2 languages | 10 languages | 1 language
+@W 34
+C: On culture day we present something from our culture: a song, a dance, food, dress or craft.
+E: Ndi wears a toghu and sings a Bali song. Ewane brings koki and explains how it is made.
+M: Present proudly.
+M: Explain what it is and where it comes from.
+M: Respect other cultures.
+X: Name something you can present on culture day. >> song (or dance, food, dress)
+X: What must you explain? >> what it is and where it is from
+X: How should we treat other cultures? >> with respect
+Q: On culture day we | present our culture | hide our culture | stay home | laugh at others
+@W 35
+C: This year we learnt greetings, family words, counting, songs, foods, dress, festivals and respect for elders.
+E: Ngondo, Nguon and Lela are festivals. Achu, ndolé and eru are foods.
+M: Greet elders first and with respect.
+M: Cameroon has over 200 national languages.
+M: Festivals: Ngondo, Nguon, Lela.
+X: Name a traditional food. >> achu (or ndolé, eru)
+X: Name a festival. >> Ngondo
+X: What is a proverb? >> a wise saying
+Q: Toghu is a traditional | dress | food | dance | song

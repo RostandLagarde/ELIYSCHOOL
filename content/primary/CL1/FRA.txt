@@ -1,0 +1,331 @@
+# Class 1 Français
+@W 1
+C: On salue les gens quand on les rencontre et quand on part. Le matin et l'après-midi on dit « Bonjour », le soir « Bonsoir ».
+E: — Bonjour, Madame ! / — Bonjour, Paul. / — Au revoir, Madame !
+M: Bonjour = good morning / good afternoon.
+M: Bonsoir = good evening.
+M: Au revoir = goodbye.
+X: Le matin, on dit… >> Bonjour
+X: Le soir, on dit… >> Bonsoir
+X: Quand on part, on dit… >> Au revoir
+Q: Le soir, je dis | Bonsoir | Bonjour | Merci | Pardon
+@W 2
+C: Pour se présenter, on dit son nom et son âge.
+E: Je m'appelle Ngum. J'ai six ans.
+M: Je m'appelle… = My name is…
+M: J'ai … ans = I am … years old.
+M: Comment tu t'appelles ? = What is your name?
+X: Complète : Je m'… Marie. >> appelle
+X: Complète : J'ai sept … >> ans
+X: Comment dit-on « What is your name? » >> Comment tu t'appelles ?
+Q: « My name is Ali » se dit | Je m'appelle Ali | J'ai Ali | Je suis ans | Bonjour Ali
+@W 3
+C: La famille, c'est le père, la mère, les frères et les sœurs.
+E: Voici mon père. Voici ma mère. J'ai un frère et une sœur.
+M: le père = father; la mère = mother.
+M: le frère = brother; la sœur = sister.
+M: le bébé = baby.
+X: « Mother » en français ? >> la mère
+X: « Brother » en français ? >> le frère
+X: « Le père » en anglais ? >> father
+Q: « Sister » se dit | la sœur | le frère | la mère | le père
+@W 4
+C: Une maison a plusieurs pièces : la cuisine, la chambre, le salon, les toilettes.
+E: On prépare à manger dans la cuisine. On dort dans la chambre.
+M: la cuisine = kitchen.
+M: la chambre = bedroom.
+M: le salon = sitting room.
+X: Où dort-on ? >> dans la chambre
+X: Où prépare-t-on à manger ? >> dans la cuisine
+X: « Sitting room » en français ? >> le salon
+Q: On dort dans | la chambre | la cuisine | le salon | la cour
+@W 5
+C: Dans la maison il y a des objets : le lit, la table, la chaise, la marmite.
+E: Maman cuit le riz dans la marmite. Je mange sur la table.
+M: le lit = bed; la table = table.
+M: la chaise = chair.
+M: la marmite = cooking pot.
+X: « Bed » en français ? >> le lit
+X: « Chair » en français ? >> la chaise
+X: On cuit le riz dans la… >> marmite
+Q: Je dors sur | le lit | la marmite | la table | la chaise
+@W 6
+C: L'alphabet français a 26 lettres. Les voyelles sont a, e, i, o, u, y.
+E: A B C D E F G H I J K L M N O P Q R S T U V W X Y Z.
+M: L'alphabet a 26 lettres.
+M: Voyelles : a, e, i, o, u, y.
+M: Les autres lettres sont des consonnes.
+X: Combien de lettres dans l'alphabet ? >> 26
+X: Cite deux voyelles. >> a et e (ou i, o, u, y)
+X: Quelle lettre vient après B ? >> C
+Q: Quelle lettre est une voyelle ? | o | b | m | t
+@W 7
+C: À l'école, on utilise un cahier, un crayon, un stylo, une règle et une gomme.
+E: J'écris dans mon cahier avec un crayon. Je trace une ligne avec la règle.
+M: le cahier = exercise book.
+M: le crayon = pencil; le stylo = pen.
+M: la règle = ruler; la gomme = eraser.
+X: « Pencil » en français ? >> le crayon
+X: « Ruler » en français ? >> la règle
+X: « La gomme » en anglais ? >> eraser
+Q: J'écris dans | le cahier | la règle | la gomme | la marmite
+@W 8
+C: Le maître ou la maîtresse donne des consignes. Il faut bien écouter et obéir.
+E: Écoutez ! Regardez le tableau ! Écrivez ! Lisez ! Asseyez-vous !
+M: Écoutez = listen.
+M: Écrivez = write; lisez = read.
+M: Asseyez-vous = sit down; levez-vous = stand up.
+X: « Listen » en français ? >> Écoutez
+X: « Write » en français ? >> Écrivez
+X: « Levez-vous » en anglais ? >> stand up
+Q: « Read » se dit | Lisez | Écrivez | Écoutez | Chantez
+@W 9
+C: On lit des syllabes en mettant une consonne avec une voyelle : ma, mi, mo.
+E: m + a = ma ; p + i = pi ; l + o = lo. papa, mami, moto.
+M: Une syllabe = consonne + voyelle.
+M: ma, mi, mo — pa, pi, po — la, li, lo.
+M: moto = mo + to.
+X: Lis : p + a = ? >> pa
+X: Lis : l + i = ? >> li
+X: Coupe en syllabes : papa >> pa-pa
+Q: m + o = | mo | ma | mi | om
+@W 10
+C: On lit aussi des syllabes avec e, u et é.
+E: le, me, pe — lu, mu, tu — lé, mé, té. une pomme, le vélo, la purée.
+M: e se lit comme dans « le ».
+M: u se lit comme dans « tu ».
+M: é se lit comme dans « bébé ».
+X: Lis : t + u = ? >> tu
+X: Lis : b + é = ? >> bé
+X: Coupe en syllabes : bébé >> bé-bé
+Q: Le mot « vélo » contient le son | é | u | i | o seulement
+@W 11
+C: J'écris mon nom avec une majuscule au début. J'écris des mots simples lettre par lettre.
+E: Je m'appelle Brenda. Mots : papa, maman, ami.
+M: Un nom commence par une majuscule.
+M: J'écris de gauche à droite.
+M: Je copie lettre par lettre.
+X: Écris « papa » sans erreur. >> papa
+X: Un nom commence par une… >> majuscule
+X: Écris « maman ». >> maman
+Q: Le nom « Paul » commence par | une majuscule | un chiffre | un point | une minuscule
+@W 13
+C: Dans le village ou la ville il y a des lieux : le marché, l'hôpital, l'église, l'école.
+E: On achète au marché. On soigne les malades à l'hôpital. On prie à l'église.
+M: le marché = market.
+M: l'hôpital = hospital.
+M: l'église = church; l'école = school.
+X: Où achète-t-on des tomates ? >> au marché
+X: Où soigne-t-on les malades ? >> à l'hôpital
+X: « Church » en français ? >> l'église
+Q: On achète au | marché | hôpital | église | lit
+@W 14
+C: On compte en français de 1 à 20.
+E: un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix, onze, douze, treize, quatorze, quinze, seize, dix-sept, dix-huit, dix-neuf, vingt.
+M: 1 un, 2 deux, 3 trois, 4 quatre, 5 cinq.
+M: 6 six, 7 sept, 8 huit, 9 neuf, 10 dix.
+M: 15 quinze, 20 vingt.
+X: Comment dit-on 5 ? >> cinq
+X: Comment dit-on 10 ? >> dix
+X: « Vingt » = ? >> 20
+Q: « Huit » = | 8 | 6 | 18 | 3
+@W 15
+C: Au marché, on demande le prix et on paie en francs.
+E: — Combien coûte la mangue ? / — Cinquante francs. / — Je prends deux mangues.
+M: Combien ça coûte ? = How much is it?
+M: Je voudrais… = I would like…
+M: Merci = thank you.
+X: « How much is it? » en français ? >> Combien ça coûte ?
+X: « Thank you » en français ? >> Merci
+X: Complète : Je … une banane. (voudrais) >> voudrais
+Q: Pour demander le prix on dit | Combien ça coûte ? | Bonsoir | Je m'appelle | Au revoir
+@W 16
+C: Les couleurs : rouge, vert, jaune, bleu, noir, blanc.
+E: Le drapeau du Cameroun est vert, rouge et jaune.
+M: rouge = red; vert = green; jaune = yellow.
+M: bleu = blue; noir = black; blanc = white.
+M: Drapeau du Cameroun : vert, rouge, jaune.
+X: « Red » en français ? >> rouge
+X: De quelle couleur est la banane mûre ? >> jaune
+X: Couleurs du drapeau du Cameroun ? >> vert, rouge, jaune
+Q: « Green » se dit | vert | rouge | bleu | noir
+@W 17
+C: Une comptine est un petit poème qu'on récite ou qu'on chante. Les mots qui riment finissent par le même son.
+E: « Un, deux, trois, nous irons au bois ; quatre, cinq, six, cueillir des cerises. »
+M: Une comptine se récite ou se chante.
+M: Les rimes finissent par le même son : trois / bois.
+M: On récite avec une voix claire.
+X: Quel mot rime avec « trois » : bois ou cinq ? >> bois
+X: Quel mot rime avec « six » : cerises ou deux ? >> cerises
+X: Une comptine, on la … ou on la chante. >> récite
+Q: « Trois » rime avec | bois | deux | cinq | huit
+@W 18
+C: Les métiers : le médecin, le maître, le cultivateur, le commerçant, le mécanicien.
+E: Le médecin soigne les malades. Le maître enseigne les élèves.
+M: le médecin = doctor.
+M: le maître / la maîtresse = teacher.
+M: le cultivateur = farmer.
+X: Qui soigne les malades ? >> le médecin
+X: Qui enseigne ? >> le maître (la maîtresse)
+X: « Farmer » en français ? >> le cultivateur
+Q: Le cultivateur travaille | au champ | à l'hôpital | à l'école | à l'église
+@W 19
+C: Pour dire ce que fait une personne, on utilise il (garçon/homme) et elle (fille/femme).
+E: Que fait le cultivateur ? Il cultive le maïs. Que fait l'infirmière ? Elle soigne les malades.
+M: il = he; elle = she.
+M: Il cultive = he farms.
+M: Elle soigne = she treats (the sick).
+X: Le maître ? … enseigne. (il/elle) >> Il
+X: La maman ? … cuisine. (il/elle) >> Elle
+X: « She treats » en français ? >> Elle soigne
+Q: La maîtresse ? ___ enseigne. | Elle | Il | Je | Tu
+@W 20
+C: On lit des mots de deux syllabes en lisant chaque syllabe puis le mot entier.
+E: ta-ble = table ; mo-to = moto ; li-vre = livre.
+M: Lis syllabe par syllabe puis le mot entier.
+M: moto = mo + to.
+M: tomate = to + ma + te.
+X: Lis : ca + fé = ? >> café
+X: Coupe : vélo >> vé-lo
+X: Lis : lu + ne = ? >> lune
+Q: mo + to = | moto | tomo | mot | toto
+@W 21
+C: Les animaux : la chèvre, la poule, le chien, le chat, le mouton, la vache.
+E: La poule pond des œufs. Le chien garde la maison.
+M: la chèvre = goat; la poule = hen.
+M: le chien = dog; le chat = cat.
+M: la vache = cow.
+X: « Dog » en français ? >> le chien
+X: Qui pond des œufs ? >> la poule
+X: « La chèvre » en anglais ? >> goat
+Q: « Cat » se dit | le chat | le chien | la vache | la poule
+@W 22
+C: On copie des mots avec soin, lettre par lettre, en respectant les accents.
+E: Copie : école – élève – maman – bébé.
+M: Je regarde bien le mot avant de l'écrire.
+M: Je n'oublie pas les accents (é).
+M: J'écris proprement sur la ligne.
+X: Copie : élève >> élève
+X: Quel accent dans « école » ? >> é (accent aigu)
+X: Copie : bébé >> bébé
+Q: Dans « élève » la première lettre est | é | e | l | v
+@W 23
+C: Les fruits et les légumes sont bons pour la santé.
+E: Fruits : la mangue, la banane, l'orange, l'ananas. Légumes : la tomate, le gombo, la carotte.
+M: la mangue = mango; la banane = banana.
+M: l'orange = orange; l'ananas = pineapple.
+M: la tomate = tomato.
+X: « Mango » en français ? >> la mangue
+X: « Pineapple » en français ? >> l'ananas
+X: La tomate est-elle un fruit ou un légume ? (au marché) >> un légume
+Q: « Banana » se dit | la banane | la mangue | la tomate | l'orange
+@W 25
+C: Les moyens de transport : la voiture, le car, la moto, le vélo, le train, l'avion.
+E: Je vais à l'école à pied. Papa va au travail en moto.
+M: la voiture = car; le car = bus.
+M: la moto = motorbike; le vélo = bicycle.
+M: l'avion = aeroplane; le train = train.
+X: « Bicycle » en français ? >> le vélo
+X: Qu'est-ce qui vole dans le ciel ? >> l'avion
+X: « La moto » en anglais ? >> motorbike
+Q: « Aeroplane » se dit | l'avion | la voiture | le vélo | le car
+@W 26
+C: Le corps humain : la tête, les yeux, le nez, la bouche, le bras, la main, la jambe, le pied.
+E: Je vois avec les yeux. Je marche avec les jambes.
+M: la tête = head; le bras = arm.
+M: la main = hand; la jambe = leg.
+M: les yeux = eyes; le pied = foot.
+X: « Head » en français ? >> la tête
+X: On marche avec les … >> jambes
+X: « La main » en anglais ? >> hand
+Q: « Leg » se dit | la jambe | la tête | le bras | la main
+@W 27
+C: Quand on est malade on dit où on a mal : « J'ai mal à la tête », « J'ai mal au ventre ».
+E: — Qu'est-ce que tu as ? / — J'ai mal à la tête. Je vais voir le docteur.
+M: J'ai mal à la tête = I have a headache.
+M: J'ai mal au ventre = I have a stomach ache.
+M: Je suis malade = I am sick.
+X: « I am sick » en français ? >> Je suis malade
+X: Complète : J'ai mal … ventre. >> au
+X: Complète : J'ai mal … la tête. >> à
+Q: « I have a headache » se dit | J'ai mal à la tête | J'ai faim | Je suis content | J'ai six ans
+@W 28
+C: Le, la, les sont des articles. « le » va avec un mot masculin, « la » avec un mot féminin, « les » avec le pluriel.
+E: le livre, la table, les élèves.
+M: le + masculin : le chien.
+M: la + féminin : la poule.
+M: les + pluriel : les enfants.
+X: … cahier (le/la) >> le
+X: … chaise (le/la) >> la
+X: … crayons (la/les) >> les
+Q: ___ maison | la | le | les | un
+@W 29
+C: Une phrase commence par une majuscule et finit par un point.
+E: Le chat dort. Papa lit le journal.
+M: Une phrase commence par une majuscule.
+M: Une phrase finit par un point.
+M: Une phrase a un sens.
+X: Mets la majuscule : le chien mange. >> Le chien mange.
+X: Par quoi finit une phrase ? >> un point
+X: Lis : Maman va au marché. Où va maman ? >> au marché
+Q: Une phrase finit par | un point | une majuscule | une virgule seulement | rien
+@W 30
+C: Pour être propre on se lave avec de l'eau et du savon. On dit : « Je me lave ».
+E: Je me lave les mains avant de manger. Je me brosse les dents.
+M: Je me lave = I wash myself.
+M: le savon = soap; l'eau = water.
+M: Je me brosse les dents = I brush my teeth.
+X: « Soap » en français ? >> le savon
+X: Complète : Je me … les mains. >> lave
+X: « I brush my teeth » ? >> Je me brosse les dents
+Q: On se lave avec | de l'eau et du savon | du sable | de l'huile | de la boue
+@W 31
+C: À la récréation, on joue : au ballon, à la corde, à cache-cache.
+E: Les garçons jouent au ballon. Les filles sautent à la corde.
+M: jouer = to play.
+M: le ballon = ball.
+M: la corde = rope.
+X: « To play » en français ? >> jouer
+X: « Ball » en français ? >> le ballon
+X: Complète : Je joue … ballon. >> au
+Q: On saute à | la corde | le ballon | la table | la marmite
+@W 32
+C: Les jours de la semaine : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche.
+E: Lundi, je vais à l'école. Dimanche, je vais à l'église.
+M: lundi, mardi, mercredi.
+M: jeudi, vendredi.
+M: samedi, dimanche.
+X: Quel jour vient après lundi ? >> mardi
+X: Combien de jours dans la semaine ? >> sept
+X: « Sunday » en français ? >> dimanche
+Q: Le jour après jeudi est | vendredi | mercredi | samedi | lundi
+@W 33
+C: Un dialogue, c'est deux personnes qui parlent. On pose des questions et on répond poliment.
+E: — Bonjour, comment tu t'appelles ? / — Je m'appelle Ema. Et toi ? / — Moi, c'est Tabi.
+M: On attend son tour pour parler.
+M: On répond par une phrase.
+M: S'il te plaît, merci, pardon = mots de politesse.
+X: Réponds : Comment tu t'appelles ? >> Je m'appelle … (ton nom)
+X: Réponds : Quel âge as-tu ? >> J'ai … ans
+X: « Please » en français ? >> S'il te plaît
+Q: Un mot de politesse est | merci | table | chien | rouge
+@W 34
+C: On chante en français pour apprendre des mots en s'amusant.
+E: « Frère Jacques, frère Jacques, dormez-vous ? »
+M: chanter = to sing.
+M: une chanson = a song.
+M: ensemble = together.
+X: « To sing » en français ? >> chanter
+X: « A song » en français ? >> une chanson
+X: « Together » en français ? >> ensemble
+Q: « Song » se dit | chanson | chien | chaise | chambre
+@W 35
+C: Cette année nous avons appris à saluer, compter, nommer la famille, la maison, l'école, les couleurs et les jours.
+E: Bonjour ! Je m'appelle Ali. J'ai six ans. Mon drapeau est vert, rouge, jaune.
+M: Bonjour / Bonsoir / Au revoir.
+M: Je m'appelle … J'ai … ans.
+M: Les jours : lundi … dimanche.
+X: Compte de 1 à 5 en français. >> un, deux, trois, quatre, cinq
+X: « Mother » en français ? >> la mère
+X: Le jour après samedi ? >> dimanche
+Q: « Thank you » se dit | Merci | Pardon | Bonjour | Bonsoir

@@ -1,0 +1,331 @@
+# Class 1 Science and Technology
+@W 1
+C: Living things grow, eat, breathe, move and make young ones. Non-living things do not do these things.
+E: A goat eats grass and grows, so it is living. A stone does not eat or grow, so it is non-living.
+M: Living things: eat, breathe, grow, move, reproduce.
+M: Plants, animals and people are living things.
+M: Stones, chairs and water are non-living.
+X: Is a hen living or non-living? >> living
+X: Is a pot living or non-living? >> non-living
+X: Name one thing all living things do. >> grow (or eat, breathe)
+Q: Which is a living thing? | mango tree | stone | bucket | chair
+@W 2
+C: Many plants grow around our homes. Some give food, some give shade and some are flowers.
+E: Plantain, cocoyam, pawpaw, flowers and grass grow around the home.
+M: Plants are living things.
+M: Some plants give food: plantain, pawpaw, maize.
+M: Flowers make our homes beautiful.
+X: Name a plant that gives us food. >> plantain (or pawpaw, maize)
+X: Name a plant that gives shade. >> mango tree
+X: Is a flower a plant? >> Yes
+Q: Which plant gives us fruit? | pawpaw tree | grass | stone | cloth
+@W 3
+C: Domestic animals live with people at home. People care for them and they give us food, help or company.
+E: Goats, dogs, cats, chickens and pigs are domestic animals.
+M: Domestic animals live with people.
+M: The dog guards the house; the cat catches rats.
+M: Chickens give eggs and meat.
+X: Which animal guards the house? >> dog
+X: Which animal gives us eggs? >> chicken
+X: Name a domestic animal that eats grass. >> goat
+Q: Which is a domestic animal? | goat | lion | elephant | gorilla
+@W 4
+C: Our body has a head, a trunk and limbs. Arms and legs are called limbs.
+E: Head: eyes, nose, mouth. Trunk: chest and stomach. Limbs: two arms and two legs.
+M: Body parts: head, trunk, limbs.
+M: Arms and legs are limbs.
+M: We have 2 arms and 2 legs.
+X: How many legs do you have? >> 2
+X: Where is your nose? >> on the head (face)
+X: Name the limbs. >> arms and legs
+Q: Which part is a limb? | leg | head | trunk | neck
+@W 5
+C: Sense organs help us know what is around us. We have five sense organs.
+E: We see with the eyes, hear with the ears, smell with the nose, taste with the tongue and feel with the skin.
+M: Eyes – see; ears – hear.
+M: Nose – smell; tongue – taste.
+M: Skin – touch (feel).
+X: Which organ do we use to hear? >> ears
+X: Which organ do we use to taste? >> tongue
+X: How many sense organs do we have? >> 5
+Q: We smell with the | nose | ear | eye | hand
+@W 6
+C: Food gives us energy and helps us grow. Some food comes from plants and some from animals.
+E: From plants: rice, plantain, beans. From animals: fish, meat, eggs, milk.
+M: Food gives us strength and helps us grow.
+M: Plant foods: maize, cassava, beans, fruits.
+M: Animal foods: meat, fish, eggs, milk.
+X: Name a food from a plant. >> cassava (or maize, beans)
+X: Where does milk come from? >> cow (an animal)
+X: Is fish a plant food or an animal food? >> animal food
+Q: Which food comes from an animal? | egg | rice | plantain | orange
+@W 7
+C: Things in school are made from different materials: wood, metal, plastic and glass.
+E: The desk is wood, the door lock is metal, the pen is plastic, the window may be glass.
+M: Wood comes from trees.
+M: Metal is hard and shiny.
+M: Glass breaks easily; we can see through it.
+X: What is a desk made of? >> wood
+X: Name something made of plastic. >> pen (or bucket)
+X: Which material can we see through? >> glass
+Q: A window pane is made of | glass | wood | cloth | paper
+@W 8
+C: We describe materials by how they feel: hard or soft, rough or smooth.
+E: A stone is hard. A pillow is soft. Sandpaper is rough. A mirror is smooth.
+M: Hard: stone, metal. Soft: cotton, sponge.
+M: Rough: tree bark, sandpaper.
+M: Smooth: glass, mirror.
+X: Is cotton hard or soft? >> soft
+X: Is a mirror rough or smooth? >> smooth
+X: Name something hard. >> stone
+Q: Which thing is soft? | sponge | stone | nail | table
+@W 9
+C: Tools help us do work easily. In school we use rulers, scissors, brooms and sharpeners.
+E: We draw lines with a ruler, cut paper with scissors and sweep with a broom.
+M: Ruler – draw straight lines and measure.
+M: Scissors – cut paper.
+M: Broom – sweep.
+X: Which tool cuts paper? >> scissors
+X: Which tool do we sweep with? >> broom
+X: What do we draw lines with? >> ruler
+Q: We use a broom to | sweep | cut | write | measure
+@W 10
+C: Some tools are sharp and can hurt us. We use them carefully and keep them in their place.
+E: Carry scissors with the points facing down. Never play with a knife or a cutlass.
+M: Sharp tools can cut us.
+M: Hold scissors by the handle, points down.
+M: Put tools away after use.
+X: Name a sharp tool. >> scissors (or knife)
+X: How do we carry scissors? >> points facing down
+X: Should we play with a cutlass? >> No
+Q: What is the safe way to use tools? | carefully | quickly while running | throwing them | playing with them
+@W 11
+C: A clean classroom keeps us healthy. We sweep, dust and put rubbish in the dustbin.
+E: Pupils on duty sweep the floor and wipe the desks every morning.
+M: Dirt brings germs and sickness.
+M: Sweep, dust and wash the classroom.
+M: Put rubbish in the dustbin.
+X: Where do we put rubbish? >> in the dustbin
+X: What do we use to sweep? >> broom
+X: Why do we clean the classroom? >> to stay healthy / to remove germs
+Q: Rubbish should go | in the dustbin | on the floor | under desks | through the window
+@W 13
+C: We get water from many sources: rain, streams, rivers, wells, springs and taps.
+E: In the village people fetch water from a stream or well. In town many people use taps.
+M: Sources of water: rain, stream, river, well, spring, tap.
+M: Some water must be boiled or filtered before drinking.
+M: Keep water sources clean.
+X: Name two sources of water. >> stream and well (or rain, tap)
+X: Where does tap water come from? >> a pipe (water company)
+X: What should we do to dirty water before drinking? >> boil or filter it
+Q: Which is a source of water? | well | chair | stone | road
+@W 14
+C: We use water every day: to drink, cook, wash, clean and water crops.
+E: Mama uses water to cook fufu. Farmers water their vegetables.
+M: We drink water to live.
+M: We wash our bodies, clothes and plates with water.
+M: Farmers use water for crops and animals.
+X: Name two uses of water. >> drinking and washing
+X: Do plants need water? >> Yes
+X: Should we waste water? >> No
+Q: Which is a use of water? | cooking | sleeping | reading | singing
+@W 15
+C: Air is all around us. We cannot see it but we can feel it, and it fills things like balloons.
+E: Blow into a balloon: it gets bigger because it fills with air. Moving air is wind.
+M: Air is everywhere around us.
+M: Moving air is called wind.
+M: We need air to breathe.
+X: What fills a balloon when you blow into it? >> air
+X: What do we call moving air? >> wind
+X: Can we see air? >> No
+Q: Moving air is called | wind | rain | water | sun
+@W 16
+C: Weather is what the sky and air are like each day: sunny, rainy, windy or cloudy.
+E: Today is sunny and hot. Yesterday it was rainy and cold.
+M: Sunny: the sun shines.
+M: Rainy: water falls from clouds.
+M: Windy: the wind blows strongly.
+X: What do we use when it rains? >> umbrella (or raincoat)
+X: What weather dries clothes quickly? >> sunny weather
+X: Where does rain come from? >> clouds
+Q: When the sun shines brightly the weather is | sunny | rainy | snowy | cloudy
+@W 17
+C: Cameroon has two main seasons: the rainy season and the dry season.
+E: In the rainy season farmers plant crops. In the dry season it is hot and dusty, and we harvest.
+M: Two seasons: rainy season and dry season.
+M: Rainy season: much rain, planting time.
+M: Dry season: little rain, hot, harvest time.
+X: How many main seasons does Cameroon have? >> 2
+X: When do farmers plant crops? >> in the rainy season
+X: Which season is hot and dusty? >> dry season
+Q: Farmers plant crops in the | rainy season | dry season | night | market
+@W 18
+C: A plant has roots, a stem, leaves, flowers and fruits. Each part has a job.
+E: Roots hold the plant in the soil. The stem holds it up. Leaves make food.
+M: Roots: hold the plant and take water from soil.
+M: Stem: holds the plant upright.
+M: Leaves make food; flowers make fruits and seeds.
+X: Which part is under the soil? >> roots
+X: Which part holds the plant upright? >> stem
+X: Which part makes food for the plant? >> leaves
+Q: The part of a plant in the soil is the | root | leaf | flower | fruit
+@W 19
+C: Plants need water, sunlight and air to grow well. They also need good soil.
+E: A plant kept in a dark box turns yellow and weak.
+M: Plants need water.
+M: Plants need sunlight.
+M: Plants need air (and good soil).
+X: Name three things plants need. >> water, light and air
+X: What happens to a plant without water? >> it dries and dies
+X: Do plants need sunlight? >> Yes
+Q: Plants need | water, light and air | salt and sugar | darkness | oil
+@W 20
+C: We plant seeds in soil and water them. The seed grows into a young plant.
+E: Plant a maize seed in moist soil. After some days a shoot comes out.
+M: A seed grows into a new plant.
+M: Plant seeds in soil and water them.
+M: A young plant is called a seedling.
+X: What grows from a seed? >> a new plant
+X: What do we put a seed in? >> soil
+X: What do we call a young plant? >> seedling
+Q: To grow a seed we need | soil and water | plastic | sand only | stones
+@W 21
+C: Crops are plants farmers grow. In Cameroon we grow maize, cassava, cocoa, coffee, plantain and beans.
+E: Cocoa and coffee are sold; maize and cassava are eaten at home.
+M: Food crops: maize, cassava, plantain, beans.
+M: Cash crops: cocoa, coffee (sold for money).
+M: Farmers grow crops on farms.
+X: Name two food crops. >> maize and cassava
+X: Name one cash crop. >> cocoa (or coffee)
+X: Who grows crops? >> farmers
+Q: Which is a cash crop in Cameroon? | cocoa | grass | flower | weed
+@W 22
+C: Farm animals give us food and other products: meat, milk, eggs and skins.
+E: The cow gives milk and meat. The hen gives eggs. The sheep gives wool.
+M: Cow: milk and meat.
+M: Hen: eggs and meat.
+M: Goat and pig: meat.
+X: Which animal gives milk? >> cow (or goat)
+X: Which animal lays eggs? >> hen
+X: Name one product from animals. >> meat (or milk, eggs)
+Q: Which animal gives us eggs? | hen | cow | goat | pig
+@W 23
+C: Farm animals need food, water, a clean shelter and care when they are sick.
+E: The farmer gives grass and water to his goats and keeps their pen clean.
+M: Animals need food and water every day.
+M: Animals need a clean shelter (pen, coop).
+M: Sick animals need a vet.
+X: Name two things farm animals need. >> food and water
+X: Where do chickens sleep? >> in a coop (fowl house)
+X: Who treats sick animals? >> a vet
+Q: A chicken's house is called a | coop | kennel | nest | stable
+@W 25
+C: Personal hygiene means keeping our body clean so we stay healthy.
+E: Bath every day, brush your teeth morning and night, wash your hands before eating.
+M: Bath every day with soap.
+M: Brush teeth in the morning and at night.
+M: Wash hands with soap after the toilet and before eating.
+X: When should we brush our teeth? >> morning and night
+X: When do we wash our hands? >> before eating and after toilet
+X: What do we use with water to wash? >> soap
+Q: We must wash our hands | before eating | only on Sunday | never | after sleeping only
+@W 26
+C: Healthy food keeps our body strong. We should eat many kinds of food, with fruits and vegetables.
+E: A good meal: rice, beans, fish and a pawpaw.
+M: Eat fruits and vegetables every day.
+M: Eat different kinds of food.
+M: Too many sweets spoil the teeth.
+X: Name a fruit. >> mango (or orange, pawpaw)
+X: Name a vegetable. >> huckleberry (or carrot, okra)
+X: What spoils our teeth? >> too many sweets
+Q: Which is a healthy snack? | orange | sweets | soda | chewing gum
+@W 27
+C: Malaria is caused by mosquitoes. We prevent it by sleeping under a treated mosquito net.
+E: Mosquitoes breed in dirty stagnant water. Clear bushes and empty old tins around the house.
+M: Mosquitoes spread malaria.
+M: Sleep under a treated mosquito net every night.
+M: Clear bushes and stagnant water.
+X: Which insect spreads malaria? >> mosquito
+X: What do we sleep under to stop mosquitoes? >> mosquito net
+X: Where do mosquitoes lay eggs? >> in stagnant water
+Q: We prevent malaria by | sleeping under a mosquito net | eating sweets | playing in dirty water | sleeping outside
+@W 28
+C: A force is a push or a pull. Pushing moves things away; pulling brings things nearer.
+E: We push a door to open it. We pull a bucket from the well.
+M: A force is a push or a pull.
+M: Push = move away from you.
+M: Pull = move towards you.
+X: Is opening a drawer a push or a pull? >> pull
+X: Is kicking a ball a push or a pull? >> push
+X: What is a push or a pull called? >> a force
+Q: Pulling water from a well is a | pull | push | jump | throw
+@W 29
+C: Wheels roll and make it easy to move heavy things. Cars, bicycles and wheelbarrows have wheels.
+E: Carrying sand in a wheelbarrow is easier than carrying it on the head.
+M: Wheels roll.
+M: Wheels make moving things easier.
+M: A bicycle has 2 wheels; a car has 4.
+X: How many wheels does a bicycle have? >> 2
+X: Name something with wheels. >> car (or wheelbarrow, bicycle)
+X: Why are wheels useful? >> they make moving things easier
+Q: A car usually has | 4 wheels | 2 wheels | 1 wheel | 10 wheels
+@W 30
+C: Roads are busy. We must follow road rules to be safe.
+E: Stop, look left, look right, look left again, then cross when the road is clear.
+M: Look left, right, left before crossing.
+M: Cross at a zebra crossing when you can.
+M: Never play on the road.
+X: What do we do before crossing a road? >> look left, right and left again
+X: Where is the safest place to cross? >> at a zebra crossing
+X: Should we play on the road? >> No
+Q: Before crossing a road you should | look left and right | run fast | close your eyes | play
+@W 31
+C: Light helps us see. Some things give their own light: the sun, a lamp, a torch, a candle, fire.
+E: At night we use a torch or a lamp to see.
+M: The sun is our main source of light.
+M: Lamps, torches, candles and fire give light.
+M: We need light to see.
+X: Name the biggest source of light. >> the sun
+X: What do we use to see at night? >> torch (or lamp)
+X: Does the moon make its own light? >> No (it reflects the sun's light)
+Q: Which gives light? | torch | stone | book | cup
+@W 32
+C: Sound is what we hear. Sounds are made when things vibrate (shake quickly).
+E: A drum, a bell, a whistle and our voice all make sounds.
+M: We hear sounds with our ears.
+M: Drum, bell, whistle and voice make sound.
+M: Very loud sounds can hurt our ears.
+X: Name something that makes sound. >> drum (or bell)
+X: Which organ hears sound? >> ear
+X: Is a whisper loud or soft? >> soft
+Q: Which makes a sound? | bell | leaf | pencil | water bottle (closed)
+@W 33
+C: We can use science to make toys. A paper windmill turns when the wind blows.
+E: Fold a square paper, cut to the middle from each corner, fold the points to the centre and pin to a stick.
+M: Moving air (wind) turns a windmill.
+M: We can make toys from paper, sticks and bottle tops.
+M: Use scissors carefully.
+X: What makes a paper windmill turn? >> wind (moving air)
+X: Name a material to make a toy. >> paper (or sticks, bottle tops)
+X: What tool cuts the paper? >> scissors
+Q: A windmill turns because of | wind | water | fire | sand
+@W 34
+C: We send and receive messages with phones, radios and televisions.
+E: Papa listens to the news on the radio. Mama calls Grandma on the phone.
+M: Phone: talk to people far away.
+M: Radio: listen to news and music.
+M: Television: watch and listen.
+X: What do we use to call someone far away? >> phone
+X: Which device do we only listen to? >> radio
+X: Which device shows pictures? >> television
+Q: We watch pictures on a | television | radio | drum | whistle
+@W 35
+C: This year we learnt about living things, our body, materials, water, air, plants, animals, health, forces, light and sound.
+E: Eyes see, ears hear. Plants need water, light and air. Push and pull are forces.
+M: Living things grow, eat, breathe and move.
+M: Five senses: see, hear, smell, taste, touch.
+M: Sleep under a mosquito net to prevent malaria.
+X: Name the five sense organs. >> eyes, ears, nose, tongue, skin
+X: Name two seasons in Cameroon. >> rainy and dry
+X: Is a push a force? >> Yes
+Q: Which do plants need to grow? | sunlight | darkness | salt | oil

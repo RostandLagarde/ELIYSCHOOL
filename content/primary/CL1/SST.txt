@@ -1,0 +1,331 @@
+# Class 1 Social Studies
+@W 1
+C: A family is a group of people related by blood or marriage. Father, mother and children form a nuclear family.
+E: My family: Papa, Mama, my brother Che, my sister Lum and me.
+M: Nuclear family: father, mother, children.
+M: Extended family adds grandparents, uncles, aunts, cousins.
+M: Family members love and care for each other.
+X: Name the members of a nuclear family. >> father, mother and children
+X: Your father's sister is your … >> aunt
+X: Who are your parents? >> father and mother
+Q: Your mother's mother is your | grandmother | aunt | sister | cousin
+@W 2
+C: Every family member has a role. Parents provide and care; children help and obey.
+E: Papa works to buy food. Mama cooks. The children sweep and fetch water.
+M: Parents provide food, clothes, shelter and school fees.
+M: Children help with chores and obey parents.
+M: Everyone shares the work.
+X: Name one role of parents. >> provide food (or clothes, shelter)
+X: Name one way children help at home. >> sweeping (or fetching water)
+X: Should children obey their parents? >> Yes
+Q: Children help at home by | sweeping | fighting | wasting food | breaking plates
+@W 3
+C: Family values are good ways of living together: love, respect, sharing and honesty.
+E: Ebot shares his biscuits with his little brother. He greets his grandmother politely.
+M: Love – care for one another.
+M: Respect – greet and obey elders.
+M: Sharing – give to others.
+X: How do we show respect to elders? >> greet them and obey them
+X: Name one family value. >> love (or respect, sharing)
+X: What does sharing mean? >> giving part of what you have to others
+Q: Greeting elders shows | respect | anger | laziness | pride
+@W 4
+C: Homes in Cameroon are built with different materials: mud blocks, cement blocks, wood, bamboo and grass or zinc roofs.
+E: In villages some houses are mud with thatch or zinc roofs. In towns many are cement block houses.
+M: A home gives shelter and safety.
+M: Materials: mud, cement blocks, wood, bamboo.
+M: Roofs: zinc (iron sheets), thatch, tiles.
+X: Name one material for building walls. >> mud (or cement blocks, wood)
+X: Name one roofing material. >> zinc (or thatch)
+X: Why do we need a home? >> for shelter and safety
+Q: A thatch roof is made of | grass | cement | glass | metal
+@W 5
+C: Accidents can happen at home. We follow safety rules to stay safe.
+E: Keep matches, knives and medicines away from small children. Do not touch electric wires.
+M: Do not play with fire or matches.
+M: Do not touch electric sockets or wires.
+M: Keep medicines and kerosene away from children.
+X: Should children play with matches? >> No
+X: Where should medicines be kept? >> out of reach of children
+X: Name one danger at home. >> fire (or electricity, sharp knives)
+Q: Which is a safety rule at home? | Do not play with fire | Touch electric wires | Drink kerosene | Play with knives
+@W 6
+C: Families celebrate together: births, birthdays, weddings, Christmas, Ramadan feast and funerals.
+E: At a naming ceremony the family gives a name to a new baby and shares food.
+M: Celebrations bring families together.
+M: Examples: naming ceremony, wedding, birthday, Christmas, Ramadan.
+M: People share food, dance and sing.
+X: Name one family celebration. >> wedding (or birthday, naming ceremony)
+X: What happens at a naming ceremony? >> a new baby is given a name
+X: Name one thing people do at celebrations. >> eat (or dance, sing)
+Q: A ceremony to give a baby a name is a | naming ceremony | funeral | market day | sports day
+@W 7
+C: Our school has a name and is found in a quarter or village, in a town and a division.
+E: Government School Mile 17, Buea, Fako Division.
+M: Know the full name of your school.
+M: Know where your school is.
+M: G.S. = Government School; C.S. = Catholic School.
+X: What is the name of your school? >> (your school's name)
+X: What does G.S. mean? >> Government School
+X: In which town or village is your school? >> (your town or village)
+Q: G.S. stands for | Government School | Good School | Great School | Girls School
+@W 8
+C: Many people work in a school: the head teacher, teachers, pupils, the cleaner and the watchman.
+E: The head teacher leads the school. Teachers teach. The watchman guards the school.
+M: Head teacher – leads the school.
+M: Teacher – teaches pupils.
+M: Watchman – guards the school; cleaner – keeps it clean.
+X: Who leads the school? >> head teacher
+X: Who guards the school at night? >> watchman
+X: Who teaches pupils? >> teacher
+Q: The person who leads a school is the | head teacher | watchman | pupil | driver
+@W 9
+C: School rules help us learn in peace and safety.
+E: Come to school early. Wear your uniform. Do not fight. Raise your hand to talk.
+M: Come early and wear a clean uniform.
+M: Respect teachers and classmates.
+M: Do not fight or steal.
+X: Name one school rule. >> come early (or wear uniform, do not fight)
+X: What do we do before speaking in class? >> raise our hand
+X: Why do we have rules? >> to keep order and safety
+Q: In class, before you talk you should | raise your hand | shout | run | sleep
+@W 10
+C: A good pupil is punctual, neat, obedient, hardworking and kind.
+E: Ayuk comes early, does his homework and helps his friends. He is a good pupil.
+M: A good pupil comes to school on time.
+M: A good pupil does homework.
+M: A good pupil is kind and obedient.
+X: Name one quality of a good pupil. >> punctual (or neat, obedient, kind)
+X: What should a good pupil do with homework? >> do it
+X: Is fighting good behaviour? >> No
+Q: A good pupil | does homework | comes late | fights | tears books
+@W 11
+C: School property belongs to everyone: desks, books, doors, windows and toilets. We must take care of them.
+E: Do not write on desks or break windows. Keep the toilets clean.
+M: School property is for everyone.
+M: Do not write on desks or walls.
+M: Report anything broken to the teacher.
+X: Name one school property. >> desk (or book, window)
+X: Should we write on desks? >> No
+X: What do you do if you see a broken window? >> tell the teacher
+Q: We take care of school property by | keeping it clean | breaking it | writing on it | taking it home
+@W 13
+C: We live in a village or town. Each village or town is in a division and a region.
+E: Bamenda is in Mezam Division, North West Region.
+M: Know the name of your village or town.
+M: A division is made up of many towns and villages.
+M: Cameroon has 10 regions.
+X: What is the name of your village or town? >> (your village or town)
+X: How many regions does Cameroon have? >> 10
+X: In which region do you live? >> (your region)
+Q: Cameroon has how many regions? | 10 | 5 | 2 | 20
+@W 14
+C: Community helpers work to help people in the community.
+E: Nurses treat the sick, police officers keep order, firemen put out fires, teachers teach.
+M: Nurse/doctor – treat the sick.
+M: Police officer – keeps law and order.
+M: Fireman – puts out fires.
+X: Who puts out fires? >> fireman
+X: Who keeps law and order? >> police officer
+X: Who treats sick people? >> nurse or doctor
+Q: A person who puts out fires is a | fireman | farmer | tailor | trader
+@W 15
+C: Traditional rulers lead villages: the Fon, chief or Lamido. They settle quarrels and keep our customs.
+E: The Fon of Bafut rules with his notables. He judges quarrels in the palace.
+M: Traditional rulers: Fon, chief, Lamido, Sultan.
+M: They settle quarrels and keep customs.
+M: They live in a palace.
+X: Name one traditional ruler title. >> Fon (or chief, Lamido)
+X: Where does a Fon live? >> in a palace
+X: Name one role of a chief. >> settles quarrels (or keeps customs)
+Q: A traditional ruler in the North West is called a | Fon | mayor | teacher | doctor
+@W 16
+C: Important places in the community include the market, school, hospital, church, mosque, police station and palace.
+E: We buy food at the market and pray at the church or mosque.
+M: Market – buy and sell.
+M: Hospital/health centre – care for the sick.
+M: Church/mosque – pray.
+X: Where do we buy food? >> market
+X: Where do Muslims pray? >> mosque
+X: Where do we take sick people? >> hospital (health centre)
+Q: People buy and sell at the | market | church | school | hospital
+@W 17
+C: We keep our community clean by sweeping, clearing bushes and using dustbins. Clean communities are healthy.
+E: On clean-up day people clear gutters and burn or bury rubbish.
+M: Put rubbish in a dustbin.
+M: Clear bushes and gutters.
+M: Dirt brings flies, mosquitoes and diseases.
+X: Name one way to keep the community clean. >> sweep (or clear gutters, use dustbins)
+X: What does dirt bring? >> flies, mosquitoes and diseases
+X: Where should rubbish go? >> in the dustbin
+Q: Dirty surroundings bring | diseases | money | rain | good health
+@W 18
+C: An occupation is the work a person does to earn money.
+E: Farmer, trader, teacher, driver, tailor, carpenter, fisherman.
+M: Occupation = job, work.
+M: Farmers grow food; traders sell goods.
+M: Fishermen catch fish.
+X: Name two occupations. >> farmer and trader
+X: Who catches fish? >> fisherman
+X: Who makes tables and chairs? >> carpenter
+Q: A person who makes clothes is a | tailor | farmer | driver | nurse
+@W 19
+C: Each worker uses special tools.
+E: Farmer – hoe and cutlass; tailor – sewing machine; carpenter – hammer and saw; doctor – stethoscope.
+M: Farmer: hoe, cutlass.
+M: Carpenter: saw, hammer.
+M: Tailor: sewing machine, needle, scissors.
+X: Who uses a hoe? >> farmer
+X: Which tool does a carpenter use to cut wood? >> saw
+X: Who uses a sewing machine? >> tailor
+Q: A carpenter uses a | saw | stethoscope | needle | net
+@W 20
+C: Needs are things we must have to live. Wants are things we like but can live without.
+E: Needs: food, water, clothes, shelter. Wants: sweets, toys, video games.
+M: Needs: food, water, clothing, shelter.
+M: Wants: toys, sweets, phones.
+M: Needs come before wants.
+X: Is food a need or a want? >> need
+X: Is a toy car a need or a want? >> want
+X: Name the four basic needs. >> food, water, clothes, shelter
+Q: Which is a need? | water | sweets | toy | video game
+@W 21
+C: A market is a place where people buy and sell goods. Some markets open every day, others once a week.
+E: Traders sell plantains, fish, cloth and pots. Buyers pay with money.
+M: Buyers buy; sellers (traders) sell.
+M: We pay with money (CFA francs).
+M: Some villages have a weekly market day.
+X: What do we call people who sell? >> traders (sellers)
+X: What money do we use in Cameroon? >> CFA franc
+X: Name two goods sold in a market. >> plantains and fish
+Q: In a market, people who sell are | traders | pupils | patients | drivers
+@W 22
+C: Saving means keeping some money for later instead of spending all of it.
+E: Ngozi puts 25 F in her money box each day. After some weeks she buys a new bag.
+M: Saving = keeping money for later.
+M: Use a money box or a savings account.
+M: Do not waste money.
+X: What is saving? >> keeping money for later
+X: Where can a child save money? >> in a money box
+X: Why do we save? >> to buy something important later
+Q: A child can save money in a | money box | dustbin | pot of soup | river
+@W 23
+C: Workers help the community: farmers feed us, teachers educate us, doctors heal us, drivers carry us.
+E: Without farmers there would be no food in the market.
+M: All jobs are useful to the community.
+M: Farmers give food; doctors give health.
+M: We respect all workers.
+X: How do farmers help us? >> they grow food
+X: How do teachers help us? >> they teach us
+X: Should we respect all workers? >> Yes
+Q: Who helps by teaching children? | teacher | thief | trader | driver
+@W 25
+C: People travel by land, water and air.
+E: Land: car, bus, bicycle, train. Water: canoe, boat, ship. Air: aeroplane, helicopter.
+M: Land transport: car, bus, motorbike, train.
+M: Water transport: canoe, boat, ship.
+M: Air transport: aeroplane, helicopter.
+X: Name one form of air transport. >> aeroplane
+X: Name one form of water transport. >> canoe (or boat, ship)
+X: Is a train land, water or air transport? >> land
+Q: A ship travels on | water | land | air | rails
+@W 26
+C: Road signs tell road users what to do. We must obey them.
+E: A red light means stop; green means go; a zebra crossing is where people cross.
+M: Red = stop; green = go; amber = get ready.
+M: Cross at the zebra crossing.
+M: Obey traffic signs and the traffic police.
+X: What does a red light mean? >> stop
+X: What does a green light mean? >> go
+X: Where should pedestrians cross? >> at the zebra crossing
+Q: A red traffic light means | stop | go | run | turn
+@W 27
+C: Health centres and hospitals care for the sick. Pharmacies sell medicines.
+E: When Ali had malaria, his mother took him to the health centre. The nurse gave him medicine.
+M: Hospital/health centre – treat the sick.
+M: Pharmacy – sells medicines.
+M: Doctors and nurses work there.
+X: Where do we buy medicines? >> pharmacy
+X: Who works in a hospital? >> doctors and nurses
+X: Where do you go when you are sick? >> hospital (health centre)
+Q: Medicines are sold at a | pharmacy | bakery | garage | market only
+@W 28
+C: A stranger is someone you do not know. We must be careful with strangers.
+E: A stranger offers sweets and a ride. Lum says "No", runs away and tells her teacher.
+M: Do not take gifts from strangers.
+M: Do not go anywhere with a stranger.
+M: Say NO, go away and tell a trusted adult.
+X: Who is a stranger? >> someone you do not know
+X: Should you follow a stranger? >> No
+X: Who should you tell? >> a parent or teacher (trusted adult)
+Q: If a stranger offers you sweets, you should | say no and tell an adult | take them | follow him | keep it secret
+@W 29
+C: Your body belongs to you. No one should touch your private parts or make you feel unsafe.
+E: If anyone touches you in a bad way, say NO, get away and tell a trusted adult. It is never your fault.
+M: My body belongs to me.
+M: Say NO, get away, tell a trusted adult.
+M: Bad secrets must be told.
+X: What three things do you do if someone touches you badly? >> say no, get away, tell an adult
+X: Name a trusted adult. >> parent (or teacher)
+X: Should you keep a bad secret? >> No
+Q: If someone makes you feel unsafe, you should | tell a trusted adult | keep quiet | hide it | go with them
+@W 30
+C: In an emergency, we ask a grown-up for help quickly. We can call the police, firemen or an ambulance.
+E: Police: 117. Firemen: 118. Ambulance (SAMU): 119.
+M: Shout for help and tell a grown-up.
+M: Police 117, fire 118, ambulance 119.
+M: Know your home address.
+X: Which number do you call for the police? >> 117
+X: Which number calls the firemen? >> 118
+X: Whom do you tell first in an emergency? >> a grown-up nearby
+Q: The emergency number for the police in Cameroon is | 117 | 118 | 119 | 100
+@W 31
+C: Cameroon is our country. It is in Central Africa, near the Gulf of Guinea.
+E: On the map of Africa, Cameroon looks like a triangle with a long tail to the north.
+M: Cameroon is in Central Africa.
+M: The capital is Yaoundé.
+M: Cameroon touches the Atlantic Ocean (Gulf of Guinea).
+X: What is the capital of Cameroon? >> Yaoundé
+X: In which part of Africa is Cameroon? >> Central Africa
+X: Which ocean touches Cameroon? >> Atlantic Ocean
+Q: The capital of Cameroon is | Yaoundé | Douala | Buea | Bamenda
+@W 32
+C: National symbols show who we are: the flag, the national anthem, the motto and the coat of arms.
+E: Flag: green, red, yellow with a yellow star. Motto: Peace – Work – Fatherland.
+M: Flag colours: green, red, yellow, with a yellow star.
+M: Motto: Peace – Work – Fatherland.
+M: Anthem: "O Cameroon, Cradle of our Forefathers".
+X: Name the colours of our flag. >> green, red and yellow
+X: What is the national motto? >> Peace – Work – Fatherland
+X: What do we do when the anthem is sung? >> stand still and sing respectfully
+Q: The motto of Cameroon is | Peace – Work – Fatherland | Unity – Love – Work | Peace – Joy – Food | Work – Play – Rest
+@W 33
+C: Cameroon has two official languages: English and French. We also have many national languages.
+E: Our school uses English. Many schools in Yaoundé use French.
+M: Official languages: English and French.
+M: Cameroon is bilingual.
+M: We also have over 200 national languages.
+X: Name the two official languages. >> English and French
+X: What does bilingual mean? >> using two languages
+X: Name one national language. >> e.g. Duala, Ewondo, Fulfulde
+Q: The official languages of Cameroon are | English and French | English and Spanish | French and Arabic | Duala and Ewondo
+@W 34
+C: Cameroon celebrates national days. Youth Day is on 11 February. National Day is on 20 May.
+E: On 20 May pupils march past in their uniforms with flags.
+M: Youth Day: 11 February.
+M: National (Unity) Day: 20 May.
+M: We march and sing on these days.
+X: When is Youth Day? >> 11 February
+X: When is National Day? >> 20 May
+X: What do pupils do on National Day? >> march past
+Q: Cameroon's National Day is on | 20 May | 11 February | 1 January | 25 December
+@W 35
+C: This year we learnt about the family, school, community, work, safety and our country Cameroon.
+E: Our flag is green, red and yellow. Our capital is Yaoundé. Our motto is Peace – Work – Fatherland.
+M: Nuclear family: father, mother, children.
+M: Emergency: police 117, fire 118, ambulance 119.
+M: Youth Day 11 Feb; National Day 20 May.
+X: What is the capital of Cameroon? >> Yaoundé
+X: Name two community helpers. >> nurse and police officer
+X: Is a toy a need or a want? >> want
+Q: Who leads a village in the North West? | the Fon | the nurse | the trader | the pupil

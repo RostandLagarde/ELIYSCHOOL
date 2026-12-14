@@ -24,7 +24,7 @@ data class SeedBundle(
  * installed apps refresh their curriculum (learner progress is kept).
  */
 object CurriculumSeeder {
-    const val CURRENT_SEED_VERSION = 2
+    const val CURRENT_SEED_VERSION = 3
     const val ASSET_NAME = "curriculum.json"
 
     suspend fun ensureSeeded(
@@ -76,6 +76,7 @@ object CurriculumSeeder {
                 workedExample = o.getString("workedExample"),
                 keyTakeaways = o.optString("keyTakeaways"),
                 mustMemorise = o.optString("mustMemorise"),
+                exercise = o.optString("exercise"),
                 practicePrompt = o.getString("practicePrompt"),
                 practiceOptions = o.getString("practiceOptions"),
                 practiceCorrectIndex = o.getInt("practiceCorrectIndex"),

@@ -53,6 +53,7 @@ data class LessonEntity(
     val workedExample: String,
     val keyTakeaways: String,
     val mustMemorise: String = "",
+    val exercise: String = "",
     val practicePrompt: String,
     val practiceOptions: String,
     val practiceCorrectIndex: Int,
@@ -63,6 +64,11 @@ data class LessonEntity(
     fun objectivesList(): List<String> = objectives.split("\n").filter { it.isNotBlank() }
     fun takeawaysList(): List<String> = keyTakeaways.split("\n").filter { it.isNotBlank() }
     fun memoriseList(): List<String> = mustMemorise.split("\n").filter { it.isNotBlank() }
+    /** Exercise items as (question, answer) pairs; stored one per line as "question|||answer". */
+    fun exerciseList(): List<Pair<String, String>> = exercise.split("\n").filter { it.isNotBlank() }.map {
+        val parts = it.split("|||", limit = 2)
+        parts[0].trim() to parts.getOrElse(1) { "" }.trim()
+    }
 }
 
 @Entity(tableName = "quiz_questions")

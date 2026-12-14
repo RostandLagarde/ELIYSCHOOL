@@ -1,0 +1,331 @@
+# Class 1 Arts
+@W 1
+C: Lines can be straight, curved, zigzag, wavy or dotted. Artists use lines to draw.
+E: Straight: ——  Zigzag: /\/\/\  Wavy: ~~~~  Dotted: . . . .
+M: Lines: straight, curved, zigzag, wavy, dotted.
+M: Hold the pencil lightly.
+M: Lines make shapes and pictures.
+X: Draw a wavy line. >> ~~~~
+X: Name three kinds of lines. >> straight, zigzag, wavy
+X: What do lines make? >> shapes and pictures
+Q: A line like /\/\/\ is | zigzag | straight | wavy | dotted
+@W 2
+C: We draw our family using simple shapes: circles for heads, lines for arms and legs.
+E: Draw Papa tall, Mama, and the children smaller, standing in a row.
+M: Use a circle for the head.
+M: Tall people are drawn bigger.
+M: Add faces and clothes.
+X: What shape do we use for a head? >> circle
+X: Who is drawn bigger: a grown-up or a baby? >> a grown-up
+X: Name what you can add to finish. >> faces and clothes
+Q: In a family drawing, the head is a | circle | square | triangle | line
+@W 3
+C: The primary colours are red, yellow and blue. We cannot make them by mixing other colours.
+E: The sun is yellow, the sky is blue, a tomato is red.
+M: Primary colours: red, yellow, blue.
+M: They cannot be made by mixing.
+M: All other colours come from them.
+X: Name the three primary colours. >> red, yellow and blue
+X: What colour is the sky? >> blue
+X: Is green a primary colour? >> No
+Q: Which is a primary colour? | blue | green | orange | purple
+@W 4
+C: To colour neatly, we colour in one direction and stay inside the lines.
+E: Colour the mango yellow, gently, without going outside the line.
+M: Stay inside the lines.
+M: Colour in one direction.
+M: Press gently.
+X: Where should colour stay? >> inside the lines
+X: How should you press the crayon? >> gently
+X: How do we move the crayon? >> in one direction
+Q: Neat colouring stays | inside the lines | outside the lines | on the desk | on the floor
+@W 5
+C: We draw our house with shapes: a square or rectangle for walls, a triangle for the roof.
+E: Draw a rectangle, add a triangle roof, a door and two windows.
+M: Walls: square or rectangle.
+M: Roof: triangle.
+M: Add a door and windows.
+X: What shape is a roof? >> triangle
+X: What shape are the walls? >> rectangle (or square)
+X: Name two things to add. >> door and windows
+Q: A roof is usually drawn as a | triangle | circle | line | dot
+@W 6
+C: We paint with a brush and water colours. Clean the brush before changing colours.
+E: Dip the brush in water, then in paint, paint the sky blue, wash the brush, then paint the grass green.
+M: Wet the brush before painting.
+M: Wash the brush between colours.
+M: Let the painting dry.
+X: What do you do before changing colour? >> wash the brush
+X: What do we paint with? >> a brush
+X: What must the painting do before you move it? >> dry
+Q: Between colours we | wash the brush | throw the brush | eat the paint | close our eyes
+@W 7
+C: School songs are sung together at assembly and in class. We sing clearly and together.
+E: We sing the national anthem and school songs at morning assembly.
+M: Sing together with one voice.
+M: Stand straight during the anthem.
+M: Learn the words well.
+X: When do we sing at school? >> at assembly (and in class)
+X: How do we stand for the anthem? >> straight and still
+X: Name a song we sing at school. >> the national anthem
+Q: During the national anthem we | stand still | dance | run | sit and talk
+@W 8
+C: Rhythm is the pattern of long and short sounds. The beat is the steady pulse in music.
+E: Clap: clap – clap – clap-clap – clap.
+M: The beat is steady like a heartbeat.
+M: Rhythm is a pattern of sounds.
+M: We can clap, stamp or tap the beat.
+X: Clap a steady beat 4 times. >> clap, clap, clap, clap
+X: Name a way to show the beat. >> clap (or stamp)
+X: What is rhythm? >> a pattern of sounds
+Q: A steady pulse in music is the | beat | colour | line | shape
+@W 9
+C: Cameroon has many local instruments: drum, rattle (shaker), balafon (xylophone), flute and gong.
+E: The balafon is played with sticks. The drum is beaten with hands or sticks.
+M: Drum – beat with hands or sticks.
+M: Rattle – shake.
+M: Balafon – strike with sticks.
+X: How do we play a rattle? >> shake it
+X: Which instrument is a wooden xylophone? >> balafon
+X: Name a local instrument. >> drum
+Q: A balafon is played by | striking with sticks | blowing | shaking | plucking
+@W 10
+C: Music can be loud or soft. Loud is strong; soft is quiet and gentle.
+E: Beat the drum hard for loud, gently for soft.
+M: Loud = strong sound.
+M: Soft = quiet sound.
+M: Lullabies are soft.
+X: Is a lullaby loud or soft? >> soft
+X: How do we make a loud drum sound? >> beat it hard
+X: How do we make a soft sound? >> play gently
+Q: A song to put a baby to sleep is | soft | loud | angry | fast
+@W 11
+C: A shaker is made by putting seeds or stones in a closed container.
+E: Put maize seeds in a small plastic bottle, close it, decorate it and shake.
+M: Use a closed container.
+M: Fill with seeds or small stones.
+M: Shake to make a sound.
+X: What can we put in a shaker? >> seeds (or small stones)
+X: How do we play a shaker? >> shake it
+X: Why must the bottle be closed? >> so the seeds do not fall out
+Q: A shaker makes sound when we | shake it | blow it | paint it | fold it
+@W 13
+C: Traditional dances express our culture. Each dance has steps, music and costumes.
+E: In many villages people dance in a circle to drums at festivals.
+M: Traditional dances show our culture.
+M: Dances follow the beat of drums.
+M: Dancers wear traditional costumes.
+X: What do dancers follow? >> the beat of the drums
+X: When do people dance traditional dances? >> at festivals and ceremonies
+X: What do traditional dances show? >> our culture
+Q: Traditional dancers move to the | drum beat | clock | car horn | bell only
+@W 14
+C: Drama is acting a story. In folktale drama we act the characters of a story.
+E: Act the Tortoise and the Hare: one pupil is the tortoise, one the hare.
+M: Drama = acting a story.
+M: Characters are the people or animals in a story.
+M: Speak loudly and use actions.
+X: What is drama? >> acting a story
+X: Who are characters? >> people or animals in a story
+X: Name a character from a folktale. >> tortoise
+Q: Acting a story is called | drama | painting | weaving | sewing
+@W 15
+C: Mime is acting without words. We use our face and body to show what we mean.
+E: Mime eating fufu: pretend to roll it with your fingers and swallow.
+M: Mime = acting without words.
+M: Use your face and body.
+M: Others guess what you are doing.
+X: Do we speak in mime? >> No
+X: What do we use in mime? >> face and body
+X: Mime sweeping. What tool do you pretend to hold? >> a broom
+Q: Acting without words is | mime | singing | drawing | shouting
+@W 16
+C: Every village has songs for work, play, ceremonies and celebrations.
+E: Children sing a moonlight song while playing in the evening.
+M: Village songs tell stories and teach lessons.
+M: Songs are sung at work, play and ceremonies.
+M: Learn songs from elders.
+X: Who can teach you village songs? >> elders
+X: Name one time people sing village songs. >> at ceremonies (or work)
+X: What do village songs tell? >> stories (and lessons)
+Q: Village songs are learned from | elders | television only | strangers | books only
+@W 17
+C: Props are objects used in a play. Costumes are clothes actors wear.
+E: A paper crown for the king, a stick for the old man.
+M: Props: objects used in a play.
+M: Costumes: clothes for actors.
+M: Make props from paper, sticks and cloth.
+X: What is a prop? >> an object used in a play
+X: What is a costume? >> clothes worn by actors
+X: Make a crown from what? >> paper (card)
+Q: A paper crown for a king in a play is a | prop | song | dance | rhythm
+@W 18
+C: A pattern is a design that repeats. Our traditional fabrics like toghu and kaba have beautiful patterns.
+E: Repeat: circle, line, circle, line ... or triangle, triangle, dot.
+M: A pattern repeats.
+M: Fabrics have patterns.
+M: Use shapes and colours to make patterns.
+X: Continue: ○ △ ○ △ ? >> ○
+X: Name a fabric with patterns. >> toghu (or kaba)
+X: What does a pattern do? >> repeats
+Q: A design that repeats is a | pattern | line | dot | drawing only
+@W 19
+C: Printing means pressing an object with paint onto paper to make a mark.
+E: Paint a leaf, press it on paper and lift it: you see the leaf print.
+M: Paint the object, press, then lift.
+M: Leaves and sponges make good prints.
+M: Repeat prints to make a pattern.
+X: Name an object for printing. >> leaf (or sponge)
+X: What are the steps of printing? >> paint, press, lift
+X: What can repeated prints make? >> a pattern
+Q: Pressing a painted leaf on paper is | printing | singing | weaving | sewing
+@W 20
+C: Artists and craftspeople make beautiful and useful things: painters, carvers, potters, weavers and musicians.
+E: The carver makes stools and masks from wood. The potter makes clay pots.
+M: Carver – carves wood.
+M: Potter – makes clay pots.
+M: Weaver – weaves baskets and cloth.
+X: Who makes clay pots? >> potter
+X: Who carves wood? >> carver
+X: Who makes baskets? >> weaver
+Q: A person who makes clay pots is a | potter | carver | painter | singer
+@W 21
+C: We draw people at work showing what they do and the tools they use.
+E: Draw a farmer holding a hoe in a maize farm.
+M: Show the worker's tool.
+M: Show where they work.
+M: Add colour.
+X: What tool would a farmer hold? >> hoe
+X: What would a teacher hold? >> chalk (or book)
+X: Where would you draw a fisherman? >> by a river or sea
+Q: In a drawing of a carpenter we show a | saw | stethoscope | net | chalk
+@W 22
+C: We model figures from clay by rolling, pinching and joining pieces.
+E: Roll a ball for the head, a thicker piece for the body and thin rolls for arms and legs.
+M: Roll clay to make shapes.
+M: Join pieces firmly.
+M: Let the figure dry.
+X: What shape is a clay head? >> a ball
+X: How do we make arms? >> roll thin pieces
+X: What do we do at the end? >> let it dry
+Q: To make a clay ball we | roll it | cut it | paint it first | drink it
+@W 23
+C: We weave paper strips over and under to make a pattern.
+E: Cut slits in a paper, weave coloured strips: over, under, over, under.
+M: Over, under, over, under.
+M: Change the start each row.
+M: Use different colours.
+X: What is the weaving pattern? >> over, under
+X: What do we cut in the paper base? >> slits
+X: How can we make it beautiful? >> use different colours
+Q: Weaving goes | over and under | up and down only | round and round | nowhere
+@W 25
+C: We draw vehicles using shapes: rectangles for bodies and circles for wheels.
+E: A bus: a long rectangle with windows and four circle wheels.
+M: Wheels are circles.
+M: Bodies are rectangles.
+M: Add windows and colour.
+X: What shape are wheels? >> circles
+X: What shape is a bus body? >> rectangle
+X: Name a vehicle to draw. >> car (or bus, bike)
+Q: Wheels are drawn as | circles | triangles | lines | squares
+@W 26
+C: Travel songs are sung on journeys and about transport.
+E: "The wheels on the bus go round and round."
+M: Sing with actions.
+M: Keep the beat.
+M: Songs make journeys fun.
+X: Name a travel song. >> The wheels on the bus
+X: What do the wheels do in the song? >> go round and round
+X: How can we sing? >> with actions
+Q: In the song, the wheels on the bus go | round and round | up and down | stop | fly
+@W 27
+C: A poster gives a message with a picture and a few words. Our poster teaches handwashing.
+E: Draw hands with soap and water; write "Wash your hands!" in big letters.
+M: Use a big, clear picture.
+M: Use few words in big letters.
+M: Use bright colours.
+X: What is a poster for? >> to give a message
+X: What message is on our poster? >> Wash your hands!
+X: How should the letters be? >> big and clear
+Q: A good poster has | a clear picture and few words | many small words | no picture | no message
+@W 28
+C: We move our body to music: fast, slow, high and low, following the beat.
+E: Move slowly like a tortoise to soft music, fast like a bird to fast music.
+M: Listen to the music first.
+M: Move fast to fast music, slow to slow music.
+M: Use space safely.
+X: How do you move to slow music? >> slowly
+X: How do you move to fast music? >> fast
+X: What must you listen to? >> the music (beat)
+Q: To slow music we move | slowly | fast | not at all | badly
+@W 29
+C: Role play means acting a real-life situation, like a visit to the hospital.
+E: One pupil is the nurse, one the doctor, one the sick child and one the parent.
+M: Each person plays a role.
+M: Use the words the person would use.
+M: Use props like a stethoscope.
+X: Name roles in a hospital scene. >> doctor, nurse, patient
+X: What does the doctor say? >> e.g. Where does it hurt?
+X: Name a prop for the doctor. >> stethoscope
+Q: In role play we | act real-life situations | sleep | draw only | stay silent
+@W 30
+C: Mixing two primary colours gives a secondary colour.
+E: Red + yellow = orange. Blue + yellow = green. Red + blue = purple.
+M: Red + yellow = orange.
+M: Blue + yellow = green.
+M: Red + blue = purple.
+X: Blue + yellow = ? >> green
+X: Red + yellow = ? >> orange
+X: Red + blue = ? >> purple
+Q: Blue + yellow makes | green | orange | purple | brown
+@W 31
+C: Rehearsing means practising songs many times before a show.
+E: The class sings the song three times, learning the words and the beat.
+M: Practise many times.
+M: Learn the words well.
+M: Sing together at the same time.
+X: What does rehearse mean? >> practise
+X: Why rehearse? >> to perform well
+X: How should a class sing? >> together
+Q: Practising a song before a show is | rehearsing | resting | drawing | sleeping
+@W 32
+C: We rehearse a dance by practising the steps with the music.
+E: Step right, step left, clap, turn. Repeat with the drum.
+M: Learn the steps one by one.
+M: Dance with the music.
+M: Practise in a group.
+X: What do we practise in a dance? >> the steps
+X: What do we dance with? >> the music
+X: Why practise in a group? >> to move together
+Q: Dance steps should follow the | music | clock | window | board
+@W 33
+C: An art display shows our artwork so others can enjoy it.
+E: Pin drawings on the wall with each pupil's name and title.
+M: Display work neatly.
+M: Write the name and title.
+M: Respect others' work.
+X: What do we write under artwork? >> name and title
+X: Where can we display art? >> on the wall
+X: How should we treat others' art? >> with respect
+Q: Under each artwork we write the | name and title | price | date of birth | weather
+@W 34
+C: At the end-of-year show we perform songs, dances and plays for our parents.
+E: The class sings, dances a traditional dance and acts a folktale.
+M: Perform with confidence.
+M: Speak and sing clearly.
+M: Bow and thank the audience.
+X: For whom do we perform? >> parents (audience)
+X: Name one thing we perform. >> song (or dance, play)
+X: What do we do at the end? >> bow and say thank you
+Q: At the end of a performance we | bow | run away | cry | shout
+@W 35
+C: This year we learnt drawing, colours, painting, music, instruments, dance, drama and crafts.
+E: Primary colours: red, yellow, blue. Red + yellow = orange.
+M: Primary colours: red, yellow, blue.
+M: Local instruments: drum, rattle, balafon.
+M: Mime = acting without words.
+X: Name the primary colours. >> red, yellow, blue
+X: Blue + yellow = ? >> green
+X: Name a local instrument. >> drum
+Q: Acting without words is | mime | rhythm | printing | weaving

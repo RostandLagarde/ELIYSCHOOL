@@ -1,0 +1,331 @@
+# Class 1 Mathematics
+@W 1
+C: We count objects one by one, touching each object once. The last number we say tells how many there are.
+E: Count the oranges in Mama's basket: 1, 2, 3, 4, 5, 6, 7, 8. There are 8 oranges.
+M: Count 1 to 20: one, two, three ... nineteen, twenty.
+M: Touch each object once as you count.
+M: The last number you say is how many.
+X: Count the fingers on one hand. >> 5
+X: Count the fingers on two hands. >> 10
+X: What number comes after 15? >> 16
+Q: How many legs do 2 chickens have? | 4 | 2 | 3 | 6
+@W 2
+C: A numeral is the way we write a number with figures: 1, 2, 3 ... 20. We write numbers from top to bottom and from left to right.
+E: Twelve is written 12: a 1 and a 2 side by side.
+M: Numerals 0 to 9 are digits.
+M: Numbers from 10 to 20 have two digits.
+M: 20 is written with a 2 and a 0.
+X: Write seventeen in figures. >> 17
+X: Read this numeral: 14 >> fourteen
+X: Which number has two digits: 7 or 11? >> 11
+Q: How do we write eighteen in figures? | 18 | 81 | 8 | 108
+@W 3
+C: Each number has a name we can write in words. We must spell number words correctly.
+E: 3 = three, 7 = seven, 10 = ten.
+M: one, two, three, four, five.
+M: six, seven, eight, nine, ten.
+M: Number words start with small letters inside a sentence.
+X: Write 4 in words. >> four
+X: Write 9 in words. >> nine
+X: Write "six" in figures. >> 6
+Q: Which word is 8? | eight | eigth | ate | six
+@W 4
+C: We compare numbers to see which is bigger or smaller. More means bigger, less means smaller, equal means the same.
+E: Ali has 6 sweets and Sali has 4. Ali has more. 6 is more than 4.
+M: More than = bigger number.
+M: Less than = smaller number.
+M: Equal = the same number.
+X: Which is more: 9 or 5? >> 9
+X: Which is less: 12 or 15? >> 12
+X: Is 7 equal to 7? >> Yes
+Q: Which number is less than 10? | 8 | 12 | 15 | 20
+@W 5
+C: Numbers have an order. The number before is one less; the number after is one more.
+E: 14, 15, 16: 15 comes after 14 and before 16.
+M: After = one more.
+M: Before = one less.
+M: Between = in the middle.
+X: What number comes before 10? >> 9
+X: What number is between 17 and 19? >> 18
+X: Put in order from smallest: 8, 3, 5 >> 3, 5, 8
+Q: What number comes after 19? | 20 | 18 | 21 | 10
+@W 6
+C: Even numbers can be shared into pairs with none left. Odd numbers always have one left over.
+E: 6 shoes make 3 pairs, so 6 is even. 5 shoes make 2 pairs and 1 left, so 5 is odd.
+M: Even numbers: 2, 4, 6, 8, 10.
+M: Odd numbers: 1, 3, 5, 7, 9.
+M: Even numbers end in 0, 2, 4, 6 or 8.
+X: Is 8 odd or even? >> even
+X: Is 7 odd or even? >> odd
+X: Name the even number after 10. >> 12
+Q: Which number is odd? | 9 | 4 | 6 | 10
+@W 7
+C: To add means to put together. We use the sign + (plus) and = (equals). The answer is called the total.
+E: 3 pencils + 4 pencils = 7 pencils.
+M: + means add or plus.
+M: = means equals or is the same as.
+M: Adding makes the number bigger.
+X: 4 + 3 = ? >> 7
+X: 5 + 5 = ? >> 10
+X: 2 + 6 = ? >> 8
+Q: 6 + 2 = ? | 8 | 7 | 9 | 4
+@W 8
+C: A number line helps us add. Start at the first number and jump forward the number of steps you add.
+E: 9 + 4: start at 9 and jump 4: 10, 11, 12, 13. So 9 + 4 = 13.
+M: On a number line, add by jumping forward.
+M: Start from the bigger number to count on faster.
+M: The answer to an addition is the sum.
+X: 10 + 6 = ? >> 16
+X: 8 + 7 = ? >> 15
+X: 12 + 5 = ? >> 17
+Q: 11 + 4 = ? | 15 | 14 | 16 | 7
+@W 9
+C: A word problem tells a short story. Find the numbers, decide to add, and write the answer with its name.
+E: Paul has 5 mangoes. His mother gives him 3 more. How many altogether? 5 + 3 = 8 mangoes.
+M: "Altogether" and "in all" tell us to add.
+M: Write the sum and the answer in a sentence.
+M: Always write the name of the thing (8 mangoes).
+X: Ama has 4 eggs and buys 4 more. How many eggs altogether? >> 8 eggs
+X: There are 6 boys and 7 girls. How many children in all? >> 13 children
+X: 9 goats and 2 goats are in a farm. How many goats? >> 11 goats
+Q: Tim has 7 balls and gets 3 more. How many balls now? | 10 | 4 | 9 | 11
+@W 10
+C: Number bonds to 10 are pairs of numbers that make 10 when added.
+E: 7 + 3 = 10, so 7 and 3 are a number bond to 10.
+M: 1 + 9 = 10, 2 + 8 = 10, 3 + 7 = 10.
+M: 4 + 6 = 10, 5 + 5 = 10.
+M: If you know one part, the other part is 10 minus it.
+X: 6 + ? = 10 >> 4
+X: ? + 2 = 10 >> 8
+X: 5 + ? = 10 >> 5
+Q: Which pair makes 10? | 3 and 7 | 4 and 5 | 2 and 6 | 1 and 8
+@W 11
+C: Flat (2D) shapes are all around our school: the clock is a circle, the window may be a square or a rectangle.
+E: A triangle has 3 sides. A square has 4 equal sides. A circle has no corners.
+M: Circle: round, no corners.
+M: Triangle: 3 sides, 3 corners.
+M: Square: 4 equal sides; rectangle: 4 sides, 2 long and 2 short.
+X: How many sides does a triangle have? >> 3
+X: Name a round shape. >> circle
+X: How many corners does a square have? >> 4
+Q: Which shape has 3 sides? | triangle | square | circle | rectangle
+@W 13
+C: To subtract means to take away. We use the sign − (minus). The answer is what is left.
+E: 8 bananas, eat 3: 8 − 3 = 5 bananas left.
+M: − means subtract, minus or take away.
+M: Subtracting makes the number smaller.
+M: Subtraction is the opposite of addition.
+X: 7 − 2 = ? >> 5
+X: 10 − 4 = ? >> 6
+X: 9 − 9 = ? >> 0
+Q: 6 − 4 = ? | 2 | 10 | 3 | 1
+@W 14
+C: On a number line we subtract by jumping back. The answer of a subtraction is called the difference.
+E: 15 − 3: start at 15 and jump back 3: 14, 13, 12. So 15 − 3 = 12.
+M: To subtract, jump backwards on the number line.
+M: The answer of a subtraction is the difference.
+M: Check: 12 + 3 = 15, so 15 − 3 = 12.
+X: 18 − 5 = ? >> 13
+X: 20 − 10 = ? >> 10
+X: 14 − 6 = ? >> 8
+Q: 17 − 4 = ? | 13 | 21 | 12 | 14
+@W 15
+C: In a subtraction story something is given away, eaten, lost or sold. We find what is left.
+E: Mary had 12 sweets and gave 5 to her brother. 12 − 5 = 7 sweets left.
+M: "Left", "remain" and "take away" tell us to subtract.
+M: Start with the bigger number.
+M: Write the answer with its name.
+X: There were 10 birds; 4 flew away. How many are left? >> 6 birds
+X: Ngwa had 15 francs and spent 5 francs. How much is left? >> 10 francs
+X: 9 eggs, 2 broke. How many are good? >> 7 eggs
+Q: There are 8 cups and 3 break. How many are left? | 5 | 11 | 4 | 6
+@W 16
+C: In Cameroon we use the CFA franc. Coins have different values written on them.
+E: Common coins: 5 F, 10 F, 25 F, 50 F, 100 F, 500 F.
+M: Our money is the CFA franc (F or FCFA).
+M: Coins: 5, 10, 25, 50, 100 and 500 francs.
+M: The number on the coin tells its value.
+X: Which coin is worth more: 50 F or 25 F? >> 50 F
+X: Two 10 F coins make how many francs? >> 20 F
+X: Name the smallest coin. >> 5 F
+Q: Which coin has the biggest value? | 100 F | 50 F | 25 F | 10 F
+@W 17
+C: At the market we add prices to find the total we must pay.
+E: A mango costs 25 F and an orange costs 10 F. Total = 25 + 10 = 35 F.
+M: Total = add all the prices.
+M: Write F or FCFA after the amount.
+M: Count your money before paying.
+X: Groundnuts 50 F + sugarcane 25 F = ? >> 75 F
+X: Two buns at 10 F each cost? >> 20 F
+X: Pencil 50 F + eraser 25 F = ? >> 75 F
+Q: A sweet costs 10 F. How much for 3 sweets? | 30 F | 13 F | 20 F | 10 F
+@W 18
+C: After 20 we keep counting in the same way up to 50. Each new ten starts a new group: 20, 30, 40, 50.
+E: 28, 29, 30, 31 ... 39, 40, 41.
+M: Count in tens: 10, 20, 30, 40, 50.
+M: After 29 comes 30; after 39 comes 40.
+M: Fifty is written 50.
+X: What comes after 39? >> 40
+X: Count in tens from 10 to 50. >> 10, 20, 30, 40, 50
+X: Write forty-five in figures. >> 45
+Q: What comes after 49? | 50 | 40 | 48 | 59
+@W 19
+C: Two-digit numbers are made of tens and units (ones). The left digit shows tens, the right digit shows units.
+E: 34 = 3 tens and 4 units. Three bundles of 10 sticks and 4 loose sticks.
+M: In 2-digit numbers, the left digit = tens, the right digit = units.
+M: 1 ten = 10 units.
+M: 3 tens and 4 units = 34.
+X: How many tens in 47? >> 4
+X: How many units in 28? >> 8
+X: 2 tens and 5 units = ? >> 25
+Q: 5 tens and 3 units make | 53 | 35 | 8 | 503
+@W 20
+C: We can measure length with parts of our body or objects, like hand spans, feet or pencils. These are non-standard units.
+E: The table is 6 hand spans long.
+M: Length tells how long something is.
+M: A span is from thumb to little finger stretched.
+M: Different people's spans can give different answers.
+X: Name one body part used to measure. >> hand span (or foot)
+X: Which is longer: a pencil or a ruler? >> a ruler
+X: The door is 8 spans, the table 5 spans. Which is longer? >> the door
+Q: Which one can we use to measure length? | hand span | cup | clock | coin
+@W 21
+C: Weight tells how heavy something is. A balance goes down on the heavier side.
+E: A yam is heavier than a tomato. On a balance the yam side goes down.
+M: Heavy = weighs a lot; light = weighs little.
+M: On a balance, the heavier side goes down.
+M: Big things are not always heavier.
+X: Which is heavier: a stone or a feather? >> a stone
+X: Which is lighter: a pencil or a bag of rice? >> a pencil
+X: On a balance, which side goes down? >> the heavier side
+Q: Which is the heaviest? | bag of cement | pencil | leaf | sweet
+@W 22
+C: Capacity is how much a container can hold. A container can be full, half full or empty.
+E: A bucket holds more water than a cup. The bucket has a bigger capacity.
+M: Full = cannot hold any more.
+M: Empty = nothing inside.
+M: Capacity = how much a container holds.
+X: Which holds more: a bucket or a cup? >> a bucket
+X: A bottle with no water is ___ >> empty
+X: Which holds less: a spoon or a pot? >> a spoon
+Q: Which container holds the most water? | drum | cup | spoon | bottle
+@W 23
+C: A week has 7 days. A day has 24 hours. A clock shows the time; when the long hand is on 12, it is o'clock.
+E: Long hand on 12, short hand on 7 = 7 o'clock.
+M: Days: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.
+M: 7 days = 1 week.
+M: Long hand on 12 = o'clock; the short hand shows the hour.
+X: Which day comes after Monday? >> Tuesday
+X: How many days are in a week? >> 7
+X: Short hand on 3, long hand on 12. What time is it? >> 3 o'clock
+Q: How many days are in one week? | 7 | 5 | 10 | 12
+@W 25
+C: We count to 100 in ones and in tens. 100 is ten tens.
+E: 10, 20, 30, 40, 50, 60, 70, 80, 90, 100.
+M: 100 = ten tens = one hundred.
+M: After 99 comes 100.
+M: Counting in tens is faster.
+X: What comes after 69? >> 70
+X: Count in tens from 50 to 100. >> 50, 60, 70, 80, 90, 100
+X: Write one hundred in figures. >> 100
+Q: What comes after 99? | 100 | 90 | 98 | 109
+@W 26
+C: To add tens, add the tens digits and put a zero for units.
+E: 30 + 20: 3 tens + 2 tens = 5 tens = 50.
+M: 10 + 10 = 20.
+M: Add tens like units, then write 0 at the end.
+M: 40 + 30 = 70.
+X: 20 + 30 = ? >> 50
+X: 50 + 40 = ? >> 90
+X: 60 + 10 = ? >> 70
+Q: 30 + 30 = ? | 60 | 33 | 90 | 50
+@W 27
+C: Half means one of two equal parts. To find half of a group, share it equally into two.
+E: Half of 8 oranges: share into 2 groups of 4. Half of 8 is 4.
+M: Half = 1 of 2 equal parts, written ½.
+M: Two halves make a whole.
+M: Half of 10 = 5; half of 6 = 3.
+X: Half of 4 = ? >> 2
+X: Half of 10 = ? >> 5
+X: How many halves make a whole? >> 2
+Q: What is half of 12? | 6 | 3 | 12 | 24
+@W 28
+C: A picture graph uses pictures to show how many. Each picture stands for one thing.
+E: Ways children come to school: walk 🚶🚶🚶🚶, bike 🚲🚲, taxi 🚕. Most children walk.
+M: In a picture graph, count the pictures in each row.
+M: The longest row has the most.
+M: Every graph needs a title.
+X: Walk = 4, bike = 2, taxi = 1. Which is the most? >> walk
+X: How many children in total? >> 7
+X: How many more walk than come by bike? >> 2
+Q: In a picture graph, the row with most pictures shows | the biggest number | the smallest number | nothing | the title
+@W 29
+C: We use position words to say where things are: left, right, up, down, in front of, behind.
+E: Raise your right hand. The board is in front of us.
+M: Left and right are the two sides of your body.
+M: Up is towards the sky; down is towards the ground.
+M: In front of and behind tell position.
+X: Show your right hand. Which hand do most people write with? >> right hand
+X: Where is the ceiling: up or down? >> up
+X: If the teacher is in front of you, you are ___ the teacher. >> behind
+Q: The floor is | down | up | left | right
+@W 30
+C: Number games help us add quickly. We add the points to find the score.
+E: In a game Bih scores 4, then 5. Her score is 4 + 5 = 9.
+M: Score = total of points.
+M: The player with the highest score wins.
+M: Add quickly by counting on.
+X: You throw 3 and 6. Your score? >> 9
+X: Abi scores 7, Ben scores 9. Who wins? >> Ben
+X: 2 + 2 + 2 = ? >> 6
+Q: Scores: Ali 8, Ade 6. Who won? | Ali | Ade | both | nobody
+@W 31
+C: A pattern repeats or grows by a rule. Find the rule to find the next number.
+E: 2, 4, 6, 8 ... the rule is add 2. The next number is 10.
+M: A pattern follows a rule.
+M: Find the rule by looking at the change.
+M: 5, 10, 15, 20 adds 5 each time.
+X: 1, 3, 5, 7, ? >> 9
+X: 10, 20, 30, ? >> 40
+X: circle, square, circle, square, ? >> circle
+Q: What comes next: 5, 10, 15, ? | 20 | 16 | 25 | 10
+@W 32
+C: Solid (3D) shapes are not flat. A ball is a sphere, a box can be a cube, a tin is a cylinder.
+E: A dice is a cube. An orange looks like a sphere. A tin of milk is a cylinder.
+M: Cube: 6 square faces (dice).
+M: Sphere: round like a ball.
+M: Cylinder: like a tin, with 2 circles at the ends.
+X: What shape is a football? >> sphere
+X: What shape is a tin of tomato? >> cylinder
+X: How many faces does a cube have? >> 6
+Q: A dice is a | cube | sphere | cylinder | circle
+@W 33
+C: To solve a problem: read it, find the numbers, choose add or subtract, work it out and check.
+E: 12 children, 5 go home. 12 − 5 = 7 children stay.
+M: Read the problem twice.
+M: "Altogether" = add; "left" = subtract.
+M: Check your answer.
+X: 6 chairs and 8 chairs. How many altogether? >> 14 chairs
+X: 20 F, spend 5 F. How much is left? >> 15 F
+X: 3 bags with 2 oranges each. How many oranges? >> 6 oranges
+Q: Ten birds, 4 fly away. How many are left? | 6 | 14 | 4 | 10
+@W 34
+C: A ruler measures length in centimetres (cm). Start measuring from the 0 mark.
+E: The pencil starts at 0 and ends at 12, so it is 12 cm long.
+M: A ruler measures in centimetres (cm).
+M: Always start from 0.
+M: Write cm after the number.
+X: A crayon starts at 0 and ends at 8. How long is it? >> 8 cm
+X: What does cm stand for? >> centimetre
+X: Which is longer: 15 cm or 10 cm? >> 15 cm
+Q: Where do we start measuring on a ruler? | 0 | 1 | 10 | the end
+@W 35
+C: This year we learnt counting to 100, adding, subtracting, money, shapes, measuring and time.
+E: 25 + 10 = 35. 18 − 6 = 12. Half of 8 = 4.
+M: Add = put together; subtract = take away.
+M: Tens and units: 46 = 4 tens and 6 units.
+M: Shapes: circle, triangle, square, rectangle; solids: cube, sphere, cylinder.
+X: 14 + 5 = ? >> 19
+X: 16 − 7 = ? >> 9
+X: How many tens in 70? >> 7
+Q: 9 + 8 = ? | 17 | 18 | 16 | 1
