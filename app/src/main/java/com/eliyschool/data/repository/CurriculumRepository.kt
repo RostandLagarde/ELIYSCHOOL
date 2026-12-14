@@ -50,6 +50,9 @@ class CurriculumRepository(
 
     fun getAllQuestions(): Flow<List<QuizQuestionEntity>> = curriculumDao.getAllQuestions()
 
+    suspend fun getQuestionsByIds(ids: List<String>): List<QuizQuestionEntity> =
+        if (ids.isEmpty()) emptyList() else curriculumDao.getQuestionsByIds(ids).sortedBy { ids.indexOf(it.id) }
+
     suspend fun getQuestionsForSubjectOnce(subjectId: String): List<QuizQuestionEntity> =
         curriculumDao.getQuestionsForSubjectOnce(subjectId)
 
@@ -207,7 +210,7 @@ class CurriculumRepository(
 
     suspend fun unlockStudyGroupBadge() {
         progressDao.unlockBadge(
-            EarnedBadgeEntity("p2p_connector", "Encrypted Peer", "Connected to an encrypted IPv4 peer-to-peer study group.", "lock")
+            EarnedBadgeEntity("p2p_connector", "Study Buddy", "Joined or created a private study group.", "lock")
         )
     }
 }

@@ -295,14 +295,14 @@ if (count($parts) >= 1 && $parts[0] === 'groups') {
         if ($action === 'messages' && $method === 'GET') {
             $after = max(0, (int)($_GET['after'] ?? 0));
             $st = db()->prepare(
-                'SELECT m.id, m.user_id, u.display_name, m.kind, m.body, m.created_at FROM group_messages m '
+                'SELECT m.id, m.user_id, u.display_name, m.kind, m.body, m.created_at, UNIX_TIMESTAMP(m.created_at) AS ts FROM group_messages m '
                 . 'JOIN users u ON u.id = m.user_id WHERE m.group_id = ? AND m.id > ? ORDER BY m.id LIMIT 200'
             );
             $st->execute([$gid, $after]);
             send_json(['ok' => true, 'messages' => array_map(function ($r) {
                 return [
                     'id' => (int)$r['id'], 'user_id' => (int)$r['user_id'], 'name' => $r['display_name'],
-                    'kind' => $r['kind'], 'body' => $r['body'], 'created_at' => $r['created_at'],
+                    'kind' => $r['kind'], 'body' => $r['body'], 'created_at' => $r['created_at'], 'ts' => (int)$r['ts'],
                 ];
             }, $st->fetchAll())]);
         }

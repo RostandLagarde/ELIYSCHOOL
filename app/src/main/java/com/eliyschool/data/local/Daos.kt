@@ -65,6 +65,9 @@ interface CurriculumDao {
     @Query("SELECT * FROM quiz_questions")
     fun getAllQuestions(): Flow<List<QuizQuestionEntity>>
 
+    @Query("SELECT * FROM quiz_questions WHERE id IN (:ids)")
+    suspend fun getQuestionsByIds(ids: List<String>): List<QuizQuestionEntity>
+
     @Query("SELECT * FROM quiz_questions WHERE subjectId = :subjectId")
     suspend fun getQuestionsForSubjectOnce(subjectId: String): List<QuizQuestionEntity>
 
@@ -121,6 +124,12 @@ interface StudyGroupDao {
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertMessage(message: StudyGroupMessageEntity)
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun insertMessages(messages: List<StudyGroupMessageEntity>)
+
+    @Query("SELECT MAX(id) FROM study_group_messages WHERE roomCode = :roomCode")
+    suspend fun getLastMessageId(roomCode: String): Long?
 
     @Query("DELETE FROM study_group_messages WHERE roomCode = :roomCode")
     suspend fun clearRoomMessages(roomCode: String)

@@ -14,7 +14,10 @@ import com.eliyschool.data.local.QuizQuestionEntity
 import com.eliyschool.data.local.StudyGroupMessageEntity
 import com.eliyschool.data.local.SubjectEntity
 import com.eliyschool.data.preferences.LearnerProfile
-import com.eliyschool.p2p.P2pUiState
+import com.eliyschool.data.remote.ApiException
+import com.eliyschool.data.remote.StudyGroup
+import org.json.JSONArray
+import org.json.JSONObject
 import com.eliyschool.ui.theme.ThemePreference
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.Job
@@ -52,13 +55,21 @@ data class ActiveQuizState(
 
 enum class DownloadStatus { LOADING, FAILED, DONE }
 
+data class GroupsUiState(
+    val groups: List<StudyGroup> = emptyList(),
+    val loading: Boolean = false,
+    val error: String? = null,
+    val openGroupId: String? = null,
+    val lastGroupId: String? = null,
+    val myUserId: Int = 0
+)
+
 class KamerViewModel(
     private val container: AppContainer
 ) : ViewModel() {
 
     private val repo = container.curriculumRepository
     private val prefs = container.prefsRepository
-    val p2pManager = container.p2pManager
 
     private val _isReady = MutableStateFlow(false)
     val isReady: StateFlow<Boolean> = _isReady.asStateFlow()
@@ -96,8 +107,6 @@ class KamerViewModel(
     val earnedBadges: StateFlow<List<EarnedBadgeEntity>> = repo.getEarnedBadges()
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
 
-    val p2pState: StateFlow<P2pUiState> = p2pManager.state
-
     private val _lessonDownloads = MutableStateFlow<Map<String, DownloadStatus>>(emptyMap())
     /** Download state of lessons being fetched from the server, by lesson id. */
     val lessonDownloads: StateFlow<Map<String, DownloadStatus>> = _lessonDownloads.asStateFlow()
@@ -113,7 +122,6 @@ class KamerViewModel(
     init {
         viewModelScope.launch {
             container.initializeOfflineData()
-            p2pManager.refreshLocalNetworkInfo()
             _isReady.value = true
             repo.refreshCatalog()
         }
@@ -153,9 +161,6 @@ class KamerViewModel(
     fun getQuestionsForSubject(subjectId: String): Flow<List<QuizQuestionEntity>> =
         repo.getQuestionsForSubject(subjectId)
 
-    fun getRoomMessages(roomCode: String): Flow<List<StudyGroupMessageEntity>> =
-        repo.getRoomMessages(roomCode)
-
     fun saveOnboarding(name: String, avatarIndex: Int, classLevel: ClassLevel) {
         viewModelScope.launch {
             prefs.saveOnboarding(name, avatarIndex, classLevel)
@@ -171,6 +176,7 @@ class KamerViewModel(
     fun updateIdentity(name: String, avatarIndex: Int) {
         viewModelScope.launch {
             prefs.updateProfileIdentity(name, avatarIndex)
+            groupsRepo.updateDisplayName(name)
         }
     }
 
@@ -267,6 +273,7 @@ class KamerViewModel(
                 durationSeconds = elapsed
             )
             _activeQuiz.update { it?.copy(isSubmitted = true, earnedXp = xp) }
+            reportChallengeScore(cur)
         }
     }
 
@@ -275,77 +282,164 @@ class KamerViewModel(
         _activeQuiz.value = null
     }
 
-    // P2P Actions
+    // ------------------------------------------------------------ private study groups
+
+    private val groupsRepo = container.groupsRepository
+    private val _groupsState = MutableStateFlow(GroupsUiState())
+    val groupsState: StateFlow<GroupsUiState> = _groupsState.asStateFlow()
+    private var pollJob: Job? = null
+    private var activeChallengeGroupId: String? = null
+
+    private fun myName(): String = profile.value.name.ifBlank { "Learner" }
+
+    private fun friendlyError(e: Throwable): String = when ((e as? ApiException)?.code) {
+        "invalid_code" -> "That code is not valid. Check it with the group owner."
+        "group_locked" -> "This group is closed to new members."
+        "group_full" -> "This group is full."
+        "too_many_attempts" -> "Too many tries. Please wait a while and try again."
+        "not_found" -> "This group is no longer available."
+        "owner_must_delete_or_transfer" -> "You own this group. Delete it instead of leaving."
+        null -> "No internet connection. Study groups need the internet."
+        else -> "Something went wrong (${(e as ApiException).code})."
+    }
+
+    private fun groupAction(block: suspend () -> Unit) {
+        viewModelScope.launch {
+            _groupsState.update { it.copy(loading = true, error = null) }
+            try {
+                block()
+            } catch (e: Exception) {
+                _groupsState.update { it.copy(error = friendlyError(e)) }
+            } finally {
+                _groupsState.update { it.copy(loading = false) }
+            }
+        }
+    }
+
+    private fun upsertGroup(g: StudyGroup) {
+        _groupsState.update { st -> st.copy(groups = listOf(g) + st.groups.filter { it.id != g.id }) }
+    }
+
+    fun refreshGroups() = groupAction {
+        val list = groupsRepo.listGroups(myName())
+        _groupsState.update { it.copy(groups = list, myUserId = groupsRepo.myUserId()) }
+    }
+
+    fun createGroup(groupName: String) = groupAction {
+        val g = groupsRepo.createGroup(myName(), groupName)
+        upsertGroup(g)
+        repo.unlockStudyGroupBadge()
+        openGroup(g.id)
+    }
+
+    fun joinGroup(code: String) = groupAction {
+        val g = groupsRepo.joinGroup(myName(), code)
+        upsertGroup(g)
+        repo.unlockStudyGroupBadge()
+        openGroup(g.id)
+    }
+
+    fun clearGroupError() = _groupsState.update { it.copy(error = null) }
+
+    fun groupMessages(groupId: String): Flow<List<StudyGroupMessageEntity>> = groupsRepo.messages(groupId)
+
+    /** Opens a group and keeps its conversation up to date while it is open. */
+    fun openGroup(groupId: String) {
+        _groupsState.update { it.copy(openGroupId = groupId, lastGroupId = groupId) }
+        pollJob?.cancel()
+        pollJob = viewModelScope.launch {
+            while (true) {
+                runCatching { groupsRepo.syncMessages(myName(), groupId) }
+                    .onFailure { e -> if ((e as? ApiException)?.status == 404) { closeGroup(); refreshGroups(); return@launch } }
+                delay(4_000L)
+            }
+        }
+    }
+
+    fun closeGroup() {
+        pollJob?.cancel()
+        _groupsState.update { it.copy(openGroupId = null) }
+    }
+
+    fun sendGroupMessage(groupId: String, text: String, kind: String = "chat") = groupAction {
+        if (text.isNotBlank()) groupsRepo.send(myName(), groupId, kind, text.trim())
+    }
+
+    /** Shares a lesson tip with the last opened group. Returns false when there is no group yet. */
+    fun shareToLastGroup(text: String): Boolean {
+        val gid = _groupsState.value.lastGroupId ?: return false
+        sendGroupMessage(gid, text)
+        return true
+    }
+
+    fun leaveGroup(groupId: String) = groupAction {
+        groupsRepo.leaveGroup(myName(), groupId)
+        closeGroup()
+        _groupsState.update { st -> st.copy(groups = st.groups.filter { it.id != groupId }, lastGroupId = null) }
+    }
+
+    fun deleteGroup(groupId: String) = groupAction {
+        groupsRepo.deleteGroup(myName(), groupId)
+        closeGroup()
+        _groupsState.update { st -> st.copy(groups = st.groups.filter { it.id != groupId }, lastGroupId = null) }
+    }
+
+    fun removeMember(groupId: String, userId: Int) = groupAction { upsertGroup(groupsRepo.removeMember(myName(), groupId, userId)) }
+
+    fun rotateInviteCode(groupId: String) = groupAction { upsertGroup(groupsRepo.rotateCode(myName(), groupId)) }
+
+    fun setGroupLocked(groupId: String, locked: Boolean) = groupAction { upsertGroup(groupsRepo.setLocked(myName(), groupId, locked)) }
+
+    /** Sends a quiz challenge (up to 10 questions of a subject) to the group. */
+    fun sendChallenge(groupId: String, subject: SubjectEntity) = groupAction {
+        var qs = repo.getQuestionsForSubjectOnce(subject.id)
+        if (qs.size < 5) {
+            repo.downloadSubject(subject.id)
+            qs = repo.getQuestionsForSubjectOnce(subject.id)
+        }
+        if (qs.isEmpty()) throw ApiException(0, "no_questions")
+        val picked = qs.shuffled().take(10)
+        val body = JSONObject()
+            .put("subjectId", subject.id)
+            .put("title", subject.name)
+            .put("classLevel", subject.classLevel)
+            .put("questionIds", JSONArray(picked.map { it.id }))
+        groupsRepo.send(myName(), groupId, "challenge", body.toString())
+    }
+
+    /** Starts a challenge received in a group. Returns true when the quiz is ready to show. */
+    suspend fun takeChallenge(groupId: String, challengeJson: String): Boolean {
+        val o = runCatching { JSONObject(challengeJson) }.getOrNull() ?: return false
+        val subjectId = o.optString("subjectId")
+        val ids = o.optJSONArray("questionIds") ?: return false
+        val wanted = List(ids.length()) { ids.getString(it) }
+        var qs = repo.getQuestionsByIds(wanted)
+        if (qs.size < wanted.size) {
+            repo.downloadSubject(subjectId)
+            qs = repo.getQuestionsByIds(wanted)
+        }
+        if (qs.isEmpty()) return false
+        val level = runCatching { ClassLevel.valueOf(o.optString("classLevel")) }.getOrDefault(profile.value.classLevel)
+        activeChallengeGroupId = groupId
+        startQuizSession("Group challenge: " + o.optString("title"), subjectId, level, qs, isTimedMock = false)
+        return true
+    }
+
+    private fun reportChallengeScore(state: ActiveQuizState) {
+        val gid = activeChallengeGroupId ?: return
+        activeChallengeGroupId = null
+        sendGroupMessage(gid, "${myName()} scored ${state.score}/${state.questions.size} on ${state.title.removePrefix("Group challenge: ")}", kind = "score")
+    }
+
     fun handleDeepLink(uri: Uri) {
-        p2pManager.applyDeepLink(uri)
-    }
-
-    fun startHostingRoom(roomCode: String, port: Int) {
-        val p = profile.value
-        p2pManager.startHostingRoom(
-            roomCode = roomCode,
-            port = port,
-            localPeerId = p.peerId.ifBlank { "KS-LOCAL" },
-            localName = p.name.ifBlank { "Scholar" },
-            localClassLevel = p.classLevel.displayName
-        )
-    }
-
-    fun connectToFriend(hostIp: String, port: Int, roomCode: String) {
-        val p = profile.value
-        p2pManager.connectToHost(
-            hostIp = hostIp,
-            port = port,
-            roomCode = roomCode,
-            localPeerId = p.peerId.ifBlank { "KS-LOCAL" },
-            localName = p.name.ifBlank { "Scholar" },
-            localClassLevel = p.classLevel.displayName
-        )
-    }
-
-    fun sendGroupChat(roomCode: String, message: String, type: String = "CHAT") {
-        val p = profile.value
-        p2pManager.sendChatMessage(
-            roomCode = roomCode,
-            localPeerId = p.peerId.ifBlank { "KS-LOCAL" },
-            localName = p.name.ifBlank { "Scholar" },
-            text = message,
-            messageType = type
-        )
-    }
-
-    fun launchCollaborativeQuiz(roomCode: String, subject: SubjectEntity) {
-        val p = profile.value
-        viewModelScope.launch {
-            val qs = repo.getQuestionsForSubjectOnce(subject.id)
-            p2pManager.broadcastCollaborativeQuiz(
-                roomCode = roomCode,
-                localPeerId = p.peerId.ifBlank { "KS-LOCAL" },
-                localName = p.name.ifBlank { "Scholar" },
-                subjectName = "${p.classLevel.shortName} ${subject.name}",
-                questions = qs
-            )
-        }
-    }
-
-    fun submitCollaborativeQuizScore(roomCode: String, score: Int, total: Int) {
-        val p = profile.value
-        p2pManager.sendCollaborativeQuizScore(
-            roomCode = roomCode,
-            localPeerId = p.peerId.ifBlank { "KS-LOCAL" },
-            localName = p.name.ifBlank { "Scholar" },
-            score = score,
-            total = total
-        )
-        viewModelScope.launch {
-            prefs.awardXpAndUpdateStreak(score * 15 + 20)
-        }
+        val code = uri.getQueryParameter("code") ?: return
+        joinGroup(code)
     }
 
     override fun onCleared() {
         super.onCleared()
         timerJob?.cancel()
-        p2pManager.stopAll()
+        pollJob?.cancel()
     }
 
     class Factory(private val container: AppContainer) : ViewModelProvider.Factory {

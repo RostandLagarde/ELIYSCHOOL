@@ -52,6 +52,7 @@ import com.eliyschool.ui.screens.LessonReaderScreen
 import com.eliyschool.ui.screens.OnboardingScreen
 import com.eliyschool.ui.screens.ProgressProfileScreen
 import com.eliyschool.ui.screens.QuizAndMockScreen
+import com.eliyschool.ui.screens.StudyGroupActions
 import com.eliyschool.ui.screens.StudyGroupScreen
 import com.eliyschool.ui.screens.SubjectDetailScreen
 import com.eliyschool.ui.theme.EliySchoolTheme
@@ -99,7 +100,7 @@ fun KamerApp(
     val progressMap by viewModel.lessonProgressMap.collectAsStateWithLifecycle()
     val quizAttempts by viewModel.quizAttempts.collectAsStateWithLifecycle()
     val earnedBadges by viewModel.earnedBadges.collectAsStateWithLifecycle()
-    val p2pState by viewModel.p2pState.collectAsStateWithLifecycle()
+    val groupsState by viewModel.groupsState.collectAsStateWithLifecycle()
     val activeQuiz by viewModel.activeQuiz.collectAsStateWithLifecycle()
 
     val navController = rememberNavController()
@@ -273,28 +274,27 @@ fun KamerApp(
                         }
 
                         composable(Routes.STUDY_HUB) {
-                            val activeRoomCode = p2pState.roomCode.ifBlank { "STUDY" }
-                            val messages by viewModel.getRoomMessages(activeRoomCode)
-                                .collectAsStateWithLifecycle(initialValue = emptyList())
-
                             StudyGroupScreen(
-                                profile = profile,
-                                p2pState = p2pState,
+                                state = groupsState,
                                 subjects = subjects,
-                                roomMessages = messages,
-                                onRefreshIpv4 = { viewModel.p2pManager.refreshLocalNetworkInfo() },
-                                onProbePublicIpv4 = { viewModel.p2pManager.probePublicIpv4() },
-                                onGenerateCode = { viewModel.p2pManager.generateRoomCode() },
-                                onStartHost = viewModel::startHostingRoom,
-                                onConnectFriend = viewModel::connectToFriend,
-                                onDisconnect = { viewModel.p2pManager.stopAll() },
-                                onSendChat = { code, text -> viewModel.sendGroupChat(code, text) },
-                                onLaunchCollabQuiz = viewModel::launchCollaborativeQuiz,
-                                onSubmitCollabQuizScore = viewModel::submitCollaborativeQuizScore,
-                                onDismissCollabQuiz = { viewModel.p2pManager.dismissActiveCollabQuiz() },
-                                buildShareText = {
-                                    viewModel.p2pManager.buildInviteShareText(profile.name.ifBlank { "Scholar" })
-                                }
+                                messagesFor = { id -> viewModel.groupMessages(id) },
+                                actions = StudyGroupActions(
+                                    onRefresh = { viewModel.refreshGroups() },
+                                    onCreate = { name -> viewModel.createGroup(name) },
+                                    onJoin = { code -> viewModel.joinGroup(code) },
+                                    onOpen = { id -> viewModel.openGroup(id) },
+                                    onClose = { viewModel.closeGroup() },
+                                    onSend = { id, text -> viewModel.sendGroupMessage(id, text) },
+                                    onSendChallenge = { id, subject -> viewModel.sendChallenge(id, subject) },
+                                    onTakeChallenge = { id, json -> viewModel.takeChallenge(id, json) },
+                                    onOpenQuiz = { navController.navigate(Routes.QUIZ_RUNNER) },
+                                    onLeave = { id -> viewModel.leaveGroup(id) },
+                                    onDelete = { id -> viewModel.deleteGroup(id) },
+                                    onRemoveMember = { id, userId -> viewModel.removeMember(id, userId) },
+                                    onRotateCode = { id -> viewModel.rotateInviteCode(id) },
+                                    onSetLocked = { id, locked -> viewModel.setGroupLocked(id, locked) },
+                                    onDismissError = { viewModel.clearGroupError() }
+                                )
                             )
                         }
 
@@ -385,9 +385,9 @@ fun KamerApp(
                                         viewModel.completeLesson(l, solved)
                                     },
                                     onShareLessonTip = { tipText ->
-                                        val code = p2pState.roomCode.ifBlank { "STUDY" }
-                                        viewModel.sendGroupChat(code, tipText, type = "LESSON_SHARE")
-                                        navController.navigate(Routes.STUDY_HUB)
+                                        if (!viewModel.shareToLastGroup(tipText)) {
+                                            navController.navigate(Routes.STUDY_HUB)
+                                        }
                                     }
                                 )
                             }

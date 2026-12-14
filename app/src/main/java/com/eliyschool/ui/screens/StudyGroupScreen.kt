@@ -1,11 +1,7 @@
 package com.eliyschool.ui.screens
 
 import android.content.Intent
-import androidx.compose.animation.AnimatedVisibility
-import androidx.compose.foundation.BorderStroke
-import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -15,833 +11,485 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
-import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.ArrowBack
 import androidx.compose.material.icons.automirrored.rounded.Send
-import androidx.compose.material.icons.rounded.AddLink
-import androidx.compose.material.icons.rounded.CellTower
-import androidx.compose.material.icons.rounded.CheckCircle
-import androidx.compose.material.icons.rounded.Close
-import androidx.compose.material.icons.rounded.ContentCopy
-import androidx.compose.material.icons.rounded.ExpandLess
-import androidx.compose.material.icons.rounded.ExpandMore
+import androidx.compose.material.icons.rounded.Add
+import androidx.compose.material.icons.rounded.EmojiEvents
 import androidx.compose.material.icons.rounded.Groups
+import androidx.compose.material.icons.rounded.Info
 import androidx.compose.material.icons.rounded.Lock
-import androidx.compose.material.icons.rounded.Public
+import androidx.compose.material.icons.rounded.Login
 import androidx.compose.material.icons.rounded.Quiz
 import androidx.compose.material.icons.rounded.Refresh
-import androidx.compose.material.icons.rounded.Security
-import androidx.compose.material.icons.rounded.Share
-import androidx.compose.material.icons.rounded.VerifiedUser
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
-import androidx.compose.material3.ButtonDefaults
-import androidx.compose.material3.FilterChip
-import androidx.compose.material3.FilterChipDefaults
+import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
+import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
-import androidx.compose.material3.minimumInteractiveComponentSize
+import androidx.compose.material3.TextButton
+import androidx.compose.material3.TopAppBar
+import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.Brush
-import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.platform.LocalClipboardManager
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.painterResource
-import androidx.compose.ui.text.AnnotatedString
+import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
-import com.eliyschool.R
 import com.eliyschool.data.local.StudyGroupMessageEntity
 import com.eliyschool.data.local.SubjectEntity
-import com.eliyschool.data.preferences.LearnerProfile
-import com.eliyschool.p2p.CollaborativeQuizPayload
-import com.eliyschool.p2p.ConnectionState
-import com.eliyschool.p2p.P2pRole
-import com.eliyschool.p2p.P2pUiState
+import com.eliyschool.data.remote.GroupsRepository
+import com.eliyschool.data.remote.StudyGroup
 import com.eliyschool.ui.components.VibrantCard
-import com.eliyschool.ui.theme.LocalKamerColors
+import com.eliyschool.ui.viewmodel.GroupsUiState
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.launch
+import org.json.JSONObject
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
+
+class StudyGroupActions(
+    val onRefresh: () -> Unit,
+    val onCreate: (String) -> Unit,
+    val onJoin: (String) -> Unit,
+    val onOpen: (String) -> Unit,
+    val onClose: () -> Unit,
+    val onSend: (groupId: String, text: String) -> Unit,
+    val onSendChallenge: (groupId: String, subject: SubjectEntity) -> Unit,
+    /** Starts a received challenge; returns true when the quiz screen should open. */
+    val onTakeChallenge: suspend (groupId: String, json: String) -> Boolean,
+    val onOpenQuiz: () -> Unit,
+    val onLeave: (String) -> Unit,
+    val onDelete: (String) -> Unit,
+    val onRemoveMember: (groupId: String, userId: Int) -> Unit,
+    val onRotateCode: (String) -> Unit,
+    val onSetLocked: (groupId: String, locked: Boolean) -> Unit,
+    val onDismissError: () -> Unit
+)
 
 @Composable
 fun StudyGroupScreen(
-    profile: LearnerProfile,
-    p2pState: P2pUiState,
+    state: GroupsUiState,
     subjects: List<SubjectEntity>,
-    roomMessages: List<StudyGroupMessageEntity>,
-    onRefreshIpv4: () -> Unit,
-    onProbePublicIpv4: () -> Unit,
-    onGenerateCode: () -> String,
-    onStartHost: (roomCode: String, port: Int) -> Unit,
-    onConnectFriend: (hostIp: String, port: Int, roomCode: String) -> Unit,
-    onDisconnect: () -> Unit,
-    onSendChat: (roomCode: String, text: String) -> Unit,
-    onLaunchCollabQuiz: (roomCode: String, subject: SubjectEntity) -> Unit,
-    onSubmitCollabQuizScore: (roomCode: String, score: Int, total: Int) -> Unit,
-    onDismissCollabQuiz: () -> Unit,
-    buildShareText: () -> String,
-    modifier: Modifier = Modifier
+    messagesFor: (String) -> Flow<List<StudyGroupMessageEntity>>,
+    actions: StudyGroupActions
 ) {
-    val context = LocalContext.current
-    val clipboard = LocalClipboardManager.current
-    val extra = LocalKamerColors.current
-
-    var selectedTabHost by remember { mutableStateOf(true) }
-    var hostRoomCode by remember { mutableStateOf(p2pState.roomCode.ifBlank { onGenerateCode() }) }
-    var hostPortText by remember { mutableStateOf(p2pState.hostPort.toString()) }
-
-    var joinIpText by remember { mutableStateOf(p2pState.prefillHostIp) }
-    var joinPortText by remember { mutableStateOf(p2pState.prefillPort) }
-    var joinCodeText by remember { mutableStateOf(p2pState.prefillRoomCode) }
-
-    LaunchedEffect(p2pState.prefillHostIp, p2pState.prefillRoomCode) {
-        if (p2pState.prefillHostIp.isNotBlank() || p2pState.prefillRoomCode.isNotBlank()) {
-            selectedTabHost = false
-            if (p2pState.prefillHostIp.isNotBlank()) joinIpText = p2pState.prefillHostIp
-            if (p2pState.prefillPort.isNotBlank()) joinPortText = p2pState.prefillPort
-            if (p2pState.prefillRoomCode.isNotBlank()) joinCodeText = p2pState.prefillRoomCode
-        }
+    LaunchedEffect(Unit) { actions.onRefresh() }
+    val open = state.groups.find { it.id == state.openGroupId }
+    if (open != null) {
+        GroupRoom(open, state, subjects, messagesFor(open.id), actions)
+    } else {
+        GroupList(state, actions)
     }
+}
 
-    var chatInput by remember { mutableStateOf("") }
-    var showNetworkGuide by remember { mutableStateOf(false) }
-    var showCollabSubjectPicker by remember { mutableStateOf(false) }
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+private fun GroupList(state: GroupsUiState, actions: StudyGroupActions) {
+    var showCreate by remember { mutableStateOf(false) }
+    var showJoin by remember { mutableStateOf(false) }
 
-    val activeRoomCode = if (p2pState.roomCode.isNotBlank()) p2pState.roomCode else hostRoomCode
-    val isLiveSession = p2pState.connectionState == ConnectionState.LISTENING ||
-        p2pState.connectionState == ConnectionState.CONNECTED_ENCRYPTED
-
-    Box(
-        modifier = modifier
-            .fillMaxSize()
-            .background(MaterialTheme.colorScheme.background),
-        contentAlignment = Alignment.TopCenter
-    ) {
-        LazyColumn(
-            modifier = Modifier
-                .widthIn(max = 680.dp)
-                .fillMaxSize(),
-            contentPadding = PaddingValues(16.dp),
-            verticalArrangement = Arrangement.spacedBy(14.dp)
-        ) {
-            // Encrypted P2P Hero Header
-            item {
-                Surface(
-                    shape = MaterialTheme.shapes.large,
-                    border = BorderStroke(1.dp, extra.cardBorder),
-                    modifier = Modifier.fillMaxWidth()
-                ) {
-                    Box {
-                        Image(
-                            painter = painterResource(id = R.drawable.img_p2p_study_group_1797250176649),
-                            contentDescription = "Encrypted IPv4 Peer-to-Peer Study Hub",
-                            contentScale = ContentScale.Crop,
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .height(168.dp)
-                        )
-                        Box(
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .height(168.dp)
-                                .background(
-                                    Brush.horizontalGradient(
-                                        colors = listOf(Color(0xEE0F1221), Color(0xAA16223C))
-                                    )
-                                )
-                        )
-                        Column(
-                            modifier = Modifier
-                                .align(Alignment.CenterStart)
-                                .padding(18.dp),
-                            verticalArrangement = Arrangement.spacedBy(6.dp)
-                        ) {
-                            Surface(
-                                shape = RoundedCornerShape(50),
-                                color = extra.emeraldAccent.copy(alpha = 0.24f)
-                            ) {
-                                Row(
-                                    modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp),
-                                    verticalAlignment = Alignment.CenterVertically,
-                                    horizontalArrangement = Arrangement.spacedBy(5.dp)
-                                ) {
-                                    Icon(Icons.Rounded.Lock, contentDescription = null, tint = extra.emeraldAccent, modifier = Modifier.size(14.dp))
-                                    Text(
-                                        text = "AES-256-GCM + Ephemeral ECDH",
-                                        style = MaterialTheme.typography.labelSmall,
-                                        color = Color.White,
-                                        fontWeight = FontWeight.Bold
-                                    )
-                                }
+    Scaffold(
+        containerColor = MaterialTheme.colorScheme.background,
+        topBar = {
+            TopAppBar(
+                title = { Text("Study Hub") },
+                actions = {
+                    IconButton(onClick = actions.onRefresh) { Icon(Icons.Rounded.Refresh, contentDescription = "Refresh") }
+                },
+                colors = TopAppBarDefaults.topAppBarColors(containerColor = MaterialTheme.colorScheme.background)
+            )
+        }
+    ) { inner ->
+        Box(Modifier.fillMaxSize().padding(inner), contentAlignment = Alignment.TopCenter) {
+            LazyColumn(
+                modifier = Modifier.widthIn(max = 680.dp).fillMaxSize(),
+                contentPadding = PaddingValues(16.dp),
+                verticalArrangement = Arrangement.spacedBy(12.dp)
+            ) {
+                item {
+                    VibrantCard(containerColor = MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.5f)) {
+                        Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                                Icon(Icons.Rounded.Lock, contentDescription = null, tint = MaterialTheme.colorScheme.primary)
+                                Text("Private study groups", style = MaterialTheme.typography.titleMedium)
                             }
                             Text(
-                                text = "Encrypted IPv4 Study Hub",
-                                style = MaterialTheme.typography.headlineMedium,
-                                color = Color.White
+                                "Only people with your group's secret code can join. Nobody else can see the group or its messages. " +
+                                    "The owner can change the code, close the group to new members and remove members.",
+                                style = MaterialTheme.typography.bodyMedium
                             )
-                            Text(
-                                text = "Direct peer-to-peer chat & live collaborative quizzes over 4G/5G/Wi-Fi. Zero cloud database.",
-                                style = MaterialTheme.typography.bodySmall,
-                                color = Color(0xFFE5E2DA)
-                            )
-                        }
-                    }
-                }
-            }
-
-            // Live Security & Status Banner
-            item {
-                val statusColor = when (p2pState.connectionState) {
-                    ConnectionState.CONNECTED_ENCRYPTED -> extra.emeraldAccent
-                    ConnectionState.LISTENING, ConnectionState.CONNECTING -> extra.cobaltAccent
-                    ConnectionState.ERROR -> extra.coralAccent
-                    ConnectionState.IDLE -> MaterialTheme.colorScheme.onSurfaceVariant
-                }
-                VibrantCard(
-                    borderColor = statusColor.copy(alpha = 0.55f)
-                ) {
-                    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                        Row(
-                            modifier = Modifier.fillMaxWidth(),
-                            verticalAlignment = Alignment.CenterVertically,
-                            horizontalArrangement = Arrangement.SpaceBetween
-                        ) {
-                            Row(
-                                verticalAlignment = Alignment.CenterVertically,
-                                horizontalArrangement = Arrangement.spacedBy(8.dp),
-                                modifier = Modifier.weight(1f)
-                            ) {
-                                Icon(
-                                    imageVector = Icons.Rounded.Security,
-                                    contentDescription = null,
-                                    tint = statusColor
-                                )
-                                Text(
-                                    text = p2pState.statusBanner,
-                                    style = MaterialTheme.typography.bodyMedium,
-                                    fontWeight = FontWeight.Medium
-                                )
-                            }
-                            if (p2pState.role != P2pRole.NONE) {
-                                OutlinedButton(
-                                    onClick = onDisconnect,
-                                    shape = RoundedCornerShape(10.dp),
-                                    contentPadding = PaddingValues(horizontal = 10.dp, vertical = 4.dp),
-                                    modifier = Modifier.testTag("p2p_disconnect_button")
-                                ) {
-                                    Text("Stop", color = extra.coralAccent)
-                                }
-                            }
-                        }
-
-                        if (p2pState.connectedPeers.isNotEmpty()) {
-                            LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                                items(p2pState.connectedPeers) { peer ->
-                                    Surface(
-                                        shape = RoundedCornerShape(12.dp),
-                                        color = MaterialTheme.colorScheme.secondaryContainer
-                                    ) {
-                                        Row(
-                                            modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp),
-                                            verticalAlignment = Alignment.CenterVertically,
-                                            horizontalArrangement = Arrangement.spacedBy(6.dp)
-                                        ) {
-                                            Icon(
-                                                Icons.Rounded.VerifiedUser,
-                                                contentDescription = null,
-                                                tint = extra.emeraldAccent,
-                                                modifier = Modifier.size(16.dp)
-                                            )
-                                            Column {
-                                                Text(
-                                                    text = "${peer.name} (${peer.classLevel})",
-                                                    style = MaterialTheme.typography.labelMedium,
-                                                    fontWeight = FontWeight.Bold
-                                                )
-                                                Text(
-                                                    text = "Key #${peer.fingerprint}" + (peer.quizScore?.let { " • Quiz: $it/${peer.quizTotal}" } ?: ""),
-                                                    style = MaterialTheme.typography.labelSmall
-                                                )
-                                            }
-                                        }
-                                    }
-                                }
-                            }
-                        }
-                    }
-                }
-            }
-
-            // Active Collaborative Quiz Card (if running)
-            val collabQuiz = p2pState.activeCollabQuiz
-            if (collabQuiz != null) {
-                item {
-                    CollaborativeQuizCard(
-                        quiz = collabQuiz,
-                        onSubmitScore = { sc, tot ->
-                            onSubmitCollabQuizScore(activeRoomCode, sc, tot)
-                        },
-                        onClose = onDismissCollabQuiz
-                    )
-                }
-            }
-
-            // Host vs Join Mode Switcher
-            item {
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(10.dp)
-                ) {
-                    FilterChip(
-                        selected = selectedTabHost,
-                        onClick = { selectedTabHost = true },
-                        label = { Text("Host Study Room") },
-                        leadingIcon = { Icon(Icons.Rounded.CellTower, contentDescription = null, modifier = Modifier.size(18.dp)) },
-                        colors = FilterChipDefaults.filterChipColors(
-                            selectedContainerColor = MaterialTheme.colorScheme.primary,
-                            selectedLabelColor = MaterialTheme.colorScheme.onPrimary,
-                            selectedLeadingIconColor = MaterialTheme.colorScheme.onPrimary
-                        ),
-                        modifier = Modifier
-                            .weight(1f)
-                            .testTag("tab_host_room")
-                    )
-                    FilterChip(
-                        selected = !selectedTabHost,
-                        onClick = { selectedTabHost = false },
-                        label = { Text("Join Friend") },
-                        leadingIcon = { Icon(Icons.Rounded.AddLink, contentDescription = null, modifier = Modifier.size(18.dp)) },
-                        colors = FilterChipDefaults.filterChipColors(
-                            selectedContainerColor = MaterialTheme.colorScheme.primary,
-                            selectedLabelColor = MaterialTheme.colorScheme.onPrimary,
-                            selectedLeadingIconColor = MaterialTheme.colorScheme.onPrimary
-                        ),
-                        modifier = Modifier
-                            .weight(1f)
-                            .testTag("tab_join_room")
-                    )
-                }
-            }
-
-            // Host or Join Panel
-            if (selectedTabHost) {
-                item {
-                    VibrantCard {
-                        Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                            Row(
-                                modifier = Modifier.fillMaxWidth(),
-                                horizontalArrangement = Arrangement.SpaceBetween,
-                                verticalAlignment = Alignment.CenterVertically
-                            ) {
-                                Text("Your IPv4 & Secret Code", style = MaterialTheme.typography.titleLarge)
-                                IconButton(onClick = onRefreshIpv4) {
-                                    Icon(Icons.Rounded.Refresh, contentDescription = "Refresh IPv4 addresses")
-                                }
-                            }
-
-                            // Detected IPv4 Interfaces
-                            if (p2pState.localIpv4List.isEmpty()) {
-                                Text(
-                                    text = "No active 4G/5G or Wi-Fi IPv4 detected right now. Enable mobile data or Wi-Fi to host.",
-                                    style = MaterialTheme.typography.bodySmall,
-                                    color = MaterialTheme.colorScheme.onSurfaceVariant
-                                )
-                            } else {
-                                p2pState.localIpv4List.forEach { info ->
-                                    Surface(
-                                        shape = RoundedCornerShape(12.dp),
-                                        color = MaterialTheme.colorScheme.surfaceVariant,
-                                        modifier = Modifier
-                                            .fillMaxWidth()
-                                            .clickable { clipboard.setText(AnnotatedString(info.address)) }
-                                    ) {
-                                        Row(
-                                            modifier = Modifier.padding(horizontal = 12.dp, vertical = 8.dp),
-                                            verticalAlignment = Alignment.CenterVertically,
-                                            horizontalArrangement = Arrangement.SpaceBetween
-                                        ) {
-                                            Column {
-                                                Text(info.interfaceLabel, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.primary)
-                                                Text(info.address, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
-                                            }
-                                            Icon(Icons.Rounded.ContentCopy, contentDescription = "Copy IPv4", modifier = Modifier.size(18.dp))
-                                        }
-                                    }
-                                }
-                            }
-
-                            // Optional STUN Public IPv4 Lookup
-                            OutlinedButton(
-                                onClick = onProbePublicIpv4,
-                                shape = RoundedCornerShape(12.dp),
-                                modifier = Modifier
-                                    .fillMaxWidth()
-                                    .testTag("probe_stun_button")
-                            ) {
-                                Icon(Icons.Rounded.Public, contentDescription = null, modifier = Modifier.size(18.dp))
-                                Spacer(Modifier.width(8.dp))
-                                Text(
-                                    text = p2pState.publicIpv4?.let { "Public IPv4: $it (Tap to Re-Check)" }
-                                        ?: "Detect Public IPv4 (for 2 Locations)"
-                                )
-                            }
-                            if (p2pState.stunStatusNote.isNotBlank()) {
-                                Text(
-                                    text = p2pState.stunStatusNote,
-                                    style = MaterialTheme.typography.bodySmall,
-                                    color = MaterialTheme.colorScheme.onSurfaceVariant
-                                )
-                            }
-
                             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                                OutlinedTextField(
-                                    value = hostRoomCode,
-                                    onValueChange = { hostRoomCode = it.uppercase().take(10) },
-                                    label = { Text("Secret Code") },
-                                    singleLine = true,
-                                    modifier = Modifier
-                                        .weight(1.3f)
-                                        .testTag("host_code_input")
-                                )
-                                OutlinedTextField(
-                                    value = hostPortText,
-                                    onValueChange = { hostPortText = it.filter { ch -> ch.isDigit() }.take(5) },
-                                    label = { Text("IPv4 Port") },
-                                    singleLine = true,
-                                    modifier = Modifier
-                                        .weight(1f)
-                                        .testTag("host_port_input")
-                                )
-                            }
-
-                            Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                                Button(
-                                    onClick = {
-                                        val port = hostPortText.toIntOrNull() ?: 45454
-                                        onStartHost(hostRoomCode, port)
-                                    },
-                                    shape = RoundedCornerShape(14.dp),
-                                    modifier = Modifier
-                                        .weight(1f)
-                                        .height(48.dp)
-                                        .testTag("start_host_button")
-                                ) {
-                                    Text("Start Room", fontWeight = FontWeight.Bold)
-                                }
-
-                                OutlinedButton(
-                                    onClick = {
-                                        val shareBody = buildShareText()
-                                        val intent = Intent(Intent.ACTION_SEND).apply {
-                                            type = "text/plain"
-                                            putExtra(Intent.EXTRA_SUBJECT, "Join my ELIYSCHOOL Study Room")
-                                            putExtra(Intent.EXTRA_TEXT, shareBody)
-                                        }
-                                        context.startActivity(Intent.createChooser(intent, "Invite Friend via App Link"))
-                                    },
-                                    shape = RoundedCornerShape(14.dp),
-                                    modifier = Modifier
-                                        .weight(1f)
-                                        .height(48.dp)
-                                        .testTag("invite_friend_button")
-                                ) {
-                                    Icon(Icons.Rounded.Share, contentDescription = null, modifier = Modifier.size(18.dp))
+                                Button(onClick = { showCreate = true }, modifier = Modifier.weight(1f).testTag("create_group_button")) {
+                                    Icon(Icons.Rounded.Add, contentDescription = null, modifier = Modifier.size(18.dp))
                                     Spacer(Modifier.width(6.dp))
-                                    Text("Invite Friend")
+                                    Text("Create")
+                                }
+                                OutlinedButton(onClick = { showJoin = true }, modifier = Modifier.weight(1f).testTag("join_group_button")) {
+                                    Icon(Icons.Rounded.Login, contentDescription = null, modifier = Modifier.size(18.dp))
+                                    Spacer(Modifier.width(6.dp))
+                                    Text("Join with code")
                                 }
                             }
                         }
                     }
                 }
-            } else {
-                item {
-                    VibrantCard {
-                        Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                            Text("Connect to Friend's IPv4 Room", style = MaterialTheme.typography.titleLarge)
-                            Text(
-                                text = "Ask your friend to share their IPv4, port, and secret room code (or open their invite link).",
-                                style = MaterialTheme.typography.bodySmall,
-                                color = MaterialTheme.colorScheme.onSurfaceVariant
-                            )
-                            OutlinedTextField(
-                                value = joinIpText,
-                                onValueChange = { joinIpText = it },
-                                label = { Text("Friend's IPv4 Address") },
-                                placeholder = { Text("e.g. 192.168.43.1 or public IPv4") },
-                                singleLine = true,
-                                modifier = Modifier
-                                    .fillMaxWidth()
-                                    .testTag("join_ip_input")
-                            )
-                            Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                                OutlinedTextField(
-                                    value = joinCodeText,
-                                    onValueChange = { joinCodeText = it.uppercase().take(10) },
-                                    label = { Text("Shared Secret Code") },
-                                    singleLine = true,
-                                    modifier = Modifier
-                                        .weight(1.3f)
-                                        .testTag("join_code_input")
-                                )
-                                OutlinedTextField(
-                                    value = joinPortText,
-                                    onValueChange = { joinPortText = it.filter { ch -> ch.isDigit() }.take(5) },
-                                    label = { Text("Port") },
-                                    singleLine = true,
-                                    modifier = Modifier
-                                        .weight(1f)
-                                        .testTag("join_port_input")
-                                )
-                            }
-                            Button(
-                                onClick = {
-                                    val port = joinPortText.toIntOrNull() ?: 45454
-                                    onConnectFriend(joinIpText, port, joinCodeText)
-                                },
-                                shape = RoundedCornerShape(14.dp),
-                                colors = ButtonDefaults.buttonColors(
-                                    containerColor = extra.emeraldAccent,
-                                    contentColor = Color.White
-                                ),
-                                modifier = Modifier
-                                    .fillMaxWidth()
-                                    .height(50.dp)
-                                    .testTag("connect_friend_button")
-                            ) {
-                                Icon(Icons.Rounded.Lock, contentDescription = null, modifier = Modifier.size(18.dp))
-                                Spacer(Modifier.width(8.dp))
-                                Text("Connect Encrypted", fontWeight = FontWeight.Bold)
-                            }
-                        }
-                    }
+                state.error?.let { err -> item { ErrorCard(err, actions.onDismissError) } }
+                if (state.loading && state.groups.isEmpty()) {
+                    item { Box(Modifier.fillMaxWidth().padding(24.dp), contentAlignment = Alignment.Center) { CircularProgressIndicator() } }
                 }
-            }
-
-            // 4G/5G & Two-Location IPv4 Guide
-            item {
-                VibrantCard(
-                    onClick = { showNetworkGuide = !showNetworkGuide }
-                ) {
-                    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                        Row(
-                            modifier = Modifier.fillMaxWidth(),
-                            horizontalArrangement = Arrangement.SpaceBetween,
-                            verticalAlignment = Alignment.CenterVertically
-                        ) {
-                            Text(
-                                text = "4G/5G & Global IPv4 P2P Guide",
-                                style = MaterialTheme.typography.titleSmall,
-                                color = MaterialTheme.colorScheme.primary
-                            )
-                            Icon(
-                                imageVector = if (showNetworkGuide) Icons.Rounded.ExpandLess else Icons.Rounded.ExpandMore,
-                                contentDescription = null
-                            )
-                        }
-                        AnimatedVisibility(visible = showNetworkGuide) {
-                            Text(
-                                text = "• Encryption: Every room derives an HMAC-SHA256 handshake key from your shared secret code and negotiates an ephemeral ECDH P-256 session key for AES-256-GCM encryption—intruders without the code are rejected.\n" +
-                                    "• Same Wi-Fi / Hotspot: Use the local IPv4 shown above directly.\n" +
-                                    "• Two Locations over 4G/5G: Tap 'Detect Public IPv4'. Note that some mobile carriers use Carrier-Grade NAT (CGNAT) that blocks inbound ports; in that case, have the friend on a reachable Wi-Fi router (with port 45454 forwarded) or direct IPv4 act as Host.",
-                                style = MaterialTheme.typography.bodySmall,
-                                color = MaterialTheme.colorScheme.onSurfaceVariant
-                            )
-                        }
-                    }
-                }
-            }
-
-            // Collaborative Quiz Launcher (works with connected peers or solo room test!)
-            item {
-                VibrantCard(
-                    containerColor = MaterialTheme.colorScheme.tertiaryContainer.copy(alpha = 0.45f),
-                    borderColor = extra.goldAccent.copy(alpha = 0.45f)
-                ) {
-                    Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                        Row(
-                            modifier = Modifier.fillMaxWidth(),
-                            horizontalArrangement = Arrangement.SpaceBetween,
-                            verticalAlignment = Alignment.CenterVertically
-                        ) {
-                            Row(
-                                verticalAlignment = Alignment.CenterVertically,
-                                horizontalArrangement = Arrangement.spacedBy(8.dp)
-                            ) {
-                                Icon(Icons.Rounded.Quiz, contentDescription = null, tint = extra.goldAccent)
-                                Text(
-                                    text = "Collaborative Quiz Duel",
-                                    style = MaterialTheme.typography.titleMedium
-                                )
-                            }
-                            Text(
-                                text = if (isLiveSession) "Encrypted Live" else "Room Ready",
-                                style = MaterialTheme.typography.labelSmall,
-                                color = MaterialTheme.colorScheme.primary
-                            )
-                        }
-
-                        Button(
-                            onClick = { showCollabSubjectPicker = !showCollabSubjectPicker },
-                            shape = RoundedCornerShape(12.dp),
-                            colors = ButtonDefaults.buttonColors(
-                                containerColor = extra.goldAccent,
-                                contentColor = Color(0xFF1A1402)
-                            ),
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .testTag("launch_collab_quiz_toggle")
-                        ) {
-                            Icon(Icons.Rounded.Groups, contentDescription = null, modifier = Modifier.size(18.dp))
-                            Spacer(Modifier.width(8.dp))
-                            Text(
-                                text = "Pick ${profile.classLevel.shortName} Subject for Group Quiz",
-                                fontWeight = FontWeight.Bold
-                            )
-                        }
-
-                        AnimatedVisibility(visible = showCollabSubjectPicker) {
-                            LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                                items(subjects, key = { it.id }) { subj ->
-                                    FilterChip(
-                                        selected = false,
-                                        onClick = {
-                                            showCollabSubjectPicker = false
-                                            onLaunchCollabQuiz(activeRoomCode, subj)
-                                        },
-                                        label = { Text(subj.name) }
-                                    )
-                                }
-                            }
-                        }
-                    }
-                }
-            }
-
-            // Encrypted Study Group Messages
-            item {
-                Text(
-                    text = "Room Log ($activeRoomCode)",
-                    style = MaterialTheme.typography.titleLarge,
-                    color = MaterialTheme.colorScheme.onBackground
-                )
-            }
-
-            if (roomMessages.isEmpty()) {
-                item {
-                    VibrantCard {
+                if (!state.loading && state.groups.isEmpty() && state.error == null) {
+                    item {
                         Text(
-                            text = "No messages in room $activeRoomCode yet. Start hosting or connect to a friend to discuss lessons and challenge each other!",
+                            "You are not in any group yet. Create one for your class or ask a friend for their code.",
                             style = MaterialTheme.typography.bodyMedium,
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )
                     }
                 }
-            } else {
-                items(roomMessages, key = { it.id }) { msg ->
-                    val isMine = msg.senderId == profile.peerId
-                    val isSystem = msg.messageType == "SYSTEM"
-                    Surface(
-                        shape = RoundedCornerShape(16.dp),
-                        color = when {
-                            isSystem -> MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.65f)
-                            isMine -> MaterialTheme.colorScheme.primaryContainer
-                            else -> MaterialTheme.colorScheme.surface
-                        },
-                        border = BorderStroke(1.dp, extra.cardBorder),
-                        modifier = Modifier.fillMaxWidth()
-                    ) {
-                        Column(
-                            modifier = Modifier.padding(12.dp),
-                            verticalArrangement = Arrangement.spacedBy(4.dp)
-                        ) {
-                            Row(
-                                modifier = Modifier.fillMaxWidth(),
-                                horizontalArrangement = Arrangement.SpaceBetween,
-                                verticalAlignment = Alignment.CenterVertically
-                            ) {
+                items(state.groups, key = { it.id }) { g ->
+                    VibrantCard(onClick = { actions.onOpen(g.id) }, modifier = Modifier.fillMaxWidth().testTag("group_${g.id}")) {
+                        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                            Icon(Icons.Rounded.Groups, contentDescription = null, tint = MaterialTheme.colorScheme.primary)
+                            Column(Modifier.weight(1f)) {
+                                Text(g.name, style = MaterialTheme.typography.titleMedium)
                                 Text(
-                                    text = if (isMine) "${msg.senderName} (You)" else msg.senderName,
-                                    style = MaterialTheme.typography.labelLarge,
-                                    color = if (isSystem) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurface
+                                    "${g.members.size} member${if (g.members.size == 1) "" else "s"}" +
+                                        (if (g.isOwner) " · you are the owner" else "") +
+                                        (if (g.locked) " · closed" else ""),
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant
                                 )
-                                if (msg.isEncryptedVerified) {
-                                    Icon(
-                                        Icons.Rounded.Lock,
-                                        contentDescription = "AES-256-GCM verified",
-                                        tint = extra.emeraldAccent,
-                                        modifier = Modifier.size(14.dp)
-                                    )
-                                }
                             }
-                            Text(
-                                text = msg.content,
-                                style = MaterialTheme.typography.bodyMedium,
-                                color = MaterialTheme.colorScheme.onSurface
-                            )
                         }
                     }
                 }
             }
+        }
+    }
 
-            // Chat Composer
-            item {
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
-                ) {
-                    OutlinedTextField(
-                        value = chatInput,
-                        onValueChange = { chatInput = it },
-                        placeholder = { Text("Discuss a formula or question...") },
-                        singleLine = true,
-                        shape = RoundedCornerShape(16.dp),
-                        modifier = Modifier
-                            .weight(1f)
-                            .testTag("p2p_chat_input")
-                    )
-                    Surface(
-                        shape = CircleShape,
-                        color = MaterialTheme.colorScheme.primary
-                    ) {
-                        IconButton(
-                            onClick = {
-                                if (chatInput.isNotBlank()) {
-                                    onSendChat(activeRoomCode, chatInput)
-                                    chatInput = ""
-                                }
+    if (showCreate) {
+        TextInputDialog(
+            title = "Create a study group",
+            label = "Group name (e.g. Form 5 Science)",
+            confirm = "Create",
+            onConfirm = { actions.onCreate(it); showCreate = false },
+            onDismiss = { showCreate = false }
+        )
+    }
+    if (showJoin) {
+        TextInputDialog(
+            title = "Join a study group",
+            label = "Secret code (10 letters/numbers)",
+            confirm = "Join",
+            onConfirm = { actions.onJoin(it); showJoin = false },
+            onDismiss = { showJoin = false }
+        )
+    }
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+private fun GroupRoom(
+    group: StudyGroup,
+    state: GroupsUiState,
+    subjects: List<SubjectEntity>,
+    messagesFlow: Flow<List<StudyGroupMessageEntity>>,
+    actions: StudyGroupActions
+) {
+    val messages by messagesFlow.collectAsState(initial = emptyList())
+    var draft by remember { mutableStateOf("") }
+    var showInfo by remember { mutableStateOf(false) }
+    var showChallenge by remember { mutableStateOf(false) }
+    var confirmExit by remember { mutableStateOf(false) }
+    val listState = rememberLazyListState()
+    val scope = rememberCoroutineScope()
+    val context = LocalContext.current
+
+    LaunchedEffect(messages.size) {
+        if (messages.isNotEmpty()) listState.animateScrollToItem(messages.size - 1)
+    }
+
+    Scaffold(
+        containerColor = MaterialTheme.colorScheme.background,
+        topBar = {
+            TopAppBar(
+                title = { Text(group.name, maxLines = 1) },
+                navigationIcon = {
+                    IconButton(onClick = actions.onClose) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, contentDescription = "Back") }
+                },
+                actions = {
+                    IconButton(onClick = { showChallenge = true }, modifier = Modifier.testTag("send_challenge_button")) {
+                        Icon(Icons.Rounded.Quiz, contentDescription = "Send a quiz challenge")
+                    }
+                    IconButton(onClick = { showInfo = !showInfo }) { Icon(Icons.Rounded.Info, contentDescription = "Group info") }
+                },
+                colors = TopAppBarDefaults.topAppBarColors(containerColor = MaterialTheme.colorScheme.background)
+            )
+        }
+    ) { inner ->
+        Column(Modifier.fillMaxSize().padding(inner).imePadding(), horizontalAlignment = Alignment.CenterHorizontally) {
+            LazyColumn(
+                state = listState,
+                modifier = Modifier.widthIn(max = 680.dp).weight(1f).fillMaxWidth(),
+                contentPadding = PaddingValues(12.dp),
+                verticalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
+                state.error?.let { err -> item { ErrorCard(err, actions.onDismissError) } }
+                if (showInfo) {
+                    item {
+                        GroupInfoCard(
+                            group = group,
+                            myUserId = state.myUserId,
+                            onShare = { code ->
+                                val text = "Join my ELIYSCHOOL study group \"${group.name}\".\n" +
+                                    "Open ELIYSCHOOL → Study Hub → Join with code: ${GroupsRepository.prettyCode(code)}\n" +
+                                    "Or tap: eliyschool://join?code=$code"
+                                context.startActivity(
+                                    Intent.createChooser(
+                                        Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, text),
+                                        "Share invite"
+                                    )
+                                )
                             },
-                            modifier = Modifier
-                                .minimumInteractiveComponentSize()
-                                .testTag("p2p_send_button")
-                        ) {
-                            Icon(
-                                Icons.AutoMirrored.Rounded.Send,
-                                contentDescription = "Send encrypted message",
-                                tint = MaterialTheme.colorScheme.onPrimary
-                            )
-                        }
+                            actions = actions,
+                            onExit = { confirmExit = true }
+                        )
                     }
                 }
-                Spacer(Modifier.height(16.dp))
+                items(messages, key = { it.id }) { m ->
+                    MessageItem(m, onTakeChallenge = {
+                        scope.launch { if (actions.onTakeChallenge(group.id, m.content)) actions.onOpenQuiz() }
+                    })
+                }
+            }
+            Row(
+                modifier = Modifier.widthIn(max = 680.dp).fillMaxWidth().padding(12.dp),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
+                OutlinedTextField(
+                    value = draft,
+                    onValueChange = { if (it.length <= 2000) draft = it },
+                    placeholder = { Text("Ask a question or share a tip…") },
+                    modifier = Modifier.weight(1f).heightIn(max = 140.dp).testTag("group_message_input")
+                )
+                IconButton(
+                    onClick = { actions.onSend(group.id, draft); draft = "" },
+                    enabled = draft.isNotBlank(),
+                    modifier = Modifier.testTag("group_send_button")
+                ) { Icon(Icons.AutoMirrored.Rounded.Send, contentDescription = "Send") }
+            }
+        }
+    }
+
+    if (showChallenge) {
+        AlertDialog(
+            onDismissRequest = { showChallenge = false },
+            title = { Text("Send a quiz challenge") },
+            text = {
+                LazyColumn(Modifier.heightIn(max = 360.dp)) {
+                    items(subjects, key = { it.id }) { s ->
+                        TextButton(
+                            onClick = { actions.onSendChallenge(group.id, s); showChallenge = false },
+                            modifier = Modifier.fillMaxWidth()
+                        ) { Text(s.name, modifier = Modifier.fillMaxWidth()) }
+                    }
+                }
+            },
+            confirmButton = {},
+            dismissButton = { TextButton(onClick = { showChallenge = false }) { Text("Cancel") } }
+        )
+    }
+    if (confirmExit) {
+        AlertDialog(
+            onDismissRequest = { confirmExit = false },
+            title = { Text(if (group.isOwner) "Delete this group?" else "Leave this group?") },
+            text = {
+                Text(
+                    if (group.isOwner) "All messages will be deleted for every member. This cannot be undone."
+                    else "You will need a new code from the owner to come back."
+                )
+            },
+            confirmButton = {
+                TextButton(onClick = {
+                    confirmExit = false
+                    if (group.isOwner) actions.onDelete(group.id) else actions.onLeave(group.id)
+                }) { Text(if (group.isOwner) "Delete" else "Leave") }
+            },
+            dismissButton = { TextButton(onClick = { confirmExit = false }) { Text("Cancel") } }
+        )
+    }
+}
+
+@Composable
+private fun GroupInfoCard(
+    group: StudyGroup,
+    myUserId: Int,
+    onShare: (String) -> Unit,
+    actions: StudyGroupActions,
+    onExit: () -> Unit
+) {
+    VibrantCard(modifier = Modifier.fillMaxWidth()) {
+        Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            if (group.isOwner && group.inviteCode != null) {
+                Text("Secret invite code", style = MaterialTheme.typography.labelLarge)
+                Text(
+                    GroupsRepository.prettyCode(group.inviteCode),
+                    style = MaterialTheme.typography.headlineSmall,
+                    fontFamily = FontFamily.Monospace,
+                    fontWeight = FontWeight.Bold,
+                    modifier = Modifier.testTag("group_invite_code")
+                )
+                Text(
+                    "Give this code only to people you want in the group. Make a new code if it was shared by mistake.",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Button(onClick = { onShare(group.inviteCode) }) { Text("Share invite") }
+                    OutlinedButton(onClick = { actions.onRotateCode(group.id) }) { Text("New code") }
+                }
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Column(Modifier.weight(1f)) {
+                        Text("Closed to new members", style = MaterialTheme.typography.bodyMedium)
+                        Text("Nobody can join, even with the code.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
+                    Switch(checked = group.locked, onCheckedChange = { actions.onSetLocked(group.id, it) })
+                }
+            }
+            Text("Members (${group.members.size})", style = MaterialTheme.typography.labelLarge)
+            group.members.forEach { m ->
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text(
+                        m.name + (if (m.role == "owner") " (owner)" else "") + (if (m.userId == myUserId) " · you" else ""),
+                        modifier = Modifier.weight(1f),
+                        style = MaterialTheme.typography.bodyMedium
+                    )
+                    if (group.isOwner && m.role != "owner") {
+                        TextButton(onClick = { actions.onRemoveMember(group.id, m.userId) }) { Text("Remove") }
+                    }
+                }
+            }
+            TextButton(onClick = onExit) {
+                Text(if (group.isOwner) "Delete group" else "Leave group", color = MaterialTheme.colorScheme.error)
             }
         }
     }
 }
 
 @Composable
-private fun CollaborativeQuizCard(
-    quiz: CollaborativeQuizPayload,
-    onSubmitScore: (score: Int, total: Int) -> Unit,
-    onClose: () -> Unit
-) {
-    var qIndex by remember(quiz.quizId) { mutableIntStateOf(0) }
-    var answers by remember(quiz.quizId) { mutableStateOf<Map<Int, Int>>(emptyMap()) }
-    var submitted by remember(quiz.quizId) { mutableStateOf(false) }
-    val extra = LocalKamerColors.current
-
-    VibrantCard(
-        containerColor = MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.55f),
-        borderColor = MaterialTheme.colorScheme.primary
-    ) {
-        Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.SpaceBetween,
-                verticalAlignment = Alignment.CenterVertically
-            ) {
-                Text(
-                    text = "${quiz.title} (by ${quiz.hostName})",
-                    style = MaterialTheme.typography.titleMedium,
-                    color = MaterialTheme.colorScheme.onPrimaryContainer,
-                    modifier = Modifier.weight(1f)
-                )
-                IconButton(onClick = onClose) {
-                    Icon(Icons.Rounded.Close, contentDescription = "Close collaborative quiz")
+private fun MessageItem(m: StudyGroupMessageEntity, onTakeChallenge: () -> Unit) {
+    val mine = m.senderId == "me"
+    val time = remember(m.timestamp) { SimpleDateFormat("HH:mm", Locale.getDefault()).format(Date(m.timestamp)) }
+    when (m.messageType) {
+        "SYSTEM" -> Text(
+            "${m.content} · $time",
+            style = MaterialTheme.typography.labelSmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            modifier = Modifier.fillMaxWidth().padding(vertical = 2.dp)
+        )
+        "CHALLENGE" -> {
+            val title = remember(m.content) { runCatching { JSONObject(m.content).optString("title") }.getOrDefault("Quiz") }
+            val count = remember(m.content) { runCatching { JSONObject(m.content).optJSONArray("questionIds")?.length() ?: 0 }.getOrDefault(0) }
+            VibrantCard(modifier = Modifier.fillMaxWidth()) {
+                Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        Icon(Icons.Rounded.Quiz, contentDescription = null, tint = MaterialTheme.colorScheme.primary)
+                        Text("${m.senderName} sent a challenge", style = MaterialTheme.typography.titleSmall)
+                    }
+                    Text("$title · $count questions · $time", style = MaterialTheme.typography.bodySmall)
+                    Button(onClick = onTakeChallenge) { Text("Take the challenge") }
                 }
             }
-
-            if (!submitted && quiz.questions.isNotEmpty()) {
-                val item = quiz.questions[qIndex]
-                Text(
-                    text = "Q${qIndex + 1}/${quiz.questions.size}: ${item.questionText}",
-                    style = MaterialTheme.typography.bodyLarge,
-                    fontWeight = FontWeight.SemiBold
-                )
-                item.options.forEachIndexed { idx, opt ->
-                    val picked = answers[qIndex] == idx
-                    Surface(
-                        shape = RoundedCornerShape(12.dp),
-                        color = if (picked) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.surface,
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .minimumInteractiveComponentSize()
-                            .clickable { answers = answers + (qIndex to idx) }
-                    ) {
-                        Text(
-                            text = opt,
-                            color = if (picked) MaterialTheme.colorScheme.onPrimary else MaterialTheme.colorScheme.onSurface,
-                            style = MaterialTheme.typography.bodyMedium,
-                            modifier = Modifier.padding(12.dp)
-                        )
-                    }
-                }
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
-                ) {
-                    if (qIndex < quiz.questions.lastIndex) {
-                        Button(
-                            onClick = { qIndex++ },
-                            modifier = Modifier.weight(1f)
-                        ) { Text("Next Question") }
-                    } else {
-                        Button(
-                            onClick = {
-                                val score = quiz.questions.indices.count { i -> answers[i] == quiz.questions[i].correctIndex }
-                                submitted = true
-                                onSubmitScore(score, quiz.questions.size)
-                            },
-                            colors = ButtonDefaults.buttonColors(containerColor = extra.emeraldAccent, contentColor = Color.White),
-                            modifier = Modifier.weight(1f)
-                        ) { Text("Submit & Share Score") }
-                    }
-                }
-            } else {
-                val score = quiz.questions.indices.count { i -> answers[i] == quiz.questions[i].correctIndex }
-                Row(
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
-                ) {
-                    Icon(Icons.Rounded.CheckCircle, contentDescription = null, tint = extra.emeraldAccent)
-                    Text(
-                        text = "Score Sent Encrypted: $score / ${quiz.questions.size}!",
-                        style = MaterialTheme.typography.titleMedium,
-                        color = extra.emeraldAccent
-                    )
+        }
+        "SCORE" -> Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+            Icon(Icons.Rounded.EmojiEvents, contentDescription = null, tint = MaterialTheme.colorScheme.tertiary, modifier = Modifier.size(18.dp))
+            Text("${m.content} · $time", style = MaterialTheme.typography.bodySmall)
+        }
+        else -> Box(Modifier.fillMaxWidth(), contentAlignment = if (mine) Alignment.CenterEnd else Alignment.CenterStart) {
+            Surface(
+                shape = RoundedCornerShape(14.dp),
+                color = if (mine) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surfaceVariant,
+                modifier = Modifier.widthIn(max = 520.dp)
+            ) {
+                Column(Modifier.padding(horizontal = 12.dp, vertical = 8.dp)) {
+                    if (!mine) Text(m.senderName, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary)
+                    Text(m.content, style = MaterialTheme.typography.bodyMedium)
+                    Spacer(Modifier.height(2.dp))
+                    Text(time, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
             }
         }
     }
+}
+
+@Composable
+private fun ErrorCard(text: String, onDismiss: () -> Unit) {
+    Surface(
+        shape = RoundedCornerShape(12.dp),
+        color = MaterialTheme.colorScheme.errorContainer,
+        modifier = Modifier.fillMaxWidth()
+    ) {
+        Row(Modifier.padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
+            Text(text, modifier = Modifier.weight(1f), color = MaterialTheme.colorScheme.onErrorContainer)
+            TextButton(onClick = onDismiss) { Text("OK") }
+        }
+    }
+}
+
+@Composable
+private fun TextInputDialog(
+    title: String,
+    label: String,
+    confirm: String,
+    onConfirm: (String) -> Unit,
+    onDismiss: () -> Unit
+) {
+    var value by remember { mutableStateOf("") }
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text(title) },
+        text = {
+            OutlinedTextField(
+                value = value,
+                onValueChange = { if (it.length <= 60) value = it },
+                label = { Text(label) },
+                singleLine = true,
+                modifier = Modifier.testTag("group_dialog_input")
+            )
+        },
+        confirmButton = {
+            TextButton(onClick = { onConfirm(value.trim()) }, enabled = value.isNotBlank()) { Text(confirm) }
+        },
+        dismissButton = { TextButton(onClick = onDismiss) { Text("Cancel") } }
+    )
 }

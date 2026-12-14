@@ -83,7 +83,7 @@ private val badgeCatalog = listOf(
     BadgeCatalogItem("first_quiz", "Quiz Challenger", "Finish 1 subject quiz", Icons.Rounded.Bolt),
     BadgeCatalogItem("ace_80", "Sharp Mind 80%+", "Score 80%+ on any quiz or mock", Icons.Rounded.EmojiEvents),
     BadgeCatalogItem("mock_finisher", "Exam Ready", "Finish a timed FSLC/GCE mock", Icons.Rounded.Timer),
-    BadgeCatalogItem("p2p_connector", "Encrypted Peer", "Join/host an encrypted P2P room", Icons.Rounded.Lock)
+    BadgeCatalogItem("p2p_connector", "Study Buddy", "Join or create a private study group", Icons.Rounded.Lock)
 )
 
 @OptIn(ExperimentalLayoutApi::class)
