@@ -1,0 +1,331 @@
+# Class 6 French
+@W 1
+C: Les types de textes: narratif (raconte une histoire), descriptif (décrit), explicatif (explique), argumentatif (donne un avis) et injonctif (donne des consignes).
+E: Une recette de cuisine est un texte injonctif; un conte est un texte narratif.
+M: Narratif = raconter.
+M: Descriptif = décrire; explicatif = expliquer.
+M: Injonctif = donner des ordres ou des consignes.
+X: Quel type de texte est une recette ? >> Injonctif
+X: Quel type de texte est un conte ? >> Narratif
+X: Quel type de texte donne un avis avec des arguments ? >> Argumentatif
+Q: Un mode d'emploi est un texte | injonctif | narratif | poétique | descriptif
+@W 2
+C: La compréhension approfondie: trouver l'idée principale, les informations implicites (non dites) et la morale du texte.
+E: « Il serra son cahier et sourit en voyant sa note. » On comprend qu'il a eu une bonne note.
+M: Je cherche l'idée principale de chaque paragraphe.
+M: Je déduis ce qui n'est pas dit directement.
+M: Je justifie avec une phrase du texte.
+X: Qu'est-ce qu'une information implicite ? >> Une information qui n'est pas dite directement
+X: « Il prit son parapluie. » Que peut-on déduire ? >> Il pleut ou il va pleuvoir
+X: Comment justifier une réponse ? >> En citant une phrase du texte
+Q: Pour justifier une réponse, je | cite le texte | invente | dessine | me tais
+@W 3
+C: Le résumé reprend l'essentiel d'un texte avec ses propres mots, sans détails ni exemples, en respectant un nombre de mots.
+E: Résumer un texte de 150 mots en 40 mots.
+M: Je garde seulement les idées principales.
+M: J'utilise mes propres mots.
+M: Je respecte le nombre de mots demandé.
+X: Que garde-t-on dans un résumé ? >> Les idées principales
+X: Garde-t-on les exemples ? >> Non
+X: Pourquoi utiliser ses propres mots ? >> Pour montrer que l'on a compris
+Q: Un résumé doit être | plus court que le texte | plus long | identique | sans idée
+@W 4
+C: Le vocabulaire: synonymes (même sens), antonymes (sens contraire), familles de mots et sens d'un mot dans son contexte.
+E: Content / heureux (synonymes); grand / petit (antonymes); terre, terrain, enterrer (famille).
+M: Synonyme = même sens.
+M: Antonyme = sens contraire.
+M: Le contexte aide à comprendre un mot.
+X: Donne un synonyme de « commencer ». >> Débuter
+X: Donne l'antonyme de « rapide ». >> Lent
+X: Donne deux mots de la famille de « dent ». >> Dentiste, dentaire (dentifrice)
+Q: L'antonyme de « propre » est | sale | net | beau | clair
+@W 5
+C: La lecture suivie: lire un livre chapitre par chapitre et suivre les personnages, les lieux et les événements.
+E: Après chaque chapitre, j'écris trois phrases pour résumer ce qui s'est passé.
+M: Je note les personnages principaux.
+M: Je résume chaque chapitre.
+M: Je donne mon avis sur l'histoire.
+X: Pourquoi résumer chaque chapitre ? >> Pour suivre et retenir l'histoire
+X: Qu'est-ce qu'un personnage principal ? >> Le personnage le plus important de l'histoire
+X: Donne ton avis sur un livre lu en une phrase. >> Réponse libre (J'ai aimé ce livre parce que...)
+Q: Le personnage le plus important est le personnage | principal | secondaire | absent | inconnu
+@W 6
+C: La dictée: écouter attentivement, écrire correctement les mots, faire les accords et relire.
+E: « Les enfants jouent dans la cour. » — « jouent » s'accorde avec « les enfants ».
+M: J'écoute toute la phrase avant d'écrire.
+M: Je fais les accords sujet-verbe et nom-adjectif.
+M: Je relis à la fin.
+X: Écris correctement: « Les fille sont gentil. » >> Les filles sont gentilles.
+X: Pourquoi relire sa dictée ? >> Pour corriger les fautes
+X: Avec quoi s'accorde le verbe ? >> Avec son sujet
+Q: « Les oiseaux ___ » | chantent | chante | chantes | chanter
+@W 7
+C: Les fonctions dans la phrase: sujet (qui fait l'action), verbe, complément d'objet direct (COD), complément d'objet indirect (COI) et compléments circonstanciels (lieu, temps, manière).
+E: « Marie (sujet) donne (verbe) un livre (COD) à son frère (COI) le matin (CC de temps). »
+M: Le sujet répond à « qui est-ce qui ? ».
+M: Le COD répond à « quoi ? » ou « qui ? » après le verbe.
+M: Le COI répond à « à qui ? », « de quoi ? ».
+X: Trouve le sujet: « Le chien aboie. » >> Le chien
+X: Trouve le COD: « Paul mange une mangue. » >> une mangue
+X: Trouve le CC de lieu: « Nous jouons dans la cour. » >> dans la cour
+Q: Dans « Ali lit un livre », « un livre » est | COD | sujet | verbe | COI
+@W 8
+C: Les pronoms remplacent un nom: personnels (il, elle, le, la, lui, leur), possessifs (le mien), démonstratifs (celui-ci) et relatifs (qui, que, dont, où).
+E: « Je vois Paul. » → « Je le vois. » « Le livre que je lis. »
+M: Le, la, les remplacent un COD.
+M: Lui, leur remplacent un COI.
+M: Qui = sujet; que = COD.
+X: Remplace le COD: « Je mange la banane. » >> Je la mange.
+X: Remplace le COI: « Je parle à mes amis. » >> Je leur parle.
+X: Complète: « L'enfant ___ chante est mon frère. » >> qui
+Q: « Je donne le livre à Marie » → « Je ___ donne le livre » | lui | la | le | leur
+@W 9
+C: Les accords: le verbe s'accorde avec le sujet; l'adjectif avec le nom; le participe passé avec « être » s'accorde avec le sujet.
+E: « Les filles sont parties. » « Des robes blanches. »
+M: Sujet pluriel → verbe au pluriel.
+M: L'adjectif prend le genre et le nombre du nom.
+M: Avec « être », le participe passé s'accorde avec le sujet.
+X: Accorde: « Elles sont (arrivé). » >> arrivées
+X: Accorde: « des maisons (blanc) » >> blanches
+X: Accorde: « Les enfants (jouer) au ballon. » (présent) >> jouent
+Q: « Mes sœurs sont ___ » | venues | venu | venus | venue
+@W 10
+C: La phrase complexe contient plusieurs verbes conjugués (propositions), reliées par des conjonctions (et, mais, car, parce que, quand) ou des pronoms relatifs.
+E: « Je reste à la maison parce qu'il pleut. » (deux propositions)
+M: Une proposition = un verbe conjugué.
+M: Phrase simple = un verbe; complexe = plusieurs.
+M: Les conjonctions relient les propositions.
+X: Combien de propositions dans: « Je mange quand j'ai faim. » ? >> Deux
+X: Relie: « Il est malade. Il reste au lit. » >> Il reste au lit parce qu'il est malade.
+X: Donne deux conjonctions. >> mais, car (et, parce que, quand)
+Q: Une phrase avec deux verbes conjugués est une phrase | complexe | simple | nominale | interrogative
+@W 11
+C: La rédaction descriptive: décrire un lieu, une personne ou un objet avec des adjectifs, des comparaisons et les cinq sens.
+E: « Le marché est bruyant comme une ruche; l'odeur du poisson grillé flotte dans l'air. »
+M: J'utilise les cinq sens.
+M: J'emploie des adjectifs précis.
+M: J'utilise des comparaisons (comme, pareil à).
+X: Cite les cinq sens. >> La vue, l'ouïe, l'odorat, le goût, le toucher
+X: Écris une comparaison sur le soleil. >> Le soleil brille comme de l'or (réponse libre)
+X: Donne trois adjectifs pour décrire un marché. >> Bruyant, coloré, animé
+Q: « Rapide comme l'éclair » est une | comparaison | question | conjugaison | dictée
+@W 13
+C: Révision des temps: présent, passé composé, imparfait, futur simple. L'imparfait décrit; le passé composé raconte une action terminée.
+E: « Il pleuvait (imparfait) quand je suis arrivé (passé composé). »
+M: Imparfait: -ais, -ais, -ait, -ions, -iez, -aient.
+M: Passé composé = avoir/être + participe passé.
+M: Futur: -ai, -as, -a, -ons, -ez, -ont.
+X: Conjugue « finir » au futur avec « nous ». >> nous finirons
+X: Conjugue « aller » au passé composé avec « elle ». >> elle est allée
+X: Conjugue « jouer » à l'imparfait avec « ils ». >> ils jouaient
+Q: « Hier, nous ___ au marché. » | sommes allés | irons | allons | allions demain
+@W 14
+C: Le conditionnel présent exprime un souhait, une politesse ou une condition: radical du futur + terminaisons de l'imparfait.
+E: « Je voudrais de l'eau. » « Si j'étais riche, j'aiderais les pauvres. »
+M: Conditionnel = radical du futur + -ais, -ais, -ait, -ions, -iez, -aient.
+M: Il exprime la politesse et le souhait.
+M: « Si + imparfait » → conditionnel.
+X: Conjugue « aimer » au conditionnel avec « je ». >> j'aimerais
+X: Complète: « Si j'avais un vélo, je (aller) à l'école avec. » >> j'irais
+X: Formule poliment: « Je veux du pain. » >> Je voudrais du pain.
+Q: « Si j'étais un oiseau, je ___ » | volerais | volerai | vole | volais
+@W 15
+C: La lettre formelle (administrative): lieu et date, coordonnées, objet, formule d'appel (Monsieur, Madame), corps, formule de politesse et signature.
+E: Lettre au directeur pour demander une autorisation d'absence.
+M: J'indique l'objet de la lettre.
+M: J'utilise « Monsieur le Directeur ».
+M: Je termine par une formule de politesse.
+X: Comment commence une lettre au directeur ? >> Monsieur le Directeur,
+X: Qu'est-ce que l'objet d'une lettre ? >> La raison de la lettre en quelques mots
+X: Donne une formule de politesse finale. >> Veuillez agréer, Monsieur, l'expression de mes salutations distinguées.
+Q: Une lettre formelle commence par | Monsieur le Directeur | Salut ! | Coucou | Mon pote
+@W 16
+C: Le récit raconte une histoire: situation initiale, élément déclencheur, péripéties, dénouement et situation finale.
+E: Un enfant perd son chemin (élément déclencheur), rencontre un vieil homme (péripétie), retrouve sa maison (dénouement).
+M: Un récit a cinq étapes.
+M: J'utilise le passé simple ou le passé composé.
+M: J'emploie des connecteurs: d'abord, ensuite, soudain, enfin.
+X: Cite les cinq étapes du récit. >> Situation initiale, élément déclencheur, péripéties, dénouement, situation finale
+X: Donne trois connecteurs de temps. >> D'abord, ensuite, enfin (soudain)
+X: Qu'est-ce que l'élément déclencheur ? >> L'événement qui lance l'histoire
+Q: L'événement qui lance l'histoire est | l'élément déclencheur | la fin | le titre | la morale
+@W 17
+C: L'argumentation: donner son opinion (thèse), la justifier avec des arguments et des exemples, et conclure.
+E: « Je pense que le sport est important car il garde le corps en bonne santé. Par exemple... »
+M: J'exprime clairement mon opinion.
+M: Je donne des arguments et des exemples.
+M: J'utilise: d'abord, de plus, enfin, donc.
+X: Qu'est-ce qu'un argument ? >> Une raison qui soutient une opinion
+X: Donne deux connecteurs d'argumentation. >> De plus, car (d'abord, donc, enfin)
+X: Donne un argument pour « Il faut protéger les arbres. » >> Ils donnent de l'oxygène / empêchent l'érosion
+Q: Pour justifier une opinion, on donne des | arguments | dessins | chansons | chiffres seuls
+@W 18
+C: L'exposé sur un métier: présenter un métier (activités, outils, qualités, formation) devant la classe.
+E: « L'infirmière soigne les malades. Elle utilise un thermomètre. Elle doit être patiente. »
+M: Je prépare un plan.
+M: Je parle clairement en regardant la classe.
+M: Je réponds aux questions.
+X: Cite trois éléments pour présenter un métier. >> Activités, outils, qualités (formation)
+X: Donne une qualité d'un bon médecin. >> Patient / attentif / compétent
+X: Pourquoi préparer un plan ? >> Pour présenter dans l'ordre
+Q: Pendant un exposé, je | regarde mon public | tourne le dos | murmure | lis sans lever les yeux
+@W 19
+C: Le format de l'épreuve de français (CEP/FSLC): compréhension de texte, grammaire, conjugaison, vocabulaire, orthographe et rédaction.
+E: Partie A: questions sur le texte; Partie B: langue; Partie C: rédaction.
+M: Je lis les consignes de chaque partie.
+M: Je gère mon temps.
+M: Je relis mes réponses.
+X: Cite trois parties de l'épreuve de français. >> Compréhension, langue (grammaire/conjugaison), rédaction
+X: Que faire avant de répondre ? >> Lire les consignes
+X: Pourquoi relire ? >> Pour corriger les fautes
+Q: Avant de répondre, je lis | les consignes | rien | la dernière ligne seulement | le nom du voisin
+@W 20
+C: Entraînement à la compréhension: lire le texte deux fois, répondre par des phrases complètes, justifier.
+E: « Pourquoi le village était-il en fête ? » — « Le village était en fête parce que la route était terminée. »
+M: Je lis le texte deux fois.
+M: Je réponds par une phrase complète.
+M: Je justifie avec le texte.
+X: Réponds par une phrase complète: « Où va Ali ? » (Ali va au marché.) >> Ali va au marché.
+X: Combien de fois lire le texte ? >> Au moins deux fois
+X: Comment répondre à « Pourquoi » ? >> Avec « parce que »
+Q: Je réponds aux questions par | une phrase complète | un seul mot | un dessin | un chiffre
+@W 21
+C: Grammaire et conjugaison en QCM: lire toutes les réponses, éliminer les fausses et vérifier la phrase complète.
+E: « Nous ___ nos devoirs. » a) faisons b) faites c) font → a.
+M: Je lis toutes les propositions.
+M: J'élimine les réponses fausses.
+M: Je relis la phrase avec ma réponse.
+X: Complète: « Vous ___ (être) gentils. » >> êtes
+X: Complète: « Ils ___ (avoir) faim. » >> ont
+X: Complète: « Tu ___ (faire) du sport. » >> fais
+Q: « Nous ___ contents. » | sommes | êtes | sont | suis
+@W 22
+C: La rédaction minutée: comprendre le sujet, faire un plan, rédiger et relire dans le temps donné.
+E: 40 minutes: 5 min plan, 30 min rédaction, 5 min relecture.
+M: Je souligne les mots-clés du sujet.
+M: Je fais un plan rapide.
+M: Je garde du temps pour relire.
+X: Comment partager 40 minutes ? >> 5 min plan, 30 min rédaction, 5 min relecture
+X: Pourquoi souligner les mots-clés ? >> Pour bien comprendre le sujet
+X: Que vérifier en relisant ? >> L'orthographe, les accords, la ponctuation
+Q: Avant de rédiger, je fais | un plan | une sieste | un dessin seulement | rien
+@W 23
+C: Le concours d'entrée en 6e teste la langue: vocabulaire, grammaire, conjugaison, orthographe et compréhension, souvent en temps limité.
+E: Trouver l'intrus: chat, chien, table, vache → table.
+M: Je travaille vite et bien.
+M: Je révise les règles d'accord.
+M: Je n'oublie aucune question.
+X: Trouve l'intrus: pomme, mangue, chaise, orange. >> chaise
+X: Donne le pluriel de « cheval ». >> chevaux
+X: Donne le féminin de « acteur ». >> actrice
+Q: Le pluriel de « journal » est | journaux | journals | journales | journaus
+@W 25
+C: Examen blanc 1: une épreuve complète de français en conditions d'examen.
+E: Texte, questions, exercices de langue et rédaction.
+M: Je lis les consignes.
+M: Je gère mon temps.
+M: Je relis tout.
+X: Conjugue « venir » au futur avec « ils ». >> ils viendront
+X: Donne un synonyme de « joli ». >> beau
+X: Accorde: « des fleurs (rouge) » >> rouges
+Q: « Demain, je ___ à l'école. » | irai | allais | suis allé | vais hier
+@W 26
+C: Correction 1: comprendre ses erreurs, les classer et retravailler les règles.
+E: Erreur: « ils mange » → « ils mangent » (accord sujet-verbe).
+M: Je comprends pourquoi c'est faux.
+M: Je note la règle.
+M: Je refais l'exercice.
+X: Corrige: « Les enfants joue. » >> Les enfants jouent.
+X: Corrige: « Elle est parti. » >> Elle est partie.
+X: Pourquoi noter la règle ? >> Pour ne plus refaire l'erreur
+Q: Corrige: « Nous mangent » → | Nous mangeons | Nous mange | Nous mangez | Nous mangé
+@W 27
+C: Examen blanc 2: une deuxième épreuve pour mesurer les progrès.
+E: Je compare mes notes avec l'examen blanc 1.
+M: J'applique les corrections.
+M: Je travaille avec calme.
+M: Je réponds à tout.
+X: Mets à l'imparfait: « Je chante. » >> Je chantais.
+X: Donne l'antonyme de « ouvrir ». >> fermer
+X: Remplace par un pronom: « Je vois les enfants. » >> Je les vois.
+Q: « Je les vois » remplace | les enfants (COD) | aux enfants | le sujet | le verbe
+@W 28
+C: Correction 2: cibler les points faibles et s'entraîner régulièrement.
+E: Point faible: le participe passé → 10 phrases par jour.
+M: Je travaille mes points faibles.
+M: Je m'entraîne chaque jour.
+M: Je demande de l'aide.
+X: Accorde: « Les lettres sont (écrit). » >> écrites
+X: Conjugue « pouvoir » au présent avec « nous ». >> nous pouvons
+X: Donne une façon d'améliorer son orthographe. >> Lire beaucoup / faire des dictées
+Q: Pour progresser, il faut | s'entraîner régulièrement | ne rien faire | copier | dormir en classe
+@W 29
+C: L'expression orale: se présenter, décrire, raconter et donner son avis en français avec une bonne prononciation.
+E: « Je m'appelle Awa. J'ai onze ans. J'habite à Bamenda. J'aime lire. »
+M: Je parle clairement.
+M: Je fais des phrases complètes.
+M: J'écoute avant de répondre.
+X: Présente-toi en trois phrases. >> Je m'appelle... J'ai ... ans. J'habite à ...
+X: Comment demander poliment de répéter ? >> Pouvez-vous répéter, s'il vous plaît ?
+X: Donne ton avis sur ton école en une phrase. >> J'aime mon école parce que... (réponse libre)
+Q: Pour demander poliment, je dis | s'il vous plaît | tais-toi | va-t'en | rien
+@W 30
+C: Les techniques d'examen: lire les consignes, souligner les mots-clés, gérer le temps, écrire lisiblement et relire.
+E: Consigne « Justifiez » = donner une preuve du texte.
+M: Je souligne les mots-clés.
+M: J'écris lisiblement.
+M: Je relis avant de rendre.
+X: Que veut dire « justifiez » ? >> Donner une preuve ou une raison
+X: Pourquoi écrire lisiblement ? >> Pour que le correcteur puisse lire
+X: Que faire si on finit tôt ? >> Relire et corriger
+Q: Si je finis tôt, je | relis ma copie | sors | dors | dérange les autres
+@W 31
+C: Les méthodes de travail: prendre des notes, faire des fiches de révision, réviser régulièrement et se tester.
+E: Une fiche sur les homophones: a/à, et/est, son/sont.
+M: Je fais des fiches courtes.
+M: Je révise un peu chaque jour.
+M: Je me teste.
+X: Complète: « Il ___ (a/à) un livre. » >> a
+X: Complète: « Le chat ___ (et/est) noir. » >> est
+X: Pourquoi faire des fiches ? >> Pour réviser facilement
+Q: « Il va ___ l'école » | à | a | as | ah
+@W 32
+C: La littérature: lire un extrait, identifier l'auteur, les personnages, le thème et les images (comparaisons, métaphores).
+E: Un extrait d'un conte africain: la ruse du lièvre et la morale.
+M: J'identifie le thème.
+M: Je repère les figures de style.
+M: Je donne la morale ou le message.
+X: Qu'est-ce qu'une métaphore ? >> Une comparaison sans mot de comparaison
+X: Quel animal est souvent rusé dans les contes africains ? >> Le lièvre (la tortue)
+X: Qu'est-ce que le thème d'un texte ? >> Le sujet principal
+Q: « Cet homme est un lion » est une | métaphore | comparaison | question | dictée
+@W 33
+C: L'écriture créative: écrire librement un conte ou un poème avec imagination, images et rimes.
+E: Un poème: « Le soleil se lève / sur mon village qui rêve. »
+M: J'utilise mon imagination.
+M: J'emploie des images et des rimes.
+M: Je relis et j'améliore.
+X: Qu'est-ce qu'une rime ? >> La répétition d'un même son à la fin des vers
+X: Trouve un mot qui rime avec « maison ». >> chanson / poisson / raison
+X: Qu'est-ce qu'une strophe ? >> Un groupe de vers
+Q: Un groupe de vers est une | strophe | phrase | paragraphe | page
+@W 34
+C: Le discours d'adieu: saluer l'assistance, remercier les enseignants et les parents, partager des souvenirs et dire au revoir.
+E: « Monsieur le Directeur, chers enseignants, chers parents, chers camarades... »
+M: Je salue selon le protocole.
+M: Je remercie sincèrement.
+M: Je termine par des vœux.
+X: Par qui commence le protocole à l'école ? >> Par le directeur (les autorités)
+X: Cite deux éléments d'un discours d'adieu. >> Remerciements, souvenirs (vœux)
+X: Écris une phrase de remerciement. >> Je remercie nos enseignants pour leur patience. (réponse libre)
+Q: Un discours d'adieu commence par | saluer l'assistance | partir | dormir | chanter seul
+@W 35
+C: Révision du primaire: types de textes, grammaire, conjugaison, accords, vocabulaire et rédaction.
+E: Les temps (présent, passé composé, imparfait, futur, conditionnel) et les accords.
+M: Sujet pluriel → verbe pluriel.
+M: Avec « être », le participe passé s'accorde.
+M: Conditionnel = radical du futur + terminaisons de l'imparfait.
+X: Conjugue « avoir » au conditionnel avec « je ». >> j'aurais
+X: Accorde: « Elles sont (sorti). » >> sorties
+X: Quel type de texte est une recette ? >> Injonctif
+Q: « Si j'avais faim, je ___ » | mangerais | mangerai | mange | mangeais

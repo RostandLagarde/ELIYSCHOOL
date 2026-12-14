@@ -1,0 +1,331 @@
+# Class 6 ICTs
+@W 1
+C: Data are raw facts (numbers, words, pictures). Information is data that has been processed to have meaning.
+E: Data: 12, 15, 9. Information: "The average class score is 12 out of 20."
+M: Data are raw facts.
+M: Information is processed data with meaning.
+M: Computers turn data into information.
+X: Is "45, 60, 72" data or information? >> Data
+X: What is information? >> Processed data that has meaning
+X: Give one example of turning data into information. >> Calculating an average / making a chart
+Q: Raw facts without meaning are | data | information | software | a network
+@W 2
+C: Computers store data in binary (0s and 1s). A bit is one 0 or 1; 8 bits = 1 byte; 1,024 bytes = 1 kilobyte (KB); then MB, GB, TB.
+E: The letter "A" is stored as 01000001 (one byte).
+M: Bit = 0 or 1.
+M: 8 bits = 1 byte.
+M: KB < MB < GB < TB.
+X: How many bits are in a byte? >> 8
+X: Which is bigger, 1 GB or 1 MB? >> 1 GB
+X: Name two storage devices. >> Flash drive, hard disk (memory card, CD)
+Q: 8 bits make one | byte | kilobyte | megabyte | gigabyte
+@W 3
+C: Hardware is the physical parts of a computer: input, output, processing (CPU) and storage devices. A network connects computers to share data and resources.
+E: A school network lets computers share one printer and the internet.
+M: The CPU is the "brain" of the computer.
+M: LAN = local network; the internet is a worldwide network.
+M: A router connects a network to the internet.
+X: Name two input and two output devices. >> Keyboard, mouse; monitor, printer
+X: What is a network? >> Computers connected to share data and resources
+X: Give one advantage of a network. >> Sharing printers / internet / files
+Q: The brain of the computer is the | CPU | mouse | monitor | speaker
+@W 4
+C: Software is the set of programs that run on a computer: system software (operating systems like Windows, Android) and application software (word processors, browsers, games).
+E: Android is an operating system; WhatsApp and Word are applications.
+M: The operating system manages the computer.
+M: Applications do specific tasks.
+M: Install apps only from trusted sources.
+X: Name two operating systems. >> Windows, Android (Linux, macOS, iOS)
+X: Is a web browser system or application software? >> Application software
+X: Why install apps only from trusted stores? >> To avoid viruses and harmful apps
+Q: Windows is an example of | an operating system | a game | hardware | a printer
+@W 5
+C: Keyboarding mastery: touch typing using the home row (ASDF JKL;), correct posture and all fingers, aiming for speed and accuracy.
+E: Index fingers rest on F and J (they have bumps).
+M: Fingers rest on the home row.
+M: Keep your eyes on the screen, not the keys.
+M: Accuracy first, then speed.
+X: Which keys have bumps to guide your fingers? >> F and J
+X: Name the home row keys for the left hand. >> A S D F
+X: What does WPM mean? >> Words per minute
+Q: Touch typing means typing | without looking at the keys | with one finger | only numbers | on paper
+@W 6
+C: Maintenance keeps computers working: keep them clean and cool, update software, use antivirus and shut down properly. Troubleshooting is finding and fixing simple problems.
+E: Screen dark? Check the power cable and that the monitor is switched on.
+M: Shut down properly.
+M: Keep food and drinks away from computers.
+M: Check cables and power first when troubleshooting.
+X: Give two ways to maintain a computer. >> Keep it clean, update antivirus (shut down properly)
+X: The mouse does not work. What would you check first? >> The cable or battery / connection
+X: Why keep drinks away from computers? >> Spills can damage the computer
+Q: Antivirus software protects a computer from | viruses | dust | heat | water
+@W 7
+C: Advanced word processing: tables, bullets and numbering, headers and footers, page numbers, inserting pictures and spell check.
+E: Make a class timetable in a table with bold headings.
+M: Insert → Table to make a table.
+M: Headers and footers repeat on each page.
+M: Use spell check before printing.
+X: How do you add a table in a word processor? >> Insert → Table
+X: What is a footer? >> Text at the bottom of every page
+X: Why use spell check? >> To find and correct spelling errors
+Q: Text at the top of every page is a | header | footer | table | border
+@W 8
+C: Advanced presentations: slide layouts, transitions, animations, inserting images and charts, and speaker notes. Keep slides simple.
+E: A 6-slide presentation on "Saving water" with one picture per slide.
+M: Few words per slide.
+M: Use transitions and animations sparingly.
+M: Speaker notes help you present.
+X: What is a slide transition? >> An effect when moving from one slide to another
+X: Give one rule for good slides. >> Few words / big text / clear pictures
+X: What are speaker notes? >> Notes for the presenter not shown to the audience
+Q: An effect between slides is a | transition | font | table | cell
+@W 9
+C: Spreadsheet functions: =SUM(), =AVERAGE(), =MAX(), =MIN() calculate automatically. Cells are named by column and row (B3).
+E: =SUM(B2:B6) adds cells B2 to B6; =AVERAGE(B2:B6) finds the mean.
+M: Formulas start with "=".
+M: SUM adds; AVERAGE finds the mean.
+M: MAX gives the largest; MIN the smallest.
+X: Write a formula to add cells A1 to A5. >> =SUM(A1:A5)
+X: What does =MAX(C1:C10) give? >> The largest value in C1 to C10
+X: What is the cell in column D, row 4 called? >> D4
+Q: Spreadsheet formulas begin with | = | # | ? | @
+@W 10
+C: An integrated project uses several applications: gather data in a spreadsheet, make a chart, write a report and present it.
+E: Survey favourite fruits → spreadsheet → bar chart → report in Word → slides.
+M: Choose the right application for each task.
+M: Copy and paste charts between apps.
+M: Save all files in one folder.
+X: Which application is best for calculations? >> Spreadsheet
+X: Which application is best for presenting to the class? >> Presentation software
+X: Why save all project files in one folder? >> To find them easily
+Q: A chart is best made in a | spreadsheet | calculator only | paint app only | browser
+@W 11
+C: Publishing: creating posters, newsletters and brochures with text, pictures and layout, then printing or sharing them.
+E: A class newsletter with a title, two columns, pictures and captions.
+M: Plan the layout first.
+M: Use readable fonts and few colours.
+M: Proofread before publishing.
+X: Name two publications you can make on a computer. >> Poster, newsletter (brochure, card)
+X: What is proofreading? >> Checking text for mistakes before publishing
+X: Give one layout tip. >> Use columns / align text / leave white space
+Q: Checking for mistakes before printing is | proofreading | formatting | deleting | scanning
+@W 13
+C: Advanced searching: use specific keywords, quotation marks for exact phrases, the minus sign to exclude words, and site: to search one website.
+E: "national anthem of Cameroon" finds the exact phrase.
+M: Use specific keywords.
+M: Quotation marks find exact phrases.
+M: Try different words if results are poor.
+X: What do quotation marks do in a search? >> Find the exact phrase
+X: Give good keywords to find the capital of Chad. >> capital of Chad
+X: Why use specific keywords? >> To get more relevant results
+Q: To search for an exact phrase you use | quotation marks | capital letters | many spaces | emojis
+@W 14
+C: Evaluating sources: check who wrote it, when, why, and whether other reliable sources agree. Not everything online is true.
+E: A government or school website is usually more reliable than an anonymous blog.
+M: Check the author and date.
+M: Compare with other sources.
+M: Be careful of fake news.
+X: Give two questions to ask about a website. >> Who wrote it? When? (Why? Is it supported elsewhere?)
+X: What is fake news? >> False information presented as news
+X: Why compare several sources? >> To check that the information is true
+Q: To check if online information is true you should | compare several sources | believe the first site | share it quickly | ignore the date
+@W 15
+C: Email has a recipient address (To), CC, subject, body and attachments. Netiquette: polite language, clear subject, no capitals for shouting.
+E: Subject: "Homework – Science project". Greeting, short message, sign-off and name.
+M: Always write a clear subject.
+M: Be polite and brief.
+M: Never open attachments from strangers.
+X: Name four parts of an email. >> To, subject, body, attachment (CC)
+X: What is netiquette? >> Good manners online
+X: Why should you not open attachments from strangers? >> They may contain viruses
+Q: Writing in ALL CAPITALS in an email looks like | shouting | whispering | singing | thanking
+@W 16
+C: Cloud storage saves files on internet servers so you can open them from any device (e.g., Google Drive, OneDrive). Use strong passwords.
+E: Save your project to the cloud, then open it on a school computer.
+M: Cloud files can be opened anywhere with internet.
+M: Use strong, private passwords.
+M: Keep a backup of important files.
+X: What is cloud storage? >> Saving files on internet servers
+X: Name one cloud storage service. >> Google Drive / OneDrive / Dropbox
+X: Give one disadvantage of cloud storage. >> Needs internet / privacy risk
+Q: Files saved in the cloud are kept on | internet servers | a sheet of paper | the keyboard | the mouse
+@W 17
+C: Online learning uses the internet and apps to study: videos, quizzes, e-books and learning platforms (like this app).
+E: Download a lesson when you have internet, then study offline.
+M: Plan your online study time.
+M: Use trusted learning sites.
+M: Take notes as you learn.
+X: Give two advantages of online learning. >> Learn anywhere, many resources (self-paced)
+X: Give one disadvantage of online learning. >> Needs internet / screen time / distractions
+X: Why take notes while learning online? >> To remember and revise
+Q: An app that lets you download lessons and study offline helps | learning without constant internet | only games | nothing | breaking phones
+@W 18
+C: Digital communication tools: email, messaging apps, video calls, forums and social media. Choose the right tool and use it safely.
+E: Video call for a group project meeting; email for a formal message to a teacher.
+M: Choose the right tool for the message.
+M: Protect your privacy.
+M: Be kind online.
+X: Name three digital communication tools. >> Email, messaging apps, video calls
+X: Which tool is best for a formal message? >> Email
+X: Give one rule for safe messaging. >> Do not share personal information with strangers
+Q: For a formal message to a teacher, the best tool is | email | a meme | a game | a sticker
+@W 19
+C: The ICT assessment has a practical part (typing, word processing, spreadsheets, presentations) and a theory part (hardware, software, internet, safety).
+E: Practical: type a letter and format it; theory: name parts of a computer.
+M: Practise practical skills often.
+M: Learn key ICT terms.
+M: Follow instructions exactly.
+X: Name the two parts of the ICT assessment. >> Practical and theory
+X: Give one practical skill that may be tested. >> Typing / formatting / spreadsheets
+X: Give one theory topic. >> Hardware / software / internet safety
+Q: Typing a letter on a computer is a | practical task | theory question | sport | song
+@W 20
+C: Practical skills practice: create, save, format and print documents; use formulas; make slides.
+E: Type a paragraph, make the title bold and centred, save as "MyWork".
+M: Save your work often (Ctrl+S).
+M: Name files clearly.
+M: Check before printing.
+X: What is the shortcut to save? >> Ctrl + S
+X: What is the shortcut to copy? >> Ctrl + C
+X: What is the shortcut to undo? >> Ctrl + Z
+Q: Ctrl + V is used to | paste | copy | cut | print
+@W 21
+C: Theory questions: hardware, software, networks, internet, safety, data and storage.
+E: "Name the device that prints on paper." → Printer.
+M: Learn definitions.
+M: Give examples.
+M: Read questions carefully.
+X: What does CPU stand for? >> Central Processing Unit
+X: What does www stand for? >> World Wide Web
+X: Is a printer input or output? >> Output
+Q: CPU stands for | Central Processing Unit | Computer Personal Unit | Central Print Unit | Control Power Unit
+@W 22
+C: Common Entrance ICT questions test definitions, parts of a computer, shortcuts and internet safety.
+E: "Which key deletes characters to the left of the cursor?" → Backspace.
+M: Learn common shortcuts.
+M: Learn computer parts and their uses.
+M: Learn internet safety rules.
+X: Which key deletes to the left of the cursor? >> Backspace
+X: Which key makes capital letters for one letter? >> Shift
+X: Name one rule of internet safety. >> Never share your password / do not meet online strangers
+Q: The key that deletes characters to the left is | Backspace | Enter | Shift | Tab
+@W 23
+C: Final practical test: complete set tasks on the computer within a time limit, following instructions and saving correctly.
+E: Task: type a short letter, insert a table, save as "Exam_YourName".
+M: Read every instruction.
+M: Save with the given file name.
+M: Check work before time ends.
+X: Why save with the given file name? >> So the examiner can find your work
+X: What should you do before time ends? >> Save and check your work
+X: Give one thing to check in a typed letter. >> Spelling / formatting / layout
+Q: In a practical test you must | follow instructions and save | play games | switch off early | delete files
+@W 25
+C: A digital footprint is the record of everything you do online: posts, photos, comments and searches. It can last for a long time.
+E: A rude comment posted today can be seen years later by a school or employer.
+M: Think before you post.
+M: Online posts can be permanent.
+M: Protect your reputation.
+X: What is a digital footprint? >> The record of your online activity
+X: Why think before posting? >> Posts can stay online and affect your future
+X: Give one way to keep a good digital footprint. >> Post only kind, true and appropriate things
+Q: Your digital footprint is | the record of your online activity | your shoe size | a type of virus | a keyboard
+@W 26
+C: Online safety review: strong passwords, privacy settings, not meeting online strangers, reporting cyberbullying and avoiding scams.
+E: A message says "You won a phone! Send your PIN." → It is a scam; do not reply.
+M: Never share passwords or PINs.
+M: Tell a trusted adult about bullying or strange messages.
+M: If an offer is too good to be true, it is a scam.
+X: Give an example of a strong password. >> Mix of letters, numbers and symbols, e.g. Ma!ze2026$
+X: What is cyberbullying? >> Bullying using phones or the internet
+X: What should you do if a stranger asks to meet you? >> Refuse and tell a trusted adult
+Q: A message asking for your PIN to claim a prize is | a scam | a gift | safe | from a friend
+@W 27
+C: An algorithm is a set of step-by-step instructions to solve a problem. A flowchart shows an algorithm with symbols: oval (start/end), rectangle (process), diamond (decision), parallelogram (input/output).
+E: Algorithm to make tea: boil water, put tea bag in cup, pour water, add sugar, stir.
+M: Algorithms have clear steps in order.
+M: Oval = start/end; diamond = decision.
+M: Rectangle = process.
+X: What is an algorithm? >> Step-by-step instructions to solve a problem
+X: Which flowchart symbol shows a decision? >> Diamond
+X: Write an algorithm to wash your hands. >> Wet hands, apply soap, scrub, rinse, dry
+Q: In a flowchart, a decision is shown by a | diamond | oval | rectangle | circle
+@W 28
+C: Planning a Scratch project: choose an idea, list sprites, backgrounds and events, and sketch a storyboard.
+E: Idea: a quiz game. Sprites: cat host; events: when green flag clicked, ask question, check answer.
+M: Plan before you code.
+M: Sprites are characters; the stage is the background.
+M: Events start scripts (when green flag clicked).
+X: What is a sprite in Scratch? >> A character or object that performs actions
+X: What starts most Scratch programs? >> When green flag clicked
+X: Why plan before coding? >> To know what to build and avoid mistakes
+Q: A character in Scratch is called a | sprite | cell | slide | folder
+@W 29
+C: Building a Scratch project: use blocks for motion, looks, sound, events, control (repeat, if) and variables (score).
+E: "If answer = 10 then change score by 1, say Correct!"
+M: Use loops (repeat, forever) to repeat actions.
+M: Use "if" to make decisions.
+M: Variables store values like the score.
+X: Which block repeats actions? >> Repeat / forever
+X: What is a variable? >> A named store for a value, like a score
+X: Which block makes a decision? >> If / if-else
+Q: A score in a game is stored in a | variable | sprite | costume | backdrop
+@W 30
+C: Project presentation: show your Scratch project, explain how it works, what was difficult and what you would improve.
+E: "My quiz has 5 questions. The score increases when you are right. Next time I will add a timer."
+M: Explain your idea and how it works.
+M: Show it working.
+M: Say what you would improve.
+X: Give three things to include in a project presentation. >> Idea, how it works, improvements
+X: Why say what you would improve? >> It shows learning and reflection
+X: What is debugging? >> Finding and fixing errors in a program
+Q: Finding and fixing errors in code is | debugging | typing | saving | printing
+@W 31
+C: ICT careers: programmer, network technician, web designer, data analyst, graphic designer, computer repairer, ICT teacher, cybersecurity expert.
+E: A programmer writes apps like this learning app.
+M: ICT skills open many jobs.
+M: Many ICT jobs need maths and problem solving.
+M: Keep learning as technology changes.
+X: Name three ICT careers. >> Programmer, web designer, network technician
+X: Who protects computers from hackers? >> Cybersecurity expert
+X: Which school subject helps programmers? >> Mathematics
+Q: A person who writes computer programs is a | programmer | farmer | tailor | driver
+@W 32
+C: A digital portfolio is a collection of your best digital work (documents, slides, projects) saved in an organised folder.
+E: Folder "Portfolio_Class6" with subfolders: Typing, Word, Spreadsheets, Scratch.
+M: Choose your best work.
+M: Organise in folders with clear names.
+M: Keep a backup copy.
+X: What is a digital portfolio? >> A collection of your best digital work
+X: Why use subfolders? >> To organise files clearly
+X: Give one place to keep a backup. >> Flash drive / cloud
+Q: A collection of your best digital work is a | portfolio | virus | router | printer
+@W 33
+C: A typing certificate shows your typing speed (WPM) and accuracy after a timed test.
+E: Speed 25 WPM with 95% accuracy.
+M: Accuracy matters as much as speed.
+M: Practise daily to improve.
+M: Keep correct posture.
+X: What does WPM measure? >> Typing speed in words per minute
+X: You type 150 words in 5 minutes. What is your WPM? >> 30 WPM
+X: Give one tip to improve typing. >> Practise daily / use home row
+Q: 120 words typed in 4 minutes is | 30 WPM | 40 WPM | 480 WPM | 24 WPM
+@W 34
+C: Reflection: think about what you learnt in ICT, what you did well and what to improve, and set goals for secondary school.
+E: "I can now make spreadsheets. I want to learn more programming."
+M: Name what you learnt.
+M: Be honest about what to improve.
+M: Set new goals.
+X: Name one ICT skill you learnt this year. >> Any (typing, spreadsheets, Scratch...)
+X: Why reflect on your learning? >> To know your progress and plan improvement
+X: Set one ICT goal for next year. >> Any sensible goal
+Q: Reflection means | thinking about your learning | deleting files | playing games | ignoring mistakes
+@W 35
+C: Review of primary ICT: data and information, hardware and software, networks, office applications, internet safety, algorithms and Scratch.
+E: =SUM(), Ctrl+S, binary, flowchart symbols, strong passwords.
+M: 8 bits = 1 byte.
+M: Formulas start with "=".
+M: Never share your password.
+X: Write a formula to find the average of B1 to B5. >> =AVERAGE(B1:B5)
+X: Which flowchart symbol shows start/end? >> Oval
+X: What is an operating system? >> System software that manages the computer
+Q: The shortcut to save a file is | Ctrl + S | Ctrl + P | Ctrl + Z | Ctrl + X
