@@ -134,27 +134,37 @@ def parse_primary(path):
             if not b[k]: fail(path, b["line"], f"week {w} missing {k.upper()}")
     return out
 
-def build_primary(src):
-    csvp = os.path.join(src, "primary", "curriculum_cm.csv")
+SEC_LEVELS = {"F1":("FORM_1","f1"),"F2":("FORM_2","f2"),"F3":("FORM_3","f3"),"F4":("FORM_4","f4"),"F5":("FORM_5","f5"),
+              "LS":("LOWER_SIXTH","l6"),"US":("UPPER_SIXTH","u6")}
+SEC_SUBJ = {"ENG":"english","FRE":"french","MTH":"math","FMA":"math","PMM":"math","PMS":"math","BIO":"bio","CHE":"chem",
+            "PHY":"phys","CSC":"ict","GEO":"geo","HIS":"history","LIT":"lit","CIT":"civic","REL":"rel","ECO":"econ"}
+SEC_FOCUS = {"F1":"Secondary Foundation","F2":"Secondary Intermediate","F3":"Pre-O-Level","F4":"GCE O Level","F5":"GCE O Level Exam Year",
+             "LS":"GCE A Level","US":"GCE A Level Exam Year"}
+SEC_BOARD = {"F4":"GCE_O_LEVEL","F5":"GCE_O_LEVEL","LS":"GCE_A_LEVEL","US":"GCE_A_LEVEL"}
+
+def build_scheme(csvp, root, levels):
+    """levels: list of (level_code, classLevel, sid_prefix, subj_order or None, subj_info(code)->(short, icon), focus, board, diff)"""
     if not os.path.exists(csvp): return [], [], [], set()
     rows = list(csv.DictReader(open(csvp, encoding="utf-8")))
-    S, L, Q, levels = [], [], [], set()
-    for lv in range(1, 7):
-        code = f"CL{lv}"; d = os.path.join(src, "primary", code)
+    S, L, Q, done = [], [], [], set()
+    for code, cl, pre, order, sinfo, focus, board, diff in levels:
+        d = os.path.join(root, code)
         if not os.path.isdir(d): continue
-        levels.add(f"CLASS_{lv}")
-        for sc in SUBJ_ORDER:
+        done.add(cl)
+        lrows = [r for r in rows if r["level_code"] == code]
+        subj_codes = order or list(dict.fromkeys(r["subject_code"] for r in lrows))
+        for sc in subj_codes:
             f = os.path.join(d, f"{sc}.txt")
             if not os.path.exists(f): sys.exit(f"missing {f}")
             body = parse_primary(f)
-            sr = sorted([r for r in rows if r["level_code"] == code and r["subject_code"] == sc], key=lambda r: int(r["week"]))
-            short, icon = PRIMARY_SUBJ[sc]; sid = f"c{lv}_{short}"
+            sr = sorted([r for r in lrows if r["subject_code"] == sc], key=lambda r: int(r["week"]))
+            short, icon = sinfo(sc); sid = f"{pre}_{short}"
             units = []
             for r in sr:
                 if r["lesson_type"] == "Teaching" and r["unit_title"] not in units: units.append(r["unit_title"])
-            S.append(dict(id=sid, classLevel=f"CLASS_{lv}", name=sr[0]["subject_name"], iconKey=icon, colorHex=COLORS[icon],
-                          description="; ".join(u.split(":")[0] for u in units), examFocus=FOCUS[lv]))
-            term_lessons = {}
+            S.append(dict(id=sid, classLevel=cl, name=sr[0]["subject_name"], iconKey=icon, colorHex=COLORS[icon],
+                          description="; ".join(u.split(":")[0] for u in units), examFocus=focus))
+            term_lessons, written = {}, set()
             for r in sr:
                 w = int(r["week"]); lid = f"{sid}_w{w:02d}"
                 info = [f"Term: {r['term']} · Week {w}", f"Unit: {r['unit_title']}", f"Strand: {r['strand']}",
@@ -163,30 +173,42 @@ def build_primary(src):
                 for a, b in ((" themselves ", " myself "), (" their ", " my "), (" they ", " I "), (" them ", " them ")):
                     ob = ob.replace(a, b)
                 objs = [f"I can {ob.strip()}."]
-                if r["lesson_type"] == "Teaching":
+                if r["lesson_type"] in ("Teaching", "GCE Preparation"):
                     b = body.get(w)
                     if b is None: sys.exit(f"{f}: no content for week {w} ({r['lesson_title']})")
+                    written.add(w)
                     q = b["q"]
                     les = dict(id=lid, subjectId=sid, orderIndex=w, title=r["lesson_title"], minutes=int(r["minutes_per_period"] or 40),
                                objs=objs, concept="\n".join(b["c"]), example="\n".join(b["e"]), keys=info, mems=b["m"],
                                ex=b["x"], pq=q[0], po=q[1:], pa=0, pe=f"The correct answer is: {q[1]}.")
                     term_lessons.setdefault(r["term"], []).append(les)
-                    Q.append(dict(id=f"{sid}_q{w:02d}", lid=lid, subjectId=sid, classLevel=f"CLASS_{lv}",
-                                  board="FSLC" if lv == 6 else "CLASS_QUIZ", year=f"{r['term']} · Wk {w}", diff="Easy" if lv <= 2 else "Standard",
+                    Q.append(dict(id=f"{sid}_q{w:02d}", lid=lid, subjectId=sid, classLevel=cl,
+                                  board=board, year=f"{r['term']} · Wk {w}", diff=diff,
                                   t=q[0], o=q[1:], a=0, s=[f"Lesson: {r['lesson_title']}.", f"Answer: {q[1]}."], tip=b["m"][0]))
                 else:
-                    tl = term_lessons.get(r["term"], [])
-                    if not tl: sys.exit(f"{f}: evaluation week {w} has no lessons before it")
-                    first = tl[0]
+                    tl = term_lessons.get(r["term"], []) if r["lesson_type"] == "Evaluation" else [x for v in term_lessons.values() for x in v]
+                    if not tl: sys.exit(f"{f}: {r['lesson_type']} week {w} has no lessons before it")
+                    pick = tl if len(tl) <= 12 else tl[::max(1, len(tl) // 12)][:12]
+                    first = pick[0]
                     les = dict(id=lid, subjectId=sid, orderIndex=w, title=r["lesson_title"], minutes=int(r["minutes_per_period"] or 40),
-                               objs=objs, concept="Revise every lesson of this term. Read the points to memorise aloud, then do the exercise without looking at your notes.\nLessons covered: " + ", ".join(x["title"] for x in tl) + ".",
-                               example="\n".join(f"Week {x['orderIndex']} – {x['title']}: {x['mems'][0]}" for x in tl[:4]),
-                               keys=info, mems=[x["mems"][0] for x in tl], ex=[x["ex"][0] for x in tl],
+                               objs=objs, concept=("Revise every lesson of this term." if r["lesson_type"] == "Evaluation" else "Revise every lesson of the year.") + " Read the points to memorise aloud, then do the exercise without looking at your notes.\nLessons covered: " + ", ".join(x["title"] for x in tl) + ".",
+                               example="\n".join(f"Week {x['orderIndex']} – {x['title']}: {x['mems'][0]}" for x in pick[:4]),
+                               keys=info, mems=[x["mems"][0] for x in pick], ex=[x["ex"][0] for x in pick],
                                pq=first["pq"], po=list(first["po"]), pa=0, pe=first["pe"])
                 L.append(les)
-            extra = set(body) - {int(r["week"]) for r in sr if r["lesson_type"] == "Teaching"}
+            extra = set(body) - written
             if extra: sys.exit(f"{f}: content for unknown weeks {sorted(extra)}")
-    return S, L, Q, levels
+    return S, L, Q, done
+
+def build_primary(src):
+    lv = [(f"CL{n}", f"CLASS_{n}", f"c{n}", SUBJ_ORDER, lambda sc: PRIMARY_SUBJ[sc], FOCUS[n],
+           "FSLC" if n == 6 else "CLASS_QUIZ", "Easy" if n <= 2 else "Standard") for n in range(1, 7)]
+    return build_scheme(os.path.join(src, "primary", "curriculum_cm.csv"), os.path.join(src, "primary"), lv)
+
+def build_secondary(src):
+    lv = [(c, cl, pre, None, lambda sc: (sc.lower(), SEC_SUBJ[sc]), SEC_FOCUS[c], SEC_BOARD.get(c, "CLASS_QUIZ"),
+           "Hard" if c in ("LS", "US") else "Standard") for c, (cl, pre) in SEC_LEVELS.items()]
+    return build_scheme(os.path.join(src, "secondary", "curriculum_secondary.csv"), os.path.join(src, "secondary"), lv)
 
 def shuffle(opts, correct, key):
     """Deterministically shuffle answer options so the correct answer isn't always in the same place."""
@@ -200,6 +222,8 @@ def main():
     src, out = sys.argv[1], sys.argv[2]
     out_index = sys.argv[3] if len(sys.argv) > 3 else None
     S, L, Q, plevels = build_primary(src)
+    s2, l2, q2, slevels = build_secondary(src)
+    S += s2; L += l2; Q += q2; plevels |= slevels
     for f in sorted(glob.glob(os.path.join(src, "*.txt"))):
         s, l, q = parse(f)
         if s and all(x["classLevel"] in plevels for x in s): continue  # replaced by content/primary
