@@ -1,0 +1,563 @@
+@SUBJECT f3_math | FORM_3 | Mathematics | math | Quadratics, simultaneous equations, trigonometry, sets & probability. | Pre-O-Level
+@LESSON Simultaneous linear equations | 25
+OBJ: Solve two equations by elimination and substitution
+CONCEPT:
+Elimination: make the coefficients of one variable equal, then add or subtract the equations.
+Substitution: make one variable the subject of one equation and substitute into the other.
+EXAMPLE:
+2x + 3y = 13 and x − y = −1.
+From the second: x = y − 1. Substitute: 2(y − 1) + 3y = 13 → 5y = 15 → y = 3, x = 2.
+Word problem: 3 pens and 2 books cost 1 300 FCFA; 1 pen and 2 books cost 900 FCFA. Subtract → 2 pens = 400, pen = 200, book = 350 FCFA.
+KEY: Check your solution in BOTH equations.
+MEM: Same signs → subtract; different signs → add (elimination).
+PQ: Solve x + y = 10 and x − y = 4. Find x.
+PO: 3 | 6 | 7 | 14
+PA: 2
+PE: Adding: 2x = 14, x = 7 (y = 3).
+
+@LESSON Quadratic equations | 30
+OBJ: Solve quadratics by factorisation and formula
+CONCEPT:
+Standard form ax² + bx + c = 0.
+Factorisation: find two numbers that multiply to ac and add to b. If (x − p)(x − q) = 0, then x = p or x = q.
+Quadratic formula: x = [−b ± √(b² − 4ac)] / 2a. Discriminant b² − 4ac: > 0 two roots, = 0 one repeated root, < 0 no real roots.
+EXAMPLE:
+x² − 5x + 6 = 0 → (x − 2)(x − 3) = 0 → x = 2 or 3.
+2x² + 3x − 2 = 0: a=2, b=3, c=−2 → x = [−3 ± √(9 + 16)]/4 = (−3 ± 5)/4 → x = 1/2 or −2.
+KEY: Always rearrange to "= 0" first.
+MEM: x = [−b ± √(b² − 4ac)] / 2a.
+MEM: Difference of two squares: a² − b² = (a − b)(a + b).
+PQ: Solve x² − 9 = 0.
+PO: x = 9 | x = ±3 | x = 3 only | x = 81
+PA: 1
+PE: (x − 3)(x + 3) = 0 → x = ±3.
+
+@LESSON Trigonometry: SOH CAH TOA | 30
+OBJ: Use sine, cosine and tangent in right-angled triangles
+CONCEPT:
+For angle θ in a right-angled triangle: sin θ = opposite/hypotenuse; cos θ = adjacent/hypotenuse; tan θ = opposite/adjacent.
+Angle of elevation: looking up from the horizontal; angle of depression: looking down.
+Special values: sin 30° = 1/2, cos 60° = 1/2, tan 45° = 1, sin 60° = √3/2, cos 30° = √3/2.
+EXAMPLE:
+A student stands 20 m from a tree and the angle of elevation to the top is 35°. Height = 20 × tan 35° ≈ 20 × 0.700 = 14.0 m.
+KEY: Label the sides (O, A, H) relative to the given angle first.
+MEM: SOH CAH TOA.
+MEM: sin 30° = cos 60° = 0.5; tan 45° = 1.
+PQ: In a right triangle, opposite = 5 and hypotenuse = 10. Find θ.
+PO: 30° | 45° | 60° | 90°
+PA: 0
+PE: sin θ = 5/10 = 0.5 → θ = 30°.
+
+@LESSON Sets and probability | 25
+OBJ: Use Venn diagrams and calculate simple probabilities
+CONCEPT:
+n(A ∪ B) = n(A) + n(B) − n(A ∩ B). A′ is the complement of A.
+Probability P(E) = number of favourable outcomes ÷ total possible outcomes; 0 ≤ P ≤ 1. P(not E) = 1 − P(E).
+Independent events: P(A and B) = P(A) × P(B). Mutually exclusive: P(A or B) = P(A) + P(B).
+EXAMPLE:
+In a class of 40, 25 take Biology, 18 take Chemistry and 8 take both. n(B ∪ C) = 25 + 18 − 8 = 35, so 5 take neither.
+A bag has 3 red and 5 blue balls. P(red) = 3/8.
+KEY: "And" → multiply; "or" → add (for exclusive events).
+MEM: n(A ∪ B) = n(A) + n(B) − n(A ∩ B); P(not E) = 1 − P(E).
+PQ: A fair die is thrown. P(number greater than 4)?
+PO: 1/6 | 1/3 | 1/2 | 2/3
+PA: 1
+PE: 5 or 6 → 2/6 = 1/3.
+
+@Q CLASS_QUIZ | Form 3 Practice | Standard
+T: Factorise x² + 7x + 12.
+O: (x + 3)(x + 4) | (x + 2)(x + 6) | (x + 12)(x + 1) | (x − 3)(x − 4)
+A: 0
+S: Need two numbers: product 12, sum 7 → 3 and 4.
+S: x² + 7x + 12 = (x + 3)(x + 4).
+TIP: Expand to check.
+@Q CLASS_QUIZ | Form 3 Practice | Standard
+T: Two coins are tossed. P(two heads)?
+O: 1/2 | 1/4 | 1/3 | 3/4
+A: 1
+S: Outcomes: HH, HT, TH, TT.
+S: One favourable → 1/4.
+TIP: Or ½ × ½ = ¼.
+@Q CLASS_QUIZ | Form 3 Practice | Hard
+T: A ladder makes an angle of 60° with the ground and its foot is 3 m from the wall. Length of ladder?
+O: 1.5 m | 3 m | 6 m | 5.2 m
+A: 2
+S: cos 60° = adjacent/hypotenuse = 3/L.
+S: 0.5 = 3/L → L = 6 m.
+TIP: Foot distance is adjacent to the ground angle.
+@Q CLASS_QUIZ | Form 3 Practice | Standard
+T: The discriminant of x² + 4x + 4 = 0 is ...
+O: 0 | 8 | 32 | −4
+A: 0
+S: b² − 4ac = 16 − 16 = 0.
+S: One repeated root (x = −2).
+TIP: Perfect square → discriminant 0.
+
+@SUBJECT f3_eng | FORM_3 | English Language | english | Clauses, phrasal verbs, idioms, letters, reports & comprehension. | Pre-O-Level
+@LESSON Phrasal verbs and idioms | 25
+OBJ: Use common phrasal verbs and idioms correctly
+CONCEPT:
+A phrasal verb = verb + particle with a new meaning: give up (stop), look after (take care of), put off (postpone), call off (cancel), turn down (reject), bring up (raise a child / mention), carry out (perform), look forward to (anticipate with pleasure).
+Idioms: a blessing in disguise; to burn the midnight oil (study late); to beat about the bush (avoid the point); once in a blue moon (rarely); to let the cat out of the bag (reveal a secret).
+EXAMPLE:
+The match was called off because of rain. Candidates burn the midnight oil before the GCE.
+KEY: "Look forward to" is followed by -ing: I look forward to hearing from you.
+MEM: put off = postpone; call off = cancel; turn down = reject; give up = stop.
+PQ: The meeting has been ___ until next week.
+PO: put off | put up | put on | put out
+PA: 0
+PE: "put off" = postponed.
+
+@LESSON Report writing | 25
+OBJ: Write a formal report
+CONCEPT:
+A report gives facts to an authority. Layout: Title (TO, FROM, DATE, SUBJECT or a heading), introduction (purpose/terms of reference), findings in paragraphs (possibly with sub-headings), recommendations, conclusion, name and position.
+Use formal, objective, impersonal language; past tense for findings.
+EXAMPLE:
+REPORT ON THE STATE OF THE SCHOOL LIBRARY. To: The Principal. From: Library Prefect. Findings: 40% of the books are outdated; shelves are broken... Recommendations: acquire GCE syllabus-based texts; repair shelves.
+KEY: Separate findings from recommendations.
+MEM: Heading → Introduction → Findings → Recommendations → Conclusion → Name/position.
+PQ: Which language style suits a report?
+PO: Slang and jokes | Formal and objective | Poetic | Emotional
+PA: 1
+PE: Reports are factual and formal.
+
+@Q CLASS_QUIZ | Form 3 Practice | Standard
+T: "Once in a blue moon" means ...
+O: very often | very rarely | at night | in the rainy season
+A: 1
+S: The idiom means something happens very rarely.
+TIP: Learn idioms as whole units.
+@Q CLASS_QUIZ | Form 3 Practice | Standard
+T: The principal ___ my request for a transfer.
+O: turned down | turned up | turned in | turned over
+A: 0
+S: turn down = reject.
+TIP: turn up = arrive; turn in = submit.
+@Q CLASS_QUIZ | Form 3 Practice | Standard
+T: I look forward to ___ from you.
+O: hear | hearing | heard | be hearing
+A: 1
+S: "to" here is a preposition, so the verb takes -ing.
+TIP: Same for: object to, be used to.
+
+@SUBJECT f3_fr | FORM_3 | French | french | Conditionnel, subjonctif intro, relative pronouns & essays. | Bilingual Core
+@LESSON Le conditionnel présent et les phrases avec « si » | 25
+OBJ: Form the conditional and use si-clauses
+CONCEPT:
+Conditionnel = futur stem + imparfait endings: je parlerais, tu finirais, il serait, nous aurions, vous iriez, ils feraient.
+Si + présent → futur: Si tu travailles, tu réussiras.
+Si + imparfait → conditionnel: Si j'avais de l'argent, j'achèterais un ordinateur.
+EXAMPLE:
+Si j'étais ministre, je construirais des écoles dans tous les villages.
+KEY: Never put the conditional directly after "si".
+MEM: Si + imparfait → conditionnel; Si + présent → futur.
+PQ: Si j'avais le temps, je ___ (voyager).
+PO: voyagerai | voyagerais | voyageais | voyage
+PA: 1
+PE: Si + imparfait → conditionnel: voyagerais.
+
+@LESSON Les pronoms relatifs | 20
+OBJ: Use qui, que, dont, où
+CONCEPT:
+qui – subject: L'élève qui parle est mon frère.
+que – direct object: Le livre que je lis est intéressant.
+dont – replaces de + noun: Le professeur dont je parle est sévère.
+où – place or time: La ville où je suis né est Kumba. Le jour où…
+EXAMPLE:
+C'est l'application que nous utilisons pour réviser.
+KEY: que becomes qu' before a vowel.
+MEM: qui (sujet), que (COD), dont (de…), où (lieu/temps).
+PQ: Voici la maison ___ j'habite.
+PO: qui | que | dont | où
+PA: 3
+PE: Place → où.
+
+@Q CLASS_QUIZ | Form 3 Practice | Standard
+T: Nous ___ (aller) au cinéma si nous avions de l'argent.
+O: irons | irions | allons | allions
+A: 1
+S: Si + imparfait → conditionnel: irions.
+TIP: Futur stem ir- + -ions.
+@Q CLASS_QUIZ | Form 3 Practice | Standard
+T: C'est le film ___ tout le monde parle.
+O: qui | que | dont | où
+A: 2
+S: parler de → dont.
+TIP: Look for verbs with "de".
+@Q CLASS_QUIZ | Form 3 Practice | Standard
+T: L'homme ___ est venu hier est mon oncle.
+O: que | qui | dont | où
+A: 1
+S: The pronoun is the subject of "est venu" → qui.
+TIP: qui is followed directly by a verb.
+
+@SUBJECT f3_phys | FORM_3 | Physics | phys | Newton's laws, work-energy-power, waves, light & electricity. | Pre-O-Level
+@LESSON Newton's laws of motion | 30
+OBJ: State and apply Newton's three laws
+CONCEPT:
+1st law: A body stays at rest or moves with constant velocity unless a resultant force acts on it (inertia).
+2nd law: F = ma (resultant force = mass × acceleration).
+3rd law: For every action there is an equal and opposite reaction (on different bodies).
+Momentum p = mv (kg m/s); conserved in collisions when no external force acts.
+EXAMPLE:
+A 1 200 kg car accelerates at 2 m/s²: F = 1 200 × 2 = 2 400 N.
+Passengers jerk forward when a bus brakes suddenly (inertia) – wear seatbelts.
+KEY: Action–reaction pairs act on different objects, so they don't cancel.
+MEM: F = ma; p = mv.
+PQ: A resultant force of 30 N acts on a 6 kg mass. Acceleration?
+PO: 180 m/s² | 5 m/s² | 0.2 m/s² | 36 m/s²
+PA: 1
+PE: a = F/m = 30/6 = 5 m/s².
+
+@LESSON Work, energy and power | 30
+OBJ: Calculate work, kinetic and potential energy, and power
+CONCEPT:
+Work W = F × d (joules). Kinetic energy KE = ½mv². Gravitational potential energy PE = mgh. Energy is conserved: it changes form but is not created or destroyed.
+Power P = work/time (watts). Efficiency = useful output/total input × 100%.
+EXAMPLE:
+A 50 kg student climbs 4 m of stairs in 8 s. Work = mgh = 50 × 10 × 4 = 2 000 J. Power = 2 000/8 = 250 W.
+A 2 kg stone dropped from 5 m: PE lost = 100 J → just before landing v = √(2 × 100/2) = 10 m/s.
+KEY: 1 kWh = 3.6 × 10⁶ J (unit used on ENEO electricity bills).
+MEM: W = Fd; KE = ½mv²; PE = mgh; P = W/t.
+PQ: KE of a 4 kg mass moving at 3 m/s?
+PO: 6 J | 12 J | 18 J | 36 J
+PA: 2
+PE: ½ × 4 × 3² = 18 J.
+
+@LESSON Current electricity: Ohm's law | 30
+OBJ: Apply Ohm's law to series and parallel circuits
+CONCEPT:
+Current I (amperes, ammeter in series); potential difference V (volts, voltmeter in parallel); resistance R (ohms).
+Ohm's law: V = IR (at constant temperature).
+Series: R = R₁ + R₂; same current everywhere. Parallel: 1/R = 1/R₁ + 1/R₂; same p.d. across each branch.
+Electrical power P = VI = I²R; energy = Pt.
+EXAMPLE:
+6 Ω and 3 Ω in parallel: 1/R = 1/6 + 1/3 = 1/2 → R = 2 Ω. With 12 V: I = 6 A.
+A 60 W bulb on for 5 h uses 0.3 kWh.
+KEY: Parallel resistance is always less than the smallest resistor.
+MEM: V = IR; series R = R₁+R₂; parallel 1/R = 1/R₁+1/R₂; P = VI.
+PQ: A 12 V battery drives current through a 4 Ω resistor. Current?
+PO: 48 A | 3 A | 0.33 A | 16 A
+PA: 1
+PE: I = V/R = 12/4 = 3 A.
+
+@LESSON Waves and light | 25
+OBJ: Use the wave equation and laws of reflection/refraction
+CONCEPT:
+Wave speed v = fλ. Transverse waves (light, water waves) vibrate perpendicular to travel; longitudinal (sound) vibrate parallel.
+Reflection: angle of incidence = angle of reflection. Refraction: light bends when it changes medium; refractive index n = sin i / sin r = speed in vacuum / speed in medium.
+Total internal reflection occurs when light goes from dense to less dense medium at angles greater than the critical angle (used in optical fibres).
+EXAMPLE:
+A radio station broadcasts at 100 MHz; λ = v/f = 3 × 10⁸ / 1 × 10⁸ = 3 m.
+KEY: Electromagnetic waves travel at 3 × 10⁸ m/s in vacuum.
+MEM: v = fλ; n = sin i / sin r; i = r for reflection.
+PQ: A wave has frequency 50 Hz and wavelength 4 m. Speed?
+PO: 12.5 m/s | 54 m/s | 200 m/s | 0.08 m/s
+PA: 2
+PE: v = fλ = 50 × 4 = 200 m/s.
+
+@Q CLASS_QUIZ | Form 3 Practice | Standard
+T: Two 4 Ω resistors in series are connected to 16 V. Current?
+O: 1 A | 2 A | 4 A | 8 A
+A: 1
+S: R = 4 + 4 = 8 Ω.
+S: I = 16/8 = 2 A.
+TIP: Add resistances in series.
+@Q CLASS_QUIZ | Form 3 Practice | Standard
+T: Which law explains why a gun recoils when fired?
+O: Newton's 1st law | Newton's 2nd law | Newton's 3rd law | Ohm's law
+A: 2
+S: The bullet is pushed forward; the gun is pushed back equally.
+TIP: Action and reaction.
+@Q CLASS_QUIZ | Form 3 Practice | Standard
+T: A motor does 6 000 J of work in 30 s. Its power is ...
+O: 200 W | 180 000 W | 20 W | 6 030 W
+A: 0
+S: P = W/t = 6 000/30 = 200 W.
+TIP: Watts = joules per second.
+
+@SUBJECT f3_chem | FORM_3 | Chemistry | chem | Bonding, formulae & equations, the mole, rates & electrolysis basics. | Pre-O-Level
+@LESSON Chemical bonding | 25
+OBJ: Explain ionic and covalent bonding
+CONCEPT:
+Ionic bonding: transfer of electrons from metal to non-metal, forming oppositely charged ions (Na⁺Cl⁻). Ionic compounds: high melting points, conduct when molten or dissolved, often soluble in water.
+Covalent bonding: sharing of electron pairs between non-metals (H₂O, CH₄, CO₂). Simple molecular substances: low melting points, don't conduct. Giant covalent (diamond, graphite, SiO₂): very high melting points.
+Metallic bonding: positive ions in a sea of delocalised electrons – conduct electricity.
+EXAMPLE:
+Mg (2.8.2) gives 2 electrons to O (2.6) → Mg²⁺O²⁻.
+KEY: Graphite conducts because of delocalised electrons; diamond does not.
+MEM: Ionic = transfer (metal + non-metal); Covalent = sharing (non-metals).
+PQ: Which compound is covalent?
+PO: NaCl | MgO | CH₄ | CaCl₂
+PA: 2
+PE: Carbon and hydrogen are non-metals – they share electrons.
+
+@LESSON Formulae, equations and the mole | 30
+OBJ: Write balanced equations and use moles
+CONCEPT:
+Valencies: Na, K, H, Cl, OH⁻, NO₃⁻ = 1; Mg, Ca, Zn, O, SO₄²⁻, CO₃²⁻ = 2; Al, Fe³⁺, PO₄³⁻ = 3. Swap valencies to get formulae (Al₂O₃).
+Balance equations by changing coefficients, never subscripts.
+Mole: amount containing 6.02 × 10²³ particles (Avogadro constant). n = mass/Mr. Gas volume at room temperature and pressure: 24 dm³/mol.
+EXAMPLE:
+2H₂ + O₂ → 2H₂O.
+Mr of CaCO₃ = 40 + 12 + 48 = 100. 25 g = 0.25 mol.
+KEY: Conservation of mass: atoms on both sides must balance.
+MEM: n = m/Mr; Avogadro 6.02 × 10²³; molar gas volume 24 dm³ (r.t.p.).
+PQ: How many moles in 8 g of oxygen gas O₂ (O = 16)?
+PO: 0.25 | 0.5 | 2 | 4
+PA: 0
+PE: Mr(O₂) = 32; 8/32 = 0.25 mol.
+
+@LESSON Rates of reaction | 25
+OBJ: State factors that affect reaction rates
+CONCEPT:
+Rate increases with: higher temperature (particles move faster, more successful collisions), higher concentration/pressure, larger surface area (powder vs lumps), and catalysts (lower activation energy, not used up).
+Measure rate by gas volume over time or loss of mass.
+EXAMPLE:
+Marble chips + HCl → CO₂. Powdered marble reacts faster than lumps. MnO₂ catalyses decomposition of hydrogen peroxide.
+KEY: Food in a fridge spoils more slowly because rates fall at low temperature.
+MEM: Temperature, concentration, surface area, catalyst.
+PQ: Why does powdered chalk react faster with acid than a lump?
+PO: Higher temperature | Larger surface area | It is a catalyst | Less mass
+PA: 1
+PE: More exposed particles → more collisions.
+
+@Q CLASS_QUIZ | Form 3 Practice | Standard
+T: The formula of aluminium sulphate is ...
+O: AlSO₄ | Al₂(SO₄)₃ | Al₃(SO₄)₂ | Al(SO₄)₃
+A: 1
+S: Al³⁺ and SO₄²⁻.
+S: Swap valencies: Al₂(SO₄)₃.
+TIP: Brackets around polyatomic ions.
+@Q CLASS_QUIZ | Form 3 Practice | Standard
+T: Calculate the Mr of H₂SO₄ (H=1, S=32, O=16).
+O: 49 | 96 | 98 | 66
+A: 2
+S: 2(1) + 32 + 4(16) = 98.
+TIP: Multiply each atom by its count.
+@Q CLASS_QUIZ | Form 3 Practice | Standard
+T: A catalyst speeds up a reaction by ...
+O: raising temperature | lowering activation energy | increasing concentration | being used up
+A: 1
+S: It provides a pathway with lower activation energy.
+TIP: Catalysts are unchanged at the end.
+
+@SUBJECT f3_bio | FORM_3 | Biology | bio | Respiration, transport, excretion, coordination & reproduction. | Pre-O-Level
+@LESSON Respiration | 25
+OBJ: Compare aerobic and anaerobic respiration
+CONCEPT:
+Aerobic: glucose + oxygen → carbon dioxide + water + much energy (C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy), in mitochondria.
+Anaerobic in yeast: glucose → ethanol + carbon dioxide + little energy (used in brewing and bread).
+Anaerobic in muscles: glucose → lactic acid + little energy; causes fatigue and oxygen debt.
+EXAMPLE:
+Palm wine ferments because yeasts respire anaerobically, producing ethanol and CO₂ bubbles.
+KEY: Lime water turns milky with CO₂.
+MEM: Aerobic: glucose + O₂ → CO₂ + H₂O + energy. Yeast: glucose → ethanol + CO₂.
+PQ: Which product of anaerobic respiration causes muscle cramps?
+PO: Ethanol | Lactic acid | Carbon dioxide | Water
+PA: 1
+PE: Lactic acid builds up in muscles.
+
+@LESSON Transport in humans | 30
+OBJ: Describe the heart, blood and blood vessels
+CONCEPT:
+Double circulation: right side of heart pumps deoxygenated blood to lungs (pulmonary artery); left side pumps oxygenated blood to body (aorta). Left ventricle wall is thickest.
+Blood: red cells (haemoglobin carries O₂, no nucleus), white cells (phagocytes engulf germs, lymphocytes make antibodies), platelets (clotting), plasma (carries dissolved food, CO₂, hormones, urea).
+Arteries: thick elastic walls, high pressure. Veins: valves, low pressure. Capillaries: one cell thick – exchange.
+EXAMPLE:
+Sickle cell anaemia, common in Cameroon, is inherited; abnormal red cells block capillaries causing pain crises.
+KEY: Pulmonary vein is the only vein carrying oxygenated blood.
+MEM: Vena cava → right atrium → right ventricle → pulmonary artery → lungs → pulmonary vein → left atrium → left ventricle → aorta.
+PQ: Which blood cells make antibodies?
+PO: Red cells | Platelets | Lymphocytes | Phagocytes
+PA: 2
+PE: Lymphocytes produce antibodies.
+
+@LESSON Human reproduction and health | 25
+OBJ: Describe the reproductive systems and menstrual cycle
+CONCEPT:
+Male: testes (sperm and testosterone), sperm duct, prostate, urethra, penis. Female: ovaries (eggs, oestrogen, progesterone), oviduct (fertilisation site), uterus (implantation), cervix, vagina.
+Menstrual cycle ~28 days: menstruation days 1–5; ovulation around day 14.
+Placenta exchanges food, O₂, CO₂ and wastes between mother and foetus; also blocks many germs. STIs: gonorrhoea, syphilis, HIV – prevention by abstinence, faithfulness, condoms; treat early.
+EXAMPLE:
+Antenatal visits help detect anaemia, HIV and malaria in pregnancy to protect the baby.
+KEY: Fertilisation happens in the oviduct (fallopian tube).
+MEM: Ovulation ~day 14; fertilisation – oviduct; implantation – uterus.
+PQ: Where does fertilisation normally occur?
+PO: Uterus | Ovary | Oviduct | Vagina
+PA: 2
+PE: Sperm meets the egg in the oviduct.
+
+@Q CLASS_QUIZ | Form 3 Practice | Standard
+T: Which chamber of the heart has the thickest wall?
+O: Right atrium | Left atrium | Right ventricle | Left ventricle
+A: 3
+S: It pumps blood to the whole body at high pressure.
+TIP: Left = whole body = thickest.
+@Q CLASS_QUIZ | Form 3 Practice | Standard
+T: Yeast is used in bread-making because it produces ...
+O: oxygen | carbon dioxide | lactic acid | starch
+A: 1
+S: CO₂ from fermentation makes dough rise.
+TIP: Ethanol evaporates during baking.
+@Q CLASS_QUIZ | Form 3 Practice | Standard
+T: The function of platelets is ...
+O: carrying oxygen | fighting germs | blood clotting | carrying urea
+A: 2
+S: Platelets help form clots at wounds.
+TIP: Red cells – O₂; white cells – defence.
+
+@SUBJECT f3_ict | FORM_3 | Computer Science | ict | Algorithms, flowcharts, pseudocode, networks & databases. | Pre-O-Level
+@LESSON Algorithms, flowcharts and pseudocode | 30
+OBJ: Represent solutions with flowcharts and pseudocode
+CONCEPT:
+An algorithm is a finite sequence of steps to solve a problem. Properties: finite, definite, has input and output, effective.
+Flowchart symbols: oval (start/stop), parallelogram (input/output), rectangle (process), diamond (decision), arrows (flow).
+Control structures: sequence, selection (IF … THEN … ELSE), iteration (FOR, WHILE, REPEAT … UNTIL).
+EXAMPLE:
+Pseudocode to find the average of 3 marks:
+INPUT a, b, c
+avg ← (a + b + c) / 3
+IF avg >= 10 THEN OUTPUT "Pass" ELSE OUTPUT "Fail" ENDIF
+KEY: A decision diamond has exactly two exits: Yes/No.
+MEM: Oval – start/stop; Parallelogram – I/O; Rectangle – process; Diamond – decision.
+PQ: Which flowchart symbol represents a decision?
+PO: Oval | Rectangle | Diamond | Parallelogram
+PA: 2
+PE: Diamonds ask yes/no questions.
+
+@LESSON Computer networks | 25
+OBJ: Describe network types, topologies and devices
+CONCEPT:
+LAN (local area – school lab), MAN (city), WAN (wide area – the Internet). PAN (Bluetooth).
+Topologies: bus, star (central switch – most common), ring, mesh.
+Devices: switch (connects devices in a LAN), router (connects networks, routes packets), modem, wireless access point, NIC.
+IP address identifies a device (IPv4 e.g. 192.168.1.10). Advantages: sharing files, printers and Internet; disadvantages: viruses spread, security risks.
+EXAMPLE:
+ELIYSCHOOL's Study Hub connects phones on the same Wi-Fi hotspot – a small wireless LAN – using their IPv4 addresses.
+KEY: In a star topology, failure of one cable affects only one computer.
+MEM: LAN < MAN < WAN. Router connects networks; switch connects devices.
+PQ: Which device connects a school LAN to the Internet?
+PO: Switch | Router | Monitor | Hub
+PA: 1
+PE: A router forwards traffic between networks.
+
+@Q CLASS_QUIZ | Form 3 Practice | Standard
+T: Which control structure repeats instructions?
+O: Sequence | Selection | Iteration | Declaration
+A: 2
+S: Iteration = loops (FOR, WHILE, REPEAT).
+TIP: Selection = IF.
+@Q CLASS_QUIZ | Form 3 Practice | Standard
+T: The Internet is an example of a ...
+O: PAN | LAN | MAN | WAN
+A: 3
+S: It spans the whole world.
+TIP: WAN = wide area.
+@Q CLASS_QUIZ | Form 3 Practice | Hard
+T: What is output? x ← 1; FOR i ← 1 TO 4: x ← x × 2; NEXT; OUTPUT x
+O: 8 | 16 | 4 | 32
+A: 1
+S: Loop runs 4 times doubling x: 2, 4, 8, 16.
+TIP: Trace with a table.
+
+@SUBJECT f3_econ | FORM_3 | Economics | econ | Basic concepts, demand & supply, production & money. | Pre-O-Level
+@LESSON Scarcity, choice and opportunity cost | 20
+OBJ: Explain the basic economic problem
+CONCEPT:
+Human wants are unlimited but resources (land, labour, capital, entrepreneurship) are scarce. This forces choice.
+Opportunity cost is the next best alternative forgone.
+Scale of preference: a list of wants in order of importance.
+Basic questions: What to produce? How to produce? For whom to produce?
+EXAMPLE:
+Ngum has 10 000 FCFA. She buys textbooks instead of new shoes. The opportunity cost is the shoes.
+KEY: Opportunity cost is the forgone alternative, not money.
+MEM: Factors of production: land (rent), labour (wages), capital (interest), entrepreneur (profit).
+PQ: A farmer uses land for cocoa instead of maize. The opportunity cost is ...
+PO: the cocoa | the maize | the land | the money
+PA: 1
+PE: The maize is the next best alternative given up.
+
+@LESSON Demand and supply | 30
+OBJ: Explain the laws of demand and supply and equilibrium
+CONCEPT:
+Law of demand: the higher the price, the lower the quantity demanded (ceteris paribus) – downward-sloping curve.
+Law of supply: the higher the price, the more is supplied – upward-sloping curve.
+Equilibrium price: where demand equals supply. Excess demand → price rises; excess supply → price falls.
+Shifts: demand shifts with income, tastes, prices of related goods, population; supply shifts with costs, technology, weather, taxes.
+EXAMPLE:
+Good harvest of tomatoes in Foumbot → supply shifts right → price falls in Douala markets.
+KEY: A change in price causes movement ALONG the curve; other factors SHIFT the curve.
+MEM: Price ↑ → Qd ↓, Qs ↑. Equilibrium: Qd = Qs.
+PQ: A bad harvest will usually cause the price of maize to ...
+PO: fall | rise | stay the same | become zero
+PA: 1
+PE: Supply falls (shifts left), so price rises.
+
+@Q CLASS_QUIZ | Form 3 Practice | Standard
+T: The reward for capital is ...
+O: rent | wages | interest | profit
+A: 2
+S: Capital earns interest.
+TIP: Land–rent, labour–wages, entrepreneur–profit.
+@Q CLASS_QUIZ | Form 3 Practice | Standard
+T: Which will shift the demand curve for bread to the right?
+O: Fall in the price of bread | Rise in consumers' incomes | Rise in flour prices | New tax on bakers
+A: 1
+S: Higher income raises demand at every price (normal good).
+TIP: Price changes cause movements, not shifts.
+@Q CLASS_QUIZ | Form 3 Practice | Standard
+T: Money serving as a "medium of exchange" means it ...
+O: stores value | is used to buy and sell | measures value | settles future debts
+A: 1
+S: It removes the need for barter.
+TIP: Four functions: medium of exchange, measure of value, store of value, standard of deferred payment.
+
+@SUBJECT f3_lit | FORM_3 | Literature in English | lit | Genres, literary devices, poetry & prose appreciation. | Pre-O-Level
+@LESSON Literary genres and devices | 25
+OBJ: Identify the three genres and common figures of speech
+CONCEPT:
+Genres: prose (novels, short stories), drama (plays – dialogue, acts, scenes), poetry (verse, rhythm, imagery).
+Devices: simile (comparison with like/as), metaphor (direct comparison), personification (human qualities to non-human), hyperbole (exaggeration), alliteration (repeated initial consonants), onomatopoeia (sound words), irony, symbolism, imagery.
+EXAMPLE:
+"The wind whispered through the palm trees" – personification. "She is as brave as a lion" – simile. "Time is money" – metaphor.
+KEY: In answers, name the device, quote the example and explain its effect.
+MEM: Simile (like/as), Metaphor (is), Personification (human traits), Hyperbole (exaggeration).
+PQ: "The classroom was a zoo." This is a ...
+PO: simile | metaphor | personification | alliteration
+PA: 1
+PE: Direct comparison without like/as.
+
+@LESSON Writing a literature essay | 25
+OBJ: Structure a critical answer on a set text
+CONCEPT:
+Introduction: answer the question directly and name the text/author. Body: each paragraph makes one point → supports it with brief quotation or reference → explains how it answers the question (PEE: Point, Evidence, Explanation). Conclusion: summarise your argument.
+Discuss themes (e.g. colonialism, corruption, tradition vs modernity), characterisation, setting and style.
+EXAMPLE:
+Question: How is greed presented? Point: The chief's greed destroys the village. Evidence: brief quote. Explanation: shows the author's criticism of corrupt leadership.
+KEY: Retelling the story without analysis earns few marks.
+MEM: PEE: Point – Evidence – Explanation.
+PQ: In PEE, the "E" for evidence is usually ...
+PO: your opinion | a quotation or reference | the conclusion | a summary
+PA: 1
+PE: Evidence comes from the text.
+
+@Q CLASS_QUIZ | Form 3 Practice | Standard
+T: "Buzz", "bang" and "hiss" are examples of ...
+O: alliteration | onomatopoeia | irony | metaphor
+A: 1
+S: The words imitate sounds.
+TIP: Onomatopoeia = sound words.
+@Q CLASS_QUIZ | Form 3 Practice | Standard
+T: "I've told you a million times!" is an example of ...
+O: hyperbole | simile | personification | symbolism
+A: 0
+S: Deliberate exaggeration.
+TIP: Hyperbole adds emphasis.
+@Q CLASS_QUIZ | Form 3 Practice | Easy
+T: A play is divided into ...
+O: chapters | stanzas | acts and scenes | paragraphs
+A: 2
+S: Drama uses acts and scenes.
+TIP: Poems have stanzas; novels have chapters.

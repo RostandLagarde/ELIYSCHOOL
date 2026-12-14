@@ -1,0 +1,771 @@
+@SUBJECT f5_math | FORM_5 | Mathematics (0570) | math | GCE revision: vectors, transformations, loci, statistics & calculus of graphs. | GCE O-Level Exam
+@LESSON Vectors | 30
+OBJ: Add vectors and find magnitudes
+CONCEPT:
+A vector has magnitude and direction, written as a column (x over y) or AB→.
+Magnitude |(x, y)| = √(x² + y²). AB→ = OB→ − OA→. Parallel vectors are multiples of each other.
+Midpoint M of AB: OM→ = ½(OA→ + OB→).
+EXAMPLE:
+A(1, 2), B(4, 6): AB→ = (3, 4); |AB| = √(9 + 16) = 5.
+If a = (2, −1) and b = (1, 3): 2a + b = (5, 1).
+KEY: AB→ = −BA→.
+MEM: |v| = √(x² + y²); AB→ = b − a.
+PQ: Find |(6, 8)|.
+PO: 14 | 10 | 48 | 2
+PA: 1
+PE: √(36 + 64) = √100 = 10.
+
+@LESSON Transformations | 30
+OBJ: Describe reflections, rotations, translations and enlargements
+CONCEPT:
+Translation: slide by a vector. Reflection: in a mirror line (y = x maps (a, b) → (b, a); x-axis maps (a, b) → (a, −b)). Rotation: centre, angle, direction (90° anticlockwise about O: (a, b) → (−b, a)). Enlargement: centre and scale factor k (lengths × k, area × k²; negative k inverts).
+EXAMPLE:
+Enlargement scale factor 3 of a triangle of area 4 cm² → image area 36 cm².
+Rotation of (2, 5) by 180° about O → (−2, −5).
+KEY: Fully describe a transformation: type + all details (centre, angle, direction, factor, vector, line).
+MEM: Reflection in y = x: (a, b) → (b, a). Rotation 90° ACW: (a, b) → (−b, a). Area factor = k².
+PQ: Reflect (3, −2) in the y-axis.
+PO: (3, 2) | (−3, −2) | (−2, 3) | (−3, 2)
+PA: 1
+PE: The y-axis changes the sign of x only.
+
+@LESSON Cumulative frequency and statistics | 30
+OBJ: Draw ogives and find median and quartiles
+CONCEPT:
+Cumulative frequency is a running total. Plot against upper class boundaries to get an ogive (S-curve).
+Median at n/2; lower quartile Q₁ at n/4; upper quartile Q₃ at 3n/4. Interquartile range = Q₃ − Q₁.
+Histograms with unequal class widths use frequency density = frequency ÷ class width.
+Mean from grouped data uses class mid-points: Σfx/Σf.
+EXAMPLE:
+For 80 candidates: median is read at 40, Q₁ at 20, Q₃ at 60.
+KEY: Plot cumulative frequency at the UPPER boundary.
+MEM: Q₁ = n/4, Median = n/2, Q₃ = 3n/4, IQR = Q₃ − Q₁. Frequency density = f ÷ width.
+PQ: Q₃ = 64 and Q₁ = 41. The interquartile range is ...
+PO: 105 | 23 | 52.5 | 41
+PA: 1
+PE: 64 − 41 = 23.
+
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: A triangle is enlarged by scale factor −2. Its area is multiplied by ...
+O: −2 | 2 | 4 | −4
+A: 2
+S: Area factor = k² = (−2)² = 4.
+TIP: Negative k inverts but area factor is positive.
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: If p = (3, −4), find |p|.
+O: 1 | 5 | 7 | 25
+A: 1
+S: √(9 + 16) = 5.
+TIP: Square both components, add, root.
+@Q GCE_O_LEVEL | O-Level style | Hard
+T: Simple interest of 4 800 FCFA was earned on 20 000 FCFA in 3 years. The rate is ...
+O: 6% | 8% | 12% | 24%
+A: 1
+S: R = 100I/(PT) = 100 × 4 800/(20 000 × 3).
+S: R = 8%.
+TIP: Rearrange I = PRT/100.
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: Rotate (4, 1) through 90° anticlockwise about the origin.
+O: (−1, 4) | (1, −4) | (−4, −1) | (4, −1)
+A: 0
+S: (a, b) → (−b, a).
+S: (4, 1) → (−1, 4).
+TIP: Sketch to check.
+
+@SUBJECT f5_addmath | FORM_5 | Additional Math (0575) | math | Integration, trigonometric identities, permutations & kinematics. | GCE O-Level Exam
+@LESSON Integration | 30
+OBJ: Integrate polynomials and find areas under curves
+CONCEPT:
+Integration reverses differentiation: ∫xⁿ dx = xⁿ⁺¹/(n + 1) + C (n ≠ −1).
+Definite integral ∫ₐᵇ f(x) dx = F(b) − F(a) gives the area between the curve and x-axis.
+Kinematics: v = ds/dt, a = dv/dt; s = ∫v dt, v = ∫a dt.
+EXAMPLE:
+∫(3x² + 4x) dx = x³ + 2x² + C.
+Area under y = x² from 0 to 3 = [x³/3]₀³ = 9 square units.
+KEY: Don't forget + C for indefinite integrals.
+MEM: ∫xⁿ dx = xⁿ⁺¹/(n+1) + C.
+PQ: Evaluate ∫₁² 2x dx.
+PO: 2 | 3 | 4 | 1
+PA: 1
+PE: [x²]₁² = 4 − 1 = 3.
+
+@LESSON Permutations and combinations | 25
+OBJ: Count arrangements and selections
+CONCEPT:
+n! = n × (n − 1) × … × 1; 0! = 1.
+Permutations (order matters): ⁿPᵣ = n!/(n − r)!.
+Combinations (order does not matter): ⁿCᵣ = n!/[r!(n − r)!].
+EXAMPLE:
+Arrange the letters of CAMEROON: 8!/(2!) = 20 160 (two O's).
+Choose 3 prefects from 10 students: ¹⁰C₃ = 120. Elect a president, secretary and treasurer from 10: ¹⁰P₃ = 720.
+KEY: Positions/ranks → permutation; committees/groups → combination.
+MEM: ⁿPᵣ = n!/(n−r)!; ⁿCᵣ = n!/(r!(n−r)!).
+PQ: ⁵C₂ = ?
+PO: 10 | 20 | 5 | 60
+PA: 0
+PE: 5!/(2!3!) = 10.
+
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: Find ∫(6x² − 2) dx.
+O: 12x + C | 2x³ − 2x + C | 6x³ − 2x + C | 3x² − 2 + C
+A: 1
+S: 6x³/3 = 2x³; −2 → −2x.
+S: Answer: 2x³ − 2x + C.
+TIP: Increase power by 1, divide by new power.
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: In how many ways can 4 books be arranged on a shelf?
+O: 4 | 16 | 24 | 12
+A: 2
+S: 4! = 24.
+TIP: All items arranged → n!.
+@Q GCE_O_LEVEL | O-Level style | Hard
+T: A particle's velocity is v = 3t² m/s. Distance travelled from t = 0 to t = 2 s?
+O: 6 m | 8 m | 12 m | 24 m
+A: 1
+S: s = ∫₀² 3t² dt = [t³]₀².
+S: = 8 m.
+TIP: Distance = area under v–t graph.
+
+@SUBJECT f5_eng | FORM_5 | English Language (0530) | english | Exam drills: grammar, vocabulary, comprehension, summary & essays. | GCE O-Level Exam
+@LESSON Common errors in Cameroonian English | 25
+OBJ: Avoid frequent grammar and usage errors in the GCE
+CONCEPT:
+Non-standard → standard: "I am coming" (when leaving) → "I'll be back"; "He borrowed me a pen" → "He lent me a pen"; "discuss about" → "discuss"; "Let's go and come" → "Let's go"; "I don't know how to drive a car" (correct); "on the light" → "switch on the light"; "it's paining me" → "it hurts"; "He is my senior brother" → "He is my elder/older brother"; "Where is the toilet?" (fine), "cover the book" ok; "pass by" vs "pass".
+Prepositions: married to (not with), congratulate on, accuse of, different from, interested in, arrive at/in.
+EXAMPLE:
+Wrong: "Can you borrow me your dictionary?" Right: "Can you lend me your dictionary?"
+KEY: borrow = take; lend = give.
+MEM: borrow FROM, lend TO; discuss (no "about"); married TO; congratulate ON; accused OF.
+PQ: Choose the correct sentence.
+PO: She is married with a doctor. | She is married to a doctor. | She married with a doctor. | She is married at a doctor.
+PA: 1
+PE: The standard collocation is "married to".
+
+@LESSON Summary at O-Level | 25
+OBJ: Score full marks in the summary question
+CONCEPT:
+1) Underline the key words in the question (e.g. "the problems faced by fishermen"). 2) Pick only relevant points. 3) Write points in your own words, in one paragraph (or numbered if asked), within the word limit. 4) Count words. Introductory sentences and examples waste words.
+EXAMPLE:
+Passage point: "The ever-rising cost of outboard engine fuel has made many fishermen abandon their trade." Summary: "Fuel costs are high."
+KEY: One point = one short sentence/phrase.
+MEM: Question focus → relevant points → own words → within limit.
+PQ: Which is the best summary of: "Many young people leave the villages for the cities in search of jobs that are often non-existent"?
+PO: Young people go to cities. | Youths migrate to towns seeking scarce jobs. | Cities are big. | Villages have no young people.
+PA: 1
+PE: It keeps the whole idea briefly in new words.
+
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: Could you ___ me 500 francs until tomorrow?
+O: borrow | lend | loan from | borrowed
+A: 1
+S: The speaker asks the listener to give temporarily → lend.
+TIP: borrow from, lend to.
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: We discussed ___ the matter yesterday.
+O: about | on | over | (no word needed)
+A: 3
+S: "discuss" is transitive: we discussed the matter.
+TIP: But "a discussion about" is correct.
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: The principal congratulated her ___ her success.
+O: for | on | with | at
+A: 1
+S: congratulate someone on something.
+TIP: Learn verb + preposition pairs.
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: Choose the word opposite in meaning to "scarce".
+O: rare | abundant | expensive | small
+A: 1
+S: scarce = in short supply; abundant = plentiful.
+TIP: Check the word class matches.
+
+@SUBJECT f5_fr | FORM_5 | French (0545) | french | GCE French: grammar, compréhension, expression écrite & traduction. | GCE O-Level Exam
+@LESSON Le subjonctif présent | 25
+OBJ: Form and use the present subjunctive
+CONCEPT:
+Formation: stem of ils (présent) + -e, -es, -e, -ions, -iez, -ent: ils finissent → que je finisse.
+Irregular: être (que je sois, que nous soyons), avoir (que j'aie), aller (que j'aille), faire (que je fasse), pouvoir (que je puisse), savoir (que je sache).
+Used after: il faut que, vouloir que, avant que, pour que, bien que, je doute que, il est important que.
+EXAMPLE:
+Il faut que tu fasses tes devoirs. Je veux que vous soyez à l'heure. Bien qu'il pleuve, nous sortons.
+KEY: After "après que" use the indicative, not the subjunctive.
+MEM: Il faut que + subjonctif. être → sois; avoir → aie; faire → fasse; aller → aille.
+PQ: Il faut que nous ___ (partir) tôt.
+PO: partons | partions | partirons | partirions
+PA: 1
+PE: Subjunctive nous-form: partions.
+
+@LESSON La traduction anglais–français | 25
+OBJ: Avoid common translation traps
+CONCEPT:
+Faux amis (false friends): actuellement = currently (not actually); librairie = bookshop (library = bibliothèque); sensible = sensitive (sensible = raisonnable); assister à = attend; rester = stay; éventuellement = possibly; journée = day.
+Structures: "I have been living here for 3 years" = J'habite ici depuis 3 ans (présent + depuis). "I have just eaten" = Je viens de manger.
+EXAMPLE:
+"She is currently at the library." → Elle est actuellement à la bibliothèque.
+KEY: depuis + present tense for actions still continuing.
+MEM: librairie = bookshop; bibliothèque = library; actuellement = currently; venir de = to have just.
+PQ: "I have just arrived" is ...
+PO: Je suis juste arrivé. | Je viens d'arriver. | J'ai juste arrivé. | Je vais arriver.
+PA: 1
+PE: venir de + infinitive = to have just.
+
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: Je veux que tu ___ (être) sage.
+O: es | sois | seras | étais
+A: 1
+S: vouloir que + subjonctif: que tu sois.
+TIP: être → sois, soit, soyons.
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: "Bibliothèque" in English is ...
+O: bookshop | library | bible | office
+A: 1
+S: bibliothèque = library.
+TIP: librairie = bookshop.
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: "We have been studying French for 5 years." →
+O: Nous avons étudié le français pour 5 ans. | Nous étudions le français depuis 5 ans. | Nous étudierons le français 5 ans. | Nous étudiions le français il y a 5 ans.
+A: 1
+S: Ongoing action → présent + depuis.
+TIP: Don't translate "have been" literally.
+
+@SUBJECT f5_phys | FORM_5 | Physics (0580) | phys | Radioactivity, electronics, optics, waves & revision of mechanics. | GCE O-Level Exam
+@LESSON Radioactivity | 30
+OBJ: Describe alpha, beta and gamma radiation and half-life
+CONCEPT:
+Alpha (α): helium nucleus, +2 charge, most ionising, stopped by paper. Beta (β): fast electron, −1, stopped by a few mm of aluminium. Gamma (γ): electromagnetic wave, no charge, least ionising, reduced by thick lead/concrete.
+Half-life: time for half the radioactive nuclei (or activity) to decay.
+Alpha decay: mass number −4, atomic number −2. Beta decay: mass number unchanged, atomic number +1.
+Uses: medical tracers and radiotherapy, sterilising, thickness gauges, carbon dating. Safety: distance, shielding, short exposure.
+EXAMPLE:
+A sample of 800 counts/min with half-life 2 days → after 6 days: 800 → 400 → 200 → 100 counts/min.
+KEY: Half-life is constant for a given isotope.
+MEM: α – paper; β – aluminium; γ – lead. α: A−4, Z−2. β: A same, Z+1.
+PQ: After 3 half-lives, what fraction of a radioactive sample remains?
+PO: 1/3 | 1/6 | 1/8 | 1/9
+PA: 2
+PE: ½ × ½ × ½ = 1/8.
+
+@LESSON Lenses and optical instruments | 25
+OBJ: Use lens formulas and ray diagrams
+CONCEPT:
+Converging (convex) lens: focuses parallel rays at the principal focus F. Diverging (concave) spreads them.
+Lens formula: 1/f = 1/u + 1/v (real-is-positive). Magnification m = v/u = image height/object height. Power = 1/f (dioptres, f in metres).
+Object beyond 2F → real, inverted, diminished (camera, eye). Object between F and lens → virtual, upright, magnified (magnifying glass).
+EXAMPLE:
+f = 10 cm, u = 30 cm: 1/v = 1/10 − 1/30 = 2/30 → v = 15 cm; m = 0.5.
+KEY: Real images can be formed on a screen; virtual images cannot.
+MEM: 1/f = 1/u + 1/v; m = v/u; P = 1/f.
+PQ: An object 20 cm from a lens of focal length 10 cm forms an image at ...
+PO: 10 cm | 20 cm | 30 cm | infinity
+PA: 1
+PE: Object at 2F → image at 2F (20 cm), same size, inverted.
+
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: Which radiation is stopped by a sheet of paper?
+O: Alpha | Beta | Gamma | X-rays
+A: 0
+S: Alpha particles are large and highly ionising, with short range.
+TIP: Paper – α, aluminium – β, lead – γ.
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: ²²⁶₈₈Ra emits an alpha particle. The new nucleus has mass number ...
+O: 226 | 224 | 222 | 230
+A: 2
+S: Alpha decay: mass number decreases by 4.
+S: 226 − 4 = 222 (atomic number 86 – radon).
+TIP: α = ⁴₂He.
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: A magnifying glass uses a convex lens with the object placed ...
+O: beyond 2F | at 2F | between F and the lens | at F
+A: 2
+S: This gives a virtual, upright, magnified image.
+TIP: Object inside F → magnifier.
+
+@SUBJECT f5_chem | FORM_5 | Chemistry (0515) | chem | Organic chemistry, qualitative analysis, gases & industrial chemistry. | GCE O-Level Exam
+@LESSON Organic chemistry: homologous series | 30
+OBJ: Name and describe alkanes, alkenes, alcohols and acids
+CONCEPT:
+Alkanes CₙH₂ₙ₊₂ (methane, ethane, propane, butane): saturated, burn, substitution with halogens in UV light.
+Alkenes CₙH₂ₙ (ethene): unsaturated C=C, decolourise bromine water (test), addition reactions, polymerise (polythene).
+Alcohols CₙH₂ₙ₊₁OH (ethanol): fermentation of sugar (palm wine, "afofo"), fuel, solvent; oxidised to carboxylic acids.
+Carboxylic acids (ethanoic acid – vinegar) + alcohol → ester (fruity smell) + water.
+Isomers: same molecular formula, different structures (butane and methylpropane).
+EXAMPLE:
+C₂H₄ + Br₂ → C₂H₄Br₂: orange bromine water becomes colourless – shows unsaturation.
+KEY: Bromine water test distinguishes alkenes from alkanes.
+MEM: Meth-1, Eth-2, Prop-3, But-4, Pent-5 carbons. Alkane -ane, alkene -ene, alcohol -ol, acid -oic acid.
+PQ: Which compound decolourises bromine water?
+PO: Methane | Ethane | Ethene | Ethanol
+PA: 2
+PE: Ethene has a C=C double bond.
+
+@LESSON Qualitative analysis: tests for ions and gases | 30
+OBJ: Identify common ions and gases
+CONCEPT:
+Gases: H₂ – burning splint "pops"; O₂ – relights a glowing splint; CO₂ – lime water turns milky; NH₃ – damp red litmus turns blue; Cl₂ – bleaches damp litmus.
+Cations with NaOH(aq): Cu²⁺ blue ppt; Fe²⁺ green ppt; Fe³⁺ red-brown ppt; Zn²⁺ and Al³⁺ white ppt soluble in excess (Zn²⁺ also soluble in excess NH₃); Ca²⁺ white ppt insoluble in excess; NH₄⁺ gives ammonia on warming.
+Anions: Cl⁻ + AgNO₃ (acidified) → white ppt; SO₄²⁻ + BaCl₂ (acidified) → white ppt; CO₃²⁻ + acid → CO₂.
+EXAMPLE:
+A solution gives a red-brown precipitate with NaOH → it contains Fe³⁺ ions.
+KEY: Learn colours exactly – they are frequently examined.
+MEM: Cu²⁺ blue; Fe²⁺ green; Fe³⁺ red-brown; Zn²⁺/Al³⁺ white (soluble in excess NaOH).
+PQ: Which gas relights a glowing splint?
+PO: Hydrogen | Oxygen | Carbon dioxide | Nitrogen
+PA: 1
+PE: Oxygen supports combustion.
+
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: The general formula of alkanes is ...
+O: CₙH₂ₙ | CₙH₂ₙ₊₂ | CₙH₂ₙ₋₂ | CₙH₂ₙ₊₁OH
+A: 1
+S: Alkanes are saturated: CₙH₂ₙ₊₂.
+TIP: Methane CH₄ fits n = 1.
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: Adding acidified barium chloride to a solution gives a white precipitate. The anion is ...
+O: chloride | sulphate | carbonate | nitrate
+A: 1
+S: Ba²⁺ + SO₄²⁻ → BaSO₄ (white).
+TIP: AgNO₃ is the test for chloride.
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: Ethanol + ethanoic acid → ?
+O: ethene + water | ethyl ethanoate + water | ethane + CO₂ | methanol + water
+A: 1
+S: Alcohol + carboxylic acid → ester + water (esterification).
+TIP: Concentrated H₂SO₄ catalyst.
+
+@SUBJECT f5_bio | FORM_5 | Biology (0510) | bio | Evolution, ecology & conservation, microorganisms, disease & revision. | GCE O-Level Exam
+@LESSON Diseases and immunity | 25
+OBJ: Explain transmission and control of common diseases
+CONCEPT:
+Pathogens: viruses (HIV, measles, COVID-19), bacteria (cholera, typhoid, tuberculosis), protoctists (Plasmodium – malaria), fungi (ringworm), worms (Ascaris, schistosomes – bilharzia from snail-infested water).
+Defences: skin, mucus and cilia, stomach acid, phagocytes, antibodies. Active immunity: from infection or vaccination (memory cells). Passive immunity: antibodies received (breast milk, serum).
+Antibiotics kill bacteria, not viruses; misuse causes resistance.
+EXAMPLE:
+Cameroon's Expanded Programme on Immunisation (EPI) vaccinates babies against measles, polio, TB (BCG) and others.
+KEY: Vaccines contain weakened/dead pathogens or antigens that trigger memory cells.
+MEM: Malaria – Plasmodium via female Anopheles; Cholera – Vibrio cholerae via dirty water; Bilharzia – schistosome via snails.
+PQ: Antibiotics are effective against ...
+PO: viruses | bacteria | all pathogens | fungi only
+PA: 1
+PE: Antibiotics target bacterial structures.
+
+@LESSON Conservation and human impact | 25
+OBJ: Describe human effects on ecosystems and conservation measures
+CONCEPT:
+Impacts: deforestation (logging, farming) → erosion, loss of biodiversity, climate change; pollution (oil, plastics, pesticides, sewage → eutrophication); overfishing; poaching (elephants, gorillas); bush burning.
+Conservation: national parks and reserves (Korup, Waza, Dja, Mount Cameroon, Lobéké), reforestation, sustainable logging, laws against poaching, recycling, community forestry.
+Nutrient cycles: carbon cycle (photosynthesis removes CO₂; respiration and combustion add it); nitrogen cycle (nitrogen-fixing bacteria in legume root nodules, nitrifying and denitrifying bacteria).
+EXAMPLE:
+The Dja Faunal Reserve is a UNESCO World Heritage Site protecting rainforest and great apes.
+KEY: Legumes (beans, groundnuts) enrich soil with nitrogen.
+MEM: Korup, Waza, Dja, Lobéké – protected areas. Legume nodules fix nitrogen.
+PQ: Which bacteria convert atmospheric nitrogen into compounds plants can use?
+PO: Denitrifying bacteria | Nitrogen-fixing bacteria | Decomposers | Pathogens
+PA: 1
+PE: Nitrogen-fixing bacteria (e.g. Rhizobium in root nodules).
+
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: Immunity gained from vaccination is ...
+O: natural passive | artificial active | artificial passive | natural active
+A: 1
+S: The body makes its own antibodies (active) after an artificial stimulus.
+TIP: Breast milk gives natural passive immunity.
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: Eutrophication of lakes is mainly caused by ...
+O: excess fertilisers entering water | volcanic eruptions | fishing nets | cold weather
+A: 0
+S: Nitrates and phosphates cause algal blooms; decomposition uses up oxygen.
+TIP: Fish die from lack of oxygen.
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: Darwin's theory of evolution is based on ...
+O: use and disuse | natural selection | spontaneous generation | mutation only
+A: 1
+S: Organisms best adapted survive and reproduce, passing on genes.
+TIP: Survival of the fittest.
+
+@SUBJECT f5_ict | FORM_5 | Computer Science (0595) | ict | Security, ethics, systems life cycle, web & GCE revision. | GCE O-Level Exam
+@LESSON Computer security and ethics | 25
+OBJ: Identify threats and protection methods
+CONCEPT:
+Threats: viruses, worms, trojans, ransomware, spyware, phishing (fake messages to steal details), hacking, social engineering, data loss.
+Protection: antivirus, firewalls, strong passwords and two-factor authentication, encryption, backups, software updates, access rights.
+Ethics and law: copyright and piracy, privacy, plagiarism, cyberbullying; Cameroon's 2010 law on cybersecurity and cybercriminality.
+EXAMPLE:
+An SMS says "You have won 1 000 000 FCFA, send your PIN to claim" – a phishing/scam message.
+KEY: Encryption makes intercepted data unreadable without the key.
+MEM: Firewall – blocks unauthorised traffic; Antivirus – detects/removes malware; Encryption – scrambles data; Backup – recovers data.
+PQ: An email asking you to "confirm your bank password" by clicking a link is ...
+PO: encryption | phishing | a firewall | a backup
+PA: 1
+PE: Phishing tricks users into revealing details.
+
+@LESSON The systems development life cycle | 25
+OBJ: Describe the stages of developing a system
+CONCEPT:
+Stages: analysis (study current system – interviews, questionnaires, observation), design (inputs, outputs, files, algorithms), development/coding, testing, implementation (changeover), documentation, evaluation and maintenance.
+Changeover methods: direct, parallel, pilot, phased.
+EXAMPLE:
+A school moving report cards to a computer system runs both old and new systems for a term (parallel changeover) to avoid errors.
+KEY: Parallel running is safest but costly.
+MEM: Analysis → Design → Development → Testing → Implementation → Documentation → Evaluation.
+PQ: Which changeover method runs old and new systems together?
+PO: Direct | Parallel | Pilot | Phased
+PA: 1
+PE: Parallel running allows comparison.
+
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: Which protects a network by filtering incoming and outgoing traffic?
+O: Antivirus | Firewall | Spyware | Router cable
+A: 1
+S: A firewall applies rules to network traffic.
+TIP: Antivirus scans files.
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: Copying a classmate's assignment and presenting it as yours is ...
+O: hacking | plagiarism | phishing | encryption
+A: 1
+S: Plagiarism is presenting others' work as your own.
+TIP: Always cite sources.
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: In which stage are questionnaires and interviews used?
+O: Analysis | Design | Testing | Maintenance
+A: 0
+S: Analysis studies the existing system.
+TIP: Fact-finding happens first.
+
+@SUBJECT f5_econ | FORM_5 | Economics (0525) | econ | Money & banking, international trade, inflation & development. | GCE O-Level Exam
+@LESSON Money, banking and inflation | 25
+OBJ: Explain functions of banks and causes of inflation
+CONCEPT:
+Commercial banks (Afriland, SCB, BICEC, UBA…): accept deposits, give loans, transfer money, keep valuables. Central bank: BEAC (Bank of Central African States) – issues the CFA franc for CEMAC, controls money supply, banker to governments and banks.
+Microfinance and "njangi" (tontine) groups serve small savers.
+Inflation: persistent rise in the general price level. Causes: demand-pull (too much money chasing few goods), cost-push (rising costs like fuel), imported inflation. Effects: hurts fixed-income earners and savers; benefits debtors. Control: monetary policy (raise interest rates), fiscal policy (cut spending/raise taxes), increase production.
+EXAMPLE:
+A rise in fuel prices raises transport costs and food prices – cost-push inflation.
+KEY: BEAC headquarters is in Yaoundé.
+MEM: BEAC – central bank for CEMAC (HQ Yaoundé). Demand-pull vs cost-push inflation.
+PQ: The central bank for Cameroon is ...
+PO: Afriland First Bank | BEAC | World Bank | IMF
+PA: 1
+PE: BEAC serves the six CEMAC states.
+
+@LESSON International trade | 25
+OBJ: Explain comparative advantage and balance of payments
+CONCEPT:
+Countries specialise in goods with lower opportunity cost (comparative advantage) and trade.
+Cameroon's exports: crude oil, cocoa, coffee, timber, bananas, cotton, aluminium. Imports: machinery, vehicles, rice, fuel products, pharmaceuticals.
+Balance of trade = visible exports − visible imports. Balance of payments: current account, capital/financial account.
+Protection: tariffs, quotas, embargoes – to protect infant industries, raise revenue, correct deficits.
+Regional integration: CEMAC, ECCAS, AfCFTA.
+EXAMPLE:
+If Cameroon exports 2 500 bn FCFA of goods and imports 3 000 bn, the balance of trade is −500 bn (deficit).
+KEY: Terms of trade = index of export prices ÷ index of import prices × 100.
+MEM: Balance of trade = visible exports − visible imports.
+PQ: A tax on imported goods is called a ...
+PO: quota | tariff | subsidy | embargo
+PA: 1
+PE: Tariffs are import duties.
+
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: Inflation caused by rising production costs is ...
+O: demand-pull | cost-push | imported | hyper-inflation
+A: 1
+S: Higher costs push up prices.
+TIP: Demand-pull: excess demand.
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: Which is a visible export of Cameroon?
+O: Tourism | Cocoa | Banking services | Shipping
+A: 1
+S: Visible = physical goods.
+TIP: Services are invisible trade.
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: A "njangi" is a ...
+O: central bank | rotating savings and credit association | stock exchange | insurance company
+A: 1
+S: Members contribute regularly and each takes the pot in turn.
+TIP: Also called tontine.
+
+@SUBJECT f5_hist | FORM_5 | History (0560) | history | Post-independence Cameroon, Africa & world history revision. | GCE O-Level Exam
+@LESSON Cameroon since 1961 | 30
+OBJ: Outline political changes after independence
+CONCEPT:
+1961–1972: Federal Republic (Ahidjo president; Foncha, then Jua, Muna – West Cameroon leaders). 1966: single party CNU. 20 May 1972 referendum → United Republic. 1982: Ahidjo resigned; Paul Biya became President. 1984: name changed to Republic of Cameroon; failed coup attempt (April 1984). 1985: CPDM replaced CNU. 1990: multipartyism laws; 1992 first multiparty presidential election (SDF's John Fru Ndi). 1996 Constitution: decentralisation, Senate, regions. 2019: Major National Dialogue → special status for NW and SW.
+EXAMPLE:
+The SDF was launched in Bamenda on 26 May 1990.
+KEY: The 1996 constitution created regions and the Senate (first senators 2013).
+MEM: 1966 CNU; 1972 unitary state; 1982 Biya; 1990 multipartyism; 1996 constitution; 2019 special status.
+PQ: Who became President of Cameroon in November 1982?
+PO: Ahmadou Ahidjo | Paul Biya | John Ngu Foncha | S.T. Muna
+PA: 1
+PE: Paul Biya succeeded Ahidjo on 6 November 1982.
+
+@LESSON Decolonisation in Africa and the OAU/AU | 25
+OBJ: Explain African independence movements and pan-Africanism
+CONCEPT:
+Factors: World War II effects, the Atlantic Charter (1941), UN support, educated elites, pan-African congresses (Manchester 1945), independence of India (1947) and Ghana (1957 – Kwame Nkrumah).
+OAU founded 25 May 1963 in Addis Ababa (aims: unity, end colonialism and apartheid). Replaced by the African Union (2002) with more power to intervene in conflicts.
+EXAMPLE:
+Ghana was the first sub-Saharan colony to gain independence (1957).
+KEY: 25 May is Africa Day.
+MEM: Ghana 1957; OAU 1963 (Addis Ababa); AU 2002 (Durban launch).
+PQ: The OAU was founded in ...
+PO: 1945 | 1957 | 1963 | 2002
+PA: 2
+PE: 25 May 1963.
+
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: Multiparty politics returned to Cameroon in ...
+O: 1972 | 1982 | 1990 | 2008
+A: 2
+S: Laws on freedom of association were passed in December 1990.
+TIP: SDF launched May 1990.
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: The first President of Ghana was ...
+O: Nnamdi Azikiwe | Kwame Nkrumah | Julius Nyerere | Jomo Kenyatta
+A: 1
+S: Nkrumah led Ghana to independence in 1957.
+TIP: Azikiwe – Nigeria; Nyerere – Tanzania; Kenyatta – Kenya.
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: The single party formed in Cameroon in 1966 was the ...
+O: CPDM | CNU | KNDP | UPC
+A: 1
+S: The Cameroon National Union (CNU).
+TIP: It became the CPDM in 1985.
+
+@SUBJECT f5_geo | FORM_5 | Geography (0550) | geo | Industry, transport, energy, tourism, environmental issues & fieldwork. | GCE O-Level Exam
+@LESSON Industry and energy in Cameroon | 25
+OBJ: Explain industrial location and energy sources
+CONCEPT:
+Industrial location factors: raw materials, power, market, labour, transport, capital, government policy.
+Douala is the main industrial centre (port, market, power). Industries: agro-processing (breweries, cocoa, palm oil, sugar), aluminium smelting (ALUCAM, Edéa – hydroelectric power), oil refining (SONARA, Limbe), cement (CIMENCAM, Figuil and Bonabéri), timber processing.
+Energy: hydroelectricity (Song Loulou, Edéa, Lagdo, Lom Pangar, Memve'ele, Nachtigal), thermal plants, oil and gas (Kribi gas plant), firewood (rural households), solar (northern regions).
+EXAMPLE:
+ALUCAM is at Edéa because it needs huge amounts of cheap hydroelectric power.
+KEY: Douala's port makes it the gateway for imports to Chad and CAR too.
+MEM: ALUCAM – Edéa (aluminium); SONARA – Limbe (oil refinery); CIMENCAM – cement.
+PQ: Why is ALUCAM located at Edéa?
+PO: Near bauxite mines | Cheap hydroelectric power | Large market | Cool climate
+PA: 1
+PE: Aluminium smelting needs vast electricity.
+
+@LESSON Transport and tourism | 25
+OBJ: Describe transport modes and tourism potential
+CONCEPT:
+Roads carry most goods and passengers (e.g. Douala–Yaoundé, Kumba–Mamfe–Ekok to Nigeria). Railway (Camrail): Douala–Yaoundé–Ngaoundéré (Transcameroon). Seaports: Douala, Kribi deep-sea port, Limbe. Airports: Douala, Yaoundé-Nsimalen, Garoua.
+Tourism: Mount Cameroon, Limbe beaches and Wildlife Centre, Waza National Park, Kribi Lobé falls, Foumban palace, Bamenda ring road, Rhumsiki (Mandara). Problems: poor infrastructure, insecurity, little publicity.
+EXAMPLE:
+Kribi deep-sea port can receive large ships that cannot enter Douala's shallow Wouri estuary.
+KEY: Lobé waterfalls fall directly into the sea – a rare feature.
+MEM: Transcameroon railway: Douala–Yaoundé–Ngaoundéré.
+PQ: The Transcameroon railway ends in the north at ...
+PO: Garoua | Maroua | Ngaoundéré | Kousseri
+PA: 2
+PE: The line terminates at Ngaoundéré.
+
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: Cameroon's oil refinery SONARA is located at ...
+O: Kribi | Limbe | Douala | Edéa
+A: 1
+S: SONARA is at Cap Limboh, Limbe.
+TIP: Edéa – ALUCAM.
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: Which is a renewable energy source in Cameroon?
+O: Crude oil | Natural gas | Hydroelectricity | Coal
+A: 2
+S: Rivers keep flowing – renewable.
+TIP: Fossil fuels are non-renewable.
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: Which factor most influences the location of a brewery?
+O: Bulky raw materials only | Market (heavy, bulky product) | Cold climate | Mountains
+A: 1
+S: Beer gains weight (water) during production, so breweries locate near markets.
+TIP: Weight-gaining industries → market-oriented.
+
+@SUBJECT f5_lit | FORM_5 | Literature in English (0535) | lit | Poetry, prose & drama analysis, themes, characters & exam technique. | GCE O-Level Exam
+@LESSON Analysing an unseen poem | 30
+OBJ: Comment on theme, tone, imagery and form
+CONCEPT:
+Approach (SMILE/TIPS): Subject (what is it about), Mood/tone (angry, nostalgic, ironic), Imagery (similes, metaphors, symbols), Language and sound (alliteration, rhyme, rhythm, repetition), Effect/meaning.
+Form: free verse, sonnet (14 lines), lyric, elegy (mourning), ballad (story), ode (praise).
+Always quote briefly and explain the effect on the reader.
+EXAMPLE:
+"The drums of my father beat no more" – imagery of silenced drums symbolises lost tradition; the tone is mournful (elegiac).
+KEY: Tone is the speaker's attitude; mood is the feeling created in the reader.
+MEM: Elegy – mourning; Ode – praise; Sonnet – 14 lines; Ballad – narrative song.
+PQ: A poem written to mourn the dead is a(n) ...
+PO: ode | elegy | ballad | sonnet
+PA: 1
+PE: An elegy laments a death.
+
+@LESSON Drama techniques | 25
+OBJ: Discuss dramatic devices in set plays
+CONCEPT:
+Dramatic irony: the audience knows something characters don't. Soliloquy: a character speaks thoughts alone on stage. Aside: brief remark to the audience. Foil: a character who contrasts another. Conflict, climax, denouement (resolution). Comic relief in tragedies. Stage directions reveal action and mood.
+EXAMPLE:
+In a tragedy, a hero boasts he will never fall while the audience has already seen the plot against him – dramatic irony builds suspense.
+KEY: Plays are written to be performed – consider the effect on an audience.
+MEM: Soliloquy (alone, thoughts); Aside (to audience); Dramatic irony (audience knows more).
+PQ: A character speaking their thoughts aloud alone on stage is a ...
+PO: dialogue | soliloquy | chorus | prologue
+PA: 1
+PE: Soliloquies reveal inner thoughts.
+
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: The turning point of highest tension in a plot is the ...
+O: exposition | climax | denouement | prologue
+A: 1
+S: The climax is the peak of conflict.
+TIP: Denouement = resolution.
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: A sonnet has ...
+O: 10 lines | 12 lines | 14 lines | 16 lines
+A: 2
+S: Sonnets have 14 lines.
+TIP: Shakespearean: 3 quatrains + couplet.
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: A character who contrasts with another to highlight their qualities is a ...
+O: foil | narrator | protagonist | chorus
+A: 0
+S: A foil throws another character's traits into relief.
+TIP: Protagonist = main character.
+
+@SUBJECT f5_comm | FORM_5 | Commerce (0520) | commerce | Business units, transport, communication, advertising & foreign trade. | GCE O-Level Exam
+@LESSON Forms of business organisation | 25
+OBJ: Compare sole traders, partnerships and companies
+CONCEPT:
+Sole proprietorship: one owner, easy to form, unlimited liability. Partnership: 2–20 partners (deed of partnership), shared capital, unlimited liability (except limited partners). Limited companies: private (Ltd/SARL) and public (Plc/SA) – separate legal entity, limited liability, raise capital by shares. Cooperatives: owned by members (e.g. farmers' coffee cooperatives in the NW). Public corporations: state-owned (CDC, Camtel).
+EXAMPLE:
+A woman running a provision store alone in Kumba is a sole trader; if her shop fails, her personal property can be taken to pay debts.
+KEY: Limited liability: shareholders lose only what they invested.
+MEM: Unlimited liability – sole trader, ordinary partners. Limited liability – companies.
+PQ: Which business has limited liability?
+PO: Sole trader | Ordinary partnership | Limited company | Hawker
+PA: 2
+PE: Shareholders are liable only up to their investment.
+
+@LESSON Advertising and consumer protection | 25
+OBJ: Explain types of advertising and consumer rights
+CONCEPT:
+Informative (facts), persuasive (appeal to emotions), competitive, institutional/prestige. Media: radio (CRTV and community radios – reach rural areas), TV, newspapers, billboards, social media, SMS.
+Consumer protection: weights and measures inspectors, standards (ANOR – Standards and Quality Agency), consumer associations, laws against fake and expired goods.
+EXAMPLE:
+A radio advert in pidgin promoting a new soap in the NW region is persuasive advertising.
+KEY: Check expiry dates and quality marks.
+MEM: Informative vs persuasive advertising; ANOR sets standards.
+PQ: An advert giving only facts about a product's price and size is ...
+PO: persuasive | informative | competitive | misleading
+PA: 1
+PE: It informs without emotional appeal.
+
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: The maximum number of partners in an ordinary partnership is usually ...
+O: 2 | 7 | 20 | 50
+A: 2
+S: Typically 2 to 20 (banks up to 10).
+TIP: Beyond that, form a company.
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: A bill of lading is used in ...
+O: home trade by road | sea transport of goods | banking | insurance claims
+A: 1
+S: It is the receipt/contract for goods shipped by sea.
+TIP: Air waybill – air freight.
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: The cheapest way to send bulky goods over long distances is usually by ...
+O: air | sea | road | pipeline only
+A: 1
+S: Ships carry large volumes cheaply.
+TIP: Air is fast but expensive.
+
+@SUBJECT f5_cit | FORM_5 | Citizenship Education (0562) | civic | Constitution, rights & duties, governance, decentralisation & peace. | GCE O-Level Exam
+@LESSON The Constitution and institutions | 25
+OBJ: Describe Cameroon's constitution and state institutions
+CONCEPT:
+The Constitution (1972, revised 1996 and 2008) is the supreme law. Institutions: President (elected for 7 years), Government (PM and ministers), Parliament (National Assembly – 180 MPs, 5-year term; Senate – 100 senators), Judiciary (Supreme Court; Constitutional Council), Economic and Social Council, Regional and Local Authorities.
+Elections are organised by ELECAM. Voting age: 20 years.
+EXAMPLE:
+A law voted by Parliament must be promulgated by the President within 15 days.
+KEY: The Constitutional Council rules on constitutionality of laws and proclaims presidential election results.
+MEM: President – 7 years; National Assembly – 180 MPs; Senate – 100; ELECAM organises elections; voting age 20.
+PQ: Which body organises elections in Cameroon?
+PO: Constitutional Council | ELECAM | Senate | Supreme Court
+PA: 1
+PE: Elections Cameroon (ELECAM).
+
+@LESSON Human rights, peace and conflict resolution | 25
+OBJ: Explain rights, duties and peaceful conflict resolution
+CONCEPT:
+Universal Declaration of Human Rights (1948): civil and political rights (life, expression, vote), economic and social rights (education, health, work), collective rights (peace, environment). Cameroon's National Commission on Human Rights and Freedoms protects them.
+Duties: obey laws, pay taxes, defend the nation, respect others.
+Conflict resolution: dialogue, negotiation, mediation, arbitration, courts. Values: tolerance, bilingualism, multiculturalism, national integration.
+EXAMPLE:
+Two quarters disputing land boundaries settle peacefully through the mediation of traditional rulers.
+KEY: Rights are limited by respect for others' rights.
+MEM: UDHR 1948; mediation – neutral third party helps; arbitration – third party decides.
+PQ: When a neutral third party helps two sides reach an agreement, it is ...
+PO: arbitration | mediation | litigation | war
+PA: 1
+PE: In mediation, the parties decide; in arbitration, the arbiter decides.
+
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: The President of Cameroon is elected for a term of ...
+O: 4 years | 5 years | 7 years | 10 years
+A: 2
+S: Constitution: 7-year mandate.
+TIP: MPs serve 5 years.
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: The Universal Declaration of Human Rights was adopted in ...
+O: 1919 | 1945 | 1948 | 1960
+A: 2
+S: Adopted by the UN on 10 December 1948.
+TIP: 10 December – Human Rights Day.
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: Which is a duty of a citizen?
+O: Right to vote | Paying taxes | Freedom of speech | Right to education
+A: 1
+S: Paying taxes is an obligation.
+TIP: Rights are entitlements; duties are obligations.
+
+@SUBJECT f5_rel | FORM_5 | Religious Studies (0585) | rel | Old & New Testament themes, the early Church & Christian living. | GCE O-Level Exam
+@LESSON Leadership in the Old Testament | 25
+OBJ: Discuss leadership of Moses, Joshua, Saul, David and Solomon
+CONCEPT:
+Moses: called at the burning bush (Exodus 3), led Israel out of Egypt, received the Ten Commandments (Exodus 20). Joshua: led the conquest of Canaan (Jericho). Saul: first king, disobedient – rejected (1 Samuel 15). David: anointed by Samuel, killed Goliath, sinned with Bathsheba but repented (Psalm 51). Solomon: asked for wisdom, built the Temple, later turned to idols – kingdom divided after him.
+EXAMPLE:
+Saul's rejection teaches that "to obey is better than sacrifice" (1 Samuel 15:22).
+KEY: Good leadership requires obedience, humility, justice and faith.
+MEM: Moses – Exodus & Ten Commandments; Saul – first king; David – repentance; Solomon – wisdom & Temple.
+PQ: Who was Israel's first king?
+PO: David | Saul | Solomon | Samuel
+PA: 1
+PE: Samuel anointed Saul as the first king.
+
+@LESSON The teachings of Jesus | 25
+OBJ: Explain the Sermon on the Mount and parables
+CONCEPT:
+Sermon on the Mount (Matthew 5–7): the Beatitudes, salt and light, love your enemies, the Lord's Prayer, do not worry, the Golden Rule (do to others what you want them to do to you).
+Parables: the Good Samaritan (love of neighbour, Luke 10), the Prodigal Son (God's forgiveness, Luke 15), the Sower (responses to God's word), the Talents (use your gifts).
+EXAMPLE:
+The Good Samaritan crosses ethnic boundaries to help a wounded man – applying this today means helping anyone in need regardless of tribe.
+KEY: When asked to "apply", link the teaching to life in Cameroon today.
+MEM: Beatitudes – Matthew 5; Good Samaritan & Prodigal Son – Luke.
+PQ: The parable of the Prodigal Son mainly teaches ...
+PO: hard work | God's forgiveness | wealth | obedience to kings
+PA: 1
+PE: The father welcomes back his repentant son.
+
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: The Ten Commandments were given to Moses at ...
+O: Mount Carmel | Mount Sinai | Mount of Olives | Mount Zion
+A: 1
+S: Exodus 19–20: Mount Sinai.
+TIP: Carmel – Elijah.
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: Which king built the first Temple in Jerusalem?
+O: Saul | David | Solomon | Hezekiah
+A: 2
+S: Solomon built the Temple (1 Kings 6).
+TIP: David planned it but did not build it.
+@Q GCE_O_LEVEL | O-Level style | Standard
+T: The Golden Rule says ...
+O: an eye for an eye | do to others what you want them to do to you | work hard and be rich | obey kings always
+A: 1
+S: Matthew 7:12.
+TIP: Part of the Sermon on the Mount.

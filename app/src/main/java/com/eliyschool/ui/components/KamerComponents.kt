@@ -27,6 +27,9 @@ import androidx.compose.material.icons.rounded.AutoAwesome
 import androidx.compose.material.icons.rounded.AutoStories
 import androidx.compose.material.icons.rounded.Bolt
 import androidx.compose.material.icons.rounded.Calculate
+import androidx.compose.material.icons.rounded.Church
+import androidx.compose.material.icons.rounded.Gavel
+import androidx.compose.material.icons.rounded.Storefront
 import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.CloudOff
 import androidx.compose.material.icons.rounded.Computer
@@ -83,6 +86,9 @@ fun subjectIconFor(iconKey: String): ImageVector = when (iconKey) {
     "geo" -> Icons.Rounded.Public
     "econ" -> Icons.Rounded.TrendingUp
     "lit" -> Icons.Rounded.AutoStories
+    "rel" -> Icons.Rounded.Church
+    "civic" -> Icons.Rounded.Gavel
+    "commerce" -> Icons.Rounded.Storefront
     else -> Icons.Rounded.School
 }
 
