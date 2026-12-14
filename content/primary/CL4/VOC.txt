@@ -1,0 +1,331 @@
+# Class 4 Vocational Studies
+@W 1
+C: Nutrition is eating the right foods for health. Meal planning means choosing balanced meals for the family.
+E: Breakfast: pap with milk and a banana; lunch: rice, beans and vegetables.
+M: A balanced meal has energy, body-building and protective foods.
+M: Plan meals with local foods.
+M: Include fruits and water.
+X: Name the three food groups. >> Energy-giving, body-building, protective
+X: Plan a balanced lunch. >> Example: rice, fish, green vegetables, a fruit
+X: Why plan meals? >> To eat balanced food and save money
+Q: Beans are mainly | body-building food | protective food | drinks | sweets
+@W 2
+C: Cooking a local dish: gather ingredients, follow steps, cook safely and serve neatly.
+E: Ndolé: bitter leaves, groundnuts, meat or fish, onions, oil.
+M: Wash hands and ingredients first.
+M: Follow the recipe steps.
+M: Be careful with fire and knives.
+X: Name a Cameroonian dish. >> Ndolé (eru, achu, koki)
+X: What should you do before cooking? >> Wash hands and ingredients
+X: Give one kitchen safety rule. >> Keep pot handles turned in / handle knives carefully
+Q: Before cooking you must | wash your hands | play outside | sleep | run
+@W 3
+C: Food hygiene keeps food safe: clean hands, clean utensils, covered food and proper storage.
+E: Covering food keeps flies away and prevents cholera.
+M: Wash hands with soap.
+M: Cover food from flies.
+M: Wash fruits before eating.
+X: Why cover food? >> To keep flies and dirt away
+X: Name one disease from dirty food. >> Cholera (typhoid, diarrhoea)
+X: How should leftovers be stored? >> Covered, cool place / fridge
+Q: Flies on food can spread | diseases | vitamins | sugar | flavour
+@W 4
+C: Clothing care: wash, dry, iron, mend and store clothes properly.
+E: Separate white clothes from coloured ones when washing.
+M: Separate white and coloured clothes.
+M: Dry clothes in the sun.
+M: Iron and fold neatly.
+X: Why separate white and coloured clothes? >> Colours can stain white clothes
+X: Give two steps of clothing care. >> Washing, ironing (drying, mending)
+X: Why dry clothes in the sun? >> Sun dries and kills germs
+Q: White clothes should be washed | separately from coloured ones | with mud | never | with oil
+@W 5
+C: Sewing stitches join cloth: running stitch, back stitch, hemming stitch.
+E: Running stitch: in and out in a straight line.
+M: Thread the needle carefully.
+M: Running stitch is the simplest.
+M: Back stitch is strong.
+X: Name two sewing stitches. >> Running stitch, back stitch (hemming)
+X: Which stitch is strongest? >> Back stitch
+X: Give one safety rule for needles. >> Keep them in a pin cushion
+Q: Needles should be kept in a | pin cushion | mouth | pocket loose | bed
+@W 6
+C: A home budget is a plan for spending money: list income, list needs, then spend wisely.
+E: Income 50 000 FCFA: food 25 000, school 10 000, transport 5 000, savings 10 000.
+M: Needs come before wants.
+M: Spending must not exceed income.
+M: Save some money.
+X: What is a budget? >> A plan for spending money
+X: In the example, what is saved? >> 10 000 FCFA
+X: Give one need and one want. >> Need: food; want: toys
+Q: In a budget, first pay for | needs | wants | games | sweets
+@W 7
+C: Basket weaving uses raffia, cane or bamboo strips woven over and under.
+E: Baskets are used to carry farm produce.
+M: Materials: raffia, cane, bamboo.
+M: Weave over and under.
+M: Soak cane to make it soft.
+X: Name two weaving materials. >> Raffia, cane (bamboo)
+X: Why soak cane? >> To make it soft and easy to bend
+X: Give one use of a basket. >> Carrying produce
+Q: Weaving is done by passing strips | over and under | through fire | in water only | with glue only
+@W 8
+C: Pottery is making objects from clay: pots, cups, bowls. They are dried and fired.
+E: Pots are made by the coil method and baked in fire.
+M: Use well-kneaded clay.
+M: Coil and pinch methods.
+M: Dry then fire to harden.
+X: What material is used in pottery? >> Clay
+X: Name one pottery method. >> Coil (pinch)
+X: Why fire pots? >> To make them hard
+Q: Pottery is made from | clay | wood | iron | glass only
+@W 9
+C: Wood craft: carving and joining wood to make objects like spoons, stools and masks.
+E: A carver uses a knife and chisel to carve a wooden spoon.
+M: Tools: saw, chisel, hammer, sandpaper.
+M: Carve away from your body.
+M: Smooth with sandpaper.
+X: Name two woodwork tools. >> Saw, chisel (hammer)
+X: What is sandpaper used for? >> Smoothing wood
+X: Give one safety rule. >> Cut away from your body
+Q: To smooth wood we use | sandpaper | water | paint | needles
+@W 10
+C: Tie and dye: tie cloth tightly, dip it in dye, then untie to show patterns.
+E: Tying with rubber bands gives circle patterns.
+M: Tie tightly where you want no colour.
+M: Use gloves with dye.
+M: Rinse and dry in shade.
+X: What makes the white patterns? >> Tied parts don't take dye
+X: Why wear gloves? >> To protect hands from dye
+X: Name one material to tie with. >> Rubber bands (string)
+Q: In tie and dye, tied parts | stay without colour | get more colour | disappear | burn
+@W 11
+C: Bead work: threading beads to make necklaces, bracelets and decorations.
+E: Pattern: red, yellow, green, repeat.
+M: Plan a colour pattern.
+M: Use strong thread.
+M: Tie a firm knot.
+X: Name two things made with beads. >> Necklace, bracelet
+X: Why use strong thread? >> So it doesn't break
+X: Continue: red, blue, red, blue, ___ >> red
+Q: Beads are joined with | thread | water | sand | nails
+@W 13
+C: Crop production: prepare land, plant, care for crops (weed, water, manure) and harvest.
+E: Maize: clear land, plant two seeds per hole, weed after 3 weeks.
+M: Steps: clearing, ploughing, planting, weeding, harvesting.
+M: Plant at the start of rains.
+M: Remove weeds to help crops grow.
+X: Give the steps of crop production. >> Clearing, ploughing, planting, weeding, harvesting
+X: When should you plant? >> At the start of the rainy season
+X: Why remove weeds? >> They compete with crops for food and water
+Q: Removing unwanted plants is | weeding | harvesting | planting | ploughing
+@W 14
+C: Composting turns plant waste and animal dung into manure that enriches the soil.
+E: Pile leaves, peelings and dung; keep moist; turn every two weeks.
+M: Compost = decayed plant and animal waste.
+M: Keep the heap moist and turn it.
+M: Compost makes soil fertile.
+X: Give two materials for compost. >> Leaves, peelings (dung)
+X: Why turn the compost heap? >> To let air in and decay evenly
+X: How does compost help crops? >> Makes soil fertile
+Q: Compost is made from | plant and animal waste | plastic | stones | glass
+@W 15
+C: Livestock are farm animals kept for food, money or work: goats, sheep, pigs, poultry, cattle.
+E: Poultry gives eggs and meat; cattle give milk and meat.
+M: Give clean water and good feed.
+M: Clean animal houses.
+M: Vaccinate animals.
+X: Name three livestock. >> Goats, pigs, poultry (cattle, sheep)
+X: Name two products from cattle. >> Milk, meat (hides)
+X: Give one way to care for livestock. >> Clean water / vaccination
+Q: Eggs come from | poultry | goats | pigs | cattle
+@W 16
+C: Fish farming raises fish in ponds for food and income. Tilapia and catfish are common.
+E: A pond is dug, filled with water, stocked with fingerlings and fed.
+M: Common fish: tilapia, catfish.
+M: Young fish are fingerlings.
+M: Keep the water clean.
+X: Name two fish for fish farming. >> Tilapia, catfish
+X: What are fingerlings? >> Young fish
+X: Give one benefit of fish farming. >> Food (income, protein)
+Q: Young fish are called | fingerlings | chicks | kids | calves
+@W 17
+C: Pests damage crops. Control them by hand picking, traps, crop rotation and safe pesticides (used by adults).
+E: Weevils attack stored maize; aphids attack leaves.
+M: Pests: insects, rats, birds.
+M: Crop rotation reduces pests.
+M: Only adults should use chemicals.
+X: Name two crop pests. >> Weevils, rats (aphids, birds)
+X: Give one natural way to control pests. >> Hand picking (traps, crop rotation)
+X: Who should spray pesticides? >> Trained adults
+Q: Weevils attack | stored grains | fish | clothes | stones
+@W 18
+C: Farm records note what is planted, costs, sales and harvest. They show profit or loss.
+E: Seeds 2 000 FCFA; fertiliser 3 000 FCFA; sales 9 000 FCFA → profit 4 000 FCFA.
+M: Record dates, costs and sales.
+M: Profit = sales − costs.
+M: Records help plan next season.
+X: In the example, what are the total costs? >> 5 000 FCFA
+X: What is the profit? >> 4 000 FCFA
+X: Why keep farm records? >> To know profit/loss and plan
+Q: Profit is | sales minus costs | costs plus sales | seeds only | rainfall
+@W 19
+C: An entrepreneur is creative, hardworking, takes risks, is honest and manages money well.
+E: A girl starts a small juice business, works hard and saves profit.
+M: Entrepreneurs are creative and hardworking.
+M: They take risks.
+M: Honesty keeps customers.
+X: Give three qualities of an entrepreneur. >> Creative, hardworking, honest
+X: Why should an entrepreneur be honest? >> To keep customers' trust
+X: What is a risk? >> A chance of losing
+Q: A good entrepreneur is | hardworking | lazy | dishonest | careless
+@W 20
+C: A market survey asks people what they need and how much they will pay before starting a business.
+E: Ask 10 classmates: "Would you buy groundnut sweets at 50 FCFA?"
+M: Find out what customers need.
+M: Ask about price.
+M: Check competitors.
+X: What is a market survey? >> Asking people what they need before selling
+X: Give one survey question. >> Would you buy ...? At what price?
+X: Why check competitors? >> To know their prices and quality
+Q: A market survey helps you know | what customers want | the weather | the time | the date
+@W 21
+C: Product making: produce something to sell, e.g. soap, juice, snacks, crafts, following steps and hygiene.
+E: Making ginger juice: wash, grate, mix with water, strain, sweeten, bottle.
+M: Use clean materials.
+M: Follow steps carefully.
+M: Package neatly.
+X: Name a product a pupil can make. >> Juice (snacks, crafts)
+X: Why package neatly? >> To attract customers and keep it clean
+X: Give the first step for making juice. >> Wash the ingredients
+Q: Good packaging | attracts customers | spoils products | is dirty | hides the price
+@W 22
+C: Pricing: price = cost + profit. Selling: be polite, honest and keep products clean.
+E: Cost per bottle 150 FCFA + profit 50 FCFA = price 200 FCFA.
+M: Price must cover cost.
+M: Be polite to customers.
+M: Give correct change.
+X: Cost 100 FCFA, profit 50 FCFA. Price? >> 150 FCFA
+X: Give two good selling habits. >> Politeness, honesty
+X: Why must price be higher than cost? >> To make a profit
+Q: If the price is lower than the cost, you make a | loss | profit | gift | tax
+@W 23
+C: Record keeping in business: write daily sales, expenses and stock.
+E: Monday: sold 10 juices × 200 = 2 000 FCFA.
+M: Write every sale and expense.
+M: Count stock.
+M: Records show profit or loss.
+X: 8 juices at 200 FCFA. Total sales? >> 1 600 FCFA
+X: Name two things to record. >> Sales, expenses (stock)
+X: Why keep records? >> To know profit or loss
+Q: Business records show | profit or loss | the weather | songs | colours
+@W 25
+C: Healthy snacks give energy without too much sugar or fat: fruits, groundnuts, boiled corn.
+E: Choose a banana and groundnuts instead of sweets.
+M: Choose fruits and nuts.
+M: Limit sweets and fizzy drinks.
+M: Drink clean water.
+X: Name two healthy snacks. >> Fruits, groundnuts (boiled corn)
+X: Why limit sweets? >> They cause tooth decay and weight problems
+X: What is the best drink? >> Clean water
+Q: A healthy snack is | an orange | a big cake | soda | candy
+@W 26
+C: A first aid kit contains items for treating small injuries.
+E: Plasters, bandages, cotton wool, antiseptic, gloves, scissors.
+M: Keep the kit clean and in reach.
+M: Check and refill it.
+M: Children should call an adult.
+X: Name three items in a first aid kit. >> Plaster, bandage, antiseptic
+X: Where should the kit be kept? >> In a clean, easy-to-reach place
+X: Why wear gloves? >> To prevent infection
+Q: A plaster is used for | small cuts | headaches | eating | painting
+@W 27
+C: A clean environment prevents disease: sweep, clear bushes, drain stagnant water and dispose of rubbish.
+E: Clearing stagnant water removes mosquito breeding places.
+M: Sweep daily.
+M: Clear bushes and drain stagnant water.
+M: Use dustbins.
+X: Why drain stagnant water? >> Mosquitoes breed in it
+X: Give two ways to keep the environment clean. >> Sweeping, using dustbins
+X: Name one disease from a dirty environment. >> Malaria (cholera)
+Q: Mosquitoes breed in | stagnant water | clean air | dry sand | sunlight
+@W 28
+C: Grooming keeps us neat: bathing, brushing teeth, cutting nails, combing hair and wearing clean clothes.
+E: Cut nails weekly to keep germs away.
+M: Bath daily.
+M: Brush teeth twice a day.
+M: Keep nails short and clean.
+X: Give three grooming habits. >> Bathing, brushing teeth, cutting nails
+X: How often should you brush your teeth? >> Twice a day
+X: Why keep nails short? >> Germs hide under long nails
+Q: Good grooming includes | combing your hair | wearing dirty clothes | never bathing | long dirty nails
+@W 29
+C: Harvest crops when mature, then dry and store them properly to avoid losses.
+E: Dry maize well and store in clean, raised barns.
+M: Harvest at the right time.
+M: Dry crops before storage.
+M: Store in clean, dry places.
+X: Why dry maize before storing? >> To prevent rot and mould
+X: Name a storage place for crops. >> Barn (granary, bags)
+X: Give one pest of stored crops. >> Weevils (rats)
+Q: Crops should be stored in a | dry place | wet place | river | fire
+@W 30
+C: Consumers are people who buy goods. Consumer rights include safe goods, correct information and fair prices.
+E: Check the expiry date before buying.
+M: Check expiry dates.
+M: Ask for receipts.
+M: Report bad products.
+X: Who is a consumer? >> A person who buys and uses goods
+X: What should you check on food packets? >> Expiry date
+X: Give one consumer right. >> Safe goods (fair price, information)
+Q: Before buying a tin of milk, check the | expiry date | colour of the shop | seller's name | weather
+@W 31
+C: A group project: plan together, share tasks, work and present.
+E: Group makes baskets: two weave, one decorates, one presents.
+M: Share tasks fairly.
+M: Listen to others.
+M: Finish on time.
+X: Give two rules for group work. >> Share tasks, listen to others
+X: Why share tasks? >> So work is done faster and fairly
+X: Name a group craft project. >> Basket weaving (beadwork)
+Q: In group work, everyone should | help | sleep | fight | leave
+@W 32
+C: Exhibition preparation: finish products, label them and arrange a display.
+E: Label: "Raffia basket – made by Group 2 – 500 FCFA".
+M: Finish and clean products.
+M: Label with name and use.
+M: Arrange neatly.
+X: What goes on a product label? >> Name, maker, price/use
+X: Why arrange the display neatly? >> To attract visitors
+X: Give one product for an exhibition. >> Basket (pot, beads)
+Q: A label tells visitors the | product's name | weather | time | road
+@W 33
+C: Exhibition: show and explain products to visitors.
+E: "This basket is made of raffia. We wove it over and under."
+M: Greet visitors politely.
+M: Explain materials and steps.
+M: Answer questions clearly.
+X: How should you greet visitors? >> Politely (Good morning, welcome)
+X: What should you explain about a product? >> Materials and how it was made
+X: Give one benefit of an exhibition. >> Shows skills / sells products
+Q: At an exhibition, you | explain your work | hide your work | shout | sleep
+@W 34
+C: Skills test: show practical skills like sewing a stitch, weaving or planting.
+E: Sew a 10 cm running stitch neatly.
+M: Follow instructions.
+M: Work neatly and safely.
+M: Finish on time.
+X: Name one practical skill learnt this year. >> Weaving (sewing, pottery)
+X: Give one safety rule in practical work. >> Use tools carefully
+X: What should your work look like? >> Neat
+Q: In a skills test you should | work neatly | rush carelessly | copy | leave early
+@W 35
+C: Review of Class 4 Vocational Studies: home economics, crafts, agriculture, entrepreneurship and health.
+E: Balanced diet; weaving; compost; profit = sales − costs.
+M: Balanced meals.
+M: Compost makes soil fertile.
+M: Profit = sales − costs.
+X: Sales 5 000, costs 3 000. Profit? >> 2 000 FCFA
+X: Name one craft material. >> Raffia (clay, beads)
+X: Why cover food? >> To keep flies away
+Q: Pottery uses | clay | wood | beads | thread

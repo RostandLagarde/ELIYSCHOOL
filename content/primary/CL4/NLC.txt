@@ -1,0 +1,331 @@
+# Class 4 National Languages and Cultures
+@W 1
+C: Reading passages in my national language: read aloud with correct sounds and tones.
+E: Read a short passage about the home slowly, then faster.
+M: Learn the letters and special sounds of my language.
+M: Tones can change meaning.
+M: Read slowly first, then fluently.
+X: Why are tones important in many Cameroonian languages? >> They can change the meaning of a word
+X: Read a short sentence about your home in your language. >> (answer in your language)
+X: Give one tip for reading aloud. >> Read slowly and clearly
+Q: In many Cameroonian languages, tone | can change meaning | does nothing | is silent | is a number
+@W 2
+C: Comprehension: understand a passage in my language and answer questions.
+E: Read a story about a family, then answer: who, where, what.
+M: Read the passage twice.
+M: Answer who, what, where, when.
+M: Use full sentences.
+X: Which questions help you understand a passage? >> Who, what, where, when
+X: Ask "Who is this?" in your language. >> (answer in your language)
+X: How many times should you read the passage? >> At least twice
+Q: To understand a text, I | read it carefully | skip it | tear it | hide it
+@W 3
+C: Grammar: nouns name people, places and things; verbs show actions, in my language too.
+E: Find the nouns and verbs in a simple sentence in your language.
+M: A noun names a person, place or thing.
+M: A verb shows action.
+M: Many languages use noun classes or prefixes.
+X: What is a noun? >> A naming word
+X: What is a verb? >> An action word
+X: Give one noun and one verb in your language. >> (answer in your language)
+Q: An action word is a | verb | noun | colour | number
+@W 4
+C: Writing paragraphs: write a few sentences about one topic in my language.
+E: A paragraph about "My Mother" in your language.
+M: One topic per paragraph.
+M: Use correct letters and tone marks.
+M: Begin with a capital letter.
+X: How many topics should one paragraph have? >> One
+X: Write one sentence about your family in your language. >> (answer in your language)
+X: What should you check after writing? >> Spelling and tone marks
+Q: A paragraph has | one main idea | ten topics | no sentences | only numbers
+@W 5
+C: Vocabulary: learn new words for home, school and village in my language.
+E: Words for: house, door, chair, pot, school, teacher.
+M: Learn 5 new words a week.
+M: Use new words in sentences.
+M: Ask elders for correct words.
+X: Give the word for "house" in your language. >> (answer in your language)
+X: Give the word for "teacher" in your language. >> (answer in your language)
+X: Who can teach you more words? >> Elders / parents
+Q: To learn new words, ask | elders | nobody | strangers online | animals
+@W 6
+C: Counting to 100 in my language.
+E: Fulfulde: go'o (1), ɗiɗi (2), tati (3), nayi (4), jowi (5)... sappo (10).
+M: Learn 1–10 well first.
+M: Tens are built from the base numbers.
+M: Practise by counting objects.
+X: Count 1 to 5 in your language. >> (answer in your language)
+X: Give "10" in your language. >> (answer in your language; Fulfulde: sappo)
+X: How can you practise counting? >> Count real objects (stones, seeds)
+Q: In Fulfulde, "go'o" means | one | two | five | ten
+@W 7
+C: Folktales are traditional stories told orally that teach morals.
+E: The tortoise tricks other animals but is punished for greed.
+M: Folktales are told by elders, often at night.
+M: Animals often act like people.
+M: Every folktale has a moral.
+X: What is a folktale? >> A traditional story told orally
+X: Who often tells folktales? >> Elders (grandparents)
+X: Give a moral from a folktale. >> Example: Greed is bad
+Q: The lesson of a folktale is its | moral | title | setting | price
+@W 8
+C: Proverbs are short wise sayings; idioms are expressions with special meanings.
+E: "One finger cannot pick up a stone" = we need teamwork.
+M: Proverbs give advice.
+M: Elders use proverbs in speeches.
+M: Learn their meanings.
+X: What is a proverb? >> A short wise saying
+X: Meaning of "One finger cannot pick up a stone"? >> We need to work together
+X: Say a proverb from your community. >> (answer in your language)
+Q: Proverbs are mostly used to | give advice | count money | cook | dance
+@W 9
+C: Riddles and tongue twisters are word games that sharpen the mind and tongue.
+E: Riddle: "I have a head but no body." Answer: a nail (or a coin).
+M: Riddles make us think.
+M: Tongue twisters improve pronunciation.
+M: They are fun to share.
+X: What do riddles train? >> The mind / thinking
+X: What do tongue twisters train? >> Pronunciation
+X: Say a riddle in your language. >> (answer in your language)
+Q: Tongue twisters help | pronunciation | cooking | farming | sleeping
+@W 10
+C: Traditional songs are sung at work, ceremonies, games and lullabies.
+E: Children sing a moonlight game song in a circle.
+M: Songs carry history and values.
+M: Each occasion has its songs.
+M: Learn songs from elders.
+X: Name two occasions with traditional songs. >> Weddings, farming (funerals, games)
+X: What do songs carry? >> History and values
+X: Sing one line of a traditional song. >> (answer in your language)
+Q: A song to put a baby to sleep is a | lullaby | war song | anthem | riddle
+@W 11
+C: Praise poetry honours people, rulers, ancestors or heroes with beautiful words.
+E: Praise names are chanted for a Fon at festivals.
+M: Praise poems honour people.
+M: They use repetition and rhythm.
+M: They are performed aloud.
+X: What is praise poetry? >> Poems that honour someone
+X: Who is often praised? >> The ruler (heroes, ancestors)
+X: Give two features of praise poetry. >> Repetition, rhythm
+Q: Praise poetry is used to | honour someone | insult | count | cook
+@W 13
+C: The origins of my people: where we came from, our founder and how the village grew.
+E: Elders tell how the founder settled near a river.
+M: Ask elders about origins.
+M: Every community has a founding story.
+M: Respect all communities' histories.
+X: Who can tell you about your origins? >> Elders
+X: What is a founder? >> The person who started a village/community
+X: Tell where your people came from. >> (answer from your community)
+Q: Stories of a people's origins are kept by | elders | strangers | shops | radios only
+@W 14
+C: The traditional political system: ruler, council, notables, quarter heads and societies.
+E: In Grassfields chiefdoms, the Fon rules with the council and Kwifon.
+M: The ruler is the head.
+M: Councils advise the ruler.
+M: Quarter heads lead parts of the village.
+X: Name the head of your traditional system. >> (Fon, chief, Lamido, Sultan...)
+X: Who advises the ruler? >> The council of notables/elders
+X: What do quarter heads do? >> Lead quarters (parts of the village)
+Q: A Grassfields traditional ruler is called a | Fon | Mayor | Governor | Senator
+@W 15
+C: Rites of passage mark changes in life: birth, naming, initiation, marriage and death.
+E: A naming ceremony gives a baby its name.
+M: Birth and naming.
+M: Marriage.
+M: Funeral (death celebration).
+X: What is a rite of passage? >> A ceremony that marks a change in life
+X: Name three rites of passage. >> Naming, marriage, funeral
+X: What happens at a naming ceremony? >> The baby is given a name
+Q: The ceremony to give a baby a name is a | naming ceremony | funeral | harvest | market
+@W 16
+C: Traditional beliefs include respect for ancestors, sacred places and nature. We learn about them respectfully, as about all religions.
+E: Some communities protect sacred forests where trees are not cut.
+M: Respect everyone's beliefs.
+M: Sacred places are protected.
+M: Many beliefs teach respect for nature and elders.
+X: Why should we respect others' beliefs? >> To live in peace
+X: What is a sacred forest? >> A protected forest of special importance
+X: Give one value taught by traditional beliefs. >> Respect for elders (nature)
+Q: We should treat other people's beliefs with | respect | mockery | anger | fear
+@W 17
+C: Cultural heritage sites are important places that show our history: palaces, museums, sacred sites.
+E: The Foumban palace museum; the Bafut palace.
+M: Heritage sites show our history.
+M: Protect and visit them.
+M: Museums keep old objects.
+X: Name one heritage site in Cameroon. >> Foumban palace (Bafut palace)
+X: What does a museum keep? >> Old and important objects
+X: Why protect heritage sites? >> To keep our history for the future
+Q: A museum keeps | old important objects | food | cars | rubbish
+@W 18
+C: Arts and crafts show culture: carving, weaving, pottery, beadwork, bronze casting.
+E: Foumban is known for bronze and wood carving.
+M: Crafts are passed from parents to children.
+M: They have cultural meanings.
+M: Crafts can provide income.
+X: Name two traditional crafts. >> Carving, weaving (pottery, beads)
+X: Which town is known for bronze work? >> Foumban
+X: How are craft skills passed on? >> From elders to young people
+Q: Weaving baskets is a | craft | sport | language | song
+@W 19
+C: The traditional economy: farming, hunting, fishing, crafts and trade by barter or markets.
+E: Barter: exchanging a goat for bags of maize.
+M: Barter = exchanging goods without money.
+M: Markets are held on fixed days.
+M: Families share work.
+X: What is barter? >> Exchanging goods without money
+X: Name two traditional economic activities. >> Farming, fishing (hunting, crafts)
+X: How often were markets held? >> On fixed market days
+Q: Exchanging goods without money is | barter | saving | stealing | borrowing
+@W 20
+C: The traditional calendar counts days by market days, seasons and moons.
+E: Many Grassfields weeks have 8 days, with a "country Sunday" when farming is forbidden.
+M: Seasons guide farming.
+M: Market days name days in many places.
+M: Some days are rest days.
+X: What guides planting in the traditional calendar? >> Seasons (rains)
+X: What is a country Sunday? >> A traditional rest day
+X: Name the days of the week in your language. >> (answer in your language)
+Q: The traditional calendar is linked to | seasons and markets | computers | trains | clocks only
+@W 21
+C: Cooperative work: people work together on farms, roofs or roads in turns.
+E: A farming group works on each member's farm in turn.
+M: Together we work faster.
+M: Each member gets help in turn.
+M: It builds unity.
+X: What is cooperative work? >> Working together to help each member
+X: Give one example. >> Group farming (building a house)
+X: Give one value of cooperative work. >> Unity (sharing)
+Q: Working together in turns builds | unity | quarrels | laziness | hunger
+@W 22
+C: Market language: greeting, asking prices and bargaining politely.
+E: "How much is this?" "It is 500." "Can you reduce?"
+M: Greet the seller first.
+M: Ask the price politely.
+M: Bargain kindly.
+X: Ask "How much?" in your language. >> (answer in your language)
+X: What should you do first at the market? >> Greet the seller
+X: What is bargaining? >> Discussing to agree on a price
+Q: Agreeing on a price by discussion is | bargaining | stealing | singing | voting
+@W 23
+C: Work songs give rhythm and energy to group work like farming and pounding.
+E: Women sing while pounding fufu; men sing while clearing farms.
+M: Songs keep the rhythm of work.
+M: They make work less tiring.
+M: Leader sings; group answers.
+X: Why do people sing while working? >> To keep rhythm and make work easier
+X: What is call and response? >> A leader sings and the group answers
+X: Name one activity with work songs. >> Pounding (farming)
+Q: Work songs make work | easier | harder | silent | stop
+@W 25
+C: Traditional communication: talking drums, gongs, messengers and smoke signals.
+E: The talking drum announces meetings and deaths.
+M: Drums and gongs send messages.
+M: Town criers announce news.
+M: Signals have special meanings.
+X: Name two traditional ways of communication. >> Talking drum, town crier (gong)
+X: What does a town crier do? >> Announces news
+X: What can a talking drum announce? >> Meetings, deaths, danger
+Q: A traditional message instrument is the | talking drum | mobile phone | radio | email
+@W 26
+C: Health beliefs and practices: traditional medicine uses plants; we should also use hospitals and avoid harmful practices.
+E: Lemon grass tea for colds; go to hospital for serious illness.
+M: Some plants have healing uses.
+M: Go to hospital for serious illness.
+M: Avoid harmful practices.
+X: Name one plant used in traditional medicine. >> Lemon grass (neem, ginger)
+X: Where should serious illness be treated? >> In a hospital/health centre
+X: Why be careful with traditional medicine? >> Wrong doses can harm
+Q: For a serious illness, go to | a health centre | a market | a party | bed only
+@W 27
+C: Translation means changing words from one language to another, keeping the meaning.
+E: English "Good morning" → your language.
+M: Keep the meaning, not word for word.
+M: Use simple sentences.
+M: Check with a speaker.
+X: What is translation? >> Changing words into another language, keeping the meaning
+X: Translate "Thank you" into your language. >> (answer in your language)
+X: Why not translate word for word? >> The meaning may change
+Q: Good translation keeps the | meaning | spelling only | length only | colour
+@W 28
+C: Letter writing in my national language: greeting, message, closing, name.
+E: A short letter to grandmother in your language.
+M: Start with a greeting.
+M: Write a clear message.
+M: Close with a respectful ending.
+X: Name three parts of a letter. >> Greeting, message, closing
+X: Write a greeting to grandmother in your language. >> (answer in your language)
+X: Why write in your national language? >> To keep the language alive / for elders who speak it
+Q: A letter begins with a | greeting | ending | stamp only | number
+@W 29
+C: Festivals celebrate culture with dances, songs, food and rituals.
+E: Ngondo (Sawa, Douala), Nyang Nyang (Bafut), Ngouon (Bamum), Lela (Bali), Fantasia (North).
+M: Festivals unite communities.
+M: They show traditional dress, songs and dances.
+M: They celebrate harvests, rulers and history.
+X: Name two Cameroonian festivals. >> Ngondo, Ngouon (Lela, Nyang Nyang)
+X: Which people hold the Ngondo? >> The Sawa (Douala)
+X: Give one thing seen at festivals. >> Dances (songs, traditional dress)
+Q: The Ngondo festival belongs to the | Sawa people | Bamum | Fulani | Baka
+@W 30
+C: Dialogue in my national language: two people talk in turns, greeting and asking questions.
+E: A: Good morning. B: Good morning. A: How are you? B: I am fine.
+M: Take turns speaking.
+M: Greet and answer politely.
+M: Listen before you reply.
+X: Greet a friend in your language. >> (answer in your language)
+X: Ask "How are you?" in your language. >> (answer in your language)
+X: Give one rule in a conversation. >> Take turns / listen
+Q: In a dialogue, people | take turns | talk at once | stay silent | shout
+@W 31
+C: A cultural exhibition shows objects, food, dress and crafts from our communities.
+E: A table with a basket, a pot, a cloth and a carved stool, each labelled.
+M: Collect cultural objects.
+M: Label them in English and your language.
+M: Explain their uses.
+X: Name three objects for a cultural exhibition. >> Basket, pot, carved stool
+X: How should objects be labelled? >> Name and use (in two languages)
+X: Why hold a cultural exhibition? >> To share and value culture
+Q: A cultural exhibition shows | traditional objects | cars | computers only | rubbish
+@W 32
+C: Culture Day: pupils wear traditional dress, sing, dance and share food.
+E: Each class presents a dance and a dish.
+M: Wear traditional dress.
+M: Present songs and dances.
+M: Respect all cultures.
+X: Give two activities on Culture Day. >> Dancing, singing (sharing food)
+X: Why respect other cultures? >> For unity and peace
+X: Name a traditional dish. >> Achu (ndolé, koki, eru)
+Q: On Culture Day we | celebrate all cultures | laugh at others | stay home | fight
+@W 33
+C: Reading and writing check: read a short text and write sentences in my language.
+E: Read a paragraph; write three sentences about it.
+M: Read clearly.
+M: Use correct letters and tone marks.
+M: Check your work.
+X: Write a sentence about your village in your language. >> (answer in your language)
+X: What must you check when writing? >> Letters and tone marks
+X: Read a short sentence aloud. >> (answer in your language)
+Q: When writing my language, I check | tone marks | the weather | my shoes | the clock
+@W 34
+C: Oral check: greet, introduce yourself, count and tell a short story in your language.
+E: "My name is ... I live in ... I have two brothers."
+M: Speak clearly.
+M: Use full sentences.
+M: Be confident.
+X: Introduce yourself in your language. >> (answer in your language)
+X: Count from 1 to 10 in your language. >> (answer in your language)
+X: Tell a proverb in your language. >> (answer in your language)
+Q: In an oral check, speak | clearly | silently | very fast | rudely
+@W 35
+C: Review of Class 4 National Languages and Cultures.
+E: Folktales, proverbs, rites of passage, festivals, traditional economy.
+M: Folktales teach morals.
+M: Barter is exchange without money.
+M: Respect all cultures and beliefs.
+X: What is barter? >> Exchanging goods without money
+X: Name a rite of passage. >> Naming (marriage, funeral)
+X: Name a Cameroonian festival. >> Ngondo (Ngouon, Lela)
+Q: A short wise saying is a | proverb | riddle | song | dance

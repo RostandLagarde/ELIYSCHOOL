@@ -1,0 +1,331 @@
+# Class 4 ICT
+@W 1
+C: Computers come in different types: desktop, laptop, tablet, smartphone and server.
+E: A laptop can be carried; a desktop stays on a table.
+M: Desktop: stays in one place.
+M: Laptop and tablet: portable.
+M: A smartphone is a small computer.
+X: Name three types of computers. >> Desktop, laptop, tablet
+X: Which type is easy to carry and has a keyboard joined to the screen? >> Laptop
+X: Is a smartphone a computer? >> Yes, a small one
+Q: A computer you can carry easily is a | laptop | desktop | server | printer
+@W 2
+C: Hardware is the parts of a computer you can touch: input, output, processing and storage devices.
+E: Keyboard (input), monitor (output), CPU (processing), flash drive (storage).
+M: Input: keyboard, mouse, microphone.
+M: Output: monitor, printer, speaker.
+M: The CPU is the "brain" of the computer.
+X: Give two input devices. >> Keyboard, mouse
+X: Give two output devices. >> Monitor, printer (speaker)
+X: What is the CPU? >> The brain/processing part of the computer
+Q: A printer is an | output device | input device | software | game
+@W 3
+C: Software is the programs that tell the computer what to do. System software runs the computer; application software does tasks.
+E: Windows and Android are system software; Word and Paint are applications.
+M: Software cannot be touched.
+M: Operating system: Windows, Android, Linux.
+M: Applications: word processor, games, browser.
+X: Give an example of an operating system. >> Windows (Android, Linux)
+X: Give an example of application software. >> Microsoft Word (Paint, a browser)
+X: Can you touch software? >> No
+Q: Which is software? | Microsoft Word | Mouse | Monitor | Keyboard
+@W 4
+C: File management means saving files with clear names and keeping them in folders.
+E: Folder "Class 4" → files "Science notes", "Maths homework".
+M: A file stores work; a folder holds files.
+M: Give files clear names.
+M: Save often (Ctrl + S).
+X: What is a folder? >> A place that holds files
+X: What is the shortcut to save? >> Ctrl + S
+X: Give a good name for your English homework file. >> Example: English homework week 4
+Q: To keep files organised we use | folders | dust | water | glue
+@W 5
+C: Keyboarding: type with the correct fingers using the home row keys (ASDF JKL;).
+E: Left fingers rest on A S D F; right fingers on J K L ;.
+M: Home row: A S D F – J K L ;.
+M: Thumbs press the space bar.
+M: Sit straight; look at the screen.
+X: Name the home row keys. >> A S D F J K L ;
+X: Which finger presses the space bar? >> The thumb
+X: Which key makes capital letters? >> Shift (Caps Lock)
+Q: The thumbs press the | space bar | Enter key | Shift key | Esc key
+@W 6
+C: Take care of the computer and stay safe: keep it clean, dry and away from food; use correct posture.
+E: Do not eat near the keyboard; switch off properly.
+M: Keep food and drinks away.
+M: Shut down properly.
+M: Sit up straight; rest your eyes.
+X: Give two ways to care for a computer. >> Keep it clean; keep drinks away
+X: Why switch off properly? >> To avoid damage and loss of work
+X: Give one safety rule for using computers. >> Don't touch wires with wet hands
+Q: Near a computer you should not | eat and drink | sit well | wash hands | shut down properly
+@W 7
+C: Page setup in a word processor sets paper size, orientation (portrait or landscape) and margins.
+E: A poster may use landscape; a letter uses portrait.
+M: Portrait = tall; landscape = wide.
+M: Margins are the blank spaces round the page.
+M: A4 is a common paper size.
+X: Which orientation is tall? >> Portrait
+X: What are margins? >> Blank spaces around the edge of a page
+X: Name a common paper size. >> A4
+Q: A page that is wider than it is tall is | landscape | portrait | margin | font
+@W 8
+C: A table arranges information in rows and columns. Each box is a cell.
+E: Insert → Table → choose 3 columns × 4 rows.
+M: Rows go across; columns go down.
+M: A cell is one box.
+M: Use tables for timetables and lists.
+X: What is a cell? >> One box in a table
+X: Name one use of a table. >> A timetable (a class list)
+X: In which menu do you insert a table? >> Insert
+Q: In a table, columns go | down | across | round | nowhere
+@W 9
+C: Bullets and numbering make lists clear. Bullets show items; numbers show steps in order.
+E: Shopping list with bullets; recipe steps with numbers.
+M: Bullets: items in any order.
+M: Numbering: steps in order.
+M: Find them on the Home tab.
+X: Which is better for recipe steps: bullets or numbers? >> Numbers
+X: Which is better for a shopping list? >> Bullets
+X: On which tab are bullets found? >> Home
+Q: Steps that must follow an order use | numbering | bullets | colours | pictures
+@W 10
+C: We can add pictures and shapes to documents to make them attractive.
+E: Insert → Pictures; Insert → Shapes → circle.
+M: Insert pictures from the Insert tab.
+M: Resize using corner handles.
+M: Don't use too many pictures.
+X: From which tab do you add a picture? >> Insert
+X: How do you resize a picture without stretching it? >> Drag a corner handle
+X: Give one shape you can insert. >> Circle (rectangle, arrow)
+Q: Pictures are added from the | Insert tab | Delete key | power button | mouse pad
+@W 11
+C: A class newsletter shares school news using headings, columns, pictures and short articles.
+E: "Class 4 News: Sports Day winners, new library books."
+M: Use a clear title (masthead).
+M: Short articles with headings.
+M: Add pictures and check spelling.
+X: Name two parts of a newsletter. >> Title, articles (pictures, headings)
+X: Why check spelling? >> To avoid mistakes for readers
+X: Give a news item for a class newsletter. >> Example: Our class won the clean-up prize.
+Q: The name at the top of a newsletter is the | title | footer | margin | cell
+@W 13
+C: A spreadsheet (e.g. Excel) organises numbers in cells arranged in rows (numbers) and columns (letters).
+E: Cell B3 is in column B, row 3.
+M: Columns: letters (A, B, C).
+M: Rows: numbers (1, 2, 3).
+M: A cell address = column + row (e.g. C5).
+X: Which cell is in column D, row 2? >> D2
+X: Are rows named by letters or numbers? >> Numbers
+X: Give an example of spreadsheet software. >> Microsoft Excel (Google Sheets, LibreOffice Calc)
+Q: In a spreadsheet, columns are named with | letters | numbers | colours | pictures
+@W 14
+C: Entering data: click a cell, type, then press Enter or Tab. Text, numbers and dates can be entered.
+E: A1: Name, B1: Score; A2: Ama, B2: 15.
+M: Click a cell before typing.
+M: Enter moves down; Tab moves right.
+M: Use headings in the first row.
+X: Which key moves to the cell on the right? >> Tab
+X: Which key moves down? >> Enter
+X: What should the first row contain? >> Headings
+Q: After typing in a cell, Enter moves | down | up | left | off
+@W 15
+C: Formulas calculate. They start with "=". Example: =A2+B2 or =SUM(B2:B6).
+E: =B2+B3 adds two cells; =SUM(B2:B10) adds a range.
+M: Every formula starts with =.
+M: + add, - subtract, * multiply, / divide.
+M: SUM adds many cells.
+X: What sign starts a formula? >> =
+X: Write a formula to multiply A1 by B1. >> =A1*B1
+X: Write a formula to add B2 to B6. >> =SUM(B2:B6)
+Q: The multiply sign in a spreadsheet is | * | x | ÷ | #
+@W 16
+C: Charts turn spreadsheet data into pictures: bar charts, pie charts, line charts.
+E: Select the data → Insert → Chart → Bar.
+M: Bar charts compare amounts.
+M: Pie charts show parts of a whole.
+M: Line charts show change over time.
+X: Which chart shows parts of a whole? >> Pie chart
+X: Which chart compares amounts? >> Bar chart
+X: Which chart shows change over time? >> Line chart
+Q: To show rainfall over 12 months, best use a | line chart | pie chart | table only | picture
+@W 17
+C: A village data project: collect data (e.g. crops grown), enter it in a spreadsheet and make a chart.
+E: Maize 12 farms, cassava 8, beans 5 → bar chart.
+M: Collect data carefully.
+M: Enter with headings.
+M: Make a chart and explain it.
+X: Name the three steps of the project. >> Collect, enter, chart
+X: Which crop was most grown in the example? >> Maize
+X: How many farms in total? >> 25
+Q: The first step in a data project is to | collect data | print | delete | draw
+@W 18
+C: Printing puts work on paper; sharing sends it by flash drive, email or messaging.
+E: File → Print → choose number of copies.
+M: Use Print Preview before printing.
+M: Choose number of copies.
+M: Share with flash drive or email.
+X: Why use Print Preview? >> To check work before printing
+X: Give two ways to share a file. >> Flash drive, email
+X: Shortcut to print? >> Ctrl + P
+Q: Ctrl + P is used to | print | paste | save | close
+@W 19
+C: The Internet is a worldwide network of computers that share information.
+E: We use the Internet to search, send email and learn.
+M: The Internet connects computers worldwide.
+M: Wi-Fi or mobile data connects us.
+M: Use it safely with adult guidance.
+X: What is the Internet? >> A worldwide network of computers
+X: Give two uses of the Internet. >> Searching information, email (learning)
+X: Name one way to connect to the Internet. >> Wi-Fi (mobile data)
+Q: The Internet is a | worldwide network | single computer | printer | keyboard
+@W 20
+C: A browser is a program for visiting websites. A website has pages; each has an address (URL).
+E: Browsers: Chrome, Firefox, Edge. URL: www.example.com
+M: Browser opens websites.
+M: URL = website address.
+M: Links take you to other pages.
+X: Name two browsers. >> Chrome, Firefox (Edge)
+X: What is a URL? >> A website address
+X: What does a link do? >> Takes you to another page
+Q: Google Chrome is a | browser | printer | spreadsheet | game controller
+@W 21
+C: Search effectively by using key words, checking several sites and choosing reliable sources.
+E: Search "Mount Cameroon height", not "how tall is that big mountain near Buea".
+M: Use key words.
+M: Check more than one site.
+M: Prefer trusted sites (schools, government).
+X: Give key words to find the capital of Cameroon. >> capital of Cameroon
+X: Why check more than one site? >> To make sure information is correct
+X: Name a reliable kind of website. >> A school or government website
+Q: Good searching uses | key words | long stories | random letters | no words
+@W 22
+C: Email sends messages over the Internet. An email address has a username, @ and a domain.
+E: ama.school@example.com. Parts: To, Subject, Message.
+M: Email address has @.
+M: Write a clear subject.
+M: Be polite; never share passwords.
+X: Which symbol is in every email address? >> @
+X: Name three parts of an email. >> To, Subject, Message
+X: Should you share your password? >> No
+Q: An email address always has | @ | # | % | &
+@W 23
+C: ICT creates jobs: programmers, technicians, designers, telecom workers, cybercafé owners.
+E: A technician repairs phones; a programmer writes apps.
+M: Programmers write software.
+M: Technicians repair devices.
+M: ICT helps other jobs (banks, hospitals).
+X: Who writes computer programs? >> A programmer
+X: Name one ICT job. >> Technician (programmer, designer)
+X: How does ICT help a bank? >> Keeps records / mobile banking
+Q: A person who repairs computers is a | technician | farmer | baker | tailor
+@W 25
+C: Online safety: protect personal information, use strong passwords and tell an adult about anything that worries you.
+E: Never share your home address with strangers online.
+M: Keep personal information private.
+M: Use strong passwords; don't share them.
+M: Tell a trusted adult if something worries you.
+X: Give two pieces of personal information to keep private. >> Address, password (phone number)
+X: What makes a strong password? >> Letters, numbers and symbols mixed
+X: What should you do if a stranger online asks to meet? >> Say no and tell an adult
+Q: You should share your password with | nobody except a parent | strangers | everyone | online friends
+@W 26
+C: Cyberbullying is using phones or the Internet to hurt, threaten or embarrass someone.
+E: Sending unkind messages or sharing embarrassing photos.
+M: Do not reply to bullies.
+M: Save the evidence and block.
+M: Tell a trusted adult.
+X: What is cyberbullying? >> Bullying using phones or the Internet
+X: Give two things to do if cyberbullied. >> Block, tell an adult (save evidence)
+X: Should you forward unkind messages? >> No
+Q: If someone bullies you online, | tell a trusted adult | reply rudely | keep it secret | bully back
+@W 27
+C: Not all online information is true. Check who wrote it, when, and compare with other sources.
+E: A message says "Eating salt cures malaria" – false; check with a health worker.
+M: Check the author and date.
+M: Compare with trusted sources.
+M: Don't share before checking.
+X: Give two things to check about a website. >> Author, date
+X: Should you share news before checking? >> No
+X: Where can you check health information? >> Health workers / Ministry of Health
+Q: Before sharing information online, | check if it is true | share it fast | change it | delete your account
+@W 28
+C: Copyright protects people's work (books, music, pictures). Ask permission and give credit.
+E: When using a picture from a website in a project, write where it came from.
+M: Respect other people's work.
+M: Give credit (say the source).
+M: Don't copy and claim it as yours.
+X: What does copyright protect? >> People's creative work
+X: What should you do when you use someone's picture? >> Give credit / ask permission
+X: What is copying someone's work as your own called? >> Plagiarism (cheating)
+Q: Using someone's work, you should | give credit | hide it | say it's yours | sell it
+@W 29
+C: Healthy screen use: limit screen time, take breaks and keep a good distance and posture.
+E: 20-20-20: every 20 minutes, look 20 feet away for 20 seconds.
+M: Take regular breaks.
+M: Sit straight at a good distance.
+M: No screens just before sleep.
+X: Give one way to rest your eyes. >> Look far away every 20 minutes
+X: Why avoid screens before sleep? >> They make it harder to sleep
+X: Give one healthy habit for screen use. >> Limit time / sit straight
+Q: Too much screen time can cause | tired eyes | stronger eyes | taller height | better sleep
+@W 30
+C: Your digital footprint is the trail of things you post, share and search online. It can last for a long time.
+E: A rude comment posted today can be seen years later.
+M: Think before you post.
+M: Posts can stay online forever.
+M: Post only kind and true things.
+X: What is a digital footprint? >> The record of what you do online
+X: Can deleted posts still be found? >> Yes, sometimes
+X: Give one rule before posting. >> Think: is it kind and true?
+Q: Before posting, you should | think | post anything | share passwords | lie
+@W 31
+C: In coding, a sequence is a list of instructions in order. A loop repeats instructions.
+E: Repeat 4 times: move 10 steps, turn 90° → draws a square.
+M: Computers follow instructions in order.
+M: A loop repeats instructions.
+M: An algorithm is a set of steps to solve a problem.
+X: What is a sequence? >> Instructions in order
+X: What does a loop do? >> Repeats instructions
+X: How many repeats to draw a square? >> 4
+Q: Instructions that repeat are a | loop | bug | mouse | file
+@W 32
+C: Events start actions (e.g. "when clicked"). Conditions decide: "if ... then ... else".
+E: If it is raining, then take an umbrella, else wear a cap.
+M: An event triggers code (click, key press).
+M: "If ... then" makes decisions.
+M: Conditions are true or false.
+X: Give an example of an event. >> Clicking (pressing a key)
+X: Complete: If the light is red, ___ . >> then stop
+X: What values can a condition have? >> True or false
+Q: "If ... then" is used to | make decisions | repeat forever | print | save
+@W 33
+C: Making a simple game: plan characters, rules and goal, then code with sequences, loops, events and conditions.
+E: Catch game: when the arrow keys are pressed, the cat moves; if it touches the mouse, add 1 point.
+M: Plan before coding.
+M: Use a score variable.
+M: Test your game.
+X: What keeps the score in a game? >> A variable
+X: Name two things to plan for a game. >> Characters, rules (goal)
+X: What should you do after coding? >> Test it
+Q: A value that can change, like a score, is a | variable | loop | mouse | screen
+@W 34
+C: Debugging is finding and fixing mistakes (bugs) in code. Then present your project.
+E: The cat moves the wrong way → change "move -10" to "move 10".
+M: A bug is a mistake in code.
+M: Test step by step to find bugs.
+M: Explain how your program works.
+X: What is a bug? >> A mistake in a program
+X: What is debugging? >> Finding and fixing bugs
+X: Give one way to find a bug. >> Test step by step
+Q: Fixing errors in code is | debugging | typing | printing | browsing
+@W 35
+C: Review of Class 4 ICT: hardware, software, word processing, spreadsheets, Internet, safety and coding.
+E: =SUM(B2:B6); portrait vs landscape; loop; @ in email.
+M: Formulas start with =.
+M: Keep personal information private.
+M: A loop repeats instructions.
+X: Give one output device. >> Monitor (printer)
+X: Formula to add A1 and A2? >> =A1+A2
+X: What is a URL? >> A website address
+Q: Which is an input device? | Keyboard | Monitor | Printer | Speaker

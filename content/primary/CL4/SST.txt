@@ -1,0 +1,331 @@
+# Class 4 Social Studies
+@W 1
+C: We learn history from sources: oral traditions, written records, objects (artefacts) and old buildings.
+E: An old man telling how the village was founded is an oral source.
+M: Oral sources: stories, songs, elders.
+M: Written sources: books, letters, documents.
+M: Artefacts: old tools, pots, carvings.
+X: Name three sources of history. >> Oral, written, artefacts
+X: An old clay pot found in the ground is what kind of source? >> An artefact (object)
+X: Give one oral source. >> Elders' stories (songs, proverbs)
+Q: Stories told by elders are | oral sources | written sources | maps | photos
+@W 2
+C: Early peoples of Cameroon include the forest peoples (Baka, Bagyeli) of the south and the Sao around Lake Chad.
+E: The Baka lived by hunting and gathering in the forest.
+M: The Baka and Bagyeli are among the earliest inhabitants.
+M: The Sao lived near Lake Chad and made pottery and bronze.
+M: Early peoples hunted and gathered food.
+X: Name one forest people of Cameroon. >> Baka (Bagyeli)
+X: Where did the Sao live? >> Around Lake Chad
+X: How did early peoples get food? >> Hunting and gathering
+Q: The Sao civilisation was near | Lake Chad | Mount Cameroon | Douala | Limbe
+@W 3
+C: Migration is the movement of people from one place to settle in another. Many groups (Bantu, Grassfields, Sudanic peoples) migrated into Cameroon.
+E: People moved in search of fertile land, water, safety or trade.
+M: Migration = moving to settle elsewhere.
+M: Causes: wars, land, water, trade, famine.
+M: Groups: Bantu, Semi-Bantu (Grassfields), Sudanic.
+X: What is migration? >> Movement of people to settle in a new place
+X: Give two causes of migration. >> War, search for fertile land (famine, trade)
+X: Name one group that migrated into Cameroon. >> Bantu (Grassfields, Sudanic)
+Q: People who move to settle in a new place | migrate | hibernate | evaporate | vote
+@W 4
+C: Traditional kingdoms are ruled by kings (Fons, Sultans, Lamidos). Examples: Bamum, Nso, Bali, Mankon, Kom, Mandara.
+E: The Bamum kingdom has its palace in Foumban.
+M: Grassfields rulers are called Fons.
+M: Northern rulers are called Lamidos or Sultans.
+M: Kingdoms have palaces, councils and customs.
+X: What is a Grassfields ruler called? >> Fon
+X: Name two traditional kingdoms of Cameroon. >> Bamum, Nso (Bali, Mankon, Kom)
+X: Where is the Bamum palace? >> Foumban
+Q: A traditional ruler in the North is called a | Lamido | Mayor | Senator | Governor
+@W 5
+C: King Ibrahim Njoya was the 17th king of the Bamum. He invented a script (writing), built a palace and set up schools.
+E: Njoya's script is called Shümom (A-ka-u-ku).
+M: Njoya ruled the Bamum from Foumban.
+M: He created a Bamum writing system.
+M: He encouraged learning, art and crafts.
+X: Which people did King Njoya rule? >> The Bamum
+X: What did Njoya invent? >> A writing system (script)
+X: In which town is his palace? >> Foumban
+Q: King Njoya is famous for inventing a | script | car | radio | flag
+@W 6
+C: Traditional government has the ruler, a council of elders/notables, and societies that keep law and order.
+E: In many Grassfields villages, the Kwifon society enforces the Fon's laws.
+M: The ruler leads the people.
+M: Councils of elders advise the ruler.
+M: Traditional courts settle disputes.
+X: Who advises the traditional ruler? >> The council of elders/notables
+X: Name one duty of a traditional ruler. >> Settling disputes (keeping peace, leading ceremonies)
+X: What society enforces laws in many Grassfields villages? >> Kwifon
+Q: Elders who advise a Fon form a | council | market | school | team
+@W 7
+C: Relief is the shape of the land. Cameroon has coastal lowlands, western highlands, the Adamawa plateau, the southern plateau and the northern lowlands.
+E: Mount Cameroon is in the coastal area; the Adamawa plateau is in the centre.
+M: Highlands are high land; lowlands are low land.
+M: The Adamawa plateau is called the "water tower".
+M: The western highlands include the Bamenda grassfields.
+X: What is relief? >> The shape (highs and lows) of the land
+X: Name two relief regions of Cameroon. >> Coastal lowlands, Adamawa plateau
+X: Which plateau is the "water tower" of Cameroon? >> The Adamawa plateau
+Q: The "water tower" of Cameroon is the | Adamawa plateau | coastal lowland | Lake Chad | Douala
+@W 8
+C: Mount Cameroon (about 4 095 m) near Buea is the highest mountain in West and Central Africa. It is an active volcano.
+E: It erupted in 1999 and 2000. The Race of Hope is run up the mountain each year.
+M: Mount Cameroon is in the South West Region.
+M: It is an active volcano.
+M: Its rich volcanic soil is good for farming.
+X: In which region is Mount Cameroon? >> South West Region
+X: What type of mountain is it? >> An active volcano
+X: Name the race run on Mount Cameroon. >> The Race of Hope
+Q: Mount Cameroon is a | volcano | lake | river | desert
+@W 9
+C: Cameroon's main rivers include the Sanaga (the longest), Wouri, Nyong, Benue and Logone. Lakes include Lake Chad, Lake Nyos and Lake Barombi Mbo.
+E: The Sanaga gives electricity at the Edéa and Song Loulou dams.
+M: The Sanaga is Cameroon's longest river.
+M: Rivers give water, fish, transport and electricity.
+M: Lake Chad is shared with Chad, Niger and Nigeria.
+X: Name the longest river in Cameroon. >> The Sanaga
+X: Give two uses of rivers. >> Water, fishing (transport, electricity)
+X: Name a lake in Cameroon. >> Lake Chad (Lake Nyos, Barombi Mbo)
+Q: Cameroon's longest river is the | Sanaga | Wouri | Nile | Niger
+@W 10
+C: The south of Cameroon has an equatorial climate (hot, wet) with rainforest. The north has a tropical climate with savanna and Sahel vegetation.
+E: Rainforest in the East Region; savanna in the Adamawa and North.
+M: South: hot, wet, two rainy seasons, rainforest.
+M: North: one rainy season, long dry season, savanna.
+M: Vegetation depends on rainfall.
+X: Which vegetation is found in the south? >> Rainforest
+X: Which vegetation is found in the north? >> Savanna (Sahel)
+X: What does vegetation depend on? >> Rainfall (climate)
+Q: Rainforest is found mainly in | the south | the far north | the desert | the sea
+@W 11
+C: Population is the number of people living in a place. Cameroon has about 28 million people of over 250 ethnic groups.
+E: Douala and Yaoundé are the most populated cities.
+M: A census counts the population.
+M: Cameroon has over 250 ethnic groups.
+M: Most people live in towns and fertile areas.
+X: What is population? >> The number of people living in a place
+X: What do we call the counting of people? >> A census
+X: Name the two biggest cities of Cameroon. >> Douala and Yaoundé
+Q: Counting all the people in a country is a | census | survey | market | vote
+@W 13
+C: Agriculture is growing crops and rearing animals. Cash crops are sold; food crops are eaten.
+E: Cocoa, coffee, cotton, bananas, rubber (cash crops); maize, cassava, plantains (food crops).
+M: Cash crops: cocoa, coffee, cotton, bananas.
+M: Food crops: maize, cassava, yams.
+M: Agriculture employs most Cameroonians.
+X: Name two cash crops. >> Cocoa, coffee (cotton, bananas)
+X: Name two food crops. >> Maize, cassava (yams, plantains)
+X: Where is cotton mainly grown? >> In the North
+Q: Which is a cash crop? | Cocoa | Cassava | Cocoyam | Pepper
+@W 14
+C: Industries turn raw materials into finished goods. Examples: SONARA oil refinery (Limbe), ALUCAM aluminium (Edéa), breweries, sugar (SOSUCAM).
+E: Cocoa beans → chocolate; crude oil → petrol.
+M: Industry changes raw materials into goods.
+M: SONARA refines oil in Limbe.
+M: ALUCAM makes aluminium in Edéa.
+X: What does an industry do? >> Changes raw materials into finished goods
+X: What does SONARA do? >> Refines crude oil
+X: In which town is ALUCAM? >> Edéa
+Q: SONARA refinery is in | Limbe | Garoua | Bamenda | Maroua
+@W 15
+C: Trade is buying and selling goods and services. Internal trade is within a country; external trade is with other countries.
+E: Cameroon exports cocoa, timber and oil; it imports cars and machines.
+M: Export = selling to other countries.
+M: Import = buying from other countries.
+M: Money is used as a medium of exchange.
+X: What is an export? >> A good sold to another country
+X: Name two exports of Cameroon. >> Cocoa, timber (oil, coffee)
+X: What is trade within a country called? >> Internal trade
+Q: Goods bought from other countries are | imports | exports | taxes | savings
+@W 16
+C: Natural resources are useful things found in nature: forests, minerals, water, soil, animals.
+E: Cameroon has oil, timber, bauxite, iron ore and gold.
+M: Renewable resources can be replaced (trees, water).
+M: Non-renewable resources run out (oil, minerals).
+M: Use resources wisely.
+X: Name three natural resources of Cameroon. >> Oil, timber, bauxite
+X: Is crude oil renewable? >> No, it is non-renewable
+X: Give one way to protect forests. >> Replant trees after cutting
+Q: Which is non-renewable? | Crude oil | Sunlight | Trees | Wind
+@W 17
+C: Saving means keeping money for future use. Cooperatives are groups that pool money or work to help members (e.g. njangi, credit unions).
+E: A farmers' cooperative buys fertiliser in bulk and sells members' cocoa together.
+M: Save part of your money.
+M: A njangi is a traditional savings group.
+M: Cooperatives help members by working together.
+X: What is saving? >> Keeping money for future use
+X: Name a traditional savings group. >> Njangi
+X: Give one benefit of a cooperative. >> Members get loans / buy cheaply / sell together
+Q: A njangi is a | savings group | market | school | farm tool
+@W 18
+C: An entrepreneur starts and runs a business to meet people's needs and make profit.
+E: A girl makes and sells puff-puff at school break.
+M: Entrepreneurs take risks.
+M: Profit = selling price − cost.
+M: A business meets people's needs.
+X: Who is an entrepreneur? >> A person who starts and runs a business
+X: Cost 500 FCFA, sold 800 FCFA. Profit? >> 300 FCFA
+X: Give one small business a child can start with parents' help. >> Selling snacks (making crafts)
+Q: Profit is | selling price minus cost | cost plus tax | money borrowed | money lost
+@W 19
+C: Transport moves people and goods; communication sends messages. Cameroon has roads, railways (Camrail), seaports (Douala, Kribi, Limbe) and airports (Douala, Yaoundé-Nsimalen, Garoua).
+E: Goods from the port of Douala go to the north by rail.
+M: Main seaports: Douala, Kribi.
+M: Means of communication: phone, radio, TV, internet, letters.
+M: Good transport helps trade.
+X: Name two seaports in Cameroon. >> Douala, Kribi (Limbe)
+X: Name one international airport. >> Douala (Yaoundé-Nsimalen, Garoua)
+X: Give two means of communication. >> Phone, radio (TV, internet)
+Q: The railway company in Cameroon is | Camrail | SONARA | ALUCAM | ELECAM
+@W 20
+C: Every citizen has rights (what we are entitled to) and responsibilities (duties we must perform).
+E: Right: education. Responsibility: attend school and respect others.
+M: Rights come with responsibilities.
+M: Pay taxes, obey laws, respect others.
+M: Protect public property.
+X: Give two rights of a citizen. >> Education, health (vote, life)
+X: Give two responsibilities. >> Obey laws, pay taxes
+X: How can a pupil protect public property? >> Not destroying desks, buildings
+Q: Obeying laws is a | responsibility | right | game | tax
+@W 21
+C: Child rights are special rights for every child under 18, set by the UN Convention on the Rights of the Child (1989).
+E: Every child has the right to education, health, protection and play.
+M: Right to education and health.
+M: Right to protection from abuse and child labour.
+M: Right to a name and nationality.
+X: Up to what age is one a child? >> Under 18
+X: Give three child rights. >> Education, health, protection
+X: Whom can a child report abuse to? >> Parents, teacher, police, social worker
+Q: Every child has the right to | education | work in mines | marry early | be beaten
+@W 22
+C: Public health is keeping the whole community healthy through clean water, sanitation, vaccination and health education.
+E: Clean-up campaigns and vaccination days protect everyone.
+M: Keep the environment clean.
+M: Use toilets and dispose of waste properly.
+M: Take part in vaccination campaigns.
+X: What is public health? >> Keeping the whole community healthy
+X: Give two public health activities. >> Vaccination, clean-up campaigns
+X: Why use toilets? >> To prevent the spread of diseases
+Q: Vaccination campaigns help to | prevent diseases | spread diseases | make roads | sell goods
+@W 23
+C: Disasters are events that cause great damage: floods, landslides, fires, volcanic eruptions, gas explosions.
+E: In 1986, gas from Lake Nyos killed about 1 700 people.
+M: Follow warnings and move to safe places.
+M: Do not build on river banks or steep slopes.
+M: Know emergency numbers (Fire 118, Police 117).
+X: Name two disasters. >> Floods, landslides (fires, eruptions)
+X: What happened at Lake Nyos in 1986? >> A gas disaster killed many people
+X: Give one way to stay safe in a flood. >> Move to high ground
+Q: The 1986 gas disaster in Cameroon happened at | Lake Nyos | Lake Chad | River Wouri | Mount Cameroon
+@W 25
+C: A state has people, territory, a government and sovereignty. Cameroon is a republic; its capital is Yaoundé.
+E: Cameroon has 10 regions.
+M: Cameroon is a republic.
+M: Capital: Yaoundé.
+M: Cameroon has 10 regions.
+X: What is the capital of Cameroon? >> Yaoundé
+X: How many regions does Cameroon have? >> 10
+X: Name the three arms of government. >> Executive, legislature, judiciary
+Q: The capital of Cameroon is | Yaoundé | Douala | Buea | Bamenda
+@W 26
+C: The Executive (President, Prime Minister, ministers) carries out laws; Parliament (National Assembly and Senate) makes laws; Courts (judiciary) interpret laws.
+E: The President is elected for 7 years.
+M: Executive: carries out laws.
+M: Parliament: makes laws.
+M: Judiciary (courts): judges cases.
+X: Which arm of government makes laws? >> Parliament (legislature)
+X: Name the two houses of Parliament. >> National Assembly and Senate
+X: For how many years is the President elected? >> 7 years
+Q: Laws are made by | Parliament | the courts | the army | schools
+@W 27
+C: Regions are headed by governors and have regional councils. Councils (municipalities) are headed by mayors and provide local services.
+E: A council builds markets, roads and keeps the town clean.
+M: A region is headed by a governor.
+M: A council is headed by a mayor.
+M: Councils collect local taxes for local services.
+X: Who heads a region? >> A governor
+X: Who heads a council? >> A mayor
+X: Give two services of a council. >> Markets, roads (cleaning, birth certificates)
+Q: The head of a council is a | mayor | governor | senator | judge
+@W 28
+C: Elections let citizens choose leaders by voting. In Cameroon, ELECAM organises elections; voting age is 20.
+E: Citizens vote secretly in a polling station.
+M: ELECAM organises elections.
+M: Voting age in Cameroon is 20.
+M: Voting is secret.
+X: Which body organises elections in Cameroon? >> ELECAM
+X: What is the voting age? >> 20 years
+X: Why is voting secret? >> So people vote freely without fear
+Q: Elections in Cameroon are organised by | ELECAM | SONARA | Camrail | CAMTEL
+@W 29
+C: National symbols: flag (green, red, yellow with a star), anthem, motto "Peace – Work – Fatherland", coat of arms. National days include 20th May and 11th February.
+E: 20th May is National Day; 11th February is Youth Day.
+M: Flag colours: green, red, yellow, with a yellow star.
+M: Motto: Peace – Work – Fatherland.
+M: National Day: 20th May.
+X: Give the colours of the flag. >> Green, red, yellow
+X: State the national motto. >> Peace – Work – Fatherland
+X: When is Youth Day? >> 11th February
+Q: Cameroon's National Day is | 20th May | 11th February | 1st January | 25th December
+@W 30
+C: Cameroon is bilingual (English and French are official languages) and multicultural (many cultures living together).
+E: Pupils learn both English and French at school.
+M: Official languages: English and French.
+M: Respect all cultures.
+M: Unity in diversity.
+X: Name the two official languages. >> English and French
+X: What does multicultural mean? >> Many cultures living together
+X: Give one way to promote unity. >> Respect other cultures / learn both languages
+Q: The official languages of Cameroon are | English and French | Spanish and English | Pidgin and Fulfulde | Arabic and French
+@W 31
+C: Map review: a map has a title, key, scale, compass (direction) and border.
+E: The key shows that a blue line means a river.
+M: Key explains symbols.
+M: Compass shows N, S, E, W.
+M: Scale shows real distance.
+X: What does the key of a map show? >> What the symbols mean
+X: Name four cardinal points. >> North, South, East, West
+X: What shows real distance on a map? >> The scale
+Q: The part of a map that explains symbols is the | key | title | border | scale
+@W 32
+C: History review: sources of history, early peoples, migrations, kingdoms and King Njoya.
+E: Oral tradition, Baka, Sao, Bantu, Bamum, Fon.
+M: History sources: oral, written, artefacts.
+M: King Njoya invented a script.
+M: Fons rule Grassfields kingdoms.
+X: Name an early people near Lake Chad. >> The Sao
+X: Who ruled the Bamum and invented a script? >> King Njoya
+X: Name one oral source of history. >> Elders' stories (songs)
+Q: The Baka are a | forest people | river | mountain | kingdom in the North
+@W 33
+C: A project presentation: choose a topic, research, make a poster or model and present to the class.
+E: Project: "Our Council" with a drawing of the council building and the mayor's duties.
+M: Plan, research, make, present.
+M: Use pictures and clear titles.
+M: Speak clearly during presentation.
+X: Name the steps of a project. >> Plan, research, make, present
+X: Give one project topic. >> Example: Rivers of Cameroon
+X: What makes a good poster? >> A clear title, pictures, neat writing
+Q: The last step of a project is to | present it | plan it | research | forget it
+@W 34
+C: Practice questions: geography, economy, government and citizenship of Cameroon.
+E: Sanaga – longest river; Yaoundé – capital; ELECAM – elections.
+M: 10 regions; capital Yaoundé.
+M: Parliament: National Assembly + Senate.
+M: Exports: oil, cocoa, timber.
+X: Who heads a region? >> A governor
+X: Name the longest river. >> The Sanaga
+X: Name one export of Cameroon. >> Cocoa (oil, timber)
+Q: Which body makes laws? | Parliament | ELECAM | Camrail | SONARA
+@W 35
+C: Review of Class 4 Social Studies: history, geography, economy, rights and government.
+E: Mount Cameroon is a volcano; child rights; mayors head councils.
+M: Mount Cameroon is an active volcano.
+M: Rights come with responsibilities.
+M: Motto: Peace – Work – Fatherland.
+X: What type of mountain is Mount Cameroon? >> An active volcano
+X: Give one child right. >> Education (health, protection)
+X: When is National Day? >> 20th May
+Q: Who heads a council? | Mayor | Fon | Senator | Teacher

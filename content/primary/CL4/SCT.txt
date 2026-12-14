@@ -1,0 +1,331 @@
+# Class 4 Science and Technology
+@W 1
+C: The digestive system breaks food into small particles the body can use. Food passes: mouth → oesophagus → stomach → small intestine → large intestine.
+E: Teeth chew bread; saliva starts digesting it; the stomach churns it with juices.
+M: Digestion starts in the mouth.
+M: Food is absorbed into the blood in the small intestine.
+M: Waste leaves through the anus.
+X: Where does digestion start? >> In the mouth
+X: Which tube carries food from the mouth to the stomach? >> The oesophagus (gullet)
+X: Where is digested food absorbed? >> In the small intestine
+Q: Digested food is absorbed mainly in the | small intestine | mouth | oesophagus | teeth
+@W 2
+C: The respiratory system takes in oxygen and gives out carbon dioxide. Air goes: nose → windpipe (trachea) → lungs.
+E: When we breathe in, the chest rises; when we breathe out, it falls.
+M: We breathe in oxygen and breathe out carbon dioxide.
+M: The lungs are the main breathing organs.
+M: Hairs in the nose filter dust.
+X: Which gas do we breathe in? >> Oxygen
+X: Name the main breathing organs. >> The lungs
+X: Why breathe through the nose? >> Hairs and mucus filter and warm the air.
+Q: We breathe out | carbon dioxide | oxygen only | water only | smoke
+@W 3
+C: The circulatory system carries blood around the body. The heart pumps blood through arteries, veins and capillaries.
+E: You can feel your pulse on your wrist; it beats faster after running.
+M: The heart is a pump.
+M: Arteries carry blood away from the heart; veins carry it back.
+M: Blood carries food and oxygen.
+X: Which organ pumps blood? >> The heart
+X: Which vessels carry blood back to the heart? >> Veins
+X: Why does your pulse rise after running? >> The body needs more oxygen, so the heart beats faster.
+Q: Blood vessels that carry blood away from the heart are | arteries | veins | nerves | bones
+@W 4
+C: Excretion removes waste from the body. The kidneys make urine, the skin gives sweat and the lungs give out carbon dioxide.
+E: On a hot day we sweat more and urinate less.
+M: Kidneys clean the blood and make urine.
+M: The skin removes sweat.
+M: Drink clean water to help the kidneys.
+X: Which organ makes urine? >> The kidneys
+X: Which waste does the skin remove? >> Sweat
+X: Which waste do the lungs remove? >> Carbon dioxide
+Q: Sweat is removed through the | skin | heart | stomach | eyes
+@W 5
+C: A healthy body needs a balanced diet, exercise, rest, cleanliness and regular check-ups.
+E: Sleeping 9–10 hours helps a child grow and learn.
+M: Eat a balanced diet.
+M: Exercise and rest well.
+M: Keep the body and teeth clean.
+X: Give two ways to keep healthy. >> Balanced diet, exercise (rest, hygiene)
+X: How many hours should a child sleep? >> About 9–10 hours
+X: How often should teeth be brushed? >> At least twice a day
+Q: A balanced diet | has all food classes | is only rice | is only meat | is only sweets
+@W 6
+C: Puberty is the time when children's bodies change into adult bodies, usually between ages 9 and 16.
+E: Children grow taller, voices may change and new hair grows. These are normal.
+M: Puberty is normal and happens at different times.
+M: Keep clean: bath daily, use clean clothes.
+M: Talk to a trusted adult about worries.
+X: What is puberty? >> The time when a child's body changes into an adult body
+X: Give one change during puberty. >> Growing taller (voice change, new hair)
+X: Who can you talk to about body changes? >> A parent, teacher or trusted adult
+Q: During puberty you should | keep your body clean | stop bathing | hide from everyone | stop eating
+@W 7
+C: A habitat is the natural home of a plant or animal, which gives it food, water and shelter.
+E: Fish live in water; monkeys live in forests; camels live in deserts.
+M: Habitats: land, water, forest, grassland, desert.
+M: A habitat provides food, water, shelter.
+M: Destroying habitats harms living things.
+X: What is a habitat? >> The natural home of a living thing
+X: Name the habitat of a fish. >> Water (river, sea)
+X: What three things does a habitat give? >> Food, water, shelter
+Q: The habitat of a fish is | water | a tree | a desert | a cave
+@W 8
+C: A food chain shows who eats whom. Food webs are many linked food chains. Energy starts from the sun and plants.
+E: Grass → grasshopper → bird → hawk.
+M: Plants are producers.
+M: Animals are consumers.
+M: The arrow means "is eaten by".
+X: In grass → goat → lion, which is the producer? >> Grass
+X: What does the arrow mean? >> "is eaten by"
+X: Make a food chain with maize, rat and snake. >> maize → rat → snake
+Q: Green plants are | producers | consumers | decomposers | predators
+@W 9
+C: Adaptation is a feature that helps a living thing survive in its habitat.
+E: Ducks have webbed feet for swimming; cactus has thick stems that store water.
+M: Webbed feet help animals swim.
+M: Thick fur keeps animals warm.
+M: Camouflage helps animals hide.
+X: Why do ducks have webbed feet? >> To swim
+X: How is a cactus adapted to dry places? >> Thick stems store water; spines instead of leaves
+X: What is camouflage? >> Colours that help an animal blend with its surroundings
+Q: Webbed feet help a duck to | swim | fly | climb | dig
+@W 10
+C: Conservation is protecting plants, animals, soil and water so they last for the future.
+E: Cameroon protects animals in parks such as Waza and Korup.
+M: Do not cut trees carelessly; plant more.
+M: Do not hunt protected animals.
+M: Protect parks and reserves.
+X: What is conservation? >> Protecting natural resources for the future
+X: Name a national park in Cameroon. >> Waza (Korup, Bénoué)
+X: Give one way to conserve trees. >> Plant new trees / avoid bush fires
+Q: Planting trees helps to | conserve the environment | cause erosion | pollute water | kill animals
+@W 11
+C: Pollution is making air, water or land dirty and harmful. We can control it.
+E: Burning plastic pollutes air; dumping waste in rivers pollutes water.
+M: Types: air, water, land pollution.
+M: Use dustbins; do not burn plastics.
+M: Reduce, reuse, recycle.
+X: Name three types of pollution. >> Air, water, land
+X: Give one cause of water pollution. >> Dumping refuse in rivers
+X: What are the 3 Rs? >> Reduce, reuse, recycle
+Q: Burning plastic causes | air pollution | clean air | rain | food
+@W 13
+C: Matter is anything that has weight and takes up space. It exists as solid, liquid or gas.
+E: Stone (solid), water (liquid), air (gas).
+M: Solids have a fixed shape.
+M: Liquids take the shape of their container.
+M: Gases fill any space.
+X: Give one example each of solid, liquid, gas. >> Stone, water, air
+X: Which state has a fixed shape? >> Solid
+X: Which state fills all the space it is in? >> Gas
+Q: Which is a liquid? | Palm oil | Stone | Air | Wood
+@W 14
+C: Matter changes state when heated or cooled: melting, freezing, evaporation, condensation.
+E: Ice melts to water; water boils to steam; steam on a cold lid condenses to drops.
+M: Melting: solid → liquid.
+M: Evaporation: liquid → gas.
+M: Condensation: gas → liquid; freezing: liquid → solid.
+X: What is melting? >> Solid changing to liquid
+X: Wet clothes dry in the sun. Which change? >> Evaporation
+X: Water drops on a cold bottle. Which change? >> Condensation
+Q: Water changing to ice is | freezing | melting | boiling | evaporation
+@W 15
+C: A mixture is two or more substances mixed together. We can separate them by picking, sieving, filtering, decanting or evaporating.
+E: Salt water → evaporate the water to get salt. Sand and water → filter.
+M: Sieving separates big and small particles.
+M: Filtering separates insoluble solids from liquids.
+M: Evaporation gets a dissolved solid back.
+X: How do you separate sand from water? >> Filtering (or decanting)
+X: How do you get salt from salt water? >> Evaporation
+X: How do you separate stones from garri? >> Picking or sieving
+Q: Salt is got from salt water by | evaporation | sieving | picking | magnet
+@W 16
+C: Simple machines make work easier: lever, pulley, wheel and axle, inclined plane, wedge, screw.
+E: A cutlass is a wedge; a ramp is an inclined plane; a bottle opener is a lever.
+M: A lever turns on a pivot (fulcrum).
+M: A pulley lifts loads with a rope.
+M: Machines reduce effort.
+X: Name three simple machines. >> Lever, pulley, inclined plane
+X: What is the turning point of a lever? >> The fulcrum (pivot)
+X: Which machine is a well's rope and wheel? >> Pulley
+Q: A ramp is an example of | an inclined plane | a pulley | a screw | a lever
+@W 17
+C: Technology helps farmers work faster: tools, machines, irrigation, improved seeds and storage.
+E: A tractor ploughs land faster than a hoe; a sprinkler waters crops.
+M: Tools: hoe, cutlass, wheelbarrow.
+M: Machines: tractor, grinding mill.
+M: Irrigation brings water to crops.
+X: Name one farm machine. >> Tractor (grinding mill)
+X: What is irrigation? >> Bringing water to crops
+X: Give one benefit of farm technology. >> Saves time / more harvest
+Q: Watering crops by channels or pipes is | irrigation | erosion | harvesting | weeding
+@W 18
+C: Design and make: plan an object, choose materials, make it, test it and improve it.
+E: Making a toy car from a matchbox, bottle tops and sticks.
+M: Steps: plan, make, test, improve.
+M: Use safe tools and local materials.
+M: Draw a design first.
+X: Give the four design steps. >> Plan, make, test, improve
+X: Name two local materials for a toy. >> Bamboo, bottle tops (cartons, raffia)
+X: Why test your object? >> To see if it works and improve it
+Q: The first step in design and make is to | plan | test | sell | throw away
+@W 19
+C: Gravity is the force that pulls things towards the earth.
+E: A mango falls down, not up. We stay on the ground because of gravity.
+M: Gravity pulls objects downwards.
+M: Weight is the pull of gravity on an object.
+M: Without gravity things would float.
+X: What makes a ball fall down? >> Gravity
+X: What is weight? >> The pull of gravity on an object
+X: What would happen without gravity? >> Things would float away
+Q: Things fall to the ground because of | gravity | wind | light | heat
+@W 20
+C: Friction is a force that slows down moving objects when surfaces rub together.
+E: It is hard to walk on a smooth wet floor because there is little friction.
+M: Rough surfaces have more friction.
+M: Friction produces heat (rub your hands).
+M: Oil reduces friction.
+X: What is friction? >> A force that slows movement between surfaces
+X: Why do we rub hands when cold? >> Friction produces heat
+X: How can friction be reduced? >> Use oil/grease or smooth surfaces
+Q: More friction happens on | rough surfaces | ice | oily floors | water
+@W 21
+C: Diseases can be prevented by vaccination, clean water, hygiene, nets and good food.
+E: Malaria is spread by mosquitoes; cholera by dirty water.
+M: Sleep under a treated net to prevent malaria.
+M: Drink clean water to prevent cholera.
+M: Get vaccinated.
+X: Which insect spreads malaria? >> The female Anopheles mosquito
+X: How is cholera spread? >> Dirty water or food
+X: Give one way to prevent diseases. >> Vaccination (hygiene, clean water)
+Q: Malaria is prevented by | sleeping under a treated net | drinking dirty water | eating sweets | not bathing
+@W 22
+C: Drug abuse is using drugs wrongly or using harmful substances like cigarettes, alcohol and cannabis.
+E: Taking medicine without a doctor's advice is also drug abuse.
+M: Take medicine only as prescribed.
+M: Say NO to cigarettes, alcohol and cannabis.
+M: Drug abuse damages the brain and body.
+X: What is drug abuse? >> Wrong use of drugs or harmful substances
+X: Name two harmful substances. >> Cigarettes, cannabis (alcohol)
+X: What should you say to a friend offering drugs? >> No
+Q: Drug abuse can | harm the brain | make you healthier | improve grades | build muscles
+@W 23
+C: First aid is the help given to an injured person before a doctor comes.
+E: For a small cut: wash with clean water, cover with a clean plaster.
+M: Stay calm and call an adult.
+M: Clean small cuts and cover them.
+M: For burns, cool with clean water.
+X: What is first aid? >> Help given to an injured person before medical help
+X: What do you do for a small burn? >> Cool it under clean running water
+X: Name two items in a first aid box. >> Plaster, bandage (cotton, gloves)
+Q: The first thing to do for a burn is to | cool it with water | put oil | put sand | cover with leaves
+@W 25
+C: Energy is the ability to do work. Forms: heat, light, sound, electrical, chemical, movement.
+E: Food gives chemical energy; the sun gives light and heat.
+M: The sun is the main source of energy.
+M: Food gives our body energy.
+M: Energy changes from one form to another.
+X: What is energy? >> The ability to do work
+X: Name three forms of energy. >> Heat, light, sound
+X: What energy does a torch give? >> Light
+Q: The main source of energy on earth is | the sun | the moon | stones | water
+@W 26
+C: An electric circuit is a path for electricity: battery (cell), wires, switch and bulb. The bulb lights when the circuit is closed.
+E: Open the switch → bulb goes off; close it → bulb lights.
+M: Closed circuit = current flows.
+M: Open circuit = no current.
+M: Never play with mains electricity.
+X: Name three parts of a simple circuit. >> Battery, wire, bulb (switch)
+X: When does the bulb light? >> When the circuit is closed
+X: What does a switch do? >> Opens or closes the circuit
+Q: A bulb lights in a | closed circuit | open circuit | broken wire | dead battery
+@W 27
+C: Conductors allow electricity or heat to pass; insulators do not.
+E: Metal spoons are conductors; plastic and wood are insulators.
+M: Metals are good conductors.
+M: Plastic, rubber, wood are insulators.
+M: Wires are covered with plastic for safety.
+X: Give two conductors. >> Iron, copper (aluminium)
+X: Give two insulators. >> Plastic, rubber (wood)
+X: Why are wires covered with plastic? >> Plastic is an insulator for safety
+Q: Which is a conductor? | Copper | Rubber | Plastic | Wood
+@W 28
+C: Light travels in straight lines. When it hits a shiny surface it bounces back: reflection.
+E: We see ourselves in a mirror because light reflects.
+M: Light travels in straight lines.
+M: Mirrors reflect light.
+M: Shadows form when light is blocked.
+X: How does light travel? >> In straight lines
+X: What is reflection? >> Light bouncing back from a surface
+X: How is a shadow formed? >> An object blocks light
+Q: A mirror | reflects light | makes light | eats light | blocks sound
+@W 29
+C: Sound is made by vibrations and travels through solids, liquids and gases, but not through a vacuum.
+E: A string telephone made of cans and thread carries sound through the string.
+M: Sound comes from vibrations.
+M: Sound travels faster in solids.
+M: Loud noise can damage ears.
+X: What causes sound? >> Vibrations
+X: Can sound travel through a solid? >> Yes
+X: Give one way to protect your ears. >> Avoid very loud noise
+Q: Sound is made by | vibrations | light | colour | smell
+@W 30
+C: Solar energy is energy from the sun. It can dry crops, heat water and make electricity with solar panels.
+E: Farmers dry cocoa in the sun; solar panels light houses.
+M: Solar energy is clean and renewable.
+M: Solar panels change sunlight into electricity.
+M: The sun dries crops and clothes.
+X: What is solar energy? >> Energy from the sun
+X: What changes sunlight into electricity? >> Solar panels
+X: Give one use of solar energy. >> Drying crops (lighting, heating water)
+Q: Solar panels change sunlight into | electricity | water | sound | wind
+@W 31
+C: A fair test changes only one thing (variable) and keeps everything else the same.
+E: To test which soil holds water best, use the same amount of water and soil for each.
+M: Change only one thing.
+M: Keep all other things the same.
+M: Repeat to check results.
+X: What is a fair test? >> A test where only one thing is changed
+X: Why keep other things the same? >> So the result is due to the one change
+X: Why repeat an experiment? >> To check results
+Q: In a fair test you change | only one thing | everything | nothing | two things
+@W 32
+C: Scientists record data in tables, charts and graphs to see patterns.
+E: Table: Day 1 – plant 2 cm; Day 5 – plant 6 cm.
+M: Record results immediately.
+M: Use tables with headings.
+M: Bar graphs compare amounts.
+X: Name two ways to record data. >> Table, bar graph (chart)
+X: Why give a table headings? >> To show what each column means
+X: In the example, how much did the plant grow? >> 4 cm
+Q: A bar graph is used to | compare amounts | cook food | write stories | measure heat
+@W 33
+C: At a science fair, pupils show projects: question, method, results and conclusion.
+E: Project: "Which material keeps water hot longest?"
+M: Ask a clear question.
+M: Show method, results, conclusion.
+M: Explain your project clearly.
+X: Name the four parts of a science project. >> Question, method, results, conclusion
+X: What is a conclusion? >> What you found out
+X: Give a science fair question. >> Example: Which soil grows beans best?
+Q: What you found out in a project is the | conclusion | question | title | materials
+@W 34
+C: Practice questions cover body systems, the environment, matter, machines, health and energy.
+E: Heart → circulatory system; lungs → respiratory system.
+M: Heart pumps blood; lungs for breathing.
+M: Melting, evaporation, condensation, freezing.
+M: Conductors vs insulators.
+X: Which system includes the lungs? >> Respiratory system
+X: Which simple machine is a ramp? >> Inclined plane
+X: Is rubber a conductor or insulator? >> Insulator
+Q: Which organ makes urine? | Kidney | Heart | Lungs | Brain
+@W 35
+C: Review of Class 4 Science: body systems, habitats and food chains, matter, forces, health and energy.
+E: Grass → goat → lion; ice melts; gravity pulls down.
+M: Digestion starts in the mouth.
+M: Friction slows movement.
+M: The sun is the main energy source.
+X: Name the producer in grass → goat → lion. >> Grass
+X: What force pulls objects down? >> Gravity
+X: How do you separate sand and water? >> Filtering
+Q: Steam to water is | condensation | melting | freezing | evaporation

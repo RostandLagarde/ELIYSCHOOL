@@ -1,0 +1,331 @@
+# Class 4 French
+@W 1
+C: La lecture expressive: lire à haute voix avec le bon ton, en respectant la ponctuation.
+E: « Attention ! » se lit avec force. « Où vas-tu ? » se lit avec une voix qui monte.
+M: Je marque une pause au point et à la virgule.
+M: Le point d'exclamation montre une émotion.
+M: Le point d'interrogation: la voix monte.
+X: Que fait la voix devant un point d'interrogation ? >> Elle monte.
+X: Que fait-on à un point ? >> Une pause (longue)
+X: Quel signe montre la surprise ou la joie ? >> Le point d'exclamation (!)
+Q: Devant une virgule, on fait | une petite pause | un cri | rien | une chanson
+@W 2
+C: Comprendre un texte: lire, puis répondre aux questions: qui ? quoi ? où ? quand ?
+E: « Le matin, Paul va au marché avec sa mère. » Qui ? Paul et sa mère. Où ? Au marché.
+M: Je lis le texte deux fois.
+M: Je cherche la réponse dans le texte.
+M: Je réponds par une phrase complète.
+X: « Le soir, Awa lit à la maison. » Qui lit ? >> Awa
+X: Où lit-elle ? >> À la maison
+X: Quand lit-elle ? >> Le soir
+Q: Le mot qui demande le lieu est | où | qui | quand | combien
+@W 3
+C: L'idée principale, c'est ce que dit surtout le texte.
+E: « Le chien garde la maison, joue avec les enfants et suit papa au champ. » Idée principale: le chien est utile.
+M: L'idée principale résume tout le texte.
+M: Elle est souvent dans la première phrase.
+M: Un bon titre montre l'idée principale.
+X: Donne l'idée principale: « Maman lave, cuisine et repasse. » >> Maman fait le ménage / travaille à la maison.
+X: Où trouve-t-on souvent l'idée principale ? >> Dans la première phrase
+X: Propose un titre pour un texte sur l'école. >> Exemple: Mon école
+Q: L'idée principale | résume le texte | est toujours le dernier mot | est le nom de l'auteur | est une question
+@W 4
+C: Le vocabulaire de la maison et de l'école.
+E: La maison: la cuisine, la chambre, le salon. L'école: la classe, le tableau, la craie, le cahier.
+M: la cuisine = kitchen; la chambre = bedroom.
+M: le tableau = board; la craie = chalk.
+M: le cahier = exercise book; le stylo = pen.
+X: Comment dit-on « kitchen » ? >> la cuisine
+X: Comment dit-on « chalk » ? >> la craie
+X: Où dort-on ? >> Dans la chambre
+Q: On écrit au tableau avec | la craie | la cuisine | le lit | la porte
+@W 5
+C: Le dictionnaire range les mots dans l'ordre alphabétique et donne leur sens.
+E: arbre, bateau, chat, école: ordre alphabétique.
+M: L'alphabet a 26 lettres.
+M: Je cherche la 1re lettre, puis la 2e.
+M: Le dictionnaire donne le sens et l'orthographe.
+X: Range: maison, école, ami >> ami, école, maison
+X: Combien de lettres a l'alphabet ? >> 26
+X: Range: chat, cheval, chien >> chat, cheval, chien
+Q: Dans le dictionnaire, « banane » vient avant | bébé | arbre | ami | avion
+@W 6
+C: La dictée préparée: j'étudie les mots difficiles, puis j'écris sans faute.
+E: Mots à apprendre: aujourd'hui, beaucoup, toujours.
+M: Je lis et j'épelle les mots difficiles.
+M: Je fais attention aux accents.
+M: Je relis ma dictée.
+X: Écris correctement: « beaucou » >> beaucoup
+X: Écris correctement: « aujourdui » >> aujourd'hui
+X: Que fait-on après la dictée ? >> On relit (on corrige)
+Q: Quel mot est bien écrit ? | toujours | toujour | tojours | toujoure
+@W 7
+C: Les types de phrases: déclarative (.), interrogative (?), exclamative (!), impérative (ordre).
+E: Il pleut. Est-ce qu'il pleut ? Quelle pluie ! Ferme la fenêtre.
+M: Phrase déclarative: donne une information.
+M: Phrase interrogative: pose une question.
+M: Phrase impérative: donne un ordre.
+X: Type de « Viens ici. » >> Impérative
+X: Type de « As-tu mangé ? » >> Interrogative
+X: Type de « Que c'est beau ! » >> Exclamative
+Q: « Ferme la porte. » est une phrase | impérative | interrogative | exclamative | négative
+@W 8
+C: Le pluriel des noms: en général on ajoute -s. Les noms en -al font -aux; en -eau font -eaux.
+E: un livre → des livres; un cheval → des chevaux; un gâteau → des gâteaux.
+M: En général: + s.
+M: -al → -aux (journal → journaux).
+M: -eau → -eaux (bateau → bateaux).
+X: Pluriel de « un animal » >> des animaux
+X: Pluriel de « un oiseau » >> des oiseaux
+X: Pluriel de « une maison » >> des maisons
+Q: Le pluriel de « un cheval » est | des chevaux | des chevals | des chevale | des chevaus
+@W 9
+C: L'adjectif s'accorde avec le nom: au féminin on ajoute souvent -e, au pluriel -s.
+E: un petit garçon, une petite fille, des petites filles.
+M: Féminin: + e (grand → grande).
+M: Pluriel: + s (grands, grandes).
+M: Certains changent: beau → belle.
+X: Accorde: une (grand) maison >> une grande maison
+X: Accorde: des (joli) fleurs >> des jolies fleurs
+X: Féminin de « beau » >> belle
+Q: « une robe ___ » | verte | vert | verts | vertes
+@W 10
+C: Les pronoms personnels sujets: je, tu, il, elle, nous, vous, ils, elles.
+E: Marie chante → Elle chante. Paul et Ali jouent → Ils jouent.
+M: il = un garçon; elle = une fille.
+M: ils = plusieurs garçons ou mélange.
+M: elles = seulement des filles.
+X: Remplace: Les filles dansent. >> Elles dansent.
+X: Remplace: Jean mange. >> Il mange.
+X: Remplace: Toi et moi, nous... Pronom ? >> Nous
+Q: « Ama et Bih chantent » → | Elles chantent | Ils chantent | Il chante | Nous chantons
+@W 11
+C: Décrire un lieu: dire ce qu'on voit, entend et sent, avec des adjectifs et des mots de position.
+E: « Mon village est calme. À côté de l'église, il y a un grand marché. »
+M: Mots de position: devant, derrière, à côté de, près de, loin de.
+M: J'utilise des adjectifs.
+M: Je décris dans l'ordre.
+X: Donne deux mots de position. >> devant, derrière (à côté de, près de)
+X: Complète: Le marché est ___ de l'école. (near) >> près
+X: Écris une phrase sur ton village. >> Exemple: Mon village est beau et calme.
+Q: « Behind » se dit | derrière | devant | dans | sur
+@W 13
+C: Le présent des verbes usuels: être, avoir, aller, faire.
+E: Je suis, tu es, il est; j'ai, tu as, il a; je vais; je fais.
+M: être: je suis, tu es, il est, nous sommes, vous êtes, ils sont.
+M: avoir: j'ai, tu as, il a, nous avons, vous avez, ils ont.
+M: aller: je vais, tu vas, il va, nous allons, vous allez, ils vont.
+X: Conjugue: nous (être) >> nous sommes
+X: Conjugue: ils (avoir) >> ils ont
+X: Conjugue: tu (aller) >> tu vas
+Q: « Vous ___ contents. » | êtes | sont | sommes | est
+@W 14
+C: Le passé composé: auxiliaire avoir ou être au présent + participe passé.
+E: J'ai mangé. Elle est partie.
+M: Verbes en -er: participe en -é (manger → mangé).
+M: La plupart des verbes prennent « avoir ».
+M: Aller, venir, partir prennent « être ».
+X: Passé composé: je (chanter) >> j'ai chanté
+X: Passé composé: il (aller) >> il est allé
+X: Passé composé: nous (finir) >> nous avons fini
+Q: « Hier, j'___ joué au football. » | ai | suis | as | est
+@W 15
+C: L'imparfait décrit une action habituelle ou qui durait dans le passé. Terminaisons: -ais, -ais, -ait, -ions, -iez, -aient.
+E: Quand j'étais petit, je jouais au village.
+M: Terminaisons: -ais, -ais, -ait, -ions, -iez, -aient.
+M: On part du radical de « nous » au présent (nous parlons → parl-).
+M: être → j'étais.
+X: Imparfait: je (parler) >> je parlais
+X: Imparfait: ils (jouer) >> ils jouaient
+X: Imparfait: nous (finir) >> nous finissions
+Q: « Avant, il ___ à Douala. » | habitait | habite | habitera | habiter
+@W 16
+C: Interviewer un travailleur: poser des questions polies sur son métier.
+E: « Bonjour Monsieur. Quel est votre métier ? Où travaillez-vous ? Qu'est-ce que vous aimez dans votre travail ? »
+M: Je salue et je me présente.
+M: Je pose des questions avec « quel, où, comment, pourquoi ».
+M: Je remercie à la fin.
+X: Pose une question sur le lieu de travail. >> Où travaillez-vous ?
+X: Comment termine-t-on une interview ? >> On remercie: Merci beaucoup.
+X: Nomme trois métiers en français. >> enseignant, médecin, cultivateur
+Q: Le métier de celui qui soigne les malades | médecin | boulanger | maçon | pêcheur
+@W 17
+C: Écrire un paragraphe: une idée, plusieurs phrases, une majuscule au début et un point à la fin de chaque phrase.
+E: « Mon père est menuisier. Il fabrique des tables et des chaises. Il travaille beaucoup. »
+M: Un paragraphe = une idée principale.
+M: Majuscule au début, point à la fin.
+M: J'utilise des mots de liaison: d'abord, ensuite, enfin.
+X: Combien d'idées principales dans un paragraphe ? >> Une
+X: Donne deux mots de liaison. >> d'abord, ensuite (enfin)
+X: Corrige: « mon frère est grand » >> Mon frère est grand.
+Q: Une phrase commence par | une majuscule | un point | une virgule | un chiffre
+@W 18
+C: Les nombres jusqu'à 1000.
+E: 100 cent, 200 deux cents, 250 deux cent cinquante, 1000 mille.
+M: cent = 100; mille = 1000.
+M: « deux cents » prend un s, mais « deux cent cinq » non.
+M: 70 soixante-dix, 80 quatre-vingts, 90 quatre-vingt-dix.
+X: Écris en lettres: 300 >> trois cents
+X: Écris en chiffres: quatre-vingt-dix >> 90
+X: Écris en lettres: 1000 >> mille
+Q: 80 se dit | quatre-vingts | huitante | soixante | cent
+@W 19
+C: Raconter un voyage: dire où, quand, avec qui, comment et ce qu'on a vu, au passé composé.
+E: « Pendant les vacances, je suis allé à Kribi en bus avec ma tante. J'ai vu la mer. »
+M: J'utilise le passé composé.
+M: Je donne le lieu, la date, le moyen de transport.
+M: Je dis ce que j'ai vu et senti.
+X: Complète: Je suis allé à Limbe ___ voiture. >> en
+X: Donne trois moyens de transport. >> le bus, la voiture, le train (l'avion, la moto)
+X: Écris une phrase sur un voyage. >> Exemple: L'année dernière, je suis allé à Buea.
+Q: « Je suis allé ___ Yaoundé. » | à | en | sur | de
+@W 20
+C: Le futur simple: infinitif + -ai, -as, -a, -ons, -ez, -ont.
+E: Demain, je voyagerai. Nous partirons tôt.
+M: Terminaisons: -ai, -as, -a, -ons, -ez, -ont.
+M: être → je serai; avoir → j'aurai; aller → j'irai.
+M: On l'utilise pour demain, plus tard.
+X: Futur: je (manger) >> je mangerai
+X: Futur: nous (aller) >> nous irons
+X: Futur: tu (être) >> tu seras
+Q: « Demain, il ___ à l'école. » | ira | va | allait | est allé
+@W 21
+C: Donner des conseils de santé: utiliser « il faut », « il ne faut pas » ou l'impératif.
+E: Il faut se laver les mains. Il ne faut pas boire l'eau sale. Dors sous une moustiquaire.
+M: Il faut + infinitif.
+M: Il ne faut pas + infinitif.
+M: L'impératif donne un conseil: Mange des fruits.
+X: Donne un conseil pour éviter le paludisme. >> Il faut dormir sous une moustiquaire.
+X: Donne un conseil avec « il ne faut pas ». >> Il ne faut pas fumer.
+X: Mets à l'impératif: tu (boire) de l'eau propre. >> Bois de l'eau propre.
+Q: « Il faut ___ les dents. » | brosser | brosse | brossé | brossons
+@W 22
+C: La lettre amicale: lieu et date, formule d'appel, message, formule finale, signature.
+E: Bamenda, le 10 mars. Chère Awa, ... Je t'embrasse. Ton amie, Bih.
+M: Lieu et date en haut à droite.
+M: Formule d'appel: Cher / Chère + prénom.
+M: Formule finale: À bientôt, Je t'embrasse.
+X: Comment commence une lettre à ton ami Paul ? >> Cher Paul,
+X: Où écrit-on la date ? >> En haut à droite
+X: Donne une formule finale amicale. >> À bientôt / Je t'embrasse
+Q: Une lettre à une amie commence par | Chère | Monsieur | Madame la Directrice | Bonjour Monsieur le Maire
+@W 23
+C: Les homophones a/à et et/est se prononcent pareil mais s'écrivent différemment.
+E: Il a un livre. Il va à l'école. Paul et Ali. Il est grand.
+M: « a » = avoir (on peut dire « avait »).
+M: « est » = être (on peut dire « était »).
+M: « et » relie (on peut dire « et puis »).
+X: Complète: Il ___ faim. (a/à) >> a
+X: Complète: Je vais ___ Douala. (a/à) >> à
+X: Complète: Le ciel ___ bleu. (et/est) >> est
+Q: « Marie ___ Jean sont amis. » | et | est | a | à
+@W 25
+C: Le dialogue montre une conversation. Chaque réplique commence par un tiret.
+E: — Bonjour, comment vas-tu ? — Très bien, merci.
+M: Le tiret (—) marque qui parle.
+M: Les guillemets « » ouvrent et ferment le dialogue.
+M: Je salue et je réponds poliment.
+X: Quel signe montre un nouveau personnage qui parle ? >> Le tiret (—)
+X: Réponds: — Comment t'appelles-tu ? >> — Je m'appelle ... .
+X: Complète: — Merci ! — De ___ . >> rien
+Q: Dans un dialogue, chaque réplique commence par | un tiret | un point | un chiffre | une virgule
+@W 26
+C: La poésie: un poème a des vers, des strophes et souvent des rimes.
+E: « Le petit chat / Dort sous le drap » (chat / drap riment en -a).
+M: Un vers = une ligne du poème.
+M: Une strophe = un groupe de vers.
+M: La rime = même son à la fin des vers.
+X: Qu'est-ce qu'un vers ? >> Une ligne d'un poème
+X: Trouve un mot qui rime avec « maison ». >> chanson / poisson / garçon
+X: Qu'est-ce qu'une strophe ? >> Un groupe de vers
+Q: « chat » rime avec | rat | chien | lune | table
+@W 27
+C: L'exposé oral: présenter un sujet devant la classe: introduction, développement, conclusion.
+E: « Je vais vous parler du cacao. D'abord ... Ensuite ... Pour conclure ... »
+M: Je prépare un plan.
+M: Je parle fort et clairement.
+M: Je regarde mon public.
+X: Nomme les trois parties d'un exposé. >> Introduction, développement, conclusion
+X: Comment commencer un exposé ? >> Je vais vous parler de ...
+X: Donne un conseil pour bien parler. >> Parler fort et clairement
+Q: Pendant un exposé, je | regarde le public | tourne le dos | chuchote | mange
+@W 28
+C: Les médias: la radio, la télévision, le journal et Internet donnent des informations.
+E: On écoute les nouvelles à la radio; on lit le journal.
+M: la radio, la télévision, le journal, Internet.
+M: Un journaliste écrit ou présente les nouvelles.
+M: Je vérifie si une information est vraie.
+X: Nomme trois médias. >> la radio, la télévision, le journal (Internet)
+X: Qui présente les nouvelles ? >> Le journaliste
+X: Quel média se lit sur papier ? >> Le journal
+Q: On écoute les nouvelles à | la radio | la craie | la table | la porte
+@W 29
+C: Les synonymes ont le même sens; les antonymes ont des sens contraires.
+E: content = heureux (synonymes); grand ≠ petit (antonymes).
+M: Synonymes: même sens.
+M: Antonymes: sens contraires.
+M: Le dictionnaire aide à trouver les mots.
+X: Synonyme de « joli » >> beau
+X: Antonyme de « chaud » >> froid
+X: Antonyme de « ouvrir » >> fermer
+Q: L'antonyme de « grand » est | petit | haut | gros | long
+@W 30
+C: La lecture suivie: lire un livre chapitre par chapitre et raconter l'histoire.
+E: Après chaque chapitre, je dis qui sont les personnages et ce qui s'est passé.
+M: Les personnages = les gens de l'histoire.
+M: Je résume chaque chapitre.
+M: Je donne mon avis sur le livre.
+X: Comment appelle-t-on les gens d'une histoire ? >> Les personnages
+X: Que fait-on après chaque chapitre ? >> On le résume
+X: Qui écrit un livre ? >> L'auteur
+Q: La personne qui écrit un livre est | l'auteur | le lecteur | le libraire | l'élève
+@W 31
+C: Révision: compréhension de texte.
+E: Je lis, je souligne les mots importants des questions, je cherche dans le texte.
+M: Lire deux fois.
+M: Chercher la réponse dans le texte.
+M: Répondre par une phrase complète.
+X: « Le dimanche, Ali va à l'église avec sa sœur. » Quand ? >> Le dimanche
+X: Avec qui va-t-il ? >> Avec sa sœur
+X: Où va-t-il ? >> À l'église
+Q: « Qui » demande | une personne | un lieu | un moment | un nombre
+@W 32
+C: Révision: grammaire et conjugaison.
+E: présent: nous sommes; passé composé: j'ai mangé; futur: je mangerai.
+M: Accord de l'adjectif: + e, + s.
+M: Passé composé: avoir/être + participe passé.
+M: Futur: -ai, -as, -a, -ons, -ez, -ont.
+X: Pluriel: un journal >> des journaux
+X: Passé composé: elle (venir) >> elle est venue
+X: Futur: vous (finir) >> vous finirez
+Q: « Elles ___ parties hier. » | sont | ont | est | a
+@W 33
+C: Révision: expression écrite: écrire un court texte clair et correct.
+E: Sujet: « Ma famille ». Introduction, deux idées, conclusion.
+M: Je fais un plan.
+M: J'écris des phrases complètes.
+M: Je relis et je corrige.
+X: Que fait-on avant d'écrire ? >> Un plan
+X: Que fait-on après avoir écrit ? >> On relit et on corrige
+X: Écris une phrase sur ta famille. >> Exemple: Ma famille est grande et joyeuse.
+Q: Avant d'écrire, il faut | faire un plan | dormir | effacer | sortir
+@W 34
+C: Révision: expression orale: se présenter, saluer, poser des questions.
+E: « Bonjour, je m'appelle Ngum. J'ai dix ans. J'habite à Bamenda. »
+M: Je m'appelle ...; J'ai ... ans; J'habite à ...
+M: Je parle clairement.
+M: Je regarde la personne.
+X: Présente-toi en une phrase. >> Je m'appelle ..., j'ai ... ans.
+X: Demande l'âge d'un ami. >> Quel âge as-tu ?
+X: Demande où il habite. >> Où habites-tu ?
+Q: « Quel âge as-tu ? » — | J'ai dix ans. | Je suis Paul. | J'habite à Kumba. | Il fait beau.
+@W 35
+C: Révision générale du français de la classe 4.
+E: Pluriels, accords, présent, passé composé, imparfait, futur, homophones.
+M: a/à, et/est.
+M: -al → -aux; -eau → -eaux.
+M: Lettre amicale: Cher/Chère + prénom.
+X: Complète: Il ___ à l'école. (est/et) >> est
+X: Pluriel: un bateau >> des bateaux
+X: Imparfait: je (être) >> j'étais
+Q: « Nous ___ demain. » | partirons | partons hier | sommes partis demain | partions demain

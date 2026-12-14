@@ -1,0 +1,331 @@
+# Class 4 Mathematics
+@W 1
+C: Large numbers are read in groups of three: millions, thousands, units.
+E: 3 456 789 = three million, four hundred and fifty-six thousand, seven hundred and eighty-nine.
+M: 1 000 000 = one million.
+M: Group digits in threes from the right.
+M: Place values: M, HTh, TTh, Th, H, T, U.
+X: Write 2 050 300 in words. >> two million, fifty thousand, three hundred
+X: Write "six hundred thousand and six" in figures. >> 600 006
+X: Value of 7 in 1 742 000? >> 700 000
+Q: One million is | 1 000 000 | 100 000 | 10 000 | 1 000
+@W 2
+C: Round large numbers to the nearest 1 000, 10 000 or 100 000 by looking at the next digit.
+E: 46 712 → 47 000 (nearest 1 000); 46 712 → 50 000 (nearest 10 000).
+M: Look at the digit to the right of the rounding place.
+M: 5 or more → round up.
+M: Fill the places after with zeros.
+X: Round 38 499 to the nearest 1 000. >> 38 000
+X: Round 265 000 to the nearest 100 000. >> 300 000
+X: Round 7 850 to the nearest 100. >> 7 900
+Q: 74 600 to the nearest 1 000 is | 75 000 | 74 000 | 70 000 | 80 000
+@W 3
+C: Factors divide a number exactly. Multiples are in its times table.
+E: Factors of 12: 1, 2, 3, 4, 6, 12. Multiples of 4: 4, 8, 12, 16, 20…
+M: Factors divide exactly (no remainder).
+M: Multiples = times table answers.
+M: 1 is a factor of every number.
+X: List the factors of 18. >> 1, 2, 3, 6, 9, 18
+X: List the first 5 multiples of 7. >> 7, 14, 21, 28, 35
+X: Is 5 a factor of 32? >> No
+Q: Which is a factor of 24? | 8 | 5 | 7 | 9
+@W 4
+C: A prime number has exactly two factors: 1 and itself. 1 is not prime.
+E: Primes under 30: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29.
+M: Prime = exactly two factors.
+M: 2 is the only even prime.
+M: Composite numbers have more than two factors.
+X: Is 21 prime? >> No (3 × 7)
+X: List the primes between 10 and 20. >> 11, 13, 17, 19
+X: Is 1 a prime number? >> No
+Q: Which is a prime number? | 13 | 15 | 21 | 27
+@W 5
+C: LCM is the lowest common multiple; HCF is the highest common factor.
+E: LCM of 4 and 6 = 12. HCF of 12 and 18 = 6.
+M: LCM: smallest number in both times tables.
+M: HCF: biggest number that divides both.
+M: Use lists or prime factors.
+X: LCM of 3 and 5? >> 15
+X: HCF of 16 and 24? >> 8
+X: LCM of 6 and 8? >> 24
+Q: The HCF of 10 and 15 is | 5 | 10 | 30 | 3
+@W 6
+C: Roman numerals to 1 000: I 1, V 5, X 10, L 50, C 100, D 500, M 1 000.
+E: XC = 90, CD = 400, MCM = 1900, MMXXVI = 2026.
+M: L 50, C 100, D 500, M 1 000.
+M: Subtract when smaller comes before larger (XC = 90).
+M: Never write more than three of the same letter in a row.
+X: Write 49 in Roman numerals. >> XLIX
+X: What is CXL? >> 140
+X: Write 2026 in Roman numerals. >> MMXXVI
+Q: D in Roman numerals is | 500 | 50 | 1 000 | 100
+@W 7
+C: Long multiplication multiplies by a 2-digit number: multiply by units, then by tens (add a zero), then add.
+E: 46 × 23: 46 × 3 = 138; 46 × 20 = 920; 138 + 920 = 1 058.
+M: Multiply by the units digit.
+M: Multiply by the tens digit with a 0 placeholder.
+M: Add the two answers.
+X: 34 × 12 = ? >> 408
+X: 125 × 24 = ? >> 3 000
+X: 57 × 31 = ? >> 1 767
+Q: 23 × 15 = | 345 | 335 | 355 | 245
+@W 8
+C: Long division divides by numbers: divide, multiply, subtract, bring down (DMSB).
+E: 672 ÷ 12: 67 ÷ 12 = 5 r 7; bring down 2 → 72 ÷ 12 = 6. Answer 56.
+M: Divide, Multiply, Subtract, Bring down.
+M: Check: quotient × divisor + remainder.
+M: Write the remainder as r.
+X: 864 ÷ 4 = ? >> 216
+X: 525 ÷ 15 = ? >> 35
+X: 700 ÷ 25 = ? >> 28
+Q: 936 ÷ 12 = | 78 | 68 | 88 | 76
+@W 9
+C: Order of operations: Brackets, Of/Orders, Division and Multiplication, Addition and Subtraction (BODMAS).
+E: 3 + 4 × 2 = 3 + 8 = 11. (3 + 4) × 2 = 14.
+M: B – brackets first.
+M: D/M before A/S.
+M: Left to right when operations have the same rank.
+X: 10 − 2 × 3 = ? >> 4
+X: (10 − 2) × 3 = ? >> 24
+X: 20 ÷ 4 + 6 = ? >> 11
+Q: 5 + 3 × 4 = | 17 | 32 | 12 | 20
+@W 10
+C: Mental strategies: compensation, doubling, halving, multiplying by 10/100, using known facts.
+E: 25 × 16 = 25 × 4 × 4 = 100 × 4 = 400. 49 × 5 = 50 × 5 − 5 = 245.
+M: × 10 adds one zero; × 100 adds two zeros.
+M: × 5 = × 10 then halve.
+M: Use near numbers and adjust.
+X: 36 × 5 = ? >> 180
+X: 47 × 100 = ? >> 4 700
+X: 299 + 156 = ? >> 455
+Q: 68 × 10 = | 680 | 6 800 | 78 | 608
+@W 11
+C: Multi-step word problems need more than one operation. Plan the steps.
+E: A trader buys 12 crates of 24 eggs and sells 150. Left: 12 × 24 = 288; 288 − 150 = 138 eggs.
+M: Read carefully and list what you know.
+M: Decide the steps.
+M: Check the answer is reasonable.
+X: 5 bags of 45 oranges; 60 rot. Good oranges? >> 165
+X: 3 pens at 150 F and 2 books at 500 F. Total? >> 1 450 F
+X: 1 000 pupils in 25 classes equally. Per class? >> 40
+Q: 4 boxes of 36 pencils shared among 12 pupils. Each gets | 12 | 36 | 144 | 3
+@W 13
+C: Simplify fractions by dividing numerator and denominator by their HCF.
+E: 18/24: HCF 6 → 3/4.
+M: Divide top and bottom by the same number.
+M: Use the HCF to simplify in one step.
+M: A fraction is simplest when HCF = 1.
+X: Simplify 10/15. >> 2/3
+X: Simplify 12/16. >> 3/4
+X: Simplify 9/27. >> 1/3
+Q: 14/21 in simplest form is | 2/3 | 7/11 | 1/3 | 4/7
+@W 14
+C: To add or subtract fractions, make the denominators the same (LCM), then add or subtract numerators.
+E: 1/2 + 1/3 = 3/6 + 2/6 = 5/6. 3/4 − 1/8 = 6/8 − 1/8 = 5/8.
+M: Same denominator: add the numerators.
+M: Different denominators: find the LCM.
+M: Simplify the answer.
+X: 2/5 + 1/5 = ? >> 3/5
+X: 1/4 + 1/2 = ? >> 3/4
+X: 5/6 − 1/3 = ? >> 1/2
+Q: 1/3 + 1/6 = | 1/2 | 2/9 | 2/6 | 1/9
+@W 15
+C: A mixed number has a whole number and a fraction. An improper fraction has a numerator bigger than the denominator.
+E: 2 1/3 = 7/3 (2 × 3 + 1). 11/4 = 2 3/4.
+M: Mixed → improper: whole × denominator + numerator.
+M: Improper → mixed: divide.
+M: 1 whole = denominator/denominator.
+X: Change 3 1/2 to an improper fraction. >> 7/2
+X: Change 17/5 to a mixed number. >> 3 2/5
+X: 1 1/4 + 2 1/4 = ? >> 3 1/2
+Q: 9/4 as a mixed number is | 2 1/4 | 1 3/4 | 2 3/4 | 4 1/2
+@W 16
+C: Decimals show parts of a whole: tenths (0.1) and hundredths (0.01).
+E: 3.47 = 3 units, 4 tenths, 7 hundredths.
+M: 0.1 = 1/10; 0.01 = 1/100.
+M: The decimal point separates wholes from parts.
+M: Compare decimals place by place.
+X: Write 7/10 as a decimal. >> 0.7
+X: Value of 5 in 2.35? >> 5 hundredths (0.05)
+X: Which is bigger: 0.6 or 0.45? >> 0.6
+Q: 0.25 is | 25 hundredths | 25 tenths | 2.5 | 25 units
+@W 17
+C: Convert fractions to decimals by making a denominator of 10 or 100, or by dividing.
+E: 1/2 = 5/10 = 0.5; 3/4 = 75/100 = 0.75; 1/5 = 0.2.
+M: 1/2 = 0.5; 1/4 = 0.25; 3/4 = 0.75.
+M: 1/5 = 0.2; 1/10 = 0.1.
+M: Divide numerator by denominator.
+X: 2/5 as a decimal? >> 0.4
+X: 3/100 as a decimal? >> 0.03
+X: 0.75 as a fraction? >> 3/4
+Q: 1/4 as a decimal is | 0.25 | 0.4 | 1.4 | 0.14
+@W 18
+C: Money uses decimals in many countries; in CFA we mostly use whole francs, but we calculate costs, change and totals with large numbers.
+E: 3 kg of rice at 650 F/kg = 1 950 F. Change from 5 000 F = 3 050 F.
+M: Total = unit price × quantity.
+M: Change = amount paid − total.
+M: Line up numbers carefully.
+X: 4 litres of oil at 1 250 F each? >> 5 000 F
+X: Change from 10 000 F for 7 350 F? >> 2 650 F
+X: 2 500 F shared among 5? >> 500 F each
+Q: 6 exercise books at 350 F each cost | 2 100 F | 1 800 F | 2 000 F | 356 F
+@W 19
+C: Length conversions: 1 km = 1 000 m; 1 m = 100 cm; 1 cm = 10 mm.
+E: 2.5 km = 2 500 m; 345 cm = 3.45 m; 60 mm = 6 cm.
+M: km → m: × 1 000.
+M: m → cm: × 100; cm → mm: × 10.
+M: Going to a bigger unit: divide.
+X: 4 km = ? m >> 4 000 m
+X: 250 cm = ? m >> 2.5 m
+X: 7.5 cm = ? mm >> 75 mm
+Q: 3 500 m = | 3.5 km | 35 km | 0.35 km | 350 km
+@W 20
+C: Rectangle: perimeter = 2 × (length + width); area = length × width (square units).
+E: 8 m × 5 m: P = 2 × 13 = 26 m; A = 40 m².
+M: P = 2(L + W).
+M: A = L × W.
+M: Square: P = 4 × side; A = side × side.
+X: Perimeter of a 9 cm × 4 cm rectangle? >> 26 cm
+X: Area of a 9 cm × 4 cm rectangle? >> 36 cm²
+X: Area of a square of side 7 m? >> 49 m²
+Q: A room 6 m by 4 m has an area of | 24 m² | 20 m² | 10 m² | 48 m²
+@W 21
+C: Mass: 1 t = 1 000 kg; 1 kg = 1 000 g. Capacity: 1 l = 1 000 ml; 1 l = 100 cl.
+E: 2.5 kg = 2 500 g; 750 ml = 0.75 l; 3 t = 3 000 kg.
+M: 1 tonne = 1 000 kg.
+M: 1 kg = 1 000 g.
+M: 1 l = 1 000 ml = 100 cl.
+X: 4 500 g = ? kg >> 4.5 kg
+X: 2 t = ? kg >> 2 000 kg
+X: 1.5 l = ? ml >> 1 500 ml
+Q: 500 g is | 0.5 kg | 5 kg | 50 kg | 0.05 kg
+@W 22
+C: The 24-hour clock runs from 00:00 to 23:59. For p.m. times add 12.
+E: 3:15 p.m. = 15:15; 9:40 p.m. = 21:40; 00:30 = 12:30 a.m.
+M: a.m. = before noon; p.m. = after noon.
+M: p.m. hours + 12 = 24-hour time.
+M: Midnight = 00:00; noon = 12:00.
+X: Write 6:45 p.m. in 24-hour time. >> 18:45
+X: Write 22:10 in 12-hour time. >> 10:10 p.m.
+X: Write 8:05 a.m. in 24-hour time. >> 08:05
+Q: 17:30 is | 5:30 p.m. | 7:30 p.m. | 5:30 a.m. | 1:30 p.m.
+@W 23
+C: Speed is distance travelled per unit of time. Speed = distance ÷ time.
+E: A bus travels 180 km in 3 hours: speed = 60 km/h.
+M: Speed = distance ÷ time.
+M: Distance = speed × time.
+M: Time = distance ÷ speed.
+X: 120 km in 2 h. Speed? >> 60 km/h
+X: 50 km/h for 3 h. Distance? >> 150 km
+X: 200 km at 40 km/h. Time? >> 5 h
+Q: A car goes 240 km in 4 hours. Its speed is | 60 km/h | 40 km/h | 80 km/h | 960 km/h
+@W 25
+C: Angles are measured in degrees with a protractor. Acute < 90°, right = 90°, obtuse 90°–180°, straight = 180°, reflex > 180°.
+E: Angles on a straight line add up to 180°; angles round a point add up to 360°.
+M: Right angle 90°; straight line 180°; full turn 360°.
+M: Acute < 90° < obtuse < 180° < reflex.
+M: Use a protractor from 0.
+X: Angles on a straight line: 65° and ? >> 115°
+X: Is 200° reflex or obtuse? >> reflex
+X: How many degrees in a full turn? >> 360°
+Q: An angle of 135° is | obtuse | acute | right | reflex
+@W 26
+C: Parallel lines never meet and stay the same distance apart. Perpendicular lines meet at a right angle.
+E: Railway tracks are parallel. The corner of a page shows perpendicular edges.
+M: Parallel: never meet (symbol ∥).
+M: Perpendicular: meet at 90° (symbol ⊥).
+M: A rectangle has 2 pairs of parallel sides.
+X: Give an example of parallel lines. >> railway tracks
+X: At what angle do perpendicular lines meet? >> 90°
+X: How many pairs of parallel sides in a square? >> 2
+Q: Lines that meet at a right angle are | perpendicular | parallel | curved | diagonal only
+@W 27
+C: Triangles: equilateral (3 equal sides), isosceles (2 equal), scalene (none), right-angled. Angles add to 180°. Quadrilaterals: square, rectangle, parallelogram, rhombus, trapezium.
+E: Triangle angles 50° and 60° → third = 70°.
+M: Triangle angles add up to 180°.
+M: Quadrilateral angles add up to 360°.
+M: Trapezium: one pair of parallel sides.
+X: Two angles 90° and 35°. Third? >> 55°
+X: A triangle with 2 equal sides is? >> isosceles
+X: Which quadrilateral has one pair of parallel sides? >> trapezium
+Q: The angles of a triangle add up to | 180° | 360° | 90° | 270°
+@W 28
+C: Bar charts compare amounts; line graphs show changes over time.
+E: A line graph of daily temperature shows it rising from morning to afternoon.
+M: Bar charts compare categories.
+M: Line graphs show change over time.
+M: Read axes and scale carefully.
+X: Which graph shows change over time? >> line graph
+X: Which graph compares categories? >> bar chart
+X: What must you read first? >> the axes and scale
+Q: Rainfall each month over a year is best shown by a | line graph | pie of fruits | map | table of names
+@W 29
+C: The mean (average) = total of values ÷ number of values.
+E: Marks 12, 15, 9, 14: total 50; mean = 50 ÷ 4 = 12.5.
+M: Mean = sum ÷ count.
+M: Add all values first.
+M: The mean can be a decimal.
+X: Mean of 4, 6, 8? >> 6
+X: Mean of 10, 20, 30, 40? >> 25
+X: Ages 9, 10, 11, 10. Mean age? >> 10
+Q: The mean of 5, 7, 9 is | 7 | 21 | 9 | 5
+@W 30
+C: Coordinates (x, y): x is across (horizontal axis), y is up (vertical axis).
+E: Plot A(2, 5), B(6, 5), C(6, 1), D(2, 1) → a rectangle.
+M: x first (across), then y (up).
+M: Origin = (0, 0).
+M: Join points in order to make shapes.
+X: What shape do (1,1), (4,1), (4,4), (1,4) make? >> a square
+X: Which axis is horizontal? >> x-axis
+X: Coordinates 3 across and 7 up? >> (3, 7)
+Q: In (5, 2), the 5 is the | x-coordinate | y-coordinate | origin | angle
+@W 31
+C: Mental maths: quick recall of tables, doubles, halves, fraction and decimal facts, percentages of 100.
+E: Half of 0.8 = 0.4; 25% of 200 = 50; 12 × 12 = 144.
+M: 25% = 1/4; 50% = 1/2; 10% = 1/10.
+M: Squares: 11² = 121, 12² = 144.
+M: Use friendly numbers.
+X: 10% of 350? >> 35
+X: 9 × 12 = ? >> 108
+X: Double 2.6 = ? >> 5.2
+Q: 50% of 90 is | 45 | 50 | 40 | 9
+@W 32
+C: Problem solving: understand, plan, solve, check. Use diagrams, tables or working backwards.
+E: A rope is cut into 4 equal pieces of 1.25 m. Length of rope = 4 × 1.25 = 5 m.
+M: Draw a diagram.
+M: Work backwards when needed.
+M: Check with estimation.
+X: A tank holds 2 000 l; 1 350 l used. Left? >> 650 l
+X: Bus leaves 07:45, arrives 11:15. Journey time? >> 3 h 30 min
+X: Field 50 m by 30 m. Fence length? >> 160 m
+Q: A farmer plants 15 rows of 24 plants. Total plants | 360 | 39 | 340 | 380
+@W 33
+C: A maths project applies maths to real life: measuring the school, a class survey, a market price study.
+E: Survey: pupils' ways to school – tally, table, bar chart, conclusion.
+M: Collect data carefully.
+M: Organise in tables and charts.
+M: Write a conclusion.
+X: Name a maths project idea. >> class survey (market prices)
+X: How do you organise data? >> tables and charts
+X: What ends a project? >> a conclusion
+Q: A tally helps us | count data | draw maps | sing | write letters
+@W 34
+C: Assessment practice: mixed questions with working shown; check units and answers.
+E: 2 3/4 + 1 1/2 = 4 1/4. 0.6 × 10 = 6.
+M: Show working.
+M: Include units.
+M: Check reasonableness.
+X: 2 3/4 + 1 1/2 = ? >> 4 1/4
+X: LCM of 6 and 9? >> 18
+X: 18:20 in 12-hour time? >> 6:20 p.m.
+Q: 45 × 22 = | 990 | 900 | 890 | 1 090
+@W 35
+C: This year: millions, factors and primes, LCM/HCF, long multiplication and division, BODMAS, fractions, decimals, conversions, area, 24-hour clock, speed, angles, shapes, graphs, mean.
+E: BODMAS: 4 + 6 × 2 = 16. Speed = d ÷ t.
+M: Triangle angles = 180°.
+M: Area = L × W.
+M: Mean = sum ÷ count.
+X: Is 29 prime? >> Yes
+X: 3/5 as a decimal? >> 0.6
+X: 2.4 km = ? m >> 2 400 m
+Q: The mean of 2, 4, 6, 8 is | 5 | 4 | 6 | 20

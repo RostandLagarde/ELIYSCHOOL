@@ -1,0 +1,331 @@
+# Class 4 English Language
+@W 1
+C: The main idea is what a whole passage or paragraph is mostly about.
+E: "Ama waters her plants, weeds the beds and picks ripe tomatoes." Main idea: Ama looks after her garden.
+M: The main idea is often in the first or last sentence.
+M: Supporting details explain the main idea.
+M: A good title shows the main idea.
+X: Give the main idea: "Dogs guard houses, help hunters and keep people company." >> Dogs are useful to people.
+X: Which sentence often carries the main idea? >> The first (topic) sentence
+X: What do supporting details do? >> They explain or give examples of the main idea.
+Q: The main idea of a passage is | what it is mostly about | the longest word | the last word | the writer's name
+@W 2
+C: To infer is to work out something the writer does not say directly, using clues.
+E: "Tom came in wet and shook his umbrella." We infer: it is raining.
+M: Inference = clues + what I already know.
+M: Look at actions, feelings and settings for clues.
+M: Always give a reason from the text.
+X: "Mary yawned and rubbed her eyes." What can you infer? >> Mary is tired or sleepy.
+X: "The children cheered when the bell rang at 2 p.m." Infer. >> School is over for the day.
+X: "Papa held his stomach and frowned after lunch." Infer. >> Papa has a stomach ache.
+Q: "She wore a thick sweater and gloves." We infer it is | cold | hot | Sunday | night
+@W 3
+C: A summary gives the main points of a text in fewer words, in your own words.
+E: Long: "The boy woke up, washed, dressed, ate bread and ran to school because he was late." Summary: The boy got ready quickly and hurried to school.
+M: Keep only the main points.
+M: Leave out examples and repetition.
+M: Use your own words; keep the order.
+X: Summarise in one sentence: "The farmer cleared his land, planted maize and weeded it. Later he harvested a big crop." >> The farmer worked his land and got a good harvest.
+X: Should a summary include every example? >> No
+X: Is a summary longer or shorter than the text? >> Shorter
+Q: A summary should be | short and in your own words | longer than the text | full of examples | copied word for word
+@W 4
+C: Charts and tables show information in rows and columns so we can find facts quickly.
+E: Table: Monday – 20 pupils present; Tuesday – 25 pupils present. Tuesday had more pupils.
+M: Read the title first.
+M: Rows go across; columns go down.
+M: Match the row and column to find a fact.
+X: In a table, which way do rows go? >> Across
+X: In a table, which way do columns go? >> Down
+X: From the example, how many more pupils came on Tuesday? >> 5
+Q: Information in columns goes | down | across | in circles | backwards
+@W 5
+C: We build vocabulary by learning new words, their meanings, synonyms and antonyms.
+E: big → large (synonym), big → small (antonym).
+M: Synonyms have similar meanings.
+M: Antonyms have opposite meanings.
+M: Use a dictionary to check meanings.
+X: Give a synonym of "happy". >> glad / joyful
+X: Give the antonym of "ancient". >> modern
+X: Give a synonym of "begin". >> start
+Q: The antonym of "brave" is | cowardly | bold | strong | fearless
+@W 6
+C: Reading for pleasure means choosing books we enjoy, which improves our reading and imagination.
+E: A pupil reads a storybook every evening and writes the title in a reading log.
+M: Read a little every day.
+M: Keep a reading log: title, author, what I liked.
+M: Handle books with care.
+X: Name two things to write in a reading log. >> Title and author (and what I liked)
+X: Give one benefit of reading for pleasure. >> It improves vocabulary / imagination
+X: Who writes a book? >> The author
+Q: The person who writes a book is the | author | reader | librarian | printer
+@W 7
+C: The verb must agree with its subject: a singular subject takes a singular verb, a plural subject takes a plural verb.
+E: The boy runs. The boys run.
+M: Singular subject + verb with -s (present).
+M: Plural subject + verb without -s.
+M: "Each" and "every" are singular.
+X: Choose: The dogs (bark / barks). >> bark
+X: Choose: My sister (sing / sings) well. >> sings
+X: Choose: Every pupil (has / have) a book. >> has
+Q: Choose the correct sentence | The girls play football. | The girls plays football. | The girl play football. | The girls is playing football.
+@W 8
+C: Continuous tenses show actions in progress: am/is/are + -ing (present), was/were + -ing (past).
+E: I am writing now. They were singing when I arrived.
+M: Present continuous: am/is/are + verb-ing.
+M: Past continuous: was/were + verb-ing.
+M: Use "were" with you, we, they.
+X: Complete: She ___ (cook) now. >> is cooking
+X: Complete: We ___ (play) when it rained. >> were playing
+X: Complete: I ___ (read) at the moment. >> am reading
+Q: "They ___ dancing yesterday when the lights went off." | were | was | are | is
+@W 9
+C: Conjunctions join words or sentences: and, but, or, because, so, although.
+E: I was hungry, so I ate. She is small but strong.
+M: "and" adds; "but" contrasts.
+M: "because" gives a reason; "so" gives a result.
+M: "or" gives a choice.
+X: Join: It rained. We stayed inside. (so) >> It rained, so we stayed inside.
+X: Fill: Do you want tea ___ coffee? >> or
+X: Fill: He was late ___ he missed the bus. >> because
+Q: "I like rice ___ I don't like beans." | but | so | because | or
+@W 10
+C: Direct speech gives the exact words in quotation marks; indirect speech reports them without quotation marks.
+E: Direct: Ali said, "I am tired." Indirect: Ali said that he was tired.
+M: Direct speech uses quotation marks.
+M: Indirect speech often uses "that".
+M: In indirect speech, the tense moves back (am → was).
+X: Change to indirect: Ngo said, "I am hungry." >> Ngo said that she was hungry.
+X: Which speech uses quotation marks? >> Direct speech
+X: Change to indirect: Paul said, "I like mangoes." >> Paul said that he liked mangoes.
+Q: Ama said, "I am happy." In indirect speech: | Ama said that she was happy. | Ama said that I am happy. | Ama said "she was happy." | Ama says I was happy.
+@W 11
+C: A question tag is a short question at the end of a sentence. Positive sentence → negative tag; negative sentence → positive tag.
+E: You are a pupil, aren't you? He can't swim, can he?
+M: Positive statement → negative tag.
+M: Negative statement → positive tag.
+M: Use the same helping verb and a pronoun.
+X: Add a tag: She is clever, ___? >> isn't she
+X: Add a tag: They didn't come, ___? >> did they
+X: Add a tag: You can sing, ___? >> can't you
+Q: "It is hot today, ___?" | isn't it | is it | doesn't it | wasn't it
+@W 13
+C: Before writing a composition, we plan: choose ideas, put them in order and make an outline.
+E: Outline for "My Best Day": Introduction, what happened in the morning, afternoon, evening, conclusion.
+M: A composition has an introduction, body and conclusion.
+M: List ideas, then put them in order.
+M: Each paragraph has one main idea.
+X: Name the three parts of a composition. >> Introduction, body, conclusion
+X: How many main ideas should one paragraph have? >> One
+X: What do we call the plan of a composition? >> An outline
+Q: The part of a composition that ends it is the | conclusion | introduction | title | body
+@W 14
+C: A narrative composition tells a story in time order, usually in the past tense.
+E: "Last Saturday, I went to the market with my mother. First we bought fish. Then..."
+M: Use the past tense.
+M: Use time words: first, then, next, finally.
+M: Say who, where, when, what happened.
+X: Which tense is used in most narratives? >> The past tense
+X: Give two time words. >> first, then (next, finally, later)
+X: Write an opening sentence for "A Visit to My Village". >> Example: Last holiday, I visited my grandparents in the village.
+Q: A narrative composition mainly | tells a story | gives a recipe | lists prices | asks questions
+@W 15
+C: A descriptive composition paints a picture with words using the five senses and adjectives.
+E: "Our market is noisy and crowded. I smell fresh fish and see bright red tomatoes."
+M: Use the senses: see, hear, smell, taste, touch.
+M: Use good adjectives.
+M: Describe from general to details.
+X: Name the five senses. >> sight, hearing, smell, taste, touch
+X: Give two adjectives to describe a market. >> busy, noisy (crowded, colourful)
+X: Write one sentence describing your classroom. >> Example: Our classroom is clean and bright with green walls.
+Q: A descriptive composition mostly uses | adjectives and the senses | numbers | only verbs | questions
+@W 16
+C: A formal letter is written to an official such as a headteacher. It has two addresses, a formal greeting and a formal ending.
+E: Dear Sir, ... Yours faithfully, (signature) Name.
+M: Writer's address top right; receiver's address on the left.
+M: Greeting: Dear Sir / Dear Madam.
+M: Ending: Yours faithfully, with full name.
+X: How many addresses does a formal letter have? >> Two
+X: Ending for "Dear Sir"? >> Yours faithfully
+X: Give one reason to write a formal letter. >> To ask permission / to apply / to complain
+Q: A formal letter that begins "Dear Sir" ends with | Yours faithfully | Your friend | Love | Bye
+@W 17
+C: An informal letter is written to a friend or relative. It has one address, a friendly greeting and a friendly ending.
+E: Dear Bih, How are you? ... Your friend, Ngum.
+M: Only the writer's address.
+M: Greeting: Dear + first name.
+M: Ending: Your friend / Your loving son.
+X: How many addresses does an informal letter have? >> One
+X: Give a good ending for a letter to your cousin. >> Your loving cousin
+X: To whom do we write informal letters? >> Friends and relatives
+Q: An informal letter is written to a | friend | headteacher | mayor | company
+@W 18
+C: Editing means checking our writing for mistakes in spelling, punctuation and grammar, then correcting them.
+E: "my brother go to school yesterday" → "My brother went to school yesterday."
+M: Check capital letters and full stops.
+M: Check spelling and verb tenses.
+M: Read your work aloud to find mistakes.
+X: Correct: "she like rice" >> She likes rice.
+X: Correct: "we goes to church on sunday" >> We go to church on Sunday.
+X: Name two things to check when editing. >> Spelling and punctuation (grammar, capitals)
+Q: Which sentence is correct? | Tom and I went home. | tom and I went home. | Tom and i went home | Tom and I goes home.
+@W 19
+C: A report gives facts about an event clearly: what, when, where, who and what happened.
+E: "On Friday 3rd May, our school held a clean-up campaign. All pupils swept the compound."
+M: Use a clear title.
+M: Give facts, not stories.
+M: Answer what, when, where, who.
+X: Name three questions a report answers. >> What, when, where (who, why)
+X: Is a report about facts or imagination? >> Facts
+X: Write a title for a report on Sports Day. >> Example: Our School Sports Day
+Q: A report should mainly give | facts | jokes | songs | riddles
+@W 20
+C: Expository writing explains how to do something or how something works, step by step.
+E: How to make tea: 1. Boil water. 2. Put the tea bag in a cup. 3. Pour the water. 4. Add sugar.
+M: Give steps in order.
+M: Use numbers or order words.
+M: Use command verbs: boil, mix, pour.
+X: Give the first step to wash hands. >> Wet your hands with clean water.
+X: Give two order words. >> first, next (then, finally)
+X: Which verbs start instructions? >> Command verbs (e.g. mix, pour)
+Q: Expository writing | explains how to do something | tells a fairy tale | is a poem | is a riddle
+@W 21
+C: In the active voice the subject does the action. In the passive voice the subject receives the action.
+E: Active: The cat ate the fish. Passive: The fish was eaten by the cat.
+M: Passive = was/were + past participle + by.
+M: The object becomes the subject.
+M: Active is shorter and more direct.
+X: Change to passive: Ali kicked the ball. >> The ball was kicked by Ali.
+X: Change to active: The cake was baked by Mum. >> Mum baked the cake.
+X: Is "The door was opened by Joe" active or passive? >> Passive
+Q: Passive of "Jane wrote a letter" | A letter was written by Jane. | Jane was written a letter. | A letter wrote Jane. | Jane is writing a letter.
+@W 22
+C: Punctuation marks make writing clear: full stop, comma, question mark, exclamation mark, apostrophe, quotation marks.
+E: "Where are you going?" asked Ben. Wow! That's my sister's bag.
+M: Question mark ends a question.
+M: Apostrophe shows ownership or a short form (it's).
+M: Commas separate items in a list.
+X: Punctuate: what is your name >> What is your name?
+X: Add an apostrophe: the girls dress (one girl) >> the girl's dress
+X: Punctuate: I bought rice beans and oil >> I bought rice, beans and oil.
+Q: Which mark ends a strong feeling? | ! | ? | , | ;
+@W 23
+C: An idiom is a group of words whose meaning is different from the meanings of the single words.
+E: "It's raining cats and dogs" means it is raining heavily.
+M: Idioms are not taken word for word.
+M: "Piece of cake" = very easy.
+M: "Under the weather" = sick.
+X: Meaning of "a piece of cake"? >> Very easy
+X: Meaning of "feeling under the weather"? >> Feeling sick
+X: Meaning of "break the ice"? >> Start a conversation in a friendly way
+Q: "Raining cats and dogs" means | raining heavily | animals falling | a little rain | no rain
+@W 25
+C: In a debate, two sides argue for (proposers) and against (opposers) a motion. A chairperson controls it.
+E: Motion: "Town life is better than village life."
+M: Proposers support the motion; opposers are against it.
+M: Speak politely and give reasons.
+M: The chairperson keeps order; the timekeeper watches time.
+X: What is the topic of a debate called? >> The motion
+X: Who are against the motion? >> The opposers
+X: Who controls the debate? >> The chairperson
+Q: Speakers who support the motion are the | proposers | opposers | judges | audience
+@W 26
+C: Public speaking means talking clearly and confidently to a group.
+E: A pupil greets the audience, speaks loudly, looks at people and says "Thank you" at the end.
+M: Greet the audience first.
+M: Speak loudly and clearly; look at the audience.
+M: Thank the audience at the end.
+X: Give one thing to do before you start a speech. >> Greet the audience
+X: Give two tips for good speaking. >> Speak clearly, look at the audience
+X: How should you end a speech? >> Thank the audience
+Q: A good speaker | looks at the audience | whispers | reads with face down | runs away
+@W 27
+C: Poems use devices such as rhyme, rhythm, repetition and simile to make them beautiful.
+E: Simile: "as bright as the sun". Rhyme: cat / hat.
+M: Rhyme = words ending with the same sound.
+M: Simile compares using "like" or "as".
+M: Repetition repeats words for effect.
+X: Give a word that rhymes with "rain". >> train / pain / main
+X: Complete the simile: as white as ___ >> snow / milk
+X: Which device uses "like" or "as"? >> Simile
+Q: "He runs like the wind" is a | simile | rhyme | question | full stop
+@W 28
+C: In a story, characters are the people or animals; the plot is the order of events (beginning, middle, end).
+E: In "The Tortoise and the Hare", the characters are Tortoise and Hare; the plot is the race.
+M: Main character = the most important person in the story.
+M: Plot: beginning, problem, end.
+M: Setting = where and when.
+X: What do we call the people in a story? >> Characters
+X: What is the plot? >> The order of events in a story
+X: What is the setting? >> Where and when the story happens
+Q: Where and when a story happens is the | setting | plot | title | moral
+@W 29
+C: A drama is a story acted on stage. It has characters, dialogue and stage directions.
+E: MAMA: (angrily) Who broke the plate? CHILD: (softly) It was the cat, Mama.
+M: Dialogue = what characters say.
+M: Stage directions (in brackets) tell actors how to act.
+M: A drama is divided into scenes.
+X: What do stage directions tell actors? >> How to act / move / speak
+X: What is dialogue? >> The words the characters say
+X: Into what parts is a play divided? >> Scenes (acts)
+Q: In a play, words in brackets are | stage directions | dialogue | the title | the cast
+@W 30
+C: African literature includes folktales, poems, novels and plays by African writers about African life.
+E: Folktales often have animal characters like Tortoise who teach a moral.
+M: Folktales teach a moral (lesson).
+M: Tortoise is a common clever character.
+M: African stories were first told orally.
+X: What is a moral? >> The lesson a story teaches
+X: Name a common animal in African folktales. >> Tortoise (Hare, Spider)
+X: How were African stories first shared? >> By word of mouth (oral)
+Q: The lesson a folktale teaches is its | moral | title | setting | rhyme
+@W 31
+C: Comprehension practice: read the passage twice, read the questions, then find answers in the text.
+E: Underline key words in the question, then look for them in the passage.
+M: Read the passage carefully at least twice.
+M: Answer in full sentences.
+M: Use the passage, not guesses.
+X: How many times should you read a passage? >> At least twice
+X: How should you answer comprehension questions? >> In full sentences
+X: Where should you find the answers? >> In the passage
+Q: To answer comprehension questions, use | the passage | guesses | your friend | the cover
+@W 32
+C: Grammar practice reviews tenses, agreement, conjunctions, question tags and voice.
+E: She was singing (past continuous). The ball was kicked (passive).
+M: Check the tense of each verb.
+M: Subject and verb must agree.
+M: Revise question tags and passive voice.
+X: Correct: The boys is playing. >> The boys are playing.
+X: Add a tag: He is your brother, ___? >> isn't he
+X: Change to passive: Ben broke the cup. >> The cup was broken by Ben.
+Q: "We ___ eating when he came." | were | was | is | be
+@W 33
+C: Composition practice: plan, write in paragraphs, then edit your work.
+E: Topic "My Hero": introduction (who), body (why), conclusion (what I learn).
+M: Plan before you write.
+M: Write in clear paragraphs.
+M: Edit for spelling and punctuation.
+X: What do you do before writing? >> Plan (make an outline)
+X: What do you do after writing? >> Edit/proofread
+X: How many main ideas in one paragraph? >> One
+Q: The first step in writing a composition is to | plan | edit | sign | erase
+@W 34
+C: Oral English: speak clearly with correct pronunciation, stress and intonation.
+E: Questions with yes/no answers rise at the end: "Are you ready?"
+M: Pronounce each sound clearly.
+M: Yes/no questions have rising intonation.
+M: Listen carefully before answering.
+X: Does the voice rise or fall at the end of "Are you coming?" >> Rise
+X: Give one rule for good oral English. >> Speak clearly / pronounce well
+X: What should you do before answering an oral question? >> Listen carefully
+Q: In "Is it raining?" the voice | rises at the end | falls at the end | stays silent | shouts
+@W 35
+C: Review: main ideas, inference, summaries, grammar, letters, compositions and literature.
+E: Main idea + details; formal letter ends "Yours faithfully"; idiom "piece of cake" = easy.
+M: Formal letter: two addresses; informal: one.
+M: Passive: was/were + past participle.
+M: A summary is short and in your own words.
+X: Ending of a formal letter? >> Yours faithfully
+X: Synonym of "big"? >> large
+X: Add a tag: They can swim, ___? >> can't they
+Q: "Under the weather" means | sick | wet | happy | tall

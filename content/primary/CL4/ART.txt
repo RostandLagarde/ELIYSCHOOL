@@ -1,0 +1,331 @@
+# Class 4 Arts
+@W 1
+C: The elements of art are line, shape, colour, texture and space.
+E: A drawing of a hut uses lines, triangle and square shapes, and brown colour.
+M: Line, shape, colour, texture, space.
+M: Primary colours: red, yellow, blue.
+M: Texture is how a surface feels or looks.
+X: Name the five elements of art. >> Line, shape, colour, texture, space
+X: Name the three primary colours. >> Red, yellow, blue
+X: What is texture? >> How a surface feels or looks
+Q: A primary colour is | blue | green | orange | purple
+@W 2
+C: Perspective makes drawings look 3-D: far objects are drawn smaller and higher.
+E: A road gets narrower as it goes far away.
+M: Near objects are bigger.
+M: Far objects are smaller.
+M: Lines meet at a vanishing point.
+X: How are far objects drawn? >> Smaller
+X: What is the vanishing point? >> Where lines seem to meet far away
+X: Why does a road look narrow far away? >> Because of perspective
+Q: In perspective, far objects look | smaller | bigger | brighter | upside down
+@W 3
+C: A still life is a drawing or painting of objects that do not move, like fruits and pots.
+E: Draw a pot with three oranges, showing light and shadow.
+M: Look carefully at shapes.
+M: Shade the dark side.
+M: Draw lightly first.
+X: What is a still life? >> A picture of non-moving objects
+X: Give three objects for a still life. >> Pot, fruits, bottle
+X: Why draw lightly first? >> To make corrections easily
+Q: A still life shows | objects | moving cars | dancing people | rivers
+@W 4
+C: A portrait is a picture of a person's face.
+E: Eyes are drawn halfway down the head.
+M: Eyes halfway down the head.
+M: Nose between eyes and chin.
+M: Observe carefully.
+X: What is a portrait? >> A picture of a person's face
+X: Where are the eyes placed? >> Halfway down the head
+X: Whose portrait could you draw? >> A friend (parent, yourself)
+Q: A picture of a person's face is a | portrait | landscape | still life | map
+@W 5
+C: A poster gives a message using a short title, a clear picture and bright colours.
+E: Poster: "Wash Your Hands!" with a picture of hands and soap.
+M: Short, bold message.
+M: Big clear picture.
+M: Bright, contrasting colours.
+X: Name three parts of a good poster. >> Title, picture, colours
+X: Write a poster message about clean water. >> Example: Drink Clean Water!
+X: Why use big letters? >> To be read from far
+Q: A poster's message should be | short and clear | very long | hidden | tiny
+@W 6
+C: Lettering is drawing letters neatly and decoratively: block letters, bubble letters.
+E: Block letters have even thickness and straight sides.
+M: Use guidelines.
+M: Keep spacing even.
+M: Block and bubble letters.
+X: Name two lettering styles. >> Block, bubble
+X: Why use guidelines? >> To keep letters even
+X: Where is lettering used? >> Posters, cards, signs
+Q: Even spacing makes lettering | neat | messy | invisible | small
+@W 7
+C: Music is written on a staff of 5 lines and 4 spaces. A clef at the start shows the pitch; the treble clef is common.
+E: Lines (bottom to top): E G B D F; spaces: F A C E.
+M: The staff has 5 lines and 4 spaces.
+M: Treble clef for high notes.
+M: Lines: Every Good Boy Deserves Football.
+X: How many lines does a staff have? >> 5
+X: Name the notes in the spaces. >> F A C E
+X: Which clef is used for high notes? >> Treble clef
+Q: The staff has | 5 lines | 3 lines | 7 lines | 10 lines
+@W 8
+C: Note values show how long a note lasts: semibreve 4 beats, minim 2, crotchet 1, quaver ½.
+E: Two quavers = one crotchet.
+M: Semibreve = 4 beats.
+M: Minim = 2 beats.
+M: Crotchet = 1 beat; quaver = ½ beat.
+X: How many beats is a minim? >> 2
+X: How many crotchets make a semibreve? >> 4
+X: How many quavers make a crotchet? >> 2
+Q: A crotchet lasts | 1 beat | 2 beats | 4 beats | ½ beat
+@W 9
+C: Singing in harmony means singing different notes together that sound good.
+E: A choir: sopranos sing the melody, altos sing a lower part.
+M: Melody is the main tune.
+M: Harmony adds other parts.
+M: Listen to each other.
+X: What is harmony? >> Different notes sung together that sound good
+X: Name two voice parts. >> Soprano, alto (tenor, bass)
+X: What is melody? >> The main tune
+Q: The main tune of a song is the | melody | harmony | rhythm | staff
+@W 10
+C: Instrument families: strings, wind, percussion and keyboard.
+E: Guitar (string), flute (wind), drum (percussion), piano (keyboard).
+M: Strings: guitar, violin.
+M: Wind: flute, trumpet.
+M: Percussion: drum, balafon, rattle.
+X: To which family does the drum belong? >> Percussion
+X: Give a wind instrument. >> Flute (trumpet)
+X: Give a Cameroonian percussion instrument. >> Balafon (tam-tam, rattle)
+Q: A guitar is a | string instrument | wind instrument | drum | keyboard
+@W 11
+C: Composing a rhythm: arrange long and short beats into a pattern.
+E: ta ta ti-ti ta (crotchet, crotchet, two quavers, crotchet).
+M: ta = crotchet; ti-ti = two quavers.
+M: Repeat patterns.
+M: Keep a steady beat.
+X: What does "ta" stand for? >> A crotchet
+X: What does "ti-ti" stand for? >> Two quavers
+X: Clap and write a 4-beat rhythm. >> Example: ta ti-ti ta ta
+Q: A steady pulse in music is the | beat | melody | staff | clef
+@W 13
+C: Elements of drama: characters, plot, dialogue, setting, audience.
+E: A play about a lazy farmer has characters (farmer, wife), a setting (farm) and dialogue.
+M: Characters are people in the play.
+M: Dialogue is what they say.
+M: The audience watches.
+X: Name three elements of drama. >> Characters, plot, dialogue (setting)
+X: Who watches a play? >> The audience
+X: What is setting? >> Where and when the play happens
+Q: The people who watch a play are the | audience | actors | director | props
+@W 14
+C: Scriptwriting: write a play with character names, dialogue and stage directions in brackets.
+E: TEACHER: (smiling) Good morning, class. CLASS: Good morning, teacher.
+M: Character name in capitals.
+M: Stage directions in brackets.
+M: Start, problem, ending.
+X: How are character names written in a script? >> In capitals
+X: Where are stage directions written? >> In brackets
+X: Write one line of dialogue. >> Example: MAMA: (calling) Come and eat!
+Q: In a script, stage directions are written | in brackets | in songs | in numbers | backwards
+@W 15
+C: Acting: use voice, face and body to show a character's feelings.
+E: An angry character frowns, speaks loudly and stamps.
+M: Speak loudly and clearly.
+M: Use facial expressions.
+M: Face the audience.
+X: How do you show anger on stage? >> Frown, loud voice
+X: Why face the audience? >> So they see and hear you
+X: Name two tools of an actor. >> Voice, body (face)
+Q: Actors should | face the audience | whisper | hide | turn their backs
+@W 16
+C: Traditional dances express culture and are performed at ceremonies.
+E: Bikutsi (Centre), Makossa (Littoral), Njang (North West), Assiko (Centre/Littoral).
+M: Dances tell stories and celebrate.
+M: Costumes and instruments go with dances.
+M: Respect every culture's dance.
+X: Name two Cameroonian dances. >> Bikutsi, Njang (Makossa, Assiko)
+X: When are traditional dances performed? >> At ceremonies and festivals
+X: Name one instrument used in dances. >> Drum (balafon, rattle)
+Q: Bikutsi is a | dance | food | river | game
+@W 17
+C: Choreography is planning dance movements in a sequence.
+E: 4 steps right, clap, 4 steps left, turn.
+M: Plan a sequence of moves.
+M: Move to the beat.
+M: Practise in groups.
+X: What is choreography? >> Planning dance movements
+X: Create a short 4-move sequence. >> Example: step, clap, turn, jump
+X: Why practise in groups? >> To move together
+Q: A person who plans dance moves is a | choreographer | driver | cook | farmer
+@W 18
+C: Costume design: clothes and accessories that show who a character is.
+E: A king wears a crown and a long gown.
+M: Costumes show character.
+M: Use local materials.
+M: Make them safe and comfortable.
+X: What does a costume show? >> Who a character is
+X: Name two local costume materials. >> Raffia, cloth (beads)
+X: What costume would a farmer wear? >> Old clothes, hat, hoe
+Q: A king's costume often has a | crown | spoon | ball | book
+@W 19
+C: Cameroonian artists include painters, sculptors and musicians who show our culture.
+E: Musicians: Manu Dibango (saxophone, Makossa). Sculptors carve masks and stools.
+M: Artists express culture.
+M: Manu Dibango was a famous Makossa musician.
+M: Crafts are sold at markets and centres.
+X: Name a famous Cameroonian musician. >> Manu Dibango
+X: What instrument did Manu Dibango play? >> Saxophone
+X: Name one art form. >> Painting (sculpture, music)
+Q: Manu Dibango played the | saxophone | drum only | guitar only | piano
+@W 20
+C: Printmaking: make a design on a block and press it on paper or cloth to make copies.
+E: Cut a shape on a potato, dip in paint, press on paper.
+M: Make a block with a design.
+M: Apply paint; press firmly.
+M: The print is reversed.
+X: Name one material for a printing block. >> Potato (wood, leaf)
+X: Why is printmaking useful? >> It makes many copies
+X: Is the print the same way round or reversed? >> Reversed
+Q: Potato printing is a type of | printmaking | weaving | singing | pottery
+@W 21
+C: Graphic design combines words and pictures for logos, labels and signs.
+E: A school logo with a book and a torch.
+M: Simple shapes are easy to remember.
+M: Choose clear fonts.
+M: Use few colours.
+X: What is a logo? >> A symbol that represents a group or business
+X: Name one place you see graphic design. >> Labels (signs, posters)
+X: Design a simple idea for your class logo. >> Example: a pencil and a star
+Q: A symbol for a company is a | logo | song | dance | proverb
+@W 22
+C: Sculpture is 3-D art made by carving, modelling or assembling materials.
+E: Clay figures, wooden masks, stone carvings.
+M: Sculpture has height, width and depth.
+M: Carving removes material.
+M: Modelling builds up material (clay).
+X: Name two sculpture materials. >> Wood, clay (stone)
+X: What is carving? >> Cutting away material
+X: What is modelling? >> Building up with soft material
+Q: Sculpture is | 3-D art | a song | a poem | a flat drawing
+@W 23
+C: Textile design: patterns and colours on cloth by weaving, printing, dyeing or embroidery.
+E: Ndop cloth (blue and white) from the Grassfields.
+M: Textile = cloth.
+M: Ndop is a traditional Cameroonian cloth.
+M: Patterns repeat.
+X: Name one traditional Cameroonian cloth. >> Ndop
+X: Name two ways to decorate cloth. >> Dyeing, printing (embroidery)
+X: What colours is Ndop cloth? >> Blue and white
+Q: Ndop is a traditional | cloth | dance | food | instrument
+@W 25
+C: A health campaign uses art (posters, songs, drama) to teach healthy habits.
+E: Poster "Sleep under a treated net" with a picture of a family.
+M: Clear health message.
+M: Use pictures and colour.
+M: Use songs and drama to reach people.
+X: Give a health campaign message. >> Example: Wash your hands with soap
+X: Name two art forms for a campaign. >> Posters, songs (drama)
+X: Why use pictures? >> People understand quickly
+Q: A good health poster has a | clear message | long story | no picture | secret code
+@W 26
+C: Drama for change uses short plays to teach the community about issues like hygiene or child rights.
+E: A play shows a girl going back to school after her parents learn the value of education.
+M: Choose an issue.
+M: Show a problem and a solution.
+M: End with a clear message.
+X: Name an issue for a drama. >> Hygiene (child rights, drugs)
+X: What should the play end with? >> A clear message/solution
+X: Who is the audience? >> The community
+Q: Drama for change aims to | teach a message | sell food | scare people | confuse
+@W 27
+C: Music is part of culture: songs at births, weddings, funerals, festivals and work.
+E: Lullabies for babies; praise songs for chiefs.
+M: Every occasion has songs.
+M: Songs pass on history and values.
+M: Respect other cultures' music.
+X: Give two occasions with songs. >> Weddings, funerals (births)
+X: What is a lullaby? >> A song to put a baby to sleep
+X: How does music keep culture alive? >> It passes on stories and values
+Q: A song to put a baby to sleep is a | lullaby | march | anthem | rap
+@W 28
+C: Song writing: choose a topic, write verses and a chorus, and add a melody.
+E: Chorus: "Clean hands, clean hands, keep germs away!"
+M: A chorus repeats.
+M: Verses tell the story.
+M: Rhyme makes songs catchy.
+X: What part of a song repeats? >> The chorus
+X: Write a line for a song about trees. >> Example: Plant a tree, for you and me.
+X: Why use rhymes? >> Easy to remember
+Q: The part of a song that repeats is the | chorus | verse | title | clef
+@W 29
+C: Art critique: describe, analyse, interpret and judge an artwork politely.
+E: "I see a market. The colours are bright. It shows a busy day. I like it because..."
+M: Describe what you see.
+M: Say what it means.
+M: Give a polite opinion with reasons.
+X: Name the four steps of art critique. >> Describe, analyse, interpret, judge
+X: How should you give an opinion? >> Politely, with reasons
+X: Start a critique sentence. >> Example: In this picture, I see...
+Q: When judging art, give | reasons | insults | nothing | jokes only
+@W 30
+C: A travel sketchbook records places and things you see with quick drawings and notes.
+E: A sketch of a bridge with the note "Kumba, 12 April".
+M: Draw quickly from observation.
+M: Add date and place.
+M: Practice improves skill.
+X: What two notes go with a sketch? >> Date and place
+X: What is a sketch? >> A quick drawing
+X: Name one thing to sketch on a trip. >> A building (tree, market)
+Q: A quick drawing is a | sketch | sculpture | poster | print
+@W 31
+C: Rehearsal for music: practise songs and instruments for the end-of-year show.
+E: Practise the class song three times with the drum.
+M: Practise often.
+M: Follow the leader.
+M: Keep time together.
+X: Why rehearse? >> To perform well
+X: Who leads a choir? >> The conductor
+X: Give one rule for group singing. >> Listen to others / keep time
+Q: The person who leads a choir is the | conductor | driver | judge | doctor
+@W 32
+C: Rehearsal for drama and dance: practise moves, lines and entrances.
+E: Actors learn their lines; dancers practise the sequence to the drum.
+M: Learn your lines or moves.
+M: Know when to enter and exit.
+M: Practise with costumes.
+X: What do actors learn? >> Their lines
+X: Why rehearse with costumes? >> To be comfortable on show day
+X: What is an exit? >> Leaving the stage
+Q: Practising a play before the show is a | rehearsal | exam | holiday | market
+@W 33
+C: An art exhibition displays finished artworks with labels.
+E: Label: "Market Day – poster paint – by Ngum, Class 4".
+M: Choose your best work.
+M: Label title, material, artist.
+M: Display neatly at eye level.
+X: What goes on an artwork label? >> Title, material, artist
+X: Where should artworks be hung? >> At eye level
+X: Name one artwork to exhibit. >> A painting (sculpture, poster)
+Q: An exhibition label shows the | artist's name | price of rice | weather | bus time
+@W 34
+C: The end-of-year show: perform songs, dances and plays for parents and guests.
+E: Programme: opening song, dance, play, closing remarks.
+M: Follow the programme.
+M: Perform with confidence.
+M: Thank the audience.
+X: What is a programme? >> The order of events
+X: How should you perform? >> With confidence
+X: What do you do at the end? >> Bow and thank the audience
+Q: At the end of a show, performers | bow | run away | shout | sleep
+@W 35
+C: Review of Class 4 Arts: visual arts, music, drama and dance.
+E: Primary colours; crotchet = 1 beat; staff has 5 lines; Bikutsi dance.
+M: Primary colours: red, yellow, blue.
+M: Minim = 2 beats.
+M: Stage directions go in brackets.
+X: How many beats is a semibreve? >> 4
+X: Name one Cameroonian dance. >> Bikutsi (Njang, Makossa)
+X: What is a portrait? >> A picture of a person's face
+Q: The drum belongs to the | percussion family | string family | wind family | keyboard family
