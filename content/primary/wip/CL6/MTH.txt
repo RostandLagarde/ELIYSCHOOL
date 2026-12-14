@@ -1,0 +1,331 @@
+# Class 6 Mathematics
+@W 1
+C: Large whole numbers are read in groups of three digits (units, thousands, millions). The value of a digit depends on its place.
+E: 4,305,270 = four million, three hundred and five thousand, two hundred and seventy. The 3 is worth 300,000.
+M: Group digits in threes from the right.
+M: Each place is 10 times the place to its right.
+M: Value of a digit = digit × place value.
+X: Write 2,040,600 in words. >> Two million, forty thousand, six hundred
+X: What is the value of 7 in 5,712,004? >> 700,000
+X: Write in figures: three million and fifteen. >> 3,000,015
+Q: The value of 6 in 1,620,000 is | 600,000 | 6,000 | 60,000 | 6,000,000
+@W 2
+C: Factors divide a number exactly. The HCF is the highest common factor; the LCM is the lowest common multiple. Use prime factorisation.
+E: 12 = 2²×3, 18 = 2×3². HCF = 2×3 = 6; LCM = 2²×3² = 36.
+M: HCF: take common primes with the lowest powers.
+M: LCM: take all primes with the highest powers.
+M: Use LCM for "when will they meet again" problems.
+X: Find the HCF of 24 and 36. >> 12
+X: Find the LCM of 4, 6 and 9. >> 36
+X: Two bells ring every 6 and 8 minutes. After how many minutes do they ring together again? >> 24 minutes
+Q: The LCM of 6 and 10 is | 30 | 60 | 2 | 16
+@W 3
+C: Indices show repeated multiplication: 5² = 25 (square), 2³ = 8 (cube). A square root reverses squaring: √49 = 7.
+E: 3³ = 3×3×3 = 27; √144 = 12.
+M: a² = a × a; a³ = a × a × a.
+M: √(a²) = a.
+M: Learn squares up to 15² = 225.
+X: Evaluate 4³. >> 64
+X: Find √81. >> 9
+X: Evaluate 2⁴ + 3². >> 16 + 9 = 25
+Q: √121 = | 11 | 12 | 60.5 | 21
+@W 4
+C: Base two (binary) uses only 0 and 1; place values are 1, 2, 4, 8, 16 ... Convert base 10 to base 2 by dividing by 2 and reading remainders upwards.
+E: 13 = 8+4+1 = 1101₂. 10110₂ = 16+4+2 = 22.
+M: Binary place values: 1, 2, 4, 8, 16, 32.
+M: Base 10 to base 2: divide by 2, read remainders from bottom.
+M: Base 2 to base 10: add place values where there is 1.
+X: Convert 9 to base two. >> 1001₂
+X: Convert 11011₂ to base ten. >> 27
+X: Convert 20 to base two. >> 10100₂
+Q: 101₂ in base ten is | 5 | 101 | 3 | 6
+@W 5
+C: Directed numbers have signs (+ or −). On a number line, numbers to the left are smaller. Same signs multiply to +, different signs to −.
+E: −3 + 7 = 4; 5 − 9 = −4; (−4) × (−2) = 8; (−12) ÷ 3 = −4.
+M: Subtracting a negative = adding: 5 − (−2) = 7.
+M: (+)(+) and (−)(−) give +.
+M: (+)(−) gives −.
+X: Calculate −8 + 3. >> −5
+X: Calculate 6 − (−4). >> 10
+X: The temperature is −2°C and rises by 7°C. New temperature? >> 5°C
+Q: (−5) × (−3) = | 15 | −15 | −8 | 8
+@W 6
+C: A sequence is a list of numbers following a rule. Find the rule (add, subtract, multiply) to continue it.
+E: 3, 7, 11, 15 ... rule: add 4; next 19. 2, 6, 18, 54 ... rule: ×3; next 162.
+M: Look at the difference between terms.
+M: If differences change, check multiplying.
+M: Square numbers: 1, 4, 9, 16, 25.
+X: Find the next term: 5, 11, 17, 23, ... >> 29
+X: Find the next term: 1, 4, 9, 16, ... >> 25
+X: Find the next term: 96, 48, 24, ... >> 12
+Q: The next term in 2, 5, 8, 11 is | 14 | 13 | 15 | 12
+@W 7
+C: Fraction word problems: find a fraction of a quantity, then find what remains.
+E: A man spends 2/5 of 15,000 FCFA. He spends 6,000 FCFA and has 9,000 FCFA left.
+M: "Of" means multiply.
+M: Remaining fraction = 1 − fraction used.
+M: Use a common denominator to add fractions.
+X: Find 3/4 of 2,400 FCFA. >> 1,800 FCFA
+X: A pupil read 1/3 of a book on Monday and 1/4 on Tuesday. What fraction is left? >> 5/12
+X: 2/3 of a class of 36 are girls. How many boys? >> 12
+Q: 1/2 + 1/3 = | 5/6 | 2/5 | 1/5 | 2/6
+@W 8
+C: Round decimals to a number of decimal places (d.p.): look at the next digit; 5 or more rounds up. Standard form writes numbers as A × 10ⁿ with 1 ≤ A < 10.
+E: 3.476 to 2 d.p. = 3.48; 45,000 = 4.5 × 10⁴.
+M: Look at the digit after the last place you keep.
+M: 5 or more: round up; less than 5: keep.
+M: Standard form: A × 10ⁿ, where 1 ≤ A < 10.
+X: Round 12.348 to 1 d.p. >> 12.3
+X: Round 0.0759 to 2 d.p. >> 0.08
+X: Write 6,200 in standard form. >> 6.2 × 10³
+Q: 7.65 to 1 decimal place is | 7.7 | 7.6 | 8.0 | 7.65
+@W 9
+C: Percentage problems: find a percentage of a quantity, express one number as a percentage of another, and find percentage increase/decrease.
+E: 15% of 8,000 = 1,200. 18 out of 24 = 75%. Price rises from 500 to 600: increase = 20%.
+M: Percent means per hundred.
+M: A as % of B = A/B × 100.
+M: % change = change ÷ original × 100.
+X: Find 20% of 4,500 FCFA. >> 900 FCFA
+X: A pupil scored 42 out of 50. What percentage? >> 84%
+X: A price falls from 2,000 to 1,500 FCFA. Percentage decrease? >> 25%
+Q: 25% of 360 is | 90 | 25 | 120 | 72
+@W 10
+C: Ratio compares quantities. Share in a ratio by finding total parts. Direct proportion: more of one gives more of the other.
+E: Share 6,000 FCFA in ratio 2:3 → total 5 parts; 2,400 and 3,600.
+M: Simplify a ratio like a fraction.
+M: To share: divide by total parts, then multiply.
+M: Unitary method: find the value of one first.
+X: Share 45 sweets in the ratio 4:5. >> 20 and 25
+X: 5 pens cost 1,250 FCFA. What do 8 pens cost? >> 2,000 FCFA
+X: Simplify 18:24. >> 3:4
+Q: 12:16 in simplest form is | 3:4 | 4:3 | 6:4 | 2:3
+@W 11
+C: Commercial arithmetic: profit = SP − CP, loss = CP − SP, simple interest I = P×R×T/100, discount reduces the marked price.
+E: P = 50,000, R = 4%, T = 3 years: I = 50,000×4×3/100 = 6,000 FCFA.
+M: Profit % = profit ÷ CP × 100.
+M: Simple interest I = PRT/100.
+M: Sale price = marked price − discount.
+X: Cost 8,000, sold for 10,000 FCFA. Profit %? >> 25%
+X: Find simple interest on 20,000 FCFA at 5% for 2 years. >> 2,000 FCFA
+X: A 12,000 FCFA shirt has a 10% discount. Sale price? >> 10,800 FCFA
+Q: Simple interest on 10,000 at 10% for 1 year is | 1,000 | 100 | 10,000 | 11,000
+@W 13
+C: Area of compound shapes: split into rectangles and triangles, find each area and add. Perimeter is the distance round the outside.
+E: An L-shape split into 8×3 = 24 and 4×2 = 8: area = 32 m².
+M: Rectangle area = l × w.
+M: Triangle area = ½ × base × height.
+M: Perimeter = sum of all outside sides.
+X: Find the area of a triangle with base 10 cm and height 6 cm. >> 30 cm²
+X: A rectangle is 12 m by 7 m. Find perimeter and area. >> 38 m; 84 m²
+X: A square of side 9 cm. Area? >> 81 cm²
+Q: Area of a triangle = | ½ × base × height | base × height × 2 | base + height | 4 × side
+@W 14
+C: Circle: circumference C = 2πr = πd, area A = πr². Use π = 22/7 or 3.14.
+E: r = 7 cm: C = 2 × 22/7 × 7 = 44 cm; A = 22/7 × 49 = 154 cm².
+M: Diameter = 2 × radius.
+M: Circumference = πd.
+M: Area = πr².
+X: Find the circumference of a circle of diameter 14 cm (π = 22/7). >> 44 cm
+X: Find the area of a circle of radius 14 cm (π = 22/7). >> 616 cm²
+X: The radius is 5 cm. What is the diameter? >> 10 cm
+Q: The area of a circle is | πr² | 2πr | πd | r²
+@W 15
+C: Volume of a cuboid = l × w × h; volume of a cylinder = πr²h. 1 litre = 1,000 cm³.
+E: Tank 50 cm × 40 cm × 30 cm = 60,000 cm³ = 60 litres.
+M: Volume is measured in cubic units.
+M: 1 litre = 1,000 cm³.
+M: Cylinder volume = area of circle × height.
+X: Find the volume of a cube of side 5 cm. >> 125 cm³
+X: A cylinder has r = 7 cm, h = 10 cm (π = 22/7). Volume? >> 1,540 cm³
+X: How many litres is 8,000 cm³? >> 8 litres
+Q: 1 litre equals | 1,000 cm³ | 100 cm³ | 10 cm³ | 1 cm³
+@W 16
+C: Angles: on a straight line add to 180°, round a point to 360°, in a triangle to 180°. Interior angles of an n-sided polygon add to (n − 2) × 180°.
+E: Pentagon: (5 − 2) × 180° = 540°; each angle of a regular pentagon = 108°.
+M: Triangle angles sum to 180°.
+M: Quadrilateral angles sum to 360°.
+M: Polygon sum = (n − 2) × 180°.
+X: Two angles of a triangle are 50° and 70°. Find the third. >> 60°
+X: Find the sum of interior angles of a hexagon. >> 720°
+X: Find each angle of a regular hexagon. >> 120°
+Q: The angles of a quadrilateral add up to | 360° | 180° | 90° | 540°
+@W 17
+C: Constructions with ruler and compasses: bisect a line (perpendicular bisector), bisect an angle, and construct 60° and 90°.
+E: To construct 60°: draw an arc from the point, keep the same radius and mark where it cuts the arc.
+M: Keep the compass width fixed for each step.
+M: Bisect means cut into two equal parts.
+M: Bisecting 60° gives 30°; bisecting 90° gives 45°.
+X: What instrument draws arcs? >> Compasses (a pair of compasses)
+X: How do you construct 30°? >> Construct 60° and bisect it
+X: What does "bisect" mean? >> Divide into two equal parts
+Q: Bisecting an angle of 90° gives | 45° | 30° | 60° | 180°
+@W 18
+C: Speed = distance ÷ time; distance = speed × time; time = distance ÷ speed.
+E: A bus travels 180 km in 3 hours: speed = 60 km/h.
+M: Speed = Distance ÷ Time.
+M: Check the units (km/h, m/s).
+M: Convert minutes to hours by dividing by 60.
+X: A car travels at 80 km/h for 2½ hours. Distance? >> 200 km
+X: How long does it take to cover 150 km at 50 km/h? >> 3 hours
+X: A cyclist covers 30 km in 90 minutes. Speed in km/h? >> 20 km/h
+Q: Distance = | speed × time | speed ÷ time | time ÷ speed | speed + time
+@W 19
+C: The FSLC Maths paper tests number, measurement, geometry, statistics and problem solving. Read each question carefully, show working and manage time.
+E: Objective questions: choose A–D; structured questions: show all steps.
+M: Read the whole question.
+M: Show all working for marks.
+M: Check answers if time remains.
+X: Why show your working? >> You can get marks for the method
+X: What should you do with a hard question? >> Skip it and return later
+X: Name two topics tested in FSLC Maths. >> Fractions, area (percentages, angles, etc.)
+Q: In structured questions you should | show your working | write only the answer | leave blanks | copy the question only
+@W 20
+C: Number practice: mixed questions on place value, LCM/HCF, fractions, decimals, percentages and directed numbers.
+E: 2/5 of 350 = 140; HCF(28, 42) = 14.
+M: Use BODMAS: brackets, of, division, multiplication, addition, subtraction.
+M: Check signs carefully.
+M: Estimate first to check answers.
+X: Evaluate 8 + 4 × 3. >> 20
+X: Find the HCF of 28 and 42. >> 14
+X: Express 0.375 as a fraction. >> 3/8
+Q: 6 + 2 × 5 = | 16 | 40 | 13 | 30
+@W 21
+C: Measurement practice: units of length, mass, capacity and time, area, volume and perimeter.
+E: 2.5 km = 2,500 m; 3 kg 400 g = 3,400 g; 2 h 15 min = 135 min.
+M: 1 km = 1,000 m; 1 m = 100 cm.
+M: 1 kg = 1,000 g; 1 l = 1,000 ml.
+M: 1 hour = 60 minutes.
+X: Convert 4.2 kg to grams. >> 4,200 g
+X: Convert 3 h 20 min to minutes. >> 200 minutes
+X: A room is 5 m by 4 m. Find its area. >> 20 m²
+Q: 3.5 km in metres is | 3,500 m | 350 m | 35 m | 35,000 m
+@W 22
+C: Statistics and algebra practice: mean, mode, median, bar graphs, and simple equations.
+E: Data 3, 5, 5, 7, 10: mean = 30 ÷ 5 = 6; mode = 5; median = 5. Solve 3x + 4 = 19 → x = 5.
+M: Mean = total ÷ number of items.
+M: Mode = most frequent; median = middle value when ordered.
+M: Do the same to both sides of an equation.
+X: Find the mean of 4, 8, 6, 10, 7. >> 7
+X: Find the median of 9, 2, 7, 4, 5. >> 5
+X: Solve 2x − 3 = 11. >> x = 7
+Q: The mode of 2, 3, 3, 5, 7 is | 3 | 5 | 4 | 7
+@W 23
+C: Common Entrance Maths questions test speed and reasoning: word problems, number patterns, shapes and measurement.
+E: "A trader buys 12 eggs for 900 FCFA and sells each at 100 FCFA. Profit?" 1,200 − 900 = 300 FCFA.
+M: Underline key information.
+M: Choose the operation carefully.
+M: Check that the answer makes sense.
+X: 12 eggs bought for 900 FCFA are sold at 100 FCFA each. Profit? >> 300 FCFA
+X: What is 15% of 200? >> 30
+X: A square has perimeter 36 cm. Find its area. >> 81 cm²
+Q: A square with perimeter 20 cm has side | 5 cm | 4 cm | 10 cm | 20 cm
+@W 25
+C: Mock Paper 1: a full practice paper under exam conditions to check readiness for the FSLC.
+E: 40 objective questions and 5 structured questions in 2 hours.
+M: Plan your time per question.
+M: Answer easy questions first.
+M: Show working for structured questions.
+X: You have 120 minutes for 45 questions. About how long per question? >> About 2.7 minutes (2–3 minutes)
+X: Evaluate 3/4 × 2/3. >> 1/2
+X: Find the area of a circle with radius 7 cm (π = 22/7). >> 154 cm²
+Q: In a mock exam you should first | answer the easy questions | spend all time on one hard question | sleep | leave early
+@W 26
+C: Mock review 1: correct mistakes, find weak topics and practise them again.
+E: Record errors in a table: question, mistake, correct method.
+M: Learn from every mistake.
+M: Group errors by topic.
+M: Redo questions you got wrong.
+X: Why review a mock paper? >> To learn from mistakes and improve weak areas
+X: A pupil wrote 5 − (−3) = 2. Correct it. >> 8
+X: A pupil wrote area of circle = 2πr. Correct it. >> πr²
+Q: After a mock you should | correct your mistakes | throw the paper away | stop studying | copy a friend
+@W 27
+C: Mock Paper 2: a second full practice paper to measure improvement.
+E: Compare the score with Mock 1.
+M: Work steadily, not hurriedly.
+M: Read units in questions.
+M: Check every answer at the end.
+X: Mock 1 score 52%, Mock 2 score 67%. Improvement? >> 15 percentage points
+X: Convert 1011₂ to base ten. >> 11
+X: Find the LCM of 8 and 12. >> 24
+Q: Checking answers at the end helps to | find careless errors | waste time | lose marks | confuse you
+@W 28
+C: Mock review 2: target weak areas with focused practice and short tests.
+E: Weak in percentages: practise 10 percentage problems daily for a week.
+M: Focus on weakest topics first.
+M: Practise a little every day.
+M: Ask the teacher for help.
+X: Name one way to improve a weak topic. >> Daily practice / ask the teacher / study examples
+X: Find 12% of 2,500. >> 300
+X: Solve 5x = 45. >> x = 9
+Q: The best way to improve a weak topic is | regular practice | ignoring it | sleeping | guessing
+@W 29
+C: Mental maths: quick methods for calculating without writing, e.g. ×5 = ×10 ÷ 2, ×9 = ×10 − number.
+E: 48 × 5 = 480 ÷ 2 = 240; 23 × 9 = 230 − 23 = 207.
+M: × 5: multiply by 10 then halve.
+M: × 9: multiply by 10 then subtract the number.
+M: Learn multiplication tables to 12 × 12.
+X: Calculate 64 × 5 mentally. >> 320
+X: Calculate 15 × 9 mentally. >> 135
+X: Calculate 25 × 4 × 7. >> 700
+Q: 36 × 5 = | 180 | 150 | 360 | 185
+@W 30
+C: Examination techniques: read instructions, plan time, show working, write units and check answers.
+E: Always write "cm²" for area and "FCFA" for money answers.
+M: Read the instructions first.
+M: Always write units.
+M: Leave time to check.
+X: Why write units with answers? >> To show what the number measures and earn full marks
+X: What should you do first in an exam? >> Read the instructions
+X: Give one way to check an answer. >> Use the inverse operation / estimate
+Q: The unit for area is | cm² | cm | cm³ | kg
+@W 31
+C: Algebra preview: letters stand for numbers. Simplify by collecting like terms.
+E: 3a + 2b + 4a − b = 7a + b.
+M: Like terms have the same letter.
+M: Add or subtract only like terms.
+M: 3a means 3 × a.
+X: Simplify 5x + 3x − 2x. >> 6x
+X: Simplify 4a + 3b − a + 2b. >> 3a + 5b
+X: If a = 4, find 3a + 2. >> 14
+Q: 2y + 5y = | 7y | 10y | 7y² | 3y
+@W 32
+C: Two-step equations: undo addition/subtraction first, then multiplication/division.
+E: 4x + 5 = 29 → 4x = 24 → x = 6.
+M: Do the same to both sides.
+M: Undo + or − first, then × or ÷.
+M: Check by substituting the answer.
+X: Solve 3x + 7 = 22. >> x = 5
+X: Solve x/2 − 4 = 6. >> x = 20
+X: I think of a number, multiply by 5 and subtract 3 to get 32. Find the number. >> 7
+Q: If 2x + 1 = 9, then x = | 4 | 5 | 8 | 10
+@W 33
+C: Maths in real life: budgets, shopping, measuring a farm plot, reading timetables and keeping records.
+E: Planning a class party for 30 pupils with 15,000 FCFA: 500 FCFA per pupil.
+M: Maths helps us make good decisions.
+M: Estimate costs before buying.
+M: Record and check money spent.
+X: 30 pupils share 15,000 FCFA equally. How much each? >> 500 FCFA
+X: A farm plot is 20 m by 15 m. Find its area. >> 300 m²
+X: A bus leaves at 07:45 and the trip takes 2 h 30 min. Arrival time? >> 10:15
+Q: A trip from 08:30 lasting 1 h 45 min ends at | 10:15 | 09:75 | 10:45 | 09:15
+@W 34
+C: Strategy games like songo, draughts, sudoku and magic squares develop logical thinking.
+E: Magic square 3×3 with 1–9: every row, column and diagonal adds to 15.
+M: Games train logical thinking.
+M: Look for patterns.
+M: Plan several moves ahead.
+X: In a 3×3 magic square using 1–9, what does each row add up to? >> 15
+X: Which number goes in the centre of that magic square? >> 5
+X: Name one strategy game. >> Songo / draughts / chess / sudoku
+Q: The centre of a 1–9 magic square is | 5 | 1 | 9 | 15
+@W 35
+C: Review of primary mathematics: number, fractions, percentages, ratio, measurement, geometry, statistics and simple algebra.
+E: Key formulas: area of circle πr², volume of cuboid lwh, speed = d ÷ t, I = PRT/100.
+M: Learn key formulas well.
+M: Show working and write units.
+M: Practise a little every day.
+X: Find simple interest on 40,000 FCFA at 5% for 3 years. >> 6,000 FCFA
+X: Convert 13 to base two. >> 1101₂
+X: Find the sum of interior angles of a pentagon. >> 540°
+Q: Speed = | distance ÷ time | distance × time | time ÷ distance | distance + time

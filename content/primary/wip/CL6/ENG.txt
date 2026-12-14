@@ -1,0 +1,331 @@
+# Class 6 English Language and Literature
+@W 1
+C: Reading strategies: skimming (quick read for the general idea), scanning (searching for specific facts) and close reading (careful reading for detail).
+E: Skim a newspaper article to get the gist; scan a timetable for the 3 p.m. bus.
+M: Skim for the main idea.
+M: Scan for names, dates and numbers.
+M: Read closely to answer detailed questions.
+X: Which strategy do you use to find a date in a text? >> Scanning
+X: What is skimming? >> Reading quickly to get the general idea
+X: When do you use close reading? >> When you need detailed understanding
+Q: Looking quickly for a specific fact is | scanning | skimming | dictation | spelling
+@W 2
+C: Inference means working out what is not said directly, using clues (evidence) in the text.
+E: "Ali wiped his brow and drank three cups of water." Inference: it was hot or he was tired.
+M: Look for clues in the text.
+M: Combine clues with what you know.
+M: Support your answer with evidence.
+X: "The ground was wet and people carried umbrellas." What can you infer? >> It had rained / it was raining
+X: What is inference? >> Working out meaning from clues not stated directly
+X: Why should you quote evidence? >> To support your answer
+Q: Drawing a conclusion from clues is | inference | scanning | spelling | punctuation
+@W 3
+C: A summary gives the main points of a text in your own words within a word limit, without examples or repetition.
+E: Summarise a 200-word passage on deforestation in 50 words.
+M: Find the main points first.
+M: Use your own words.
+M: Keep within the word limit; leave out examples.
+X: What must a summary include? >> Only the main points
+X: Should you include examples in a summary? >> No
+X: Why use your own words? >> To show understanding and avoid copying
+Q: A summary should | give the main points briefly | copy every sentence | add new stories | be longer than the text
+@W 4
+C: Vocabulary in context: work out the meaning of a word from the words around it (context clues).
+E: "The arid land had no rain for months." Arid means very dry.
+M: Read the whole sentence.
+M: Look for synonyms or explanations nearby.
+M: Replace the word to test your meaning.
+X: "The famished children ate quickly." What does famished mean? >> Very hungry
+X: "He was jubilant after winning." Meaning of jubilant? >> Very happy
+X: What are context clues? >> Words around a word that help explain its meaning
+Q: In "The arid desert had no water", arid means | very dry | very wet | cold | green
+@W 5
+C: Comparing texts: look at the topic, purpose, audience, facts and opinions in two texts and note similarities and differences.
+E: Compare a news report and a poem about floods: one informs, the other expresses feelings.
+M: Identify the purpose of each text.
+M: Note similarities and differences.
+M: Distinguish fact from opinion.
+X: What is the purpose of a news report? >> To inform
+X: Is "Football is the best sport" a fact or an opinion? >> Opinion
+X: Name two things to compare in two texts. >> Purpose, audience (style, facts, opinions)
+Q: A statement that can be proved is a | fact | opinion | rumour | joke
+@W 6
+C: Reading a class novel: follow the plot, characters, setting, themes and the author's message.
+E: Discuss the main character's problem, how it is solved and the lesson learnt.
+M: Plot is the sequence of events.
+M: Theme is the main message or idea.
+M: Characters change through events.
+X: What is the plot of a story? >> The sequence of events
+X: What is a theme? >> The main idea or message
+X: Name one theme common in African novels. >> Family, honesty, education, tradition vs change
+Q: The time and place of a story is the | setting | plot | theme | title
+@W 7
+C: Tense consistency means keeping the same tense in a piece of writing unless the time really changes.
+E: Wrong: "Yesterday I go to market and bought rice." Right: "Yesterday I went to market and bought rice."
+M: Narratives are usually in the past tense.
+M: Do not mix tenses without reason.
+M: Time words (yesterday, now, tomorrow) guide tense.
+X: Correct: "Last week she comes and visited us." >> Last week she came and visited us.
+X: Which tense is usually used for stories? >> Simple past
+X: Correct: "He was eating when the phone rings." >> He was eating when the phone rang.
+Q: "Yesterday I ___ to school." | went | go | goes | going
+@W 8
+C: Conditional sentences use "if". Type 1 (real future): If + present, will. Type 2 (imaginary): If + past, would.
+E: If it rains, we will stay inside. If I were rich, I would build a school.
+M: Type 1: If + present → will + verb.
+M: Type 2: If + past → would + verb.
+M: Use "were" for all persons in type 2: If I were.
+X: Complete: If you study hard, you ___ pass. >> will
+X: Complete: If I ___ a bird, I would fly. >> were
+X: Complete: If she had money, she ___ buy a bicycle. >> would
+Q: If it rains, we ___ stay at home. | will | would | are | was
+@W 9
+C: Reported speech reports what someone said without quotation marks. Tenses move back, pronouns and time words change.
+E: He said, "I am tired." → He said that he was tired. She asked, "Where do you live?" → She asked where I lived.
+M: Present becomes past; will becomes would.
+M: "Today" becomes "that day"; "here" becomes "there".
+M: Reported questions use statement word order and no question mark.
+X: Report: Mary said, "I like rice." >> Mary said that she liked rice.
+X: Report: He said, "I will come tomorrow." >> He said that he would come the next day.
+X: Report: She asked, "Are you ready?" >> She asked if I was ready.
+Q: "I am happy," he said → He said that he ___ happy. | was | is | am | be
+@W 10
+C: Active voice: the subject does the action. Passive voice: the subject receives the action (be + past participle).
+E: Active: The boy kicked the ball. Passive: The ball was kicked by the boy.
+M: Passive = form of "be" + past participle.
+M: The object of the active becomes the subject of the passive.
+M: Keep the same tense.
+X: Change to passive: The teacher marks the books. >> The books are marked by the teacher.
+X: Change to passive: Ali wrote a letter. >> A letter was written by Ali.
+X: Change to active: The cake was baked by Mama. >> Mama baked the cake.
+Q: "The door was opened by Paul" is in the | passive voice | active voice | future tense | question form
+@W 11
+C: Concord (agreement): the verb agrees with its subject in number. Common errors include "each/everyone + plural verb" and "one of the boys are".
+E: Each of the pupils has a book. One of the boys is absent. Neither John nor his friends are here.
+M: Singular subject → singular verb.
+M: Each, every, everyone take singular verbs.
+M: "One of the ..." takes a singular verb.
+X: Correct: Each of the girls have a pen. >> Each of the girls has a pen.
+X: Correct: One of my friends are sick. >> One of my friends is sick.
+X: Choose: The news (is/are) good. >> is
+Q: Everyone ___ present today. | is | are | were | be
+@W 13
+C: Planning a composition: understand the topic, brainstorm ideas, write an outline (introduction, body paragraphs, conclusion).
+E: Topic "A Day I Will Never Forget": intro – setting; body – events 1, 2, 3; conclusion – feelings and lesson.
+M: Read the topic carefully.
+M: List ideas then order them.
+M: One main idea per paragraph.
+X: Name the three parts of an outline. >> Introduction, body, conclusion
+X: Why plan before writing? >> To organise ideas and stay on topic
+X: How many main ideas should a paragraph have? >> One
+Q: An outline helps you to | organise your ideas | copy a friend | write without thinking | finish quickly with no plan
+@W 14
+C: A narrative composition tells a story in the past tense with a clear beginning, problem, climax and ending.
+E: "The Lost Purse": finding a purse, the temptation, returning it, being rewarded.
+M: Use the past tense.
+M: Include a problem and a climax.
+M: Use time connectives: first, then, suddenly, finally.
+X: What tense is used in narratives? >> Past tense
+X: What is the climax of a story? >> The most exciting or important moment
+X: Give three time connectives. >> First, then, finally (suddenly, after that)
+Q: The most exciting point of a story is the | climax | introduction | title | margin
+@W 15
+C: A descriptive composition paints a picture with words using the five senses, adjectives and comparisons (similes).
+E: "The market was as noisy as a beehive; the smell of fried fish filled the air."
+M: Use the five senses.
+M: Use vivid adjectives.
+M: Use similes: as ... as, like.
+X: Name the five senses. >> Sight, hearing, smell, taste, touch
+X: What is a simile? >> A comparison using "like" or "as"
+X: Write a simile about rain. >> The rain fell like stones on the roof (any)
+Q: "As busy as a bee" is a | simile | verb | question | full stop
+@W 16
+C: An argumentative composition gives an opinion and supports it with reasons and examples. It may answer the other side.
+E: "Should pupils use phones in school?" – state your view, give 3 reasons, answer one counter-argument, conclude.
+M: State your opinion clearly in the introduction.
+M: Give reasons with examples.
+M: End by restating your view.
+X: What should the introduction of an argument contain? >> A clear statement of your opinion
+X: Give two connectives for arguments. >> Firstly, moreover (however, therefore, in conclusion)
+X: Why answer the other side? >> To make your argument stronger
+Q: An argumentative essay must have | reasons for your opinion | only a story | no opinion | only questions
+@W 17
+C: A formal letter has two addresses (writer's and receiver's), a date, "Dear Sir/Madam", a subject line, formal language and "Yours faithfully".
+E: A letter to the headteacher requesting permission to organise a cleaning campaign.
+M: Writer's address top right; receiver's address left.
+M: Use a subject line (Re: ...).
+M: "Dear Sir" ends with "Yours faithfully".
+X: How do you end a letter that begins "Dear Sir"? >> Yours faithfully
+X: What is a subject line? >> A short line stating the purpose of the letter
+X: Name two features of a formal letter. >> Two addresses, formal language (subject line, Yours faithfully)
+Q: A formal letter beginning "Dear Sir" ends with | Yours faithfully | Your friend | Love | Bye
+@W 18
+C: An informal letter is to a friend or relative: one address (writer's), date, "Dear Ngozi", friendly language, and "Yours sincerely/affectionately".
+E: A letter to a cousin telling about your holidays.
+M: Only the writer's address.
+M: Friendly, chatty language.
+M: Ask about the reader and give news.
+X: How many addresses are in an informal letter? >> One (the writer's)
+X: Give a suitable ending for a letter to a friend. >> Your loving friend / Yours sincerely
+X: Write an opening greeting for a letter to your uncle. >> Dear Uncle Paul (any)
+Q: An informal letter is written to | a friend or relative | the headteacher | a company | the mayor
+@W 19
+C: The FSLC English paper includes comprehension, grammar (objective questions), vocabulary and composition/letter writing.
+E: Paper: Part A objective questions; Part B comprehension; Part C composition.
+M: Read instructions for each section.
+M: Share time according to marks.
+M: Write neatly and check spelling.
+X: Name three parts of the FSLC English paper. >> Comprehension, grammar, composition
+X: How should you share your time? >> According to the marks for each section
+X: Why check spelling at the end? >> To avoid losing marks
+Q: Before answering a section you should | read its instructions | skip it | copy a friend | write your name only
+@W 20
+C: Comprehension practice: read the passage twice, read the questions, find answers and write them in full sentences in your own words.
+E: Q: Why did the villagers celebrate? A: The villagers celebrated because the bridge had been completed.
+M: Read the passage twice.
+M: Answer in full sentences.
+M: Use your own words where asked.
+X: How many times should you read the passage? >> At least twice
+X: Rewrite as a full answer: "Because of rain." (Why was the match cancelled?) >> The match was cancelled because of rain.
+X: What does "in your own words" mean? >> Explain without copying the text exactly
+Q: Comprehension answers should be in | full sentences | single letters | drawings | numbers only
+@W 21
+C: Grammar objective questions test tenses, concord, prepositions, pronouns, question tags and vocabulary.
+E: She is coming, ___? → isn't she? / He is good ___ maths. → at.
+M: Read all four options.
+M: Eliminate clearly wrong answers.
+M: Check the whole sentence with your choice.
+X: Complete: You are a pupil, ___? >> aren't you?
+X: Complete: She is afraid ___ dogs. >> of
+X: Complete: Neither of the boys ___ here. >> is
+Q: They have finished, ___? | haven't they | didn't they | have they | are they
+@W 22
+C: Writing a composition under time: plan for 5 minutes, write for 30, check for 5.
+E: 40-minute composition: quick outline, 4–5 paragraphs, final check of tenses and spelling.
+M: Plan quickly but always plan.
+M: Watch the time.
+M: Keep time to check your work.
+X: How should 40 minutes be divided? >> About 5 min plan, 30 min write, 5 min check
+X: What should you check at the end? >> Spelling, tenses, punctuation
+X: Why plan even when time is short? >> To stay organised and on topic
+Q: In a timed composition you should | plan, write and check | write without planning | stop halfway | write only the title
+@W 23
+C: Common Entrance English questions test grammar, vocabulary, comprehension and spelling quickly.
+E: Opposite of "generous": mean. Synonym of "begin": start.
+M: Learn synonyms and antonyms.
+M: Work quickly but carefully.
+M: Do not leave blanks.
+X: Give the opposite of "ancient". >> Modern
+X: Give a synonym of "big". >> Large / huge
+X: Correct the spelling: "recieve". >> receive
+Q: The opposite of "brave" is | cowardly | strong | bold | happy
+@W 25
+C: Mock Paper 1: a full English paper under exam conditions.
+E: Objective section, comprehension and composition in the time allowed.
+M: Follow instructions exactly.
+M: Manage your time.
+M: Check your answers.
+X: Change to passive: They built the bridge. >> The bridge was built (by them).
+X: Report: He said, "I am late." >> He said that he was late.
+X: Give the plural of "child". >> Children
+Q: The plural of "knife" is | knives | knifes | knife | knifs
+@W 26
+C: Mock review 1: correct errors and list weak areas (tense, concord, spelling, paragraphing).
+E: Keep an error log: mistake → correction → rule.
+M: Learn the rule behind each mistake.
+M: Rewrite corrected sentences.
+M: Practise weak areas daily.
+X: Correct: He don't like rice. >> He doesn't like rice.
+X: Correct: The childrens are playing. >> The children are playing.
+X: Why keep an error log? >> To avoid repeating mistakes
+Q: Correct: "She have two brothers." | She has two brothers. | She haves two brothers. | She having two brothers. | She had have two brothers.
+@W 27
+C: Mock Paper 2: a second practice paper to measure progress.
+E: Compare marks with Mock 1 in each section.
+M: Use what you learnt from Mock 1.
+M: Answer all questions.
+M: Write neatly.
+X: Complete: If I see him, I ___ tell him. >> will
+X: Give a synonym of "difficult". >> Hard
+X: Punctuate: where are you going >> Where are you going?
+Q: Which is correctly punctuated? | Where do you live? | where do you live. | Where do you live | where do you live?
+@W 28
+C: Mock review 2: focus on remaining weak areas with short targeted practice.
+E: Weak in reported speech: 10 sentences per day for one week.
+M: Practise a little each day.
+M: Ask for help on difficult points.
+M: Read widely to improve vocabulary.
+X: Report: She said, "We are going home." >> She said that they were going home.
+X: Correct: Everyone have done their work. >> Everyone has done their work.
+X: Give one way to improve vocabulary. >> Read widely / use a dictionary
+Q: Reading widely improves | vocabulary | nothing | only maths | handwriting only
+@W 29
+C: Oral English: clear pronunciation, stress, intonation, listening and speaking politely in discussions and interviews.
+E: Stress: "PHOtograph" vs "phoTOgrapher". Rising intonation for yes/no questions.
+M: Speak clearly at a good pace.
+M: Stress the correct syllable.
+M: Listen before you reply.
+X: Which syllable is stressed in "teacher"? >> The first (TEA-cher)
+X: Does the voice rise or fall at the end of "Are you ready?" >> Rise
+X: Give one rule for a good discussion. >> Listen and take turns / speak politely
+Q: In "Are you coming?" the voice usually | rises | falls | stops | whispers
+@W 30
+C: Examination techniques: read all instructions, plan time, answer easy questions first, write legibly and revise answers.
+E: Underline key words in each question: "explain", "list", "in your own words".
+M: Underline key words in questions.
+M: Answer what is asked.
+M: Revise before handing in.
+X: Why underline key words? >> To understand exactly what is asked
+X: What should you do if you finish early? >> Check and revise answers
+X: Give one tip for neat work. >> Write legibly / cross out with one line
+Q: If you finish early you should | check your answers | leave immediately | sleep | disturb others
+@W 31
+C: Study skills: make notes, use mind maps, revise regularly with a timetable, and test yourself.
+E: A mind map of "Parts of speech" with branches for noun, verb, adjective, etc.
+M: Make short notes with key words.
+M: Revise a little every day.
+M: Test yourself to remember.
+X: What is a mind map? >> A diagram of ideas linked to a central topic
+X: Why make a revision timetable? >> To plan study time and cover all subjects
+X: Give one way to test yourself. >> Answer past questions / flashcards / explain to a friend
+Q: A good study habit is | revising regularly | studying only the night before | never reading | copying notes without reading
+@W 32
+C: Literature appreciation: read an extract and comment on characters, setting, language (imagery, similes) and message.
+E: In an extract from a set novel, note how the author uses imagery to show poverty.
+M: Identify characters and setting.
+M: Notice figurative language.
+M: Explain the message with evidence.
+X: What is imagery? >> Language that creates pictures in the reader's mind
+X: Name two figures of speech. >> Simile, metaphor (personification)
+X: Why quote from the text? >> To support your comments
+Q: "The wind whispered" is an example of | personification | a simile | a verb tense | a question
+@W 33
+C: Creative writing: write a story or poem freely, using imagination, vivid language and good structure.
+E: A poem "My Village at Dawn" with images of cocks crowing and mist on the hills.
+M: Use your imagination.
+M: Use vivid words and images.
+M: Edit and improve your draft.
+X: Write a title for a poem about rain. >> Any suitable title
+X: What is a stanza? >> A group of lines in a poem
+X: Why edit your draft? >> To improve and correct it
+Q: A group of lines in a poem is a | stanza | paragraph | chapter | sentence
+@W 34
+C: A farewell speech: greet the audience, thank teachers and parents, share memories, give advice to juniors and say goodbye.
+E: "The Headteacher, teachers, parents and dear pupils, I stand before you today..."
+M: Begin with protocol (greet important people first).
+M: Be sincere and brief.
+M: End with thanks and good wishes.
+X: What is "protocol" in a speech? >> Greeting important people in order of rank
+X: Name two things to include in a farewell speech. >> Thanks, memories (advice, good wishes)
+X: Write an opening line for a farewell speech. >> Any suitable greeting with protocol
+Q: A farewell speech should begin by | greeting the audience | saying goodbye | sitting down | singing
+@W 35
+C: Review of primary English: reading strategies, grammar (tenses, voice, reported speech, concord), composition and letter writing.
+E: Active/passive, reported speech, formal vs informal letters, summary.
+M: Formal letter → Yours faithfully.
+M: Passive = be + past participle.
+M: Reported speech moves tenses back.
+X: Change to passive: The cat caught the rat. >> The rat was caught by the cat.
+X: Report: She said, "I am happy." >> She said that she was happy.
+X: Correct: Each of them have a book. >> Each of them has a book.
+Q: "Yours faithfully" ends a letter that starts with | Dear Sir | Dear Mum | Hi friend | My dear brother
