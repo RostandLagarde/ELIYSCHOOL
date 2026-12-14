@@ -1,0 +1,331 @@
+# Form 1 Mathematics
+@W 1
+C: Whole numbers are written with digits 0–9. Each digit's value depends on its place: units, tens, hundreds, thousands, ... millions, billions. Group digits in threes from the right.
+E: In 7,482,056 the 4 is worth 400,000 and the 8 is worth 80,000. In words: seven million, four hundred and eighty-two thousand and fifty-six.
+M: Value = digit × place value.
+M: 1 million = 1,000,000; 1 billion = 1,000,000,000.
+M: Each place is ten times the place to its right.
+X: Write 3,050,208 in words. >> Three million, fifty thousand, two hundred and eight
+X: What is the value of 6 in 2,604,113? >> 600,000
+X: Write in figures: twelve million and forty. >> 12,000,040
+Q: The value of 5 in 8,150,000 is | 50,000 | 5,000 | 500,000 | 5,000,000
+@W 2
+C: A number base tells how many digits are used. Base ten uses 0–9; base two (binary) uses 0 and 1 with place values 1, 2, 4, 8, 16, 32...
+E: 23 = 16 + 4 + 2 + 1 = 10111₂. 1101₂ = 8 + 4 + 1 = 13.
+M: To convert base 10 to base 2, divide repeatedly by 2 and read remainders upwards.
+M: To convert base 2 to base 10, add the place values of the 1s.
+M: In base b, the digits go from 0 to b − 1.
+X: Convert 19 to base two. >> 10011₂
+X: Convert 101101₂ to base ten. >> 45
+X: Which digits are used in base five? >> 0, 1, 2, 3, 4
+Q: 1010₂ in base ten is | 10 | 1010 | 5 | 12
+@W 3
+C: A factor divides a number exactly. A multiple is the result of multiplying the number by a whole number. A prime number has exactly two factors: 1 and itself.
+E: Factors of 18: 1, 2, 3, 6, 9, 18. Multiples of 4: 4, 8, 12, 16... Primes below 20: 2, 3, 5, 7, 11, 13, 17, 19.
+M: 1 is not a prime number.
+M: 2 is the only even prime.
+M: Every whole number greater than 1 is prime or a product of primes.
+X: List the factors of 24. >> 1, 2, 3, 4, 6, 8, 12, 24
+X: List the prime numbers between 20 and 40. >> 23, 29, 31, 37
+X: Write the first five multiples of 7. >> 7, 14, 21, 28, 35
+Q: Which is a prime number? | 29 | 21 | 27 | 33
+@W 4
+C: Prime factorisation writes a number as a product of primes. HCF = product of common primes with lowest powers; LCM = product of all primes with highest powers.
+E: 36 = 2² × 3²; 48 = 2⁴ × 3. HCF = 2² × 3 = 12. LCM = 2⁴ × 3² = 144.
+M: HCF divides both numbers.
+M: LCM is divisible by both numbers.
+M: HCF × LCM = product of the two numbers.
+X: Express 60 as a product of primes. >> 2² × 3 × 5
+X: Find the HCF and LCM of 18 and 30. >> HCF 6, LCM 90
+X: Two buses leave every 12 and 15 minutes. When do they next leave together? >> After 60 minutes
+Q: The HCF of 16 and 24 is | 8 | 4 | 48 | 2
+@W 5
+C: Integers include negative numbers, zero and positive numbers. On a number line, numbers increase to the right. Rules: (+)(+) = +, (−)(−) = +, (+)(−) = −.
+E: −7 + 3 = −4; 4 − 9 = −5; −3 − (−8) = 5; (−6) × 4 = −24; (−20) ÷ (−5) = 4.
+M: Subtracting a negative is adding.
+M: Same signs multiply/divide to give positive.
+M: Different signs give negative.
+X: Calculate −12 + 5. >> −7
+X: Calculate −4 − (−10). >> 6
+X: Calculate (−3) × (−7). >> 21
+Q: −8 − 5 = | −13 | −3 | 3 | 13
+@W 6
+C: The order of operations (BODMAS): Brackets, Orders (powers), Division and Multiplication (left to right), Addition and Subtraction (left to right).
+E: 6 + 4 × 3 = 6 + 12 = 18; (6 + 4) × 3 = 30; 20 − 8 ÷ 2 + 1 = 20 − 4 + 1 = 17.
+M: Work out brackets first.
+M: × and ÷ before + and −.
+M: Work left to right for operations of equal rank.
+X: Evaluate 15 − 3 × 4. >> 3
+X: Evaluate (8 + 2)² ÷ 5. >> 20
+X: Evaluate 36 ÷ 6 × 2. >> 12
+Q: 2 + 3 × 4 = | 14 | 20 | 24 | 9
+@W 7
+C: A fraction has a numerator (top) and denominator (bottom). Equivalent fractions have the same value; simplify by dividing top and bottom by the HCF.
+E: 6/9 = 2/3; 3/4 = 9/12. To compare 2/3 and 3/5: 10/15 > 9/15.
+M: Multiply or divide top and bottom by the same number for equivalent fractions.
+M: Simplest form: HCF of top and bottom is 1.
+M: Use a common denominator to compare fractions.
+X: Simplify 18/24. >> 3/4
+X: Which is larger, 5/8 or 2/3? >> 2/3
+X: Write three fractions equivalent to 1/2. >> 2/4, 3/6, 4/8
+Q: 12/16 in simplest form is | 3/4 | 6/8 | 2/3 | 4/3
+@W 8
+C: Operations on fractions: add/subtract with a common denominator; multiply tops and bottoms; divide by multiplying by the reciprocal. Convert mixed numbers to improper fractions first.
+E: 1½ + 2⅓ = 3/2 + 7/3 = 9/6 + 14/6 = 23/6 = 3⅚. 2/3 ÷ 4/9 = 2/3 × 9/4 = 3/2.
+M: Reciprocal of a/b is b/a.
+M: Change mixed numbers to improper fractions before × or ÷.
+M: Simplify answers.
+X: Calculate 3/4 − 1/6. >> 7/12
+X: Calculate 2⅔ × 1½. >> 4
+X: Calculate 5/6 ÷ 10/9. >> 3/4
+Q: The reciprocal of 3/7 is | 7/3 | 3/7 | −3/7 | 1/7
+@W 9
+C: Decimals extend place value: tenths, hundredths, thousandths. Line up decimal points to add or subtract. Round by looking at the next digit.
+E: 3.456 to 1 d.p. = 3.5; 12.04 + 3.7 = 15.74; 0.3 × 0.2 = 0.06.
+M: Line up decimal points when adding/subtracting.
+M: Count total decimal places when multiplying.
+M: 5 or more rounds up.
+X: Round 7.849 to 2 d.p. >> 7.85
+X: Calculate 4.5 × 0.12. >> 0.54
+X: Write 3/8 as a decimal. >> 0.375
+Q: 0.4 × 0.3 = | 0.12 | 1.2 | 0.012 | 12
+@W 10
+C: Percent means per hundred. Convert: fraction → % (× 100), % → decimal (÷ 100). Find a percentage of a quantity by multiplying.
+E: 3/5 = 60%; 35% = 0.35; 15% of 2,400 FCFA = 360 FCFA.
+M: x% = x/100.
+M: A as a % of B = A/B × 100.
+M: % increase = increase/original × 100.
+X: Express 7/20 as a percentage. >> 35%
+X: Find 12% of 5,000 FCFA. >> 600 FCFA
+X: A price rises from 800 to 1,000 FCFA. Percentage increase? >> 25%
+Q: 40% as a fraction in simplest form is | 2/5 | 4/5 | 40/10 | 1/4
+@W 11
+C: Approximation gives a value close to the exact one: rounding to the nearest 10, 100, decimal places or significant figures (s.f.). Estimation checks answers.
+E: 4,872 to 2 s.f. = 4,900; 0.004 56 to 2 s.f. = 0.0046; 49 × 21 ≈ 50 × 20 = 1,000.
+M: Leading zeros are not significant.
+M: Count significant figures from the first non-zero digit.
+M: Estimate by rounding each number to 1 s.f.
+X: Round 56,349 to 3 s.f. >> 56,300
+X: Round 0.07068 to 2 s.f. >> 0.071
+X: Estimate 297 × 41. >> About 12,000 (300 × 40)
+Q: 3,476 to 1 significant figure is | 3,000 | 3,500 | 4,000 | 3
+@W 13
+C: In algebra, letters (variables) stand for numbers. An expression is made of terms (3x, −2y, 5). The number in front of a letter is its coefficient.
+E: In 4a + 3b − 7, the terms are 4a, 3b and −7; the coefficient of a is 4; −7 is a constant.
+M: 3x means 3 × x.
+M: x² means x × x.
+M: An expression has no equals sign; an equation does.
+X: Write an expression for "5 more than twice n". >> 2n + 5
+X: State the coefficient of y in 7x − 3y. >> −3
+X: How many terms are in 2a + 5b − c + 4? >> Four
+Q: In 6m − 4, the coefficient of m is | 6 | −4 | m | 2
+@W 14
+C: Like terms have the same letters and powers. Simplify by adding or subtracting their coefficients.
+E: 5x + 3y − 2x + y = 3x + 4y. 4a × 3b = 12ab. 2x² + 3x − x² = x² + 3x.
+M: Only like terms can be combined.
+M: x and x² are not like terms.
+M: Multiply coefficients and letters separately.
+X: Simplify 7p − 3q + 2p + 5q. >> 9p + 2q
+X: Simplify 3a × 4a. >> 12a²
+X: Simplify 12xy ÷ 3x. >> 4y
+Q: 5x + 2x − 3x = | 4x | 10x | 4x³ | 7x
+@W 15
+C: Substitution means replacing letters with numbers to evaluate an expression. Use BODMAS and be careful with negative numbers.
+E: If a = 3, b = −2: 2a + 5b = 6 − 10 = −4; a² − b = 9 + 2 = 11.
+M: Put negative numbers in brackets when substituting.
+M: Follow BODMAS.
+M: ab means a × b.
+X: If x = 4, find 3x² − 5. >> 43
+X: If p = −3 and q = 2, find pq − q. >> −8
+X: If a = 5, b = 2, find (a + b)/b. >> 3.5
+Q: If y = −2, then y² = | 4 | −4 | 2 | −2
+@W 16
+C: Expanding brackets uses the distributive law: a(b + c) = ab + ac. Multiply every term inside the bracket by the term outside.
+E: 3(2x − 5) = 6x − 15; −2(a − 4) = −2a + 8; x(x + 3) = x² + 3x.
+M: Multiply every term inside.
+M: A negative outside changes the signs inside.
+M: Collect like terms after expanding.
+X: Expand 4(3y + 2). >> 12y + 8
+X: Expand and simplify 2(x + 3) + 3(x − 1). >> 5x + 3
+X: Expand −5(2 − m). >> −10 + 5m
+Q: 3(a − 2) = | 3a − 6 | 3a − 2 | a − 6 | 3a + 6
+@W 17
+C: A linear equation has an unknown to the power 1. Solve by doing the same operation to both sides until the unknown is alone; check by substitution.
+E: 3x + 7 = 22 → 3x = 15 → x = 5. Check: 3(5) + 7 = 22 ✓.
+M: Whatever you do to one side, do to the other.
+M: Undo + and − first, then × and ÷.
+M: Always check your solution.
+X: Solve 5x − 4 = 21. >> x = 5
+X: Solve 2(x + 3) = 14. >> x = 4
+X: Solve x/3 + 2 = 6. >> x = 12
+Q: If 4x = 28, then x = | 7 | 24 | 32 | 112
+@W 18
+C: Word problems: read carefully, choose a letter for the unknown, form an equation, solve and check that the answer makes sense.
+E: "A number tripled and increased by 4 gives 31." 3n + 4 = 31 → n = 9.
+M: Define the unknown clearly.
+M: Translate words into symbols.
+M: Check the answer in the original problem.
+X: The sum of two consecutive numbers is 47. Find them. >> 23 and 24
+X: A pen costs x FCFA and a book costs 3 times as much. Together they cost 1,200 FCFA. Find x. >> 300 FCFA
+X: Ali is 4 years older than Bih. Their ages add to 30. Find Bih's age. >> 13
+Q: "A number decreased by 6 is 10" gives | n − 6 = 10 | 6 − n = 10 | n + 6 = 10 | 6n = 10
+@W 19
+C: A point marks a position; a line extends both ways; a line segment has two ends. Angles are measured in degrees: acute (< 90°), right (90°), obtuse (90°–180°), reflex (180°–360°).
+E: 35° is acute; 90° is right; 130° is obtuse; 250° is reflex. Use a protractor, placing its centre on the vertex.
+M: Acute < 90° < obtuse < 180° < reflex < 360°.
+M: Place the protractor's centre on the vertex and its base line on one arm.
+M: A full turn is 360°.
+X: Classify 175°. >> Obtuse
+X: Classify 200°. >> Reflex
+X: What is the angle of a quarter turn? >> 90°
+Q: An angle of 95° is | obtuse | acute | reflex | right
+@W 20
+C: Angles on a straight line add to 180° (supplementary). Angles at a point add to 360°. Vertically opposite angles are equal.
+E: If one angle on a line is 115°, the other is 65°. Angles at a point: 100° + 140° + x = 360° → x = 120°.
+M: Angles on a straight line = 180°.
+M: Angles at a point = 360°.
+M: Vertically opposite angles are equal.
+X: Find the supplement of 72°. >> 108°
+X: Three angles at a point are 90°, 150° and x. Find x. >> 120°
+X: Two lines cross; one angle is 48°. Find the other three. >> 132°, 48°, 132°
+Q: Angles on a straight line add up to | 180° | 90° | 360° | 270°
+@W 21
+C: When a transversal crosses parallel lines, corresponding angles are equal, alternate angles are equal, and co-interior angles add to 180°.
+E: If a corresponding angle is 70°, its partner is 70°; the co-interior angle is 110°.
+M: Corresponding angles (F-shape) are equal.
+M: Alternate angles (Z-shape) are equal.
+M: Co-interior angles (C-shape) add to 180°.
+X: An alternate angle is 64°. Find its partner. >> 64°
+X: A co-interior angle is 115°. Find the other. >> 65°
+X: What shape helps find corresponding angles? >> F-shape
+Q: Alternate angles between parallel lines are | equal | supplementary | 90° | 360°
+@W 22
+C: Angles in a triangle add to 180°. Equilateral: 3 equal sides, all 60°. Isosceles: 2 equal sides and 2 equal base angles. Scalene: no equal sides. The exterior angle equals the sum of the two opposite interior angles.
+E: Isosceles triangle with apex angle 40°: base angles = (180 − 40)/2 = 70° each.
+M: Triangle angles sum to 180°.
+M: Isosceles triangles have two equal base angles.
+M: Exterior angle = sum of the two interior opposite angles.
+X: Two angles of a triangle are 47° and 68°. Find the third. >> 65°
+X: An isosceles triangle has base angles of 52°. Find the apex angle. >> 76°
+X: Interior opposite angles are 35° and 75°. Find the exterior angle. >> 110°
+Q: Each angle of an equilateral triangle is | 60° | 90° | 45° | 180°
+@W 23
+C: Quadrilaterals have four sides and angles summing to 360°: square, rectangle, parallelogram, rhombus, trapezium and kite.
+E: A parallelogram has opposite sides parallel and equal, opposite angles equal. A trapezium has one pair of parallel sides.
+M: Angles of a quadrilateral add to 360°.
+M: A rhombus has four equal sides.
+M: A trapezium has exactly one pair of parallel sides.
+X: Three angles of a quadrilateral are 80°, 95°, 110°. Find the fourth. >> 75°
+X: Name a quadrilateral with four equal sides but no right angles. >> Rhombus
+X: In a parallelogram one angle is 65°. Find the others. >> 115°, 65°, 115°
+Q: The angles of any quadrilateral add up to | 360° | 180° | 540° | 90°
+@W 25
+C: SI units: length (metre), mass (kilogram), capacity (litre), time (second). Prefixes: kilo = 1,000; centi = 1/100; milli = 1/1,000.
+E: 2.5 km = 2,500 m; 450 g = 0.45 kg; 1.2 l = 1,200 ml; 3 h = 10,800 s.
+M: 1 km = 1,000 m; 1 m = 100 cm = 1,000 mm.
+M: 1 kg = 1,000 g; 1 tonne = 1,000 kg.
+M: 1 l = 1,000 ml = 1,000 cm³.
+X: Convert 3.75 m to cm. >> 375 cm
+X: Convert 2,400 g to kg. >> 2.4 kg
+X: Convert 0.6 l to ml. >> 600 ml
+Q: 5 km = | 5,000 m | 500 m | 50 m | 50,000 m
+@W 26
+C: Perimeter is the total length around a shape. Add all side lengths in the same units. Rectangle: P = 2(l + w); square: P = 4s.
+E: Rectangle 12 m by 7 m: P = 2(12 + 7) = 38 m. Triangle with sides 5, 6, 8 cm: P = 19 cm.
+M: Use the same units for all sides.
+M: Rectangle perimeter = 2(l + w).
+M: Fencing problems are perimeter problems.
+X: Find the perimeter of a square of side 9.5 cm. >> 38 cm
+X: A rectangle has perimeter 50 m and length 15 m. Find its width. >> 10 m
+X: Fencing costs 1,500 FCFA per metre. Cost to fence a 20 m by 10 m plot? >> 90,000 FCFA
+Q: The perimeter of a rectangle 8 cm by 3 cm is | 22 cm | 24 cm | 11 cm | 24 cm²
+@W 27
+C: Area is the space inside a shape, in square units. Rectangle A = l × w; triangle A = ½bh; parallelogram A = bh; trapezium A = ½(a + b)h.
+E: Triangle with base 10 cm and height 6 cm: 30 cm². Trapezium with parallel sides 5 and 9 m, height 4 m: 28 m².
+M: Area is measured in square units (cm², m²).
+M: Height is perpendicular to the base.
+M: 1 m² = 10,000 cm².
+X: Find the area of a parallelogram with base 12 cm and height 5 cm. >> 60 cm²
+X: Find the area of a trapezium with parallel sides 6 m and 10 m and height 3 m. >> 24 m²
+X: A room is 5 m by 4 m. How many 0.5 m × 0.5 m tiles cover it? >> 80 tiles
+Q: Area of a triangle with base 8 m and height 5 m is | 20 m² | 40 m² | 13 m² | 80 m²
+@W 28
+C: Volume is the space inside a solid, in cubic units. Cuboid V = l × w × h; cube V = s³. 1 litre = 1,000 cm³.
+E: Tank 2 m × 1.5 m × 1 m: V = 3 m³ = 3,000 litres.
+M: Volume units are cubic (cm³, m³).
+M: 1 m³ = 1,000 litres.
+M: Check all lengths are in the same unit.
+X: Find the volume of a cube of edge 6 cm. >> 216 cm³
+X: A box is 20 cm × 10 cm × 5 cm. Volume in litres? >> 1 litre
+X: A cuboid has volume 240 cm³, length 10 cm, width 6 cm. Find its height. >> 4 cm
+Q: 1 m³ equals | 1,000 litres | 100 litres | 10 litres | 1 litre
+@W 29
+C: Collecting data: use questionnaires, observation or experiments; record with tally marks in a frequency table.
+E: Favourite fruits of 30 students: mango |||| |||| || (12), orange |||| ||| (8), banana |||| |||| (10).
+M: Tally in groups of five.
+M: Frequency is how often a value occurs.
+M: Total frequency = number of data items.
+X: What does |||| | represent? >> 6
+X: In a survey of 40 students, 15 like football. How many do not? >> 25
+X: Name two ways of collecting data. >> Questionnaire, observation (experiment, interview)
+Q: How many times a value occurs is its | frequency | mean | range | tally
+@W 30
+C: Bar charts use bars of equal width whose heights show frequencies. Pictograms use symbols with a key.
+E: Pictogram key: ⚽ = 4 students; 3½ symbols = 14 students.
+M: Bars have equal widths and gaps.
+M: Label axes and give a title.
+M: A pictogram must have a key.
+X: In a pictogram, one symbol = 5 cars. How many cars do 4 symbols represent? >> 20
+X: Name two features every bar chart needs. >> Title, labelled axes (scale)
+X: A bar reaches 18 on a scale going up in 2s. What is its frequency? >> 18
+Q: In a pictogram the key tells | what each symbol represents | the title | the date | nothing
+@W 31
+C: Number review: place value, bases, factors, LCM/HCF, integers, fractions, decimals, percentages and approximation.
+E: Mixed: HCF(42, 56) = 14; 0.375 = 3/8 = 37.5%; −5 − 7 = −12.
+M: Check signs with integers.
+M: Simplify fractions fully.
+M: Estimate to check answers.
+X: Find the LCM of 6, 8 and 12. >> 24
+X: Convert 11001₂ to base ten. >> 25
+X: Express 0.45 as a fraction in simplest form. >> 9/20
+Q: The HCF of 42 and 56 is | 14 | 7 | 28 | 168
+@W 32
+C: Algebra review: expressions, simplifying, substitution, expanding and solving linear equations and word problems.
+E: Solve 3(x − 2) = 2x + 5 → 3x − 6 = 2x + 5 → x = 11.
+M: Expand before collecting like terms.
+M: Keep the equation balanced.
+M: Check the solution.
+X: Simplify 4(2a − 1) − 3a. >> 5a − 4
+X: Solve 5x + 3 = 2x + 18. >> x = 5
+X: If m = −2, find 3m² + m. >> 10
+Q: If 2x − 3 = 9, then x = | 6 | 3 | 12 | 4.5
+@W 33
+C: Geometry review: angles, parallel lines, triangles, quadrilaterals, perimeter, area and volume.
+E: In a triangle with angles x, 2x and 3x: 6x = 180 → x = 30°.
+M: Triangle 180°, quadrilateral 360°.
+M: Parallel lines: alternate and corresponding angles are equal.
+M: Area in square units; volume in cubic units.
+X: Angles x, 2x and 3x form a triangle. Find x. >> 30°
+X: Find the area of a square of perimeter 28 cm. >> 49 cm²
+X: Find the volume of a cuboid 4 cm × 3 cm × 2.5 cm. >> 30 cm³
+Q: Co-interior angles between parallel lines add up to | 180° | 90° | 360° | 0°
+@W 34
+C: Problem solving: understand the problem, plan a strategy (draw, make a table, find a pattern, form an equation), carry it out and check.
+E: "How many handshakes if 6 people each shake hands once?" Pattern: 5 + 4 + 3 + 2 + 1 = 15.
+M: Understand – plan – solve – check.
+M: Draw diagrams or tables.
+M: Look for patterns.
+X: How many handshakes among 5 people? >> 10
+X: A farmer has chickens and goats: 10 heads and 28 legs. How many goats? >> 4
+X: Find the next number: 1, 3, 6, 10, 15, ... >> 21
+Q: The first step in problem solving is to | understand the problem | write the answer | guess | give up
+@W 35
+C: Year review: identify strengths and weaknesses in number, algebra, geometry, measurement and statistics; set targets for Form 2.
+E: "Strength: fractions. Weakness: parallel lines. Target: 10 angle problems per week."
+M: Practise weak topics regularly.
+M: Show working clearly.
+M: Learn key formulas.
+X: Evaluate (−2)³ + 3². >> 1
+X: Find 15% of 8,000 FCFA. >> 1,200 FCFA
+X: Solve 7 − 2x = 1. >> x = 3
+Q: Area of a rectangle = | length × width | 2(l + w) | l + w | ½ × l × w

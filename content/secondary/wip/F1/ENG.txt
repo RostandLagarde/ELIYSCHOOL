@@ -1,0 +1,331 @@
+# Form 1 English Language
+@W 1
+C: The eight parts of speech are noun, pronoun, verb, adjective, adverb, preposition, conjunction and interjection. A word's part of speech depends on how it is used in the sentence.
+E: "Wow! (interjection) The (adjective/article) tall (adjective) girl (noun) ran (verb) quickly (adverb) to (preposition) school and (conjunction) she (pronoun) smiled (verb)."
+M: Nouns name; verbs show action or state; adjectives describe nouns.
+M: Adverbs describe verbs, adjectives or other adverbs.
+M: The same word can be different parts of speech ("light" is a noun, verb or adjective).
+X: Name the part of speech of "quickly" in "She ran quickly." >> Adverb
+X: Name the part of speech of "under" in "The cat is under the bed." >> Preposition
+X: Identify the conjunction: "I was tired but I finished my homework." >> but
+Q: In "The old man sleeps", "old" is | an adjective | a verb | an adverb | a preposition
+@W 2
+C: A noun names a person, place, thing or idea. Proper nouns name particular things and begin with capital letters. A pronoun replaces a noun; the noun it replaces is its antecedent.
+E: "Ngozi lost her book. She found it in Buea." – She → Ngozi (antecedent); it → book. Buea is a proper noun.
+M: Proper nouns start with capital letters.
+M: A pronoun must agree with its antecedent in number and gender.
+M: Personal pronouns: I, you, he, she, it, we, they (me, him, her, us, them).
+X: Pick out the proper nouns: "Paul visited Limbe in July." >> Paul, Limbe, July
+X: Find the antecedent of "they": "The pupils said they were ready." >> The pupils
+X: Correct the pronoun: "Every girl brought their bag." >> Every girl brought her bag.
+Q: "Mount Cameroon" is a | proper noun | common noun | pronoun | verb
+@W 3
+C: A verb shows action or state. Tense shows time. Each verb has a base form (go), past tense (went) and past participle (gone). Regular verbs add -ed; irregular verbs change.
+E: Present: She writes. Past: She wrote. Present perfect: She has written. Future: She will write.
+M: Past participle is used with have/has/had and in the passive.
+M: Regular verbs: walk – walked – walked.
+M: Learn irregular verbs: go–went–gone, see–saw–seen, write–wrote–written.
+X: Give the past tense and past participle of "take". >> took, taken
+X: Put in the present perfect: "I (finish) my work." >> I have finished my work.
+X: Correct: "He has went home." >> He has gone home.
+Q: The past participle of "eat" is | eaten | ate | eated | eating
+@W 4
+C: Subject–verb agreement (concord): a singular subject takes a singular verb; a plural subject takes a plural verb. Words between the subject and verb do not change this.
+E: "The box of pencils is on the table." (subject = box). "My brother and sister are here."
+M: Find the true subject before choosing the verb.
+M: Subjects joined by "and" are usually plural.
+M: Each, every, everyone, nobody take singular verbs.
+X: Choose: "The list of names (is/are) long." >> is
+X: Choose: "Neither the teacher nor the pupils (was/were) late." >> were
+X: Correct: "Everybody have finished." >> Everybody has finished.
+Q: "One of the boys ___ absent." | is | are | were | have been
+@W 5
+C: Adjectives describe nouns; adverbs describe verbs, adjectives or adverbs. Comparatives compare two (taller, more beautiful); superlatives compare three or more (tallest, most beautiful).
+E: Big – bigger – biggest; good – better – best; carefully – more carefully – most carefully.
+M: Short adjectives add -er/-est; long ones use more/most.
+M: Irregular: good–better–best, bad–worse–worst.
+M: Many adverbs end in -ly.
+X: Give the comparative and superlative of "bad". >> worse, worst
+X: Correct: "She is more taller than me." >> She is taller than me.
+X: Identify the adverb: "He spoke very softly." >> very, softly
+Q: The superlative of "good" is | best | goodest | better | most good
+@W 6
+C: Sentence types by purpose: statement (declarative), question (interrogative), command (imperative) and exclamation (exclamatory).
+E: "The rain has stopped." (statement) "Has the rain stopped?" (question) "Close the window." (command) "What a heavy rain!" (exclamation)
+M: Statements end with a full stop.
+M: Questions end with a question mark.
+M: Exclamations end with an exclamation mark.
+X: Identify the type: "Please sit down." >> Command (imperative)
+X: Change to a question: "You are ready." >> Are you ready?
+X: Write an exclamation about a goal. >> What a beautiful goal! (any)
+Q: "Open your books." is a | command | question | statement | exclamation
+@W 7
+C: Reading for gist means reading quickly to get the general idea. The topic sentence, often the first sentence of a paragraph, states its main idea.
+E: Skim a passage on deforestation: the gist is that cutting trees harms the environment.
+M: Read the title, first and last paragraphs first.
+M: Look for topic sentences.
+M: Do not stop at difficult words when skimming.
+X: What is the gist of a text? >> Its general idea
+X: Where is the topic sentence often found? >> At the beginning of a paragraph
+X: Why not stop at difficult words when skimming? >> To keep a general overview quickly
+Q: Reading quickly for the main idea is | skimming for gist | scanning | dictation | proofreading
+@W 8
+C: Reading for detail means finding specific information (scanning) and reading carefully to answer questions with evidence from the text.
+E: Question: "How many people attended?" Scan for numbers and find "about 300 people".
+M: Scan for key words, names, numbers and dates.
+M: Read the sentences around the key word carefully.
+M: Support answers with evidence from the text.
+X: What is scanning? >> Searching a text quickly for specific information
+X: What should you look for to find a date? >> Numbers, months, years
+X: Why quote evidence? >> To support your answer
+Q: Looking quickly for a particular fact is | scanning | skimming | summarising | editing
+@W 9
+C: Context clues help us guess word meanings: definitions, synonyms, antonyms, examples and the general sense of the sentence.
+E: "The hut was dilapidated; its roof was broken and the walls were falling." – dilapidated = in very bad condition.
+M: Read the whole sentence and the next one.
+M: Look for synonyms, opposites or examples nearby.
+M: Test your meaning by replacing the word.
+X: "He was famished after the long trek and ate three plates." Meaning of famished? >> Very hungry
+X: "Unlike his timid brother, Ali is bold." Meaning of timid? >> Shy, fearful
+X: What is a context clue? >> Information near a word that helps explain it
+Q: In "The arid land had no rain for years", arid means | very dry | very wet | very cold | very green
+@W 10
+C: Inference is working out what the writer suggests (implies) but does not state, using evidence and your own knowledge.
+E: "Mama looked at the empty pot and sighed." – We infer that there is no food left and she is worried.
+M: Writers imply; readers infer.
+M: Base inferences on evidence.
+M: Avoid guesses not supported by the text.
+X: "The streets were wet and people carried umbrellas." What can you infer? >> It had rained / it was raining
+X: What is the difference between imply and infer? >> Writers imply; readers infer
+X: Why must inference be based on evidence? >> So it is a reasonable conclusion, not a guess
+Q: Working out what is not directly stated is | inference | dictation | scanning | punctuation
+@W 11
+C: A dictionary entry gives the headword, pronunciation (phonetic symbols), part of speech, meanings, examples and sometimes word origin. Words are in alphabetical order; guide words at the top show the first and last words on a page.
+E: run /rʌn/ verb: to move quickly on foot. noun: an act of running.
+M: Use guide words to find a page quickly.
+M: Choose the meaning that fits the context.
+M: Phonetic symbols show pronunciation.
+X: Arrange alphabetically: grape, apple, mango, banana >> apple, banana, grape, mango
+X: What do guide words show? >> The first and last words on the page
+X: What is the headword? >> The word being defined
+Q: The bold word at the start of a dictionary entry is the | headword | guide word | phonetic | example
+@W 13
+C: A paragraph is a group of sentences about one main idea. It has a topic sentence, supporting details (examples, reasons, facts) and often a concluding sentence.
+E: Topic: "Football is popular in Cameroon." Details: played in every village, Indomitable Lions' success, many fans. Conclusion: "It unites the nation."
+M: One paragraph, one main idea.
+M: Supporting details explain or prove the topic sentence.
+M: Use linking words: also, for example, however.
+X: What is a topic sentence? >> The sentence that states the main idea of a paragraph
+X: Give two kinds of supporting details. >> Examples, reasons (facts, explanations)
+X: Write a topic sentence about your school. >> Any clear main-idea sentence
+Q: A paragraph should develop | one main idea | many unrelated ideas | only questions | no idea
+@W 14
+C: Punctuation makes writing clear: capital letters, full stops, commas, question marks, exclamation marks, apostrophes, quotation marks and colons.
+E: "Ngozi, Paul and I visited Kribi on Saturday," said Ali. "It's the best beach in Cameroon!"
+M: Capitals start sentences and proper nouns.
+M: Commas separate items in a list.
+M: Apostrophes show possession (Paul's book) or contraction (it's = it is).
+X: Punctuate: where are you going ngozi asked >> "Where are you going?" Ngozi asked.
+X: Write "the book of the teacher" with an apostrophe. >> the teacher's book
+X: When do we use "its" without an apostrophe? >> For possession (its tail)
+Q: "It's raining" means | it is raining | its raining | it was raining | it rain
+@W 15
+C: An informal letter is to a friend or relative: the writer's address and date (top right), salutation (Dear Ali), body in friendly language, closing (Yours sincerely / Your friend) and first name.
+E: Address, date; "Dear Ali, I hope you are well..." ; "Your friend, Paul"
+M: Only the writer's address.
+M: Friendly but correct language.
+M: Paragraphs: greeting, news, closing.
+X: Where is the address written in an informal letter? >> Top right corner
+X: Give a suitable closing for a letter to a friend. >> Your friend / Yours sincerely / Your loving cousin
+X: Write a suitable salutation for a letter to your aunt. >> Dear Aunt Grace (any)
+Q: An informal letter has | only the writer's address | two addresses | no address | the receiver's address only
+@W 16
+C: Narrative writing tells a story with characters, setting and plot (beginning, problem, climax, resolution), usually in the past tense.
+E: "The Lost Goat": setting – village; problem – goat missing; climax – found trapped in a pit; resolution – rescued.
+M: Plot: beginning, problem, climax, resolution.
+M: Use the past tense consistently.
+M: Use dialogue and vivid verbs.
+X: What is the climax of a story? >> The most exciting or important point
+X: Name the three elements of a story besides plot. >> Characters, setting (theme)
+X: Write an opening sentence for a story. >> Any engaging sentence
+Q: Where and when a story happens is its | setting | plot | climax | theme
+@W 17
+C: Descriptive writing creates a picture using sensory details (sight, sound, smell, taste, touch), precise adjectives and figurative language like similes.
+E: "The market buzzed like a beehive; the smell of grilled fish drifted through the warm air."
+M: Appeal to the five senses.
+M: Choose precise adjectives.
+M: Use similes and metaphors.
+X: Name the five senses. >> Sight, hearing, smell, taste, touch
+X: Write a simile about the sun. >> The sun blazed like a fire. (any)
+X: Replace "nice" with a more precise adjective: "a nice dress" >> a colourful/elegant dress (any)
+Q: "The night was as dark as ink" is a | simile | metaphor | question | proverb
+@W 18
+C: Editing and proofreading improve writing: check meaning, organisation, grammar, spelling and punctuation, then write a clean final draft.
+E: Draft: "me and him goes to school everyday." → "He and I go to school every day."
+M: Write a draft, then revise.
+M: Check grammar, spelling, punctuation.
+M: Read your work aloud to hear mistakes.
+X: Correct: "Their going too the market." >> They're going to the market.
+X: Name two things to check when proofreading. >> Spelling, punctuation (grammar)
+X: Why read aloud when editing? >> To hear errors and awkward sentences
+Q: Checking a final copy for small errors is | proofreading | drafting | skimming | brainstorming
+@W 19
+C: English sounds: vowels (a, e, i, o, u sounds) and consonants. A phoneme is the smallest sound unit. Spelling and sound do not always match.
+E: "ship" and "sheep" differ in vowel sound /ɪ/ vs /iː/; "cat" has three phonemes /k/ /æ/ /t/.
+M: A phoneme is a single sound.
+M: Some letters represent different sounds (c in cat and city).
+M: Practise minimal pairs: ship/sheep, live/leave.
+X: How many phonemes are in "fish"? >> Three (/f/ /ɪ/ /ʃ/)
+X: Give a minimal pair. >> ship/sheep (bit/beat, full/fool)
+X: Which letter sounds like /s/ in "city"? >> c
+Q: The smallest unit of sound is a | phoneme | syllable | word | sentence
+@W 20
+C: Stress is saying one syllable louder and longer. Intonation is the rise and fall of the voice. Stress can change meaning (REcord noun, reCORD verb).
+E: "Are you READY?" (rising) "I'm going HOME." (falling)
+M: Stress the correct syllable.
+M: Yes/no questions often rise.
+M: Statements and wh- questions usually fall.
+X: Mark the stressed syllable: "teacher" >> TEA-cher
+X: How does stress change "present" (noun) and "present" (verb)? >> PREsent (noun), preSENT (verb)
+X: Does the voice rise or fall in "Where do you live?" >> Fall
+Q: In "Are you coming?" the voice usually | rises | falls | stays flat | stops
+@W 21
+C: Listening comprehension: prepare by reading the questions, listen for key words, take short notes and respond accurately.
+E: Listening to a radio announcement: note who, what, where, when.
+M: Read the questions before listening.
+M: Note key words, not full sentences.
+M: Listen for numbers, names and times.
+X: Why read the questions before listening? >> To know what information to listen for
+X: Give a note-taking tip. >> Write key words / use abbreviations
+X: Name four things to note from an announcement. >> Who, what, where, when
+Q: In listening tests you should | read the questions first | sleep | write every word | talk
+@W 22
+C: Conversation skills: greetings, taking turns, listening, asking questions and using the right register (formal or informal) for the situation.
+E: Formal: "Good morning, sir. May I come in?" Informal: "Hi Ali, what's up?"
+M: Take turns; do not interrupt.
+M: Match register to the listener.
+M: Show interest by asking questions.
+X: What is register? >> The level of formality in language
+X: Make this more formal: "Hey, give me that." >> Excuse me, could you please pass that?
+X: Give one rule of good conversation. >> Listen and take turns
+Q: Speaking to the principal requires | formal register | slang | shouting | silence
+@W 23
+C: Short talks: plan an introduction, three main points and a conclusion; speak clearly, make eye contact and keep to time.
+E: A 2-minute talk on "Why we should keep our school clean".
+M: Know your audience.
+M: Make eye contact.
+M: Speak clearly and with fluency.
+X: Name the three parts of a talk. >> Introduction, body, conclusion
+X: Why make eye contact? >> To engage the audience
+X: Give one way to reduce nervousness. >> Practise / breathe deeply
+Q: During a talk you should | make eye contact | read without looking up | whisper | turn your back
+@W 25
+C: Synonyms are words with similar meanings; antonyms are words with opposite meanings. Choose synonyms carefully because meanings are not always identical.
+E: big – large (synonyms); generous – mean (antonyms).
+M: Synonyms: similar meaning.
+M: Antonyms: opposite meaning.
+M: Prefixes like un-, dis-, in- can form antonyms.
+X: Give a synonym of "begin". >> Start / commence
+X: Give an antonym of "ancient". >> Modern
+X: Form the antonym of "honest" with a prefix. >> dishonest
+Q: The antonym of "victory" is | defeat | win | triumph | success
+@W 26
+C: Prepositions show relationships of place, time or direction: in, on, at, under, between, during, since, for.
+E: at 6 o'clock, on Monday, in July; between two houses; since 2020; for two years.
+M: At + time; on + day/date; in + month/year.
+M: Since + point in time; for + length of time.
+M: Between two; among many.
+X: Complete: "I was born ___ 2012." >> in
+X: Complete: "We have lived here ___ five years." >> for
+X: Complete: "Share the sweets ___ the three children." >> among
+Q: "The meeting is ___ Monday." | on | in | at | since
+@W 27
+C: Conjunctions join words, phrases or clauses: coordinating (and, but, or, so) and subordinating (because, although, when, if, while).
+E: "I stayed home because it was raining." "She is poor but happy."
+M: And adds; but contrasts; or gives choice.
+M: Because gives reason; although shows contrast.
+M: Do not overuse "and".
+X: Join with "although": "He was ill. He went to school." >> Although he was ill, he went to school.
+X: Choose: "Hurry, ___ you will be late." (or/and) >> or
+X: Join with "because": "We stayed inside. It was raining." >> We stayed inside because it was raining.
+Q: "I wanted to play ___ it was raining." | but | and | or | so that
+@W 28
+C: Direct speech gives the exact words in quotation marks. Reported speech reports them without quotation marks, often changing tense, pronouns and time words.
+E: Direct: Ali said, "I am hungry." Reported: Ali said that he was hungry.
+M: Put spoken words in quotation marks in direct speech.
+M: In reported speech, tenses usually move back.
+M: Change today → that day, tomorrow → the next day.
+X: Report: Mary said, "I will come tomorrow." >> Mary said that she would come the next day.
+X: Punctuate: the teacher said sit down >> The teacher said, "Sit down."
+X: Report: He asked, "Where is the library?" >> He asked where the library was.
+Q: "I am tired," she said → She said that she ___ tired. | was | is | am | be
+@W 29
+C: Idioms are expressions whose meaning differs from the words; proverbs are wise sayings. Both are figurative language.
+E: "It's raining cats and dogs" = raining heavily. "A stitch in time saves nine" = act early to avoid bigger problems.
+M: Do not translate idioms word for word.
+M: Proverbs give advice.
+M: Use idioms in the right context.
+X: Explain "break the ice". >> To start a conversation in an awkward situation
+X: Explain "Too many cooks spoil the broth." >> Too many people working on something can ruin it
+X: Explain "once in a blue moon". >> Very rarely
+Q: "Raining cats and dogs" means | raining heavily | animals falling | light rain | no rain
+@W 30
+C: Spelling rules: plurals (-s, -es, -ies, irregular), prefixes don't change the root, and suffix rules (drop the silent e, double the final consonant).
+E: box → boxes; baby → babies; hope → hoping; run → running; mis + spell = misspell.
+M: Consonant + y → -ies (city → cities).
+M: Drop the silent e before a vowel suffix (make → making).
+M: Double the last consonant in short words (stop → stopped).
+X: Write the plural of "knife". >> knives
+X: Add -ing to "write". >> writing
+X: Add "un" to "necessary". >> unnecessary
+Q: The plural of "lady" is | ladies | ladys | ladyes | lady
+@W 31
+C: Grammar review: parts of speech, tenses, concord, adjectives/adverbs, prepositions, conjunctions and reported speech.
+E: Error correction: "Each of the boys have their book." → "Each of the boys has his book."
+M: Check the subject before the verb.
+M: Learn irregular verbs.
+M: Use the right preposition.
+X: Correct: "She don't know the answer." >> She doesn't know the answer.
+X: Correct: "I have saw that film." >> I have seen that film.
+X: Correct: "He is good in English." >> He is good at English.
+Q: Correct: "The children ___ playing." | are | is | was | has
+@W 32
+C: Comprehension review: read the passage twice, understand the questions, find evidence, answer in your own words and full sentences.
+E: Q: "Why did the villagers celebrate?" A: "They celebrated because the new road had been completed."
+M: Read the passage twice.
+M: Answer in complete sentences.
+M: Use your own words when asked.
+X: How many times should you read a comprehension passage? >> At least twice
+X: What does "in your own words" mean? >> Explain without copying the text
+X: Why answer in full sentences? >> For clarity and full marks
+Q: Comprehension answers should be | in full sentences | single words always | copied randomly | drawings
+@W 33
+C: Composition review: understand the topic, plan, write in paragraphs with a clear beginning, middle and end, and manage time.
+E: 45 minutes: 5 plan, 35 write, 5 check.
+M: Underline key words in the topic.
+M: Plan before writing.
+M: Leave time to proofread.
+X: How should you share 45 minutes for a composition? >> About 5 plan, 35 write, 5 check
+X: What should every composition have? >> Introduction, body paragraphs, conclusion
+X: Why underline key words in the topic? >> To stay on topic
+Q: Before writing a composition you should | plan | start copying | leave | draw
+@W 34
+C: Oral review: clear pronunciation, stress, intonation, fluency and confident delivery in talks and conversations.
+E: Give a 1-minute talk and receive feedback on delivery.
+M: Speak clearly and at a good pace.
+M: Use correct stress and intonation.
+M: Accept feedback to improve.
+X: Name two things that make delivery good. >> Clear voice, eye contact (fluency, pace)
+X: Why is feedback useful? >> It shows how to improve
+X: Mark the stress in "computer". >> com-PU-ter
+Q: Good speech delivery includes | eye contact | mumbling | reading too fast | looking at the floor
+@W 35
+C: Year review: identify your strengths and weaknesses in grammar, reading, writing and speaking, and set targets for Form 2.
+E: "Strength: reading for detail. Weakness: concord. Target: 10 concord exercises a week."
+M: Know your strengths and weaknesses.
+M: Set specific targets.
+M: Read widely every day.
+X: Write one English target for next year. >> Any specific target
+X: Correct: "Neither of them are here." >> Neither of them is here.
+X: Give the past participle of "write". >> written
+Q: A good target is | specific and measurable | vague | impossible | unknown
