@@ -1,0 +1,88 @@
+CREATE TABLE IF NOT EXISTS levels (
+  id VARCHAR(16) PRIMARY KEY,
+  name VARCHAR(64) NOT NULL,
+  stage VARCHAR(96) NOT NULL DEFAULT '',
+  sort_order INT NOT NULL DEFAULT 0
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS subjects (
+  id VARCHAR(48) PRIMARY KEY,
+  level_id VARCHAR(16) NOT NULL,
+  name VARCHAR(128) NOT NULL,
+  meta_json MEDIUMTEXT NOT NULL,
+  sort_order INT NOT NULL DEFAULT 0,
+  KEY idx_subject_level (level_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS lessons (
+  id VARCHAR(64) PRIMARY KEY,
+  subject_id VARCHAR(48) NOT NULL,
+  title VARCHAR(255) NOT NULL,
+  sort_order INT NOT NULL DEFAULT 0,
+  summary_json TEXT NOT NULL,
+  body_json MEDIUMTEXT NOT NULL,
+  content_hash CHAR(40) NOT NULL,
+  updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  KEY idx_lesson_subject (subject_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS questions (
+  id VARCHAR(64) PRIMARY KEY,
+  subject_id VARCHAR(48) NOT NULL,
+  lesson_id VARCHAR(64) NULL,
+  body_json TEXT NOT NULL,
+  KEY idx_q_subject (subject_id),
+  KEY idx_q_lesson (lesson_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS meta (
+  k VARCHAR(64) PRIMARY KEY,
+  v TEXT NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS users (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  display_name VARCHAR(40) NOT NULL,
+  token_hash CHAR(64) NOT NULL UNIQUE,
+  created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  last_seen TIMESTAMP NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS study_groups (
+  id CHAR(16) PRIMARY KEY,
+  name VARCHAR(60) NOT NULL,
+  owner_id INT UNSIGNED NOT NULL,
+  invite_code CHAR(10) NOT NULL UNIQUE,
+  locked TINYINT(1) NOT NULL DEFAULT 0,
+  max_members INT NOT NULL DEFAULT 50,
+  created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS group_members (
+  group_id CHAR(16) NOT NULL,
+  user_id INT UNSIGNED NOT NULL,
+  role ENUM('owner','member') NOT NULL DEFAULT 'member',
+  joined_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  PRIMARY KEY (group_id, user_id),
+  KEY idx_gm_user (user_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS group_messages (
+  id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  group_id CHAR(16) NOT NULL,
+  user_id INT UNSIGNED NOT NULL,
+  kind ENUM('chat','challenge','score','system') NOT NULL DEFAULT 'chat',
+  body TEXT NOT NULL,
+  created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  KEY idx_msg_group (group_id, id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS rate_events (
+  id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  kind VARCHAR(16) NOT NULL,
+  user_id INT UNSIGNED NOT NULL DEFAULT 0,
+  ip VARCHAR(45) NOT NULL,
+  created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  KEY idx_re_user (kind, user_id, created_at),
+  KEY idx_re_ip (kind, ip, created_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;

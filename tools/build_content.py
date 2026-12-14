@@ -171,7 +171,7 @@ def build_primary(src):
                                objs=objs, concept="\n".join(b["c"]), example="\n".join(b["e"]), keys=info, mems=b["m"],
                                ex=b["x"], pq=q[0], po=q[1:], pa=0, pe=f"The correct answer is: {q[1]}.")
                     term_lessons.setdefault(r["term"], []).append(les)
-                    Q.append(dict(id=f"{sid}_q{w:02d}", subjectId=sid, classLevel=f"CLASS_{lv}",
+                    Q.append(dict(id=f"{sid}_q{w:02d}", lid=lid, subjectId=sid, classLevel=f"CLASS_{lv}",
                                   board="FSLC" if lv == 6 else "CLASS_QUIZ", year=f"{r['term']} · Wk {w}", diff="Easy" if lv <= 2 else "Standard",
                                   t=q[0], o=q[1:], a=0, s=[f"Lesson: {r['lesson_title']}.", f"Answer: {q[1]}."], tip=b["m"][0]))
                 else:
@@ -215,7 +215,7 @@ def main():
                   exercise="\n".join(f"{a}|||{b}" for a, b in x.get("ex", [])),
                   practicePrompt=x["pq"], practiceOptions="|||".join(x["po"]), practiceCorrectIndex=x["pa"],
                   practiceExplanation=x["pe"], xpReward=35) for x in L],
-      "questions": [dict(id=x["id"], subjectId=x["subjectId"], classLevel=x["classLevel"], examBoard=x["board"],
+      "questions": [dict(id=x["id"], subjectId=x["subjectId"], lessonId=x.get("lid"), classLevel=x["classLevel"], examBoard=x["board"],
                     yearLabel=x["year"], questionText=x["t"], options="|||".join(x["o"]), correctIndex=x["a"],
                     stepByStepSolution="\n".join(x["s"]), examinerTip=x["tip"], difficulty=x["diff"]) for x in Q],
     }

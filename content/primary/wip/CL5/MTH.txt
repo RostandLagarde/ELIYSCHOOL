@@ -1,0 +1,331 @@
+# Class 5 Mathematics
+@W 1
+C: Large numbers up to billions are read in groups of three digits: billions, millions, thousands, units.
+E: 4 205 300 017 = four billion, two hundred and five million, three hundred thousand and seventeen.
+M: 1 billion = 1 000 000 000 (nine zeros).
+M: Group digits in threes from the right.
+M: The value of a digit = digit × place value.
+X: Write 12 040 500 in words. >> twelve million, forty thousand, five hundred
+X: Write "three billion and six" in figures. >> 3 000 000 006
+X: What is the value of 8 in 5 870 000? >> 800 000
+Q: How many zeros are in one billion? | 9 | 6 | 12 | 3
+@W 2
+C: Factors divide a number exactly. Multiples are the times-table answers of a number. A prime number has exactly two factors: 1 and itself.
+E: Factors of 12: 1, 2, 3, 4, 6, 12. Multiples of 4: 4, 8, 12, 16. Primes under 20: 2, 3, 5, 7, 11, 13, 17, 19.
+M: 1 is not a prime number.
+M: 2 is the only even prime.
+M: Every number is a factor and a multiple of itself.
+X: List the factors of 18. >> 1, 2, 3, 6, 9, 18
+X: Give the first four multiples of 7. >> 7, 14, 21, 28
+X: Is 21 prime? >> No (3 × 7)
+Q: Which is a prime number? | 13 | 15 | 21 | 9
+@W 3
+C: LCM is the lowest common multiple; HCF is the highest common factor. Use lists or prime factors.
+E: LCM of 4 and 6 = 12. HCF of 12 and 18 = 6.
+M: LCM: smallest number both divide into.
+M: HCF: biggest number dividing both.
+M: HCF × LCM = product of the two numbers.
+X: Find the LCM of 3 and 5. >> 15
+X: Find the HCF of 16 and 24. >> 8
+X: Find the LCM of 6 and 8. >> 24
+Q: The HCF of 10 and 15 is | 5 | 30 | 10 | 1
+@W 4
+C: A square number is a number times itself. The square root undoes squaring.
+E: 7² = 49, so √49 = 7.
+M: n² = n × n.
+M: √ is the square root sign.
+M: Squares to learn: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144.
+X: Find 12². >> 144
+X: Find √81. >> 9
+X: Find 15². >> 225
+Q: √64 = | 8 | 6 | 32 | 16
+@W 5
+C: Number bases: we use base ten (0–9). Base two (binary) uses only 0 and 1, with place values 1, 2, 4, 8, 16.
+E: 1011 (base 2) = 8 + 0 + 2 + 1 = 11 (base 10).
+M: Base 10 digits: 0–9.
+M: Base 2 digits: 0 and 1.
+M: Binary place values: 16, 8, 4, 2, 1.
+X: Change 101 (base 2) to base 10. >> 5
+X: Change 6 to base 2. >> 110
+X: Change 1111 (base 2) to base 10. >> 15
+Q: Which digits are used in base two? | 0 and 1 | 1 and 2 | 0 to 9 | 2 only
+@W 6
+C: Directed numbers have signs: positive (+) above zero and negative (−) below zero.
+E: Temperature −3 °C is 3 degrees below zero. On a number line, −5 < −2.
+M: Numbers to the right on the line are greater.
+M: −3 + 5 = 2.
+M: Subtracting a bigger number gives a negative: 4 − 7 = −3.
+X: Which is greater: −8 or −2? >> −2
+X: Work out −4 + 9. >> 5
+X: Work out 3 − 10. >> −7
+Q: −6 + 2 = | −4 | 4 | −8 | 8
+@W 7
+C: Fractions: add/subtract with a common denominator; multiply tops and bottoms; to divide, multiply by the reciprocal.
+E: 1/2 + 1/3 = 3/6 + 2/6 = 5/6. 2/3 × 3/4 = 6/12 = 1/2. 1/2 ÷ 1/4 = 1/2 × 4/1 = 2.
+M: Add/subtract: find a common denominator.
+M: Multiply: top × top, bottom × bottom.
+M: Divide: flip the second fraction and multiply.
+X: 3/4 − 1/2 = >> 1/4
+X: 2/5 × 5/6 = >> 1/3
+X: 3/4 ÷ 3/8 = >> 2
+Q: 1/3 + 1/6 = | 1/2 | 2/9 | 1/9 | 2/6
+@W 8
+C: Decimal operations: line up points to add/subtract; count decimal places to multiply; make the divisor whole to divide.
+E: 3.25 + 1.4 = 4.65. 0.3 × 0.2 = 0.06. 1.2 ÷ 0.4 = 12 ÷ 4 = 3.
+M: Line up decimal points.
+M: Multiply: total decimal places in answer = sum of places.
+M: Divide: move points to make divisor whole.
+X: 5.6 − 2.75 = >> 2.85
+X: 0.4 × 0.5 = >> 0.2
+X: 4.8 ÷ 0.6 = >> 8
+Q: 0.7 × 0.3 = | 0.21 | 2.1 | 0.021 | 21
+@W 9
+C: Percent means "out of 100". Change fractions and decimals to percentages by multiplying by 100.
+E: 3/4 = 75%. 0.4 = 40%. 12% = 12/100 = 3/25.
+M: % means out of 100.
+M: Fraction → % : × 100.
+M: 50% = 1/2; 25% = 1/4; 10% = 1/10.
+X: Change 2/5 to a percentage. >> 40%
+X: Change 0.07 to a percentage. >> 7%
+X: Change 35% to a fraction in lowest terms. >> 7/20
+Q: 1/4 as a percentage is | 25% | 40% | 4% | 14%
+@W 10
+C: To find a percentage of a quantity, change the percentage to a fraction and multiply.
+E: 20% of 3 000 FCFA = 20/100 × 3 000 = 600 FCFA.
+M: x% of Q = x/100 × Q.
+M: 10% = divide by 10.
+M: 1% = divide by 100.
+X: Find 15% of 400. >> 60
+X: Find 30% of 2 500 FCFA. >> 750 FCFA
+X: A class of 40 has 45% girls. How many girls? >> 18
+Q: 10% of 850 is | 85 | 8.5 | 850 | 80
+@W 11
+C: A ratio compares quantities. Proportion: when one quantity changes, the other changes in the same way.
+E: Boys:girls = 12:18 = 2:3. If 3 pens cost 450 FCFA, 5 pens cost 750 FCFA.
+M: Simplify ratios like fractions.
+M: Share in a ratio: add the parts first.
+M: Unitary method: find the cost of one first.
+X: Simplify 15:25. >> 3:5
+X: Share 600 in the ratio 1:2. >> 200 and 400
+X: 4 books cost 2 000 FCFA. Cost of 7? >> 3 500 FCFA
+Q: 8:12 in simplest form is | 2:3 | 4:6 | 3:2 | 1:2
+@W 13
+C: Profit = selling price − cost price. Loss = cost price − selling price. Percentage profit = profit/cost × 100.
+E: Cost 2 000, sold 2 500: profit 500 = 25%.
+M: Profit when SP > CP.
+M: Loss when SP < CP.
+M: % profit or loss is on the cost price.
+X: CP 1 500, SP 1 800. Profit? >> 300 FCFA
+X: CP 4 000, SP 3 000. % loss? >> 25%
+X: CP 800, profit 25%. SP? >> 1 000 FCFA
+Q: Cost 1 000, sold 1 200. Profit % = | 20% | 12% | 200% | 2%
+@W 14
+C: Simple interest I = P × R × T / 100 (P = principal, R = rate % per year, T = years).
+E: P = 10 000, R = 5%, T = 2: I = 10 000 × 5 × 2 / 100 = 1 000.
+M: I = PRT/100.
+M: Amount = Principal + Interest.
+M: Time must be in years.
+X: P 20 000, R 10%, T 1 year. Interest? >> 2 000 FCFA
+X: P 5 000, R 4%, T 3 years. Interest? >> 600 FCFA
+X: Amount for P 5 000 and I 600? >> 5 600 FCFA
+Q: Interest on 1 000 at 10% for 2 years is | 200 | 100 | 20 | 1 200
+@W 15
+C: Bills list items, quantities, unit prices and totals. A budget plans income and spending.
+E: 3 kg rice × 600 = 1 800; 2 L oil × 1 200 = 2 400; total 4 200 FCFA.
+M: Cost = quantity × unit price.
+M: Add all costs for the total.
+M: Change = money given − total.
+X: 4 exercise books at 250 FCFA. Cost? >> 1 000 FCFA
+X: Total 3 750 FCFA; paid 5 000 FCFA. Change? >> 1 250 FCFA
+X: Income 60 000, spending 52 500. Savings? >> 7 500 FCFA
+Q: 5 loaves at 150 FCFA cost | 750 FCFA | 155 FCFA | 300 FCFA | 7 500 FCFA
+@W 16
+C: Area of a triangle = ½ × base × height.
+E: Base 8 cm, height 5 cm: area = ½ × 8 × 5 = 20 cm².
+M: A = ½ × b × h.
+M: Height is perpendicular to the base.
+M: Area is in square units.
+X: Base 10 cm, height 6 cm. Area? >> 30 cm²
+X: Base 7 m, height 4 m. Area? >> 14 m²
+X: Area 24 cm², base 8 cm. Height? >> 6 cm
+Q: Area of a triangle with base 6 cm and height 4 cm is | 12 cm² | 24 cm² | 10 cm² | 20 cm²
+@W 17
+C: Volume of a cuboid = length × width × height. 1 litre = 1 000 cm³.
+E: 10 cm × 5 cm × 4 cm = 200 cm³.
+M: V = l × w × h.
+M: Volume is in cubic units.
+M: 1 000 cm³ = 1 litre.
+X: 6 cm × 5 cm × 2 cm. Volume? >> 60 cm³
+X: A cube of side 4 cm. Volume? >> 64 cm³
+X: A tank 50 cm × 20 cm × 10 cm holds how many litres? >> 10 litres
+Q: A cube of side 3 cm has volume | 27 cm³ | 9 cm³ | 18 cm³ | 12 cm³
+@W 18
+C: Speed = distance ÷ time. Distance = speed × time. Time = distance ÷ speed.
+E: 120 km in 2 hours = 60 km/h.
+M: S = D ÷ T.
+M: D = S × T.
+M: T = D ÷ S.
+X: 150 km in 3 hours. Speed? >> 50 km/h
+X: 40 km/h for 2½ hours. Distance? >> 100 km
+X: 180 km at 60 km/h. Time? >> 3 hours
+Q: A car at 80 km/h for 2 hours travels | 160 km | 40 km | 82 km | 120 km
+@W 19
+C: Angles are measured in degrees with a protractor. Acute < 90°, right = 90°, obtuse between 90° and 180°, straight = 180°, reflex > 180°.
+E: A corner of a book is a right angle (90°).
+M: Acute < 90°.
+M: Obtuse between 90° and 180°.
+M: Angles on a straight line add to 180°.
+X: Name an angle of 120°. >> Obtuse
+X: Name an angle of 200°. >> Reflex
+X: Two angles on a straight line; one is 65°. The other? >> 115°
+Q: An angle of 45° is | acute | obtuse | right | reflex
+@W 20
+C: The angles in a triangle add up to 180°.
+E: 50° + 60° + x = 180°, so x = 70°.
+M: Angles in a triangle = 180°.
+M: Equilateral: each angle 60°.
+M: Isosceles: two equal angles.
+X: Two angles are 40° and 75°. Find the third. >> 65°
+X: A right-angled triangle has one angle 30°. Find the other. >> 60°
+X: Isosceles triangle with top angle 80°. Each base angle? >> 50°
+Q: Each angle of an equilateral triangle is | 60° | 90° | 45° | 180°
+@W 21
+C: A circle: radius (centre to edge), diameter (2 × radius), circumference = π × d (π ≈ 22/7 or 3.14).
+E: d = 14 cm: C = 22/7 × 14 = 44 cm.
+M: d = 2r.
+M: C = πd = 2πr.
+M: π ≈ 22/7 ≈ 3.14.
+X: Radius 5 cm. Diameter? >> 10 cm
+X: Diameter 7 cm. Circumference (π = 22/7)? >> 22 cm
+X: Radius 10 cm. Circumference (π = 3.14)? >> 62.8 cm
+Q: The diameter of a circle with radius 9 cm is | 18 cm | 4.5 cm | 81 cm | 27 cm
+@W 22
+C: Constructions use a ruler, compass and protractor to draw lines, angles and shapes accurately.
+E: Bisect a line: arcs from both ends meet above and below; join the points.
+M: Use a sharp pencil.
+M: A bisector cuts exactly in half.
+M: Measure with care.
+X: What instrument draws circles and arcs? >> A pair of compasses
+X: What does "bisect" mean? >> Cut into two equal parts
+X: Which instrument measures angles? >> A protractor
+Q: To draw a circle we use | a pair of compasses | a protractor only | a set square | an eraser
+@W 23
+C: Symmetry: a shape is symmetrical if one half is a mirror image. Transformations move shapes: reflection, rotation, translation.
+E: A square has 4 lines of symmetry. Sliding a shape is translation.
+M: Reflection = mirror image.
+M: Rotation = turning.
+M: Translation = sliding without turning.
+X: Lines of symmetry in a rectangle? >> 2
+X: Name the transformation that slides a shape. >> Translation
+X: Lines of symmetry in an equilateral triangle? >> 3
+Q: Turning a shape about a point is | rotation | reflection | translation | enlargement
+@W 25
+C: Data can be collected by counting, surveys, questionnaires and measuring, then recorded in tally tables.
+E: Favourite fruit survey: mango ||||| ||| = 8.
+M: Tally in groups of five.
+M: Ask clear questions.
+M: Record results in a table.
+X: How do you show 5 in tallies? >> Four lines with a line across
+X: Give one way to collect data. >> Survey (counting, measuring)
+X: Tallies: |||| |||| ||. How many? >> 12
+Q: A tally bundle shows | 5 | 4 | 10 | 3
+@W 26
+C: Graphs show data: bar graphs, line graphs and pie charts.
+E: A pie chart: a sector of 90° is a quarter of the total.
+M: Bar graph: compare.
+M: Line graph: change over time.
+M: Pie chart: parts of a whole (360°).
+X: Total 360° in a pie chart. What angle is half? >> 180°
+X: Which graph shows temperature over a week? >> Line graph
+X: 40 pupils; 10 like football. Angle on a pie chart? >> 90°
+Q: A full pie chart is | 360° | 180° | 100° | 90°
+@W 27
+C: Averages: mean = total ÷ number; median = middle value in order; mode = most frequent.
+E: 3, 5, 5, 7, 10: mean = 30 ÷ 5 = 6, median 5, mode 5.
+M: Mean = sum ÷ count.
+M: Median: arrange in order, take the middle.
+M: Mode: most common.
+X: Mean of 4, 6, 8, 10, 12? >> 8
+X: Median of 9, 2, 7, 4, 5? >> 5
+X: Mode of 3, 4, 4, 6, 4, 7? >> 4
+Q: The mean of 2, 4, 6 is | 4 | 6 | 12 | 3
+@W 28
+C: Probability measures chance from 0 (impossible) to 1 (certain). P = favourable outcomes ÷ total outcomes.
+E: A coin: P(head) = 1/2. A die: P(6) = 1/6.
+M: 0 = impossible; 1 = certain.
+M: P = favourable ÷ total.
+M: Even chance = 1/2.
+X: Probability of getting 3 on a die? >> 1/6
+X: Bag with 2 red, 3 blue. P(red)? >> 2/5
+X: Probability that the sun rises tomorrow? >> 1 (certain)
+Q: Probability of a head on a fair coin is | 1/2 | 1 | 0 | 1/4
+@W 29
+C: Algebra uses letters for unknown numbers. Like terms can be collected.
+E: 3a + 2a = 5a. If x = 4, 2x + 1 = 9.
+M: Letters stand for numbers.
+M: 3x means 3 × x.
+M: Collect like terms only.
+X: Simplify 5y + 3y − 2y. >> 6y
+X: If a = 3, find 4a − 5. >> 7
+X: Simplify 2x + 3 + x + 4. >> 3x + 7
+Q: 7m − 3m = | 4m | 10m | 4 | 21m
+@W 30
+C: An equation has an equals sign. Solve by doing the same operation to both sides.
+E: x + 5 = 12 → x = 7. 3y = 15 → y = 5.
+M: Do the same to both sides.
+M: Use inverse operations.
+M: Check by substituting.
+X: Solve x − 4 = 9. >> x = 13
+X: Solve 4n = 28. >> n = 7
+X: Solve 2x + 3 = 11. >> x = 4
+Q: If 5a = 35, a = | 7 | 30 | 40 | 5
+@W 31
+C: Mental maths uses quick methods: splitting numbers, rounding and adjusting, and known facts.
+E: 99 × 6 = 600 − 6 = 594. 25 × 16 = 400.
+M: × 5 = × 10 ÷ 2.
+M: × 25 = × 100 ÷ 4.
+M: Round and adjust.
+X: 48 × 5 = >> 240
+X: 199 + 56 = >> 255
+X: 25 × 24 = >> 600
+Q: 98 × 3 = | 294 | 284 | 304 | 300
+@W 32
+C: Problem solving: read, find what is asked, choose the operation, solve and check.
+E: A trader buys 12 crates of 24 eggs. Eggs = 12 × 24 = 288.
+M: Read the problem twice.
+M: Underline key information.
+M: Check the answer makes sense.
+X: 6 buses carry 45 pupils each. Total pupils? >> 270
+X: 1 500 FCFA shared equally among 4. Each gets? >> 375 FCFA
+X: A rope of 12 m is cut into pieces of 75 cm. How many pieces? >> 16
+Q: 360 oranges packed in bags of 12 makes | 30 bags | 40 bags | 12 bags | 300 bags
+@W 33
+C: Objective questions: choose the correct answer from options. Work it out, then eliminate wrong options.
+E: 15% of 200? 30 (correct), 15, 20, 300.
+M: Work out the answer first.
+M: Eliminate impossible options.
+M: Check units.
+X: LCM of 4 and 10? >> 20
+X: √144? >> 12
+X: 3/5 as a percentage? >> 60%
+Q: The HCF of 18 and 27 is | 9 | 3 | 54 | 6
+@W 34
+C: A maths project applies maths to real life, e.g. measuring the classroom, a shop budget or a survey.
+E: Measure the classroom: 8 m × 6 m = 48 m² floor area.
+M: Plan what to measure.
+M: Record and calculate.
+M: Present results with graphs.
+X: Classroom 9 m by 7 m. Floor area? >> 63 m²
+X: Name a maths project idea. >> Example: survey of favourite foods
+X: How can you present project results? >> With a table and a graph
+Q: A room 5 m by 4 m has area | 20 m² | 9 m² | 18 m² | 40 m²
+@W 35
+C: Review of Class 5 Mathematics: number, fractions, percentages, money, measurement, geometry, statistics and algebra.
+E: I = PRT/100; A = ½bh; V = lwh; S = D/T.
+M: Angles in a triangle = 180°.
+M: Mean = total ÷ number.
+M: Percent means out of 100.
+X: Find 25% of 840. >> 210
+X: Solve 3x − 2 = 13. >> x = 5
+X: Volume of 5 cm × 4 cm × 3 cm? >> 60 cm³
+Q: Speed for 200 km in 4 hours is | 50 km/h | 800 km/h | 40 km/h | 204 km/h

@@ -1,0 +1,331 @@
+# Class 5 French
+@W 1
+C: La lecture silencieuse: lire avec les yeux, sans bouger les lèvres, pour comprendre vite.
+E: Je lis le texte en silence, puis je dis en une phrase de quoi il parle.
+M: Je lis sans murmurer.
+M: Je repère le titre et les mots importants.
+M: Je résume l'idée du texte.
+X: Qu'est-ce que la lecture silencieuse ? >> Lire avec les yeux, sans voix
+X: Que regarde-t-on d'abord ? >> Le titre
+X: Pourquoi lire en silence ? >> Pour lire plus vite et mieux comprendre
+Q: Pendant la lecture silencieuse, je | ne parle pas | chante | crie | lis à voix haute
+@W 2
+C: Questions de compréhension: je réponds avec des phrases complètes en utilisant le texte.
+E: « Pourquoi Paul est-il triste ? » — « Paul est triste parce qu'il a perdu son chien. »
+M: Je reprends les mots de la question.
+M: « Pourquoi » → « parce que ».
+M: Je cherche la réponse dans le texte.
+X: Réponds: « Pourquoi vas-tu à l'école ? » >> Je vais à l'école parce que je veux apprendre.
+X: Quel mot introduit une cause ? >> parce que
+X: Où trouve-t-on la réponse ? >> Dans le texte
+Q: À « Pourquoi ? », on répond par | parce que | oui | combien | où
+@W 3
+C: Le résumé: dire l'essentiel d'un texte en peu de mots, avec ses propres mots.
+E: Texte long sur une fête → « Le village a fêté la récolte avec des danses et un grand repas. »
+M: Je garde les idées principales.
+M: J'enlève les détails.
+M: J'écris avec mes propres mots.
+X: Un résumé est-il plus long ou plus court que le texte ? >> Plus court
+X: Que doit-on enlever ? >> Les détails
+X: Doit-on copier le texte ? >> Non
+Q: Un bon résumé garde | l'essentiel | tous les détails | les fautes | rien
+@W 4
+C: Le vocabulaire: enrichir ses mots par thèmes (santé, métiers, environnement).
+E: La santé: le médecin, l'infirmière, l'hôpital, le médicament, la vaccination.
+M: J'apprends les mots par thème.
+M: J'utilise le dictionnaire.
+M: Je réemploie les mots dans des phrases.
+X: Donne trois mots sur la santé. >> le médecin, l'hôpital, le médicament
+X: Donne trois mots sur l'environnement. >> l'arbre, la pollution, la forêt
+X: Que fait un infirmier ? >> Il soigne les malades
+Q: On soigne les malades à | l'hôpital | la boulangerie | la gare | la plage
+@W 5
+C: Les familles de mots: des mots formés à partir du même radical.
+E: terre, terrain, enterrer, souterrain. Jardin, jardinier, jardinage.
+M: Les mots d'une famille ont le même radical.
+M: Préfixes: re-, in-, dé-.
+M: Suffixes: -ier, -age, -ment.
+X: Donne deux mots de la famille de « dent ». >> dentiste, dentifrice
+X: Donne deux mots de la famille de « lait ». >> laitier, laitage
+X: Quel est le radical de « chanteur » ? >> chant
+Q: Quel mot est de la famille de « fleur » ? | fleuriste | flûte | feuille | fièvre
+@W 6
+C: La dictée: écrire sans faute un texte lu, en faisant attention aux accords et aux accents.
+E: « Les enfants sont allés à l'école. » (accord du participe avec être)
+M: J'écoute la phrase entière.
+M: Je vérifie les accords.
+M: Je relis à la fin.
+X: Corrige: « Les filles sont parti. » >> Les filles sont parties.
+X: Corrige: « des maison » >> des maisons
+X: Que fait-on à la fin d'une dictée ? >> On relit
+Q: « Elles sont ___ au marché. » | allées | allé | aller | allés
+@W 7
+C: La phrase simple: sujet + verbe + complément.
+E: Le chat (sujet) mange (verbe) la souris (complément).
+M: Le sujet fait l'action.
+M: Le verbe dit l'action.
+M: Le complément complète le verbe.
+X: Trouve le sujet: « Maman prépare le repas. » >> Maman
+X: Trouve le verbe: « Les élèves lisent un livre. » >> lisent
+X: Trouve le complément: « Paul boit de l'eau. » >> de l'eau
+Q: Dans « Ali joue au ballon », le verbe est | joue | Ali | ballon | au
+@W 8
+C: Les déterminants: articles (le, la, les, un, une, des), possessifs (mon, ton, son), démonstratifs (ce, cette, ces).
+E: le livre, une table, mon cahier, cette maison.
+M: Le déterminant précède le nom.
+M: Il s'accorde en genre et en nombre.
+M: ce/cet/cette/ces = démonstratifs.
+X: Complète: ___ arbre (démonstratif). >> cet
+X: Complète: ___ sœur (possessif, à moi). >> ma
+X: Complète: ___ enfants (article indéfini). >> des
+Q: « ___ maison est grande. » (démonstratif) | Cette | Ce | Cet | Ces
+@W 9
+C: Les adverbes modifient le verbe, l'adjectif ou un autre adverbe. Beaucoup se terminent en -ment.
+E: Il marche lentement. Elle chante très bien.
+M: Adjectif féminin + -ment: lente → lentement.
+M: Adverbes de temps: hier, aujourd'hui, demain.
+M: Adverbes de lieu: ici, là, partout.
+X: Forme l'adverbe de « doux ». >> doucement
+X: Forme l'adverbe de « rapide ». >> rapidement
+X: Donne un adverbe de temps. >> hier (demain, toujours)
+Q: L'adverbe de « heureux » est | heureusement | heureuxment | heureument | heureusment
+@W 10
+C: La phrase négative: ne ... pas, ne ... jamais, ne ... plus, ne ... rien.
+E: Je mange. → Je ne mange pas. J'ai quelque chose. → Je n'ai rien.
+M: « ne » avant le verbe, « pas » après.
+M: ne → n' devant une voyelle.
+M: Au passé composé: ne + auxiliaire + pas + participe.
+X: Mets à la forme négative: Il parle. >> Il ne parle pas.
+X: Mets à la forme négative: J'aime le riz. >> Je n'aime pas le riz.
+X: Mets à la forme négative: Nous avons mangé. >> Nous n'avons pas mangé.
+Q: La forme négative de « Elle chante » | Elle ne chante pas. | Elle chante pas ne. | Ne elle chante pas. | Elle pas chante.
+@W 11
+C: Décrire son village: situation, paysage, habitants, activités, avec des adjectifs et des mots de lieu.
+E: « Mon village se trouve au pied d'une colline. Il y a une rivière, des champs de maïs et un petit marché. »
+M: Je situe le lieu.
+M: Je décris ce qu'on voit et entend.
+M: J'utilise des adjectifs variés.
+X: Donne trois adjectifs pour décrire un village. >> calme, verdoyant, accueillant
+X: Complète: Mon village se trouve ___ de la ville. (loin) >> loin
+X: Écris une phrase sur les habitants. >> Exemple: Les habitants sont travailleurs et accueillants.
+Q: « Accueillant » veut dire | qui reçoit bien | méchant | sale | silencieux
+@W 13
+C: Le présent des trois groupes: 1er groupe (-er), 2e groupe (-ir, nous finissons), 3e groupe (verbes irréguliers).
+E: je parle; je finis, nous finissons; je prends, je viens, je fais.
+M: 1er groupe: -e, -es, -e, -ons, -ez, -ent.
+M: 2e groupe: -is, -is, -it, -issons, -issez, -issent.
+M: 3e groupe: à apprendre par cœur.
+X: Conjugue « finir » avec « nous ». >> nous finissons
+X: Conjugue « prendre » avec « ils ». >> ils prennent
+X: Conjugue « venir » avec « je ». >> je viens
+Q: « Vous ___ vos devoirs. » (faire) | faites | faisez | fait | font
+@W 14
+C: Le passé composé: avoir ou être + participe passé. Avec être, le participe s'accorde avec le sujet.
+E: Nous avons chanté. Elles sont arrivées.
+M: Avoir pour la plupart des verbes.
+M: Être pour aller, venir, partir, arriver, naître, mourir...
+M: Avec être: accord avec le sujet.
+X: Passé composé: elle (partir) >> elle est partie
+X: Passé composé: ils (prendre) >> ils ont pris
+X: Passé composé: nous (venir) (garçons) >> nous sommes venus
+Q: « Marie ___ née en 2015. » | est | a | ont | sont
+@W 15
+C: L'imparfait: décrire le passé ou une habitude passée: -ais, -ais, -ait, -ions, -iez, -aient.
+E: Quand j'étais petit, je jouais chaque soir.
+M: Radical de « nous » au présent + terminaisons.
+M: être → j'étais (irrégulier).
+M: Imparfait = description, habitude.
+X: Imparfait: tu (finir) >> tu finissais
+X: Imparfait: nous (avoir) >> nous avions
+X: Imparfait: elles (aller) >> elles allaient
+Q: « Autrefois, il ___ à pied. » | marchait | marche | marchera | a marché demain
+@W 16
+C: Le futur simple: infinitif + -ai, -as, -a, -ons, -ez, -ont. Verbes irréguliers: être (ser-), avoir (aur-), aller (ir-), faire (fer-), venir (viendr-), pouvoir (pourr-).
+E: Demain, nous irons au marché. Tu feras tes devoirs.
+M: Infinitif + terminaisons.
+M: Radicaux irréguliers à retenir.
+M: Le futur parle de demain.
+X: Futur: je (faire) >> je ferai
+X: Futur: ils (venir) >> ils viendront
+X: Futur: vous (pouvoir) >> vous pourrez
+Q: « Demain, nous ___ contents. » | serons | sommes | étions | soyons
+@W 17
+C: L'interview d'un professionnel: préparer des questions, vouvoyer, noter les réponses.
+E: « Madame, depuis quand êtes-vous infirmière ? Quelles études avez-vous faites ? »
+M: J'utilise « vous » par politesse.
+M: Je prépare des questions ouvertes.
+M: Je remercie à la fin.
+X: Pose une question sur les études. >> Quelles études avez-vous faites ?
+X: Pourquoi utiliser « vous » ? >> Par politesse/respect
+X: Donne une question sur les difficultés du métier. >> Quelles sont les difficultés de votre métier ?
+Q: Pour parler poliment à un adulte, j'utilise | vous | tu | toi | il
+@W 18
+C: Rédaction: mon futur métier – dire le métier, pourquoi, et comment y arriver, au futur.
+E: « Plus tard, je serai médecin. Je soignerai les malades. Pour cela, je travaillerai bien à l'école. »
+M: Introduction: mon métier.
+M: Développement: raisons et moyens.
+M: Conclusion: mon souhait.
+X: Commence ta rédaction. >> Exemple: Plus tard, je serai enseignant.
+X: Donne une raison. >> Exemple: J'aime aider les autres.
+X: Quel temps utilise-t-on ? >> Le futur simple
+Q: « Plus tard, je ___ ingénieur. » | serai | suis | étais | été
+@W 19
+C: Le récit de voyage: raconter un voyage au passé (passé composé et imparfait), dans l'ordre.
+E: « Il faisait beau. Nous sommes partis tôt et nous avons vu la mer à Limbe. »
+M: Imparfait pour décrire.
+M: Passé composé pour les actions.
+M: Mots de liaison: d'abord, ensuite, enfin.
+X: Quel temps pour décrire le décor ? >> L'imparfait
+X: Quel temps pour les actions ? >> Le passé composé
+X: Donne trois mots de liaison. >> d'abord, ensuite, enfin
+Q: « Il ___ beau quand nous sommes partis. » | faisait | a fait | fera | fait demain
+@W 20
+C: La lettre: lettre amicale (tutoyer) ou lettre officielle (vouvoyer, formule de politesse).
+E: Officielle: « Monsieur le Directeur, ... Veuillez agréer, Monsieur, l'expression de mes salutations distinguées. »
+M: Lieu et date en haut à droite.
+M: Lettre amicale: Cher/Chère; lettre officielle: Monsieur/Madame.
+M: Formule de politesse à la fin.
+X: Comment commence une lettre au directeur ? >> Monsieur le Directeur,
+X: Donne une formule finale officielle. >> Veuillez agréer, Monsieur, l'expression de mes salutations distinguées.
+X: Comment finir une lettre à un ami ? >> À bientôt / Je t'embrasse
+Q: Dans une lettre officielle, on | vouvoie | tutoie | dessine | chante
+@W 21
+C: L'impératif: donner un ordre ou un conseil, sans sujet, à 3 personnes (tu, nous, vous).
+E: Mange ! Mangeons ! Mangez ! Finis ! Sois sage !
+M: Pas de sujet.
+M: Verbes en -er: pas de -s à « tu » (mange).
+M: être: sois, soyons, soyez; avoir: aie, ayons, ayez.
+X: Impératif (tu) de « écouter » >> Écoute !
+X: Impératif (vous) de « finir » >> Finissez !
+X: Impératif (nous) de « partir » >> Partons !
+Q: L'impératif de « tu chantes » est | Chante ! | Chantes ! | Tu chante ! | Chanter !
+@W 22
+C: Les homophones: a/à, et/est, son/sont, on/ont, ce/se, ou/où.
+E: Ils ont un chien. On va au marché. Où vas-tu ? Thé ou café ?
+M: « sont » = être (étaient); « son » = possessif.
+M: « ont » = avoir (avaient); « on » = pronom.
+M: « où » = lieu; « ou » = choix (ou bien).
+X: Complète: Les élèves ___ en classe. (son/sont) >> sont
+X: Complète: ___ habites-tu ? (ou/où) >> Où
+X: Complète: Ils ___ faim. (on/ont) >> ont
+Q: « Il prend ___ cahier. » | son | sont | s'ont | sons
+@W 23
+C: Le dialogue: tirets, guillemets, verbes de parole (dire, demander, répondre, s'écrier).
+E: — Où vas-tu ? demanda Paul. — Au marché, répondit Awa.
+M: Tiret à chaque nouvelle réplique.
+M: Verbes de parole variés.
+M: Ponctuation correcte.
+X: Donne trois verbes de parole. >> dire, demander, répondre
+X: Quel signe ouvre un dialogue ? >> Les guillemets « (ou un tiret)
+X: Écris une réplique avec « s'écria ». >> — Attention ! s'écria maman.
+Q: Le verbe de parole pour une question est | demander | répondre | crier | pleurer
+@W 25
+C: L'exposé: présenter un sujet préparé: introduction, plan, développement, conclusion.
+E: Sujet: « Le cacao au Cameroun » – origine, culture, transformation, importance.
+M: Je fais des recherches.
+M: Je présente mon plan.
+M: Je parle clairement en regardant le public.
+X: Nomme les parties d'un exposé. >> Introduction, développement, conclusion
+X: Donne un sujet d'exposé. >> Exemple: La protection de l'environnement
+X: Donne un conseil pour la présentation. >> Regarder le public
+Q: Avant un exposé, il faut | faire des recherches | dormir | effacer | rien faire
+@W 26
+C: Le débat: deux groupes discutent d'un sujet; on donne des arguments et on respecte la parole des autres.
+E: Sujet: « Le téléphone portable est-il utile à l'école ? »
+M: Je donne mon avis avec des arguments.
+M: J'écoute et je ne coupe pas la parole.
+M: Expressions: « Je pense que », « Je ne suis pas d'accord ».
+X: Donne une expression pour donner son avis. >> Je pense que...
+X: Comment montrer son désaccord poliment ? >> Je ne suis pas d'accord parce que...
+X: Donne une règle du débat. >> Lever la main / ne pas couper la parole
+Q: Dans un débat, on | respecte les autres | crie | se bat | se moque
+@W 27
+C: La poésie: vers, strophes, rimes; réciter avec expression.
+E: Rimes suivies (AABB), croisées (ABAB), embrassées (ABBA).
+M: Un vers = une ligne.
+M: Une strophe = groupe de vers.
+M: Je récite avec le ton juste.
+X: Qu'est-ce qu'une rime croisée ? >> ABAB
+X: Trouve un mot qui rime avec « soleil ». >> réveil / merveille / abeille
+X: Qu'est-ce qu'une strophe ? >> Un groupe de vers
+Q: Les rimes AABB sont | suivies | croisées | embrassées | absentes
+@W 28
+C: Le conte: un récit imaginaire avec « Il était une fois », une situation initiale, un problème, des péripéties et une fin, souvent avec une morale.
+E: Le conte de la tortue et du lièvre: la tortue gagne la course grâce à sa persévérance.
+M: Situation initiale → problème → péripéties → fin.
+M: Formule d'ouverture: « Il était une fois ».
+M: Morale = leçon.
+X: Donne la formule de début d'un conte. >> Il était une fois
+X: Qu'est-ce que la morale ? >> La leçon du conte
+X: Quelle est la morale de la tortue et du lièvre ? >> Rien ne sert de courir, il faut partir à point.
+Q: Un conte commence souvent par | Il était une fois | Cher ami | Bonjour Monsieur | Fin
+@W 29
+C: Les médias: presse écrite, radio, télévision, Internet; distinguer information et publicité.
+E: Le journal « Cameroon Tribune », la radio CRTV.
+M: Les médias informent, éduquent, divertissent.
+M: La publicité veut nous faire acheter.
+M: Je vérifie l'information.
+X: Donne trois rôles des médias. >> Informer, éduquer, divertir
+X: Donne un média camerounais. >> CRTV (Cameroon Tribune)
+X: Quel est le but de la publicité ? >> Faire acheter
+Q: La publicité cherche à | faire acheter | informer seulement | punir | soigner
+@W 30
+C: Le théâtre: une pièce avec des personnages, des répliques et des didascalies (indications de jeu).
+E: LE CHEF (en colère): Qui a volé ma chèvre ?
+M: Réplique = ce que dit un personnage.
+M: Didascalies = indications entre parenthèses.
+M: Une pièce se divise en actes et scènes.
+X: Qu'est-ce qu'une didascalie ? >> Une indication de jeu pour les acteurs
+X: En quoi se divise une pièce ? >> En actes et en scènes
+X: Qu'est-ce qu'une réplique ? >> Ce que dit un personnage
+Q: Les indications entre parenthèses au théâtre sont | des didascalies | des rimes | des strophes | des titres
+@W 31
+C: Révision: compréhension de texte (lecture, questions, vocabulaire en contexte).
+E: « La sécheresse a détruit les récoltes. » sécheresse = manque de pluie.
+M: Lire attentivement.
+M: Deviner les mots par le contexte.
+M: Répondre par des phrases complètes.
+X: Sens de « sécheresse » ? >> Manque de pluie
+X: Comment répondre aux questions ? >> Par des phrases complètes
+X: Que faire avant de répondre ? >> Lire le texte deux fois
+Q: Le contexte aide à | comprendre les mots | dessiner | compter | dormir
+@W 32
+C: Révision: grammaire et conjugaison.
+E: Négation, impératif, passé composé avec être, futur irrégulier, homophones.
+M: ne ... pas autour du verbe.
+M: Avec être, le participe s'accorde.
+M: Futur: je ferai, j'irai, je serai.
+X: Négation: Ils sont venus. >> Ils ne sont pas venus.
+X: Futur: tu (aller) >> tu iras
+X: Complète: ___ amis sont là. (ses/ces – à lui) >> Ses
+Q: « Nous ___ partis hier. » | sommes | avons | ont | sont
+@W 33
+C: Révision: rédaction. Je fais un plan, j'écris en paragraphes et je relis.
+E: Sujet: « Une journée inoubliable ».
+M: Introduction, développement, conclusion.
+M: Les bons temps verbaux.
+M: Relire et corriger.
+X: Combien de parties dans une rédaction ? >> Trois
+X: Que faut-il faire avant d'écrire ? >> Un plan
+X: Que faut-il faire à la fin ? >> Relire et corriger
+Q: La dernière partie d'une rédaction est | la conclusion | l'introduction | le titre | le plan
+@W 34
+C: Questions objectives: choisir la bonne réponse en grammaire, conjugaison et vocabulaire.
+E: « Il ___ fini. » a / à → a.
+M: Lire toutes les options.
+M: Vérifier l'accord.
+M: Éliminer les mauvaises réponses.
+X: Choisis: « Elles ont (pris / prises) le bus. » >> pris
+X: Choisis l'antonyme de « propre »: sale / net / beau >> sale
+X: Choisis: « ___ est-il ? » (Où / Ou) >> Où
+Q: « Ils ___ joué. » | ont | on | sont | son
+@W 35
+C: Révision générale du français de la classe 5.
+E: Lecture, vocabulaire, grammaire, conjugaison, rédaction, oral.
+M: Présent des 3 groupes.
+M: Imparfait vs passé composé.
+M: Homophones son/sont, on/ont, ou/où.
+X: Présent: nous (finir) >> nous finissons
+X: Adverbe de « lent » >> lentement
+X: Impératif (vous) de « être » >> Soyez !
+Q: « La lettre ___ arrivée. » | est | a | et | ai

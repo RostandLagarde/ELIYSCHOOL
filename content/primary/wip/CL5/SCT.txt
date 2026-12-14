@@ -1,0 +1,331 @@
+# Class 5 Science and Technology
+@W 1
+C: All living things are made of cells, the smallest units of life. Plant cells have a cell wall and chloroplasts; animal cells do not.
+E: An onion skin under a microscope shows many box-shaped cells.
+M: The cell is the basic unit of life.
+M: Parts: cell membrane, cytoplasm, nucleus.
+M: Plant cells also have a cell wall and chloroplasts.
+X: What is the smallest unit of life? >> The cell
+X: Which part controls the cell? >> The nucleus
+X: Name two parts only plant cells have. >> Cell wall, chloroplasts
+Q: The control centre of a cell is the | nucleus | wall | cytoplasm | membrane
+@W 2
+C: The nervous system (brain, spinal cord, nerves) controls the body. Sense organs receive information: eyes, ears, nose, tongue, skin.
+E: Touching a hot pot: skin sends a message, you pull your hand away quickly (reflex).
+M: The brain is the control centre.
+M: Nerves carry messages.
+M: Five senses: sight, hearing, smell, taste, touch.
+X: Name the control centre of the nervous system. >> The brain
+X: Which sense organ detects smell? >> The nose
+X: What is a reflex? >> A quick automatic response
+Q: Messages travel through the body along | nerves | bones | veins only | hair
+@W 3
+C: Reproductive health: as children grow, the body changes (puberty). Personal hygiene, respect and saying "no" to bad touch keep us safe.
+E: A girl may start menstruation; a boy's voice may deepen. Both are normal.
+M: Puberty changes are normal.
+M: Keep the body clean daily.
+M: Say no to bad touch and tell a trusted adult.
+X: Name one change in girls during puberty. >> Menstruation (breast development)
+X: Name one change in boys during puberty. >> Voice deepens (growth of hair)
+X: What should you do if someone touches you wrongly? >> Say no, move away and tell a trusted adult
+Q: If someone gives you a bad touch, you should | tell a trusted adult | keep it secret | accept it | blame yourself
+@W 4
+C: Deficiency diseases come from lacking a food nutrient: kwashiorkor (protein), rickets (vitamin D/calcium), scurvy (vitamin C), goitre (iodine), anaemia (iron).
+E: A child with a swollen belly and thin hair may have kwashiorkor.
+M: Kwashiorkor: lack of protein.
+M: Scurvy: lack of vitamin C (bleeding gums).
+M: Goitre: lack of iodine.
+X: Which disease comes from lack of protein? >> Kwashiorkor
+X: Which nutrient prevents scurvy? >> Vitamin C
+X: Which mineral prevents goitre? >> Iodine
+Q: Bleeding gums are a sign of | scurvy | goitre | rickets | malaria
+@W 5
+C: Personal hygiene keeps the body clean; community hygiene keeps the surroundings clean.
+E: Washing hands after the toilet; clearing gutters in the community.
+M: Wash hands with soap.
+M: Use and clean toilets.
+M: Dispose of waste properly.
+X: Give two personal hygiene habits. >> Bathing, brushing teeth
+X: Give two community hygiene activities. >> Clearing gutters, cutting grass
+X: Why wash hands after the toilet? >> To remove germs
+Q: Community hygiene includes | clearing gutters | sleeping late | eating fast | shouting
+@W 6
+C: Substance abuse is using harmful substances such as alcohol, tobacco, cannabis, tramadol or glue sniffing.
+E: Tramadol misuse among youths causes addiction and brain damage.
+M: Harmful substances damage the brain and body.
+M: Addiction is hard to stop.
+M: Say NO and seek help.
+X: Name three abused substances. >> Alcohol, cigarettes, cannabis (tramadol)
+X: Give one effect of drug abuse. >> Brain damage (addiction, dropping out)
+X: Whom can a person with addiction go to? >> A doctor, counsellor or trusted adult
+Q: Smoking damages mostly the | lungs | eyes | hair | nails
+@W 7
+C: Living things are classified into groups by features: plants and animals; animals into vertebrates (with backbones) and invertebrates.
+E: Vertebrates: fish, amphibians, reptiles, birds, mammals.
+M: Vertebrates have backbones.
+M: Five vertebrate groups: fish, amphibians, reptiles, birds, mammals.
+M: Insects have six legs and three body parts.
+X: Name the five vertebrate groups. >> Fish, amphibians, reptiles, birds, mammals
+X: Is a snail a vertebrate? >> No, an invertebrate
+X: How many legs does an insect have? >> Six
+Q: A frog is | an amphibian | a reptile | a mammal | a fish
+@W 8
+C: Photosynthesis: green plants make their own food using sunlight, carbon dioxide and water, with chlorophyll; they give out oxygen.
+E: Carbon dioxide + water → (sunlight, chlorophyll) → glucose + oxygen.
+M: Needs: sunlight, water, carbon dioxide, chlorophyll.
+M: Products: food (glucose) and oxygen.
+M: Happens mainly in the leaves.
+X: Name the green pigment in leaves. >> Chlorophyll
+X: Which gas do plants take in? >> Carbon dioxide
+X: Which gas do plants give out? >> Oxygen
+Q: Photosynthesis happens mainly in the | leaves | roots | flowers | seeds
+@W 9
+C: An ecosystem is a community of living things and their non-living environment interacting together.
+E: A pond: fish, frogs, plants, water, mud, sunlight.
+M: Living (biotic) and non-living (abiotic) parts.
+M: Producers, consumers, decomposers.
+M: Decomposers break down dead things.
+X: Give two non-living parts of an ecosystem. >> Water, soil (air, sunlight)
+X: What do decomposers do? >> Break down dead plants and animals
+X: Name a decomposer. >> Fungus (bacteria, mushroom)
+Q: Mushrooms are | decomposers | producers | carnivores | herbivores
+@W 10
+C: Deforestation (cutting forests) contributes to climate change: higher temperatures, irregular rains, droughts and floods.
+E: Burning bushes and cutting trees release carbon dioxide.
+M: Trees absorb carbon dioxide.
+M: Deforestation causes erosion and climate change.
+M: Plant trees; avoid bush fires.
+X: What is deforestation? >> Cutting down forests
+X: Give two effects of climate change. >> Drought, floods (higher temperatures)
+X: Give two ways to fight climate change. >> Planting trees, avoiding bush fires
+Q: Trees help reduce | carbon dioxide in the air | rain | oxygen | soil
+@W 11
+C: Conservation in Cameroon: national parks and reserves (Waza, Korup, Dja, Bénoué, Lobéké), laws against poaching, and tree planting.
+E: The Dja Faunal Reserve is a UNESCO World Heritage Site.
+M: Parks protect plants and animals.
+M: Poaching is illegal hunting.
+M: Endangered animals: gorilla, elephant, chimpanzee.
+X: Name two national parks in Cameroon. >> Waza, Korup (Bénoué, Lobéké)
+X: What is poaching? >> Illegal hunting
+X: Name an endangered animal in Cameroon. >> Gorilla (elephant, chimpanzee)
+Q: The Dja reserve is a | World Heritage Site | city | river | market
+@W 13
+C: Physical changes are reversible and make no new substance (melting ice). Chemical changes make new substances and are usually irreversible (burning wood).
+E: Melting wax = physical; cooking an egg = chemical.
+M: Physical: no new substance.
+M: Chemical: new substance formed.
+M: Rusting and burning are chemical changes.
+X: Is dissolving sugar physical or chemical? >> Physical
+X: Is rusting physical or chemical? >> Chemical
+X: Give one sign of a chemical change. >> Colour change (gas, heat, new smell)
+Q: Burning paper is a | chemical change | physical change | reversible change | no change
+@W 14
+C: Acids taste sour (lemon, vinegar); bases (alkalis) feel soapy (soap, ash water). Indicators like litmus show which: acids turn blue litmus red; bases turn red litmus blue.
+E: Lemon juice turns blue litmus red.
+M: Acids: sour; bases: soapy.
+M: Acid turns blue litmus red.
+M: Base turns red litmus blue.
+X: Give two acids at home. >> Lemon juice, vinegar
+X: Give one base at home. >> Soap (wood ash solution)
+X: What colour does a base turn red litmus? >> Blue
+Q: Lemon juice is | an acid | a base | neutral | a metal
+@W 15
+C: Separation techniques: filtration, evaporation, decantation, distillation, magnetism, winnowing, sieving.
+E: Iron filings and sand → magnet. Rice and chaff → winnowing.
+M: Magnet separates iron.
+M: Winnowing uses wind to remove chaff.
+M: Distillation gets pure water from salt water.
+X: Separate iron filings from sand. >> Use a magnet
+X: Separate chaff from rice. >> Winnowing
+X: Get pure water from salt water. >> Distillation
+Q: Chaff is removed from grain by | winnowing | magnet | filtering | freezing
+@W 16
+C: Work is done when a force moves an object. Machines make work easier: levers, pulleys, wheel and axle, inclined plane, wedge, screw.
+E: A wheelbarrow is a lever; a ramp helps load heavy drums.
+M: Work = force × distance.
+M: Machines reduce effort or change direction.
+M: Oil machines to reduce friction.
+X: When is work done? >> When a force moves an object
+X: Name the machine in a wheelbarrow. >> Lever
+X: How do we reduce friction in machines? >> Oil/grease them
+Q: A screwdriver turning a screw uses a | screw and wheel-axle | pulley | ramp only | magnet
+@W 17
+C: Technology and industry: factories use machines to change raw materials into products; technology improves life but can pollute.
+E: Sugar cane → sugar at SOSUCAM; cotton → cloth at CICAM.
+M: Industries process raw materials.
+M: Technology increases production.
+M: Industries must control pollution.
+X: Name one industry in Cameroon and its product. >> SOSUCAM – sugar (CICAM – cloth)
+X: Give one advantage of technology. >> Faster work (more products)
+X: Give one disadvantage. >> Pollution (job loss)
+Q: CICAM produces | cloth | sugar | oil | cement
+@W 18
+C: Design project: identify a need, design, make with local materials, test and evaluate.
+E: Design a water filter using sand, gravel and charcoal in a bottle.
+M: Identify a problem.
+M: Draw a design and list materials.
+M: Test and improve.
+X: List the steps of a design project. >> Identify, design, make, test, evaluate
+X: Materials for a simple water filter? >> Sand, gravel, charcoal, bottle
+X: Why evaluate? >> To see how to improve it
+Q: Testing your design helps you | improve it | waste it | hide it | sell it fast
+@W 19
+C: A force is a push or a pull. Pressure is force spread over an area: small area = high pressure.
+E: A sharp knife cuts easily because its edge has a small area.
+M: Force: push or pull, measured in newtons.
+M: Pressure = force ÷ area.
+M: Wide shoes stop sinking in mud.
+X: Why does a sharp knife cut well? >> Small area gives high pressure
+X: Why do lorries have wide tyres? >> To spread weight and reduce pressure
+X: In what unit is force measured? >> Newtons
+Q: A small area gives | high pressure | low pressure | no pressure | no force
+@W 20
+C: Objects float if they are less dense than water and sink if they are more dense. Shape can help floating (boats).
+E: Wood floats; a stone sinks; a steel ship floats because of its shape.
+M: Less dense than water → floats.
+M: More dense → sinks.
+M: Upthrust pushes objects up in water.
+X: Does a cork float or sink? >> Float
+X: Why does a steel ship float? >> Its shape holds much air (displaces much water)
+X: What force pushes up in water? >> Upthrust
+Q: Which floats? | Wood | Stone | Nail | Coin
+@W 21
+C: Infectious diseases are caused by germs and spread from person to person or through vectors, water, air or food.
+E: Malaria (mosquito), cholera (dirty water), tuberculosis (air), HIV (blood).
+M: Germs: bacteria, viruses, fungi, parasites.
+M: Vectors carry germs (mosquitoes, flies).
+M: Prevent by hygiene, nets, vaccination.
+X: Name a disease spread by air. >> Tuberculosis (flu, measles)
+X: Name a vector. >> Mosquito (fly, tsetse fly)
+X: How is cholera spread? >> Dirty water or food
+Q: Malaria is caused by a | parasite carried by mosquitoes | dirty air | cold | eating rice
+@W 22
+C: Immunisation (vaccination) protects the body from diseases by training it to fight germs.
+E: Children are vaccinated against measles, polio, tuberculosis (BCG), tetanus.
+M: Vaccines prevent diseases.
+M: Follow the vaccination calendar.
+M: Keep your vaccination card.
+X: What is immunisation? >> Giving vaccines to protect against diseases
+X: Name three diseases prevented by vaccines. >> Measles, polio, tetanus
+X: What does BCG protect against? >> Tuberculosis
+Q: BCG protects against | tuberculosis | malaria | cholera | typhoid
+@W 23
+C: First aid gives immediate care: for bleeding press with a clean cloth; for fainting lay the person down with legs raised; for nosebleeds lean forward and pinch the nose.
+E: Nosebleed: sit, lean forward, pinch the soft part of the nose for 10 minutes.
+M: Stay calm; call an adult.
+M: Bleeding: apply pressure.
+M: Nosebleed: lean forward.
+X: First aid for a nosebleed? >> Lean forward and pinch the nose
+X: First aid for bleeding? >> Press with a clean cloth
+X: What should you do for a person who fainted? >> Lay them down with legs raised
+Q: For a nosebleed, lean | forward | backward | sideways | upside down
+@W 25
+C: Electricity is a flow of charge. Sources: batteries, generators, solar panels, hydroelectric dams (Edéa, Song Loulou, Lom Pangar).
+E: A series circuit has one path; a parallel circuit has more paths.
+M: Current flows in a closed circuit.
+M: Series: one path; parallel: many paths.
+M: Electricity can kill: be careful.
+X: Name two sources of electricity. >> Battery, dam (generator, solar panel)
+X: Name a hydroelectric dam in Cameroon. >> Edéa (Song Loulou, Lom Pangar)
+X: In which circuit do other bulbs stay on if one breaks? >> Parallel
+Q: Electricity from falling water is | hydroelectricity | solar | wind | coal
+@W 26
+C: Magnets attract iron, steel, nickel and cobalt. They have north and south poles: like poles repel, unlike poles attract.
+E: A compass needle is a magnet that points north.
+M: Like poles repel.
+M: Unlike poles attract.
+M: Magnetic materials: iron, steel, nickel, cobalt.
+X: What happens when two north poles meet? >> They repel
+X: Name two magnetic materials. >> Iron, steel (nickel, cobalt)
+X: Is aluminium magnetic? >> No
+Q: North and south poles | attract | repel | melt | disappear
+@W 27
+C: Refraction is the bending of light when it passes from one material to another, e.g. from air to water.
+E: A pencil in a glass of water looks bent.
+M: Light bends when it changes medium.
+M: Lenses use refraction.
+M: Water makes things look nearer.
+X: What is refraction? >> Bending of light passing between materials
+X: Give an example of refraction. >> A pencil looks bent in water
+X: Name one thing that uses refraction. >> Spectacles (lens, magnifying glass)
+Q: A pencil looks bent in water because of | refraction | reflection | magnetism | gravity
+@W 28
+C: Sound travels as vibrations; it is used in communication (speech, phones, radio, drums).
+E: A phone changes sound into electrical signals and back.
+M: Sound needs a medium.
+M: Pitch: high or low.
+M: Loudness: volume.
+X: Can sound travel in space (vacuum)? >> No
+X: Name two communication devices that use sound. >> Phone, radio
+X: What is pitch? >> How high or low a sound is
+Q: Sound cannot travel through | a vacuum | water | air | wood
+@W 29
+C: Renewable energy comes from sources that do not run out: sun, wind, water, biomass.
+E: Solar panels on homes; hydroelectric dams on rivers.
+M: Renewable: sun, wind, water, biomass.
+M: Non-renewable: oil, coal, gas.
+M: Renewables pollute less.
+X: Name three renewable energy sources. >> Solar, wind, water
+X: Name one non-renewable source. >> Oil (coal, gas)
+X: Why use renewable energy? >> It doesn't run out and pollutes less
+Q: Which is renewable? | Wind | Petrol | Coal | Gas
+@W 30
+C: Energy conservation means using less energy and not wasting it.
+E: Switch off lights when leaving a room; use energy-saving bulbs.
+M: Switch off unused appliances.
+M: Use energy-saving bulbs.
+M: Use improved cooking stoves.
+X: Give two ways to save electricity. >> Switch off lights; use energy-saving bulbs
+X: Give one way to save firewood. >> Improved stove
+X: Why conserve energy? >> To save money and protect the environment
+Q: To save energy, | switch off unused lights | leave TV on | open fridge often | waste fuel
+@W 31
+C: A scientific investigation: question, hypothesis (prediction), fair test, observation, results, conclusion.
+E: Question: Does salt water boil faster? Hypothesis: Yes.
+M: A hypothesis is a prediction.
+M: Change one variable.
+M: Draw a conclusion from results.
+X: What is a hypothesis? >> A prediction that can be tested
+X: Why change only one variable? >> To make a fair test
+X: What comes after results? >> Conclusion
+Q: A prediction in science is a | hypothesis | conclusion | result | graph
+@W 32
+C: Data and graphs: record measurements in tables; show them in bar or line graphs; describe patterns.
+E: Temperature of water every minute → line graph.
+M: Label axes and give a title.
+M: Use equal scales.
+M: Line graphs show change over time.
+X: Which graph shows change over time? >> Line graph
+X: What must axes have? >> Labels (and units)
+X: Why use a table? >> To organise results
+Q: A graph must have a | title | song | stamp | flag
+@W 33
+C: Science fair: present a project with a display board: title, question, hypothesis, method, results, conclusion.
+E: Project: "Which local plant makes the best natural dye?"
+M: Neat display board.
+M: Explain clearly.
+M: Answer questions.
+X: List the parts of a science fair board. >> Title, question, hypothesis, method, results, conclusion
+X: Give a science fair project idea. >> Example: Which soil holds water best?
+X: Why answer visitors' questions? >> To show understanding
+Q: A science fair project should | answer a question | copy a friend | have no results | be hidden
+@W 34
+C: Objective questions: practise multiple-choice questions on body systems, matter, energy and environment.
+E: Which gas do plants release? Oxygen.
+M: Read the question carefully.
+M: Eliminate wrong answers.
+M: Choose the best answer.
+X: Which disease is caused by lack of iodine? >> Goitre
+X: Like poles of magnets ___ >> repel
+X: Name the process plants use to make food. >> Photosynthesis
+Q: Which is a chemical change? | Rusting | Melting | Dissolving | Freezing
+@W 35
+C: Review of Class 5 Science: cells, body systems, health, ecosystems, matter, forces, energy and investigations.
+E: Photosynthesis; acids and bases; refraction; renewable energy.
+M: Cell = unit of life.
+M: Acid turns blue litmus red.
+M: Upthrust helps floating.
+X: Name the control centre of the body. >> The brain
+X: What does a vaccine do? >> Protects against disease
+X: Name a renewable energy source. >> Sun (wind, water)
+Q: Scurvy is caused by lack of | vitamin C | iodine | protein | iron

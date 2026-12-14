@@ -1,0 +1,331 @@
+# Class 5 ICT
+@W 1
+C: Computers developed in generations: 1st vacuum tubes, 2nd transistors, 3rd integrated circuits, 4th microprocessors, 5th artificial intelligence.
+E: Early computers filled whole rooms; today a phone is more powerful.
+M: 1st generation: vacuum tubes.
+M: 4th generation: microprocessors (today's PCs).
+M: 5th generation: artificial intelligence.
+X: What did 1st generation computers use? >> Vacuum tubes
+X: What do 4th generation computers use? >> Microprocessors
+X: What is the 5th generation linked to? >> Artificial intelligence
+Q: Transistors were used in the | 2nd generation | 1st generation | 4th generation | 5th generation
+@W 2
+C: Hardware in detail: CPU (processor), RAM (temporary memory), storage (hard disk, SSD, flash), motherboard, power supply, ports (USB, HDMI).
+E: RAM loses data when power goes off; a hard disk keeps it.
+M: CPU processes instructions.
+M: RAM is temporary; storage is permanent.
+M: Storage is measured in GB and TB.
+X: Which memory loses data when switched off? >> RAM
+X: Name two storage devices. >> Hard disk, flash drive (SSD)
+X: Which board connects all parts? >> The motherboard
+Q: 1 GB is about | 1 000 MB | 10 MB | 100 KB | 1 TB
+@W 3
+C: An operating system (OS) manages hardware and software and provides the user interface. Examples: Windows, macOS, Linux, Android, iOS.
+E: Android runs most phones in Cameroon.
+M: The OS starts when the computer boots.
+M: It manages files, memory and devices.
+M: GUI = icons and windows.
+X: Name three operating systems. >> Windows, Linux, Android
+X: Give two jobs of an OS. >> Manages files, controls devices
+X: What does GUI stand for? >> Graphical User Interface
+Q: Android is | an operating system | a printer | a virus | a browser
+@W 4
+C: File management: create folders, rename, copy, move, delete files; know file extensions (.docx, .xlsx, .pptx, .jpg, .pdf).
+E: Copy = Ctrl + C; Paste = Ctrl + V; Cut = Ctrl + X.
+M: Extensions show file type.
+M: Ctrl + C copy, Ctrl + X cut, Ctrl + V paste.
+M: Deleted files go to the Recycle Bin.
+X: What type of file is "photo.jpg"? >> An image (picture)
+X: Shortcut for paste? >> Ctrl + V
+X: Where do deleted files go first? >> The Recycle Bin
+Q: A file ending in .pptx is a | presentation | picture | song | spreadsheet
+@W 5
+C: Keyboarding speed: type with all fingers without looking (touch typing). Speed is measured in words per minute (wpm).
+E: A good target for Class 5: 15–20 wpm with few errors.
+M: Fingers on the home row.
+M: Don't look at the keys.
+M: Accuracy before speed.
+X: What is touch typing? >> Typing without looking at the keys
+X: What does wpm mean? >> Words per minute
+X: Which is more important first: speed or accuracy? >> Accuracy
+Q: Typing without looking at the keys is | touch typing | scanning | coding | printing
+@W 6
+C: Maintenance and security: update software, use antivirus, back up files, use passwords, protect from dust, heat and power surges.
+E: A stabiliser protects a computer from power surges.
+M: Install antivirus and update it.
+M: Back up important files.
+M: Use a stabiliser or UPS.
+X: What protects a computer from viruses? >> Antivirus software
+X: What is a backup? >> A copy of files kept safe
+X: What protects against power cuts? >> A UPS
+Q: A program that harms computers is a | virus | mouse | browser | font
+@W 7
+C: Document formatting: fonts, size, bold, italic, underline, alignment, line spacing, headers, footers and page numbers.
+E: Title: Arial 16, bold, centred.
+M: Ctrl + B bold; Ctrl + I italic; Ctrl + U underline.
+M: Alignment: left, centre, right, justify.
+M: Headers and footers repeat on every page.
+X: Shortcut for bold? >> Ctrl + B
+X: Name four types of alignment. >> Left, centre, right, justify
+X: Where do page numbers usually go? >> In the header or footer
+Q: Ctrl + I makes text | italic | bold | big | red
+@W 8
+C: Tables and graphics: insert tables, merge cells, add borders and shading; insert pictures, shapes, SmartArt and text wrapping.
+E: A timetable table with merged cells for "Break".
+M: Merge cells joins boxes.
+M: Text wrapping arranges text around pictures.
+M: Borders and shading make tables clear.
+X: What does "merge cells" do? >> Joins two or more cells into one
+X: What controls text around a picture? >> Text wrapping
+X: Name one graphic you can insert. >> Picture (shape, SmartArt, chart)
+Q: Joining cells in a table is | merging | splitting | deleting | printing
+@W 9
+C: Presentation software (PowerPoint, Impress) makes slides with text, pictures, transitions and animations.
+E: New slide = Ctrl + M. Start show = F5.
+M: One idea per slide.
+M: Few words, big fonts.
+M: F5 starts the slide show.
+X: Name presentation software. >> PowerPoint (Impress, Google Slides)
+X: Key to start a slide show? >> F5
+X: What is a transition? >> An effect between slides
+Q: A single page in a presentation is a | slide | cell | sheet | folder
+@W 10
+C: Presentation skills: plan, keep slides simple, speak to the audience (not to the screen), keep time and answer questions.
+E: 6×6 rule: maximum 6 lines with 6 words each.
+M: Face the audience.
+M: Don't read every word on the slide.
+M: Practise before.
+X: What is the 6×6 rule? >> Max 6 lines of 6 words per slide
+X: Where should you look when presenting? >> At the audience
+X: Why practise? >> To present confidently and on time
+Q: During a presentation, you should | face the audience | read with your back to them | whisper | hide
+@W 11
+C: A school project document combines a cover page, headings, table of contents, text, pictures, tables and references.
+E: Project: "Water in My Community" with a table of rainfall and photos.
+M: Use headings styles.
+M: Insert a table of contents.
+M: List your sources.
+X: Name three parts of a project document. >> Cover page, contents, references
+X: What helps create a table of contents? >> Heading styles
+X: Why list sources? >> To give credit
+Q: The first page of a project is the | cover page | references | footer | appendix
+@W 13
+C: Spreadsheet formulas: =SUM, =AVERAGE, =MAX, =MIN, =COUNT.
+E: =AVERAGE(B2:B11) gives the class average.
+M: Formulas start with =.
+M: SUM adds; AVERAGE finds the mean.
+M: MAX = highest; MIN = lowest.
+X: Formula for the total of C2 to C9? >> =SUM(C2:C9)
+X: Formula for the highest in D2:D20? >> =MAX(D2:D20)
+X: Formula for the average of B2:B6? >> =AVERAGE(B2:B6)
+Q: The function to find the lowest value is | MIN | MAX | SUM | LOW
+@W 14
+C: Cell references: relative (A1) change when copied; absolute ($A$1) stay fixed.
+E: =B2*$E$1 multiplies each price by a fixed rate in E1.
+M: Relative references change when copied.
+M: $ fixes a reference.
+M: F4 adds $ quickly.
+X: What does $ do in $A$1? >> Keeps the reference fixed
+X: Is B2 relative or absolute? >> Relative
+X: Which key toggles absolute references? >> F4
+Q: An absolute reference looks like | $A$1 | A1 | 1A | A$
+@W 15
+C: Sorting data arranges it in order: A to Z (ascending) or Z to A (descending); numbers smallest to largest or largest to smallest.
+E: Sort pupils by score, largest first, to find ranks.
+M: Ascending: A→Z, 1→9.
+M: Descending: Z→A, 9→1.
+M: Select all columns before sorting.
+X: Sort 5, 2, 9 ascending. >> 2, 5, 9
+X: Which order puts the highest score first? >> Descending
+X: Why select all columns when sorting? >> To keep each row together
+Q: A to Z order is | ascending | descending | random | reverse
+@W 16
+C: Charts in spreadsheets: column, bar, line, pie. Add a title, axis labels and legend.
+E: A pie chart of a family budget.
+M: Choose the right chart type.
+M: Add a title and labels.
+M: The legend explains colours.
+X: Which chart for a budget's parts? >> Pie chart
+X: What explains the colours of a chart? >> The legend
+X: Which chart for changes over months? >> Line chart
+Q: A chart's legend explains | colours/series | the title only | the font | nothing
+@W 17
+C: A budget spreadsheet lists income and expenses and calculates the balance with formulas.
+E: Income 80 000; expenses =SUM(B5:B10); balance =B2-B11.
+M: List income and expenses.
+M: Use SUM for totals.
+M: Balance = income − expenses.
+X: Income 50 000, expenses 42 000. Balance? >> 8 000 FCFA
+X: Formula for the balance if income is B2 and total expenses B9? >> =B2-B9
+X: What does a negative balance mean? >> Spending more than income
+Q: Balance = | income − expenses | income + expenses | expenses only | income × 2
+@W 18
+C: A data project: ask a question, collect data with a survey, enter it in a spreadsheet, analyse with formulas and present a chart.
+E: "How do pupils come to school?" walk 25, bike 5, car 3, moto 7.
+M: Ask a clear question.
+M: Use formulas to analyse.
+M: Present with a chart and conclusion.
+X: In the example, total pupils? >> 40
+X: Which transport is most common? >> Walking
+X: What percentage walk? >> 62.5%
+Q: The last step of a data project is | presenting results | collecting data | asking the question | buying a computer
+@W 19
+C: The Internet connects networks worldwide. Data travels in packets; devices have IP addresses; Internet Service Providers (ISPs) connect us.
+E: ISPs in Cameroon: CAMTEL, MTN, Orange, Nexttel.
+M: ISP = Internet Service Provider.
+M: Each device has an IP address.
+M: Data travels in small packets.
+X: What is an ISP? >> A company that provides Internet access
+X: Name an ISP in Cameroon. >> CAMTEL (MTN, Orange)
+X: What identifies a device on a network? >> An IP address
+Q: CAMTEL is an | Internet service provider | operating system | browser | antivirus
+@W 20
+C: Research online: use search engines with key words, check sources, take notes in your own words and record references.
+E: Search: "Lake Nyos 1986 disaster causes".
+M: Use key words and quotation marks for exact phrases.
+M: Use reliable sites (.gov, .edu, .org).
+M: Note the source.
+X: Name a search engine. >> Google (Bing)
+X: What do quotation marks do in a search? >> Search for the exact phrase
+X: Name one reliable type of site. >> .gov (.edu)
+Q: A search engine helps you | find information | print | type faster | charge your phone
+@W 21
+C: Email: compose, reply, forward, attach files, use CC and BCC; write politely.
+E: Subject: Homework – Class 5. Attach: homework.docx.
+M: Use a clear subject.
+M: CC = copy; BCC = hidden copy.
+M: Don't open attachments from strangers.
+X: What does CC mean? >> Carbon copy (send a copy to someone)
+X: How do you send a file with an email? >> As an attachment
+X: Why avoid unknown attachments? >> They may contain viruses
+Q: To send a file by email, you | attach it | print it | delete it | hide it
+@W 22
+C: Online collaboration: people work together using shared documents, cloud storage and video meetings.
+E: Group members edit one Google Doc at the same time.
+M: Cloud storage saves files online.
+M: Shared documents allow teamwork.
+M: Be respectful in group work.
+X: What is cloud storage? >> Saving files online
+X: Name a collaboration tool. >> Google Docs (Teams, Zoom)
+X: Give one benefit of online collaboration. >> Work together from different places
+Q: Working on one document together online is | collaboration | hacking | printing | typing
+@W 23
+C: E-commerce is buying and selling online. Mobile money (MTN MoMo, Orange Money) lets people pay and send money by phone.
+E: Paying an electricity bill with mobile money.
+M: E-commerce = online trade.
+M: Keep your PIN secret.
+M: Beware of scam messages.
+X: What is e-commerce? >> Buying and selling online
+X: Name two mobile money services. >> MTN MoMo, Orange Money
+X: What must never be shared? >> Your PIN
+Q: A mobile money PIN should be | kept secret | shared | written on the phone | posted online
+@W 25
+C: Privacy means controlling your personal information online: name, address, photos, passwords, location.
+E: Set social media accounts to private; don't share your location.
+M: Share little personal information.
+M: Use privacy settings.
+M: Strong unique passwords.
+X: Give three pieces of personal information. >> Address, phone number, password
+X: What are privacy settings? >> Options that control who sees your information
+X: Give an example of a strong password. >> Example: Mango#2025Run!
+Q: A strong password has | letters, numbers and symbols | only your name | 1234 | your birthday only
+@W 26
+C: Cyberbullying: harassment online. Stop, block, save evidence and tell a trusted adult. Be an upstander, not a bystander.
+E: A classmate posts mean comments; you report and support the victim.
+M: Don't reply to bullies.
+M: Block and report.
+M: Support victims.
+X: What is an upstander? >> Someone who helps the victim
+X: Name three steps against cyberbullying. >> Block, save evidence, tell an adult
+X: Is sharing a mean meme cyberbullying? >> Yes
+Q: If you see cyberbullying, you should | report it | join in | laugh | share it
+@W 27
+C: Fake news is false information presented as true. Check the source, date, author and other reliable sites before sharing.
+E: A message says "Schools are closed tomorrow" – check with the school or the Ministry.
+M: Check the source.
+M: Compare with trusted media.
+M: Don't share unverified news.
+X: What is fake news? >> False information presented as true
+X: Give two ways to check news. >> Check the source; compare with trusted media
+X: Why not share unverified news? >> It can cause panic/harm
+Q: Before sharing a message, you should | verify it | forward it fast | change it | ignore the source
+@W 28
+C: Copyright protects creators. Plagiarism is copying someone's work and presenting it as yours. Always cite sources.
+E: Writing "Source: Cameroon Tribune, 2024" under a quote.
+M: Copyright protects creative work.
+M: Plagiarism is cheating.
+M: Cite your sources.
+X: What is plagiarism? >> Copying someone's work as your own
+X: How do you avoid plagiarism? >> Use your own words and cite sources
+X: Name two things protected by copyright. >> Books, songs (films, pictures)
+Q: Copying a friend's project and saying it's yours is | plagiarism | research | collaboration | editing
+@W 29
+C: Screen time and health: too much screen time causes eye strain, poor posture, poor sleep and less exercise.
+E: Take a 5-minute break every 30 minutes.
+M: Limit screen time.
+M: Good posture and lighting.
+M: No screens 1 hour before bed.
+X: Name two health problems of too much screen time. >> Eye strain, poor sleep
+X: How often should you take breaks? >> About every 30 minutes
+X: Give one healthy alternative to screens. >> Playing outdoors (reading)
+Q: Too much screen time can cause | eye strain | better eyes | taller height | more sleep
+@W 30
+C: Cyber laws protect people online. Cameroon's Law No. 2010/012 of 21 December 2010 deals with cybersecurity and cybercrime.
+E: Hacking, online fraud and spreading false news can be punished by law.
+M: Cybercrime is a crime done with computers.
+M: Cameroon has a cybercrime law (2010).
+M: Report cybercrime to authorities.
+X: What is cybercrime? >> Crime committed using computers or the Internet
+X: Give two examples of cybercrime. >> Hacking, online fraud (scams)
+X: In what year was Cameroon's cybercrime law passed? >> 2010
+Q: Stealing money through online scams is | cybercrime | e-commerce | research | coding
+@W 31
+C: Variables store data that can change in a program, e.g. score, name, lives.
+E: set score to 0; change score by 1.
+M: A variable has a name and a value.
+M: Values can change.
+M: Use clear names.
+X: What is a variable? >> A named storage for a value that can change
+X: Give an example of a variable in a game. >> Score (lives, time)
+X: score = 5, then add 3. New score? >> 8
+Q: In a game, "score" is a | variable | loop | sprite | bug
+@W 32
+C: Conditions (if/else) make decisions; loops (repeat, forever, repeat until) repeat actions.
+E: repeat until lives = 0: play; if touching enemy then lives = lives − 1.
+M: If/else chooses between actions.
+M: Repeat until stops when a condition is true.
+M: Forever loops never stop.
+X: What does "if/else" do? >> Chooses between two actions
+X: Which loop runs until a condition is true? >> Repeat until
+X: What happens in a "forever" loop? >> It repeats without stopping
+Q: To repeat 10 times, use | repeat 10 | if/else | variable | stop
+@W 33
+C: Game project: design a simple game with sprites, controls, a score variable, conditions and loops.
+E: A "catch the fruit" game: basket moves with arrow keys; fruit falls; score increases when caught.
+M: Plan the game on paper.
+M: Use variables, loops and conditions.
+M: Test and improve.
+X: What controls the basket? >> Arrow keys
+X: What increases the score? >> Catching fruit (touching basket)
+X: Name the three coding ideas used. >> Variables, loops, conditions
+Q: A character in a Scratch game is a | sprite | cell | slide | folder
+@W 34
+C: Debugging and presenting: test the program, find and fix bugs, then explain how the game works.
+E: Score did not increase → the "change score by 1" block was outside the loop.
+M: Test each part.
+M: Read code step by step.
+M: Explain your code clearly.
+X: What is a bug? >> An error in a program
+X: Give one debugging strategy. >> Test step by step
+X: What should you explain in your presentation? >> How the game works
+Q: Finding and fixing errors is | debugging | browsing | formatting | sorting
+@W 35
+C: Review of Class 5 ICT: hardware, OS, documents, presentations, spreadsheets, Internet, safety, cyber law and coding.
+E: =AVERAGE(); $A$1; F5; Ctrl + B; MoMo PIN secret.
+M: RAM is temporary memory.
+M: Absolute reference uses $.
+M: Cite sources; avoid plagiarism.
+X: What does F5 do in PowerPoint? >> Starts the slide show
+X: Formula for the average of A1:A10? >> =AVERAGE(A1:A10)
+X: What is an ISP? >> Internet Service Provider
+Q: Which is an operating system? | Windows | Excel | Google | Word

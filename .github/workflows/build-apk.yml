@@ -52,3 +52,30 @@ jobs:
           tag_name: build-${{ github.run_number }}
           name: ELIYSCHOOL build ${{ github.run_number }}
           files: out/*.apk
+
+      - name: Deploy website, API and curriculum to cPanel
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          FTP_DIR: ${{ secrets.FTP_DIR }}
+          DB_NAME: ${{ secrets.DB_NAME }}
+          DB_USER: ${{ secrets.DB_USER }}
+          DB_PASSWORD: ${{ secrets.DB_PASSWORD }}
+          SITE_URL: https://eliyschool.ditconsult.net
+        run: |
+          if [ -z "$FTP_SERVER" ] || [ -z "$FTP_USERNAME" ] || [ -z "$LFTP_PASSWORD" ] || [ -z "$DB_PASSWORD" ]; then
+            echo "::warning::Deploy skipped: add FTP_SERVER, FTP_USERNAME, FTP_PASSWORD, DB_NAME, DB_USER and DB_PASSWORD as repository secrets."
+            exit 0
+          fi
+          sudo apt-get install -y -qq lftp > /dev/null
+          cp app/src/main/assets/curriculum.json server/public/data/curriculum.json
+          cp out/*.apk server/public/downloads/ELIYSCHOOL.apk
+          python3 tools/write_server_config.py server/public/lib/config.sample.php server/public/lib/config.php
+          # FTP over TLS with certificate checking. If the check fails, set FTP_SERVER to the host name on cPanel's certificate.
+          lftp --env-password -u "$FTP_USERNAME" "$FTP_SERVER" -e "set ftp:ssl-force true; set ftp:ssl-protect-data true; set net:max-retries 3; mirror -R --parallel=4 --exclude-glob .gitignore server/public/ ${FTP_DIR:-/}; bye"
+          rm -f server/public/lib/config.php
+          TOKEN=$(python3 -c "import hashlib,os;print(hashlib.sha256(('eliyschool-admin:'+os.environ['DB_PASSWORD']).encode()).hexdigest())")
+          curl -fsS --retry 3 -X POST -H "X-Admin-Token: $TOKEN" "$SITE_URL/api/admin/import"
+          echo
+          curl -fsS "$SITE_URL/api/health"

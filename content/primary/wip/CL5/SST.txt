@@ -1,0 +1,331 @@
+# Class 5 Social Studies
+@W 1
+C: The first Europeans to reach the Cameroon coast were the Portuguese in 1472. Fernando Po's sailors saw many prawns in the Wouri and named it "Rio dos Camarões" (river of prawns), which gave Cameroon its name.
+E: Later, Dutch, British, French and German traders came to trade.
+M: Portuguese arrived in 1472.
+M: "Rio dos Camarões" = River of Prawns.
+M: Early trade: ivory, palm oil, later slaves.
+X: Who were the first Europeans to reach Cameroon? >> The Portuguese
+X: When did they arrive? >> 1472
+X: What does "Rio dos Camarões" mean? >> River of prawns
+Q: Cameroon got its name from the | Portuguese | Germans | British | French
+@W 2
+C: The trans-Atlantic slave trade took millions of Africans to the Americas from the 1500s to the 1800s. Bimbia was a slave-trading site in Cameroon.
+E: Triangular trade: Europe → Africa (goods) → Americas (slaves) → Europe (sugar, cotton).
+M: Slaves were taken across the Atlantic.
+M: Bimbia (near Limbe) was a slave port.
+M: The slave trade was abolished in the 1800s.
+X: Name a slave-trading site in Cameroon. >> Bimbia
+X: To which continent were most slaves taken? >> The Americas
+X: Give one effect of the slave trade on Africa. >> Loss of young people (wars, depopulation)
+Q: Bimbia is near | Limbe | Garoua | Bertoua | Maroua
+@W 3
+C: Germany annexed Cameroon in July 1884 after treaties with the Douala kings (King Bell and King Akwa). Gustav Nachtigal raised the German flag.
+E: The Germano-Duala Treaty was signed on 12 July 1884; the flag was raised on 14 July 1884.
+M: German annexation: 1884.
+M: Gustav Nachtigal signed for Germany.
+M: Douala kings Bell and Akwa signed the treaty.
+X: In what year did Germany annex Cameroon? >> 1884
+X: Who signed for Germany? >> Gustav Nachtigal
+X: Name one Douala king who signed. >> King Bell (King Akwa)
+Q: Cameroon became a German protectorate in | 1884 | 1916 | 1960 | 1961
+@W 4
+C: Germany lost Cameroon in World War I (1916). In 1922 the League of Nations made Cameroon a mandate shared by Britain (about one-fifth, in the west) and France (about four-fifths).
+E: British Cameroons was ruled with Nigeria; French Cameroun was ruled separately.
+M: Germans were defeated in 1916.
+M: League of Nations mandate: 1922.
+M: Britain took the smaller western part; France the bigger eastern part.
+X: When were the Germans defeated in Cameroon? >> 1916
+X: Which body gave the mandate? >> The League of Nations
+X: With which country was British Cameroons ruled? >> Nigeria
+Q: The larger part of Cameroon was given to | France | Britain | Germany | Spain
+@W 5
+C: After World War II (1946), the United Nations made Cameroon a Trust Territory under Britain and France, to prepare it for independence. French Cameroun became independent on 1 January 1960; after the plebiscite of 11 February 1961, Southern Cameroons joined it on 1 October 1961.
+E: Northern Cameroons voted to join Nigeria.
+M: Trusteeship began in 1946 under the UN.
+M: Independence of French Cameroun: 1 January 1960.
+M: Reunification: 1 October 1961.
+X: Which body supervised the trusteeship? >> The United Nations
+X: When was the plebiscite? >> 11 February 1961
+X: When did reunification take place? >> 1 October 1961
+Q: French Cameroun gained independence on | 1 January 1960 | 20 May 1972 | 1 October 1961 | 11 February 1961
+@W 6
+C: Historical sites keep memories of our past: Bimbia slave site, Douala's Bell palace (Pagode), Foumban palace, German buildings in Buea, and the Reunification Monument in Yaoundé.
+E: The old German Governor's residence (Schloss) is in Buea.
+M: Sites help us remember history.
+M: Protect and visit them.
+M: Museums keep historical objects.
+X: Name two historical sites in Cameroon. >> Bimbia, Foumban palace
+X: Where is the German Schloss? >> Buea
+X: Why protect historical sites? >> To preserve our history
+Q: The Reunification Monument is in | Yaoundé | Kribi | Garoua | Limbe
+@W 7
+C: Africa has 54 countries in five regions: North, West, Central, East and Southern Africa. Cameroon is in Central Africa.
+E: Cameroon's neighbours: Nigeria, Chad, Central African Republic, Congo, Gabon, Equatorial Guinea.
+M: Africa has 54 countries.
+M: Cameroon is in Central Africa.
+M: Cameroon has 6 neighbours.
+X: How many countries are in Africa? >> 54
+X: Name three neighbours of Cameroon. >> Nigeria, Chad, Gabon
+X: In which region of Africa is Cameroon? >> Central Africa
+Q: Which country borders Cameroon to the west? | Nigeria | Kenya | Egypt | Ghana
+@W 8
+C: Cameroon's drainage: rivers flow into four basins: Atlantic (Sanaga, Wouri, Nyong), Congo (Sangha), Niger (Benue) and Lake Chad (Logone, Chari).
+E: The Adamawa plateau is the source of many rivers.
+M: Four drainage basins.
+M: The Sanaga is the longest river.
+M: The Adamawa plateau is the "water tower".
+X: Name the four drainage basins. >> Atlantic, Congo, Niger, Lake Chad
+X: Into which basin does the Benue flow? >> Niger basin
+X: Which rivers flow into Lake Chad? >> Logone and Chari
+Q: The Benue river belongs to the | Niger basin | Congo basin | Atlantic basin | Chad basin
+@W 9
+C: Climate zones: equatorial (south, two rainy seasons), tropical/Sudanian (centre-north) and Sahelian (far north). Vegetation follows: rainforest, savanna, Sahel steppe; plus mangroves on the coast and montane forest on highlands.
+E: Debundscha near Mount Cameroon is one of the wettest places in the world.
+M: South: equatorial, rainforest.
+M: North: tropical, savanna.
+M: Far North: Sahel, dry.
+X: Which climate has two rainy seasons? >> Equatorial
+X: Where are mangroves found? >> On the coast
+X: Name the vegetation of the Far North. >> Sahel (steppe)
+Q: Mangroves grow | along the coast | in the desert | on mountain tops | in the Sahel
+@W 10
+C: Population and settlement: most people live in the south and west highlands; settlements can be rural (villages) or urban (towns). Rural-urban migration makes towns grow.
+E: Douala and Yaoundé have over 3 million people each.
+M: Rural = village; urban = town.
+M: Rural-urban migration causes overcrowding in towns.
+M: Dense areas: West, Littoral, Centre, Far North.
+X: What is rural-urban migration? >> Movement from villages to towns
+X: Give one cause of rural-urban migration. >> Search for jobs (schools, hospitals)
+X: Give one problem of fast-growing towns. >> Overcrowding (unemployment, slums)
+Q: A town is a | urban settlement | rural settlement | forest | river
+@W 11
+C: Natural hazards in Cameroon: floods, landslides, volcanic eruptions (Mount Cameroon), toxic gas from lakes (Nyos 1986, Monoun 1984), droughts and wind storms.
+E: Floods often hit the Far North and Douala in the rainy season.
+M: Lake Nyos gas disaster: 1986.
+M: Mount Cameroon erupted in 1999 and 2000.
+M: Prevention: early warning, no building on slopes or river banks.
+X: Name three natural hazards in Cameroon. >> Floods, landslides, eruptions
+X: When was the Lake Nyos disaster? >> 1986
+X: Give one way to reduce flood damage. >> Don't build in flood zones / clear gutters
+Q: The Lake Nyos disaster was caused by | gas | fire | earthquake | wind
+@W 13
+C: Agriculture is the backbone of the economy. Agro-industries process farm produce: CDC (bananas, palm oil, rubber), SODECOTON (cotton), SOSUCAM (sugar), Pamol (palm oil).
+E: Cotton from the North is processed by SODECOTON.
+M: Cash crops: cocoa, coffee, cotton, bananas, rubber.
+M: CDC is a big agro-industrial employer in the South West.
+M: Agro-industries add value to crops.
+X: What does SODECOTON process? >> Cotton
+X: Name two products of CDC. >> Bananas, palm oil (rubber)
+X: What is an agro-industry? >> An industry that processes farm products
+Q: SOSUCAM produces | sugar | cotton | cement | aluminium
+@W 14
+C: Mining and energy: Cameroon has crude oil (offshore near Limbe and Kribi), natural gas, bauxite (Minim-Martap), iron ore (Mbalam), gold (East) and hydroelectric power.
+E: Crude oil is refined at SONARA, Limbe.
+M: Oil is a major export.
+M: Bauxite → aluminium.
+M: Hydroelectric dams: Edéa, Song Loulou, Lom Pangar, Memve'ele.
+X: Name three minerals in Cameroon. >> Oil, bauxite, iron ore (gold)
+X: Where is bauxite found? >> Minim-Martap (Adamawa)
+X: Name two hydroelectric dams. >> Edéa, Song Loulou
+Q: Aluminium is made from | bauxite | gold | oil | sand
+@W 15
+C: Trade: Cameroon exports oil, cocoa, timber, coffee, cotton and imports machines, cars and rice. CEMAC is an economic community of six Central African countries using the CFA franc.
+E: CEMAC members: Cameroon, Chad, CAR, Congo, Gabon, Equatorial Guinea.
+M: CEMAC has 6 members.
+M: Common currency: CFA franc.
+M: CEMAC promotes trade and free movement.
+X: Name the six CEMAC countries. >> Cameroon, Chad, CAR, Congo, Gabon, Equatorial Guinea
+X: What currency do they use? >> The CFA franc
+X: Give one benefit of CEMAC. >> Easier trade (free movement)
+Q: The currency of CEMAC is the | CFA franc | naira | dollar | euro
+@W 16
+C: Money is a medium of exchange. Banks keep money safe, give loans and pay interest. The BEAC (Bank of Central African States, Yaoundé) issues CFA francs.
+E: Mobile money lets people send money with phones.
+M: Money: medium of exchange, store of value.
+M: Banks keep savings and give loans.
+M: BEAC headquarters: Yaoundé.
+X: Give two functions of money. >> Medium of exchange, store of value
+X: Give two services of a bank. >> Saving, loans
+X: Which bank issues the CFA franc in Central Africa? >> BEAC
+Q: Money kept in a bank earns | interest | tax | fines | nothing ever
+@W 17
+C: Tourism brings visitors and money. Attractions: Kribi beaches and Lobé falls, Mount Cameroon, Waza park, Foumban, Limbe botanical garden and wildlife centre, Rhumsiki.
+E: Tourists climb Mount Cameroon and visit the Lobé falls, which fall straight into the sea.
+M: Tourism creates jobs.
+M: Protect sites to attract tourists.
+M: Be welcoming to visitors.
+X: Name three tourist sites in Cameroon. >> Kribi, Waza, Mount Cameroon
+X: What is special about the Lobé falls? >> They fall directly into the sea
+X: Give one benefit of tourism. >> Jobs (foreign money)
+Q: The Lobé falls are near | Kribi | Garoua | Bamenda | Ebolowa
+@W 18
+C: Entrepreneurship: identifying a business opportunity, planning, getting capital, producing and selling while managing risk.
+E: A young person starts a phone repair shop after training.
+M: Capital = money to start a business.
+M: A business plan guides the business.
+M: Keep records and save profit.
+X: What is capital? >> Money/resources used to start a business
+X: Give one quality of a good entrepreneur. >> Creativity (hard work, risk-taking)
+X: Name one source of capital. >> Savings (loan, njangi)
+Q: Money used to start a business is | capital | profit | tax | change
+@W 19
+C: Human rights belong to every person because they are human. The Universal Declaration of Human Rights was adopted by the UN in 1948.
+E: Right to life, freedom of speech, freedom of religion, right to a fair trial.
+M: UDHR: 1948.
+M: Rights are for everyone.
+M: Rights come with responsibilities.
+X: When was the UDHR adopted? >> 1948
+X: Name three human rights. >> Life, education, free speech
+X: Which body adopted the UDHR? >> The United Nations
+Q: Human rights belong to | everyone | only adults | only rich people | only leaders
+@W 20
+C: Rights of the child: the UN Convention (1989) and the African Charter on the Rights and Welfare of the Child (1990) protect children from abuse, child labour, early marriage and trafficking.
+E: Cameroon celebrates the Day of the African Child on 16 June.
+M: A child is under 18.
+M: Children must be protected from abuse and exploitation.
+M: Day of the African Child: 16 June.
+X: When is the Day of the African Child? >> 16 June
+X: Name two violations of child rights. >> Child labour, early marriage
+X: Name two child rights. >> Education, protection
+Q: The Day of the African Child is | 16 June | 20 May | 11 February | 1 October
+@W 21
+C: Gender equality means boys and girls, men and women have equal rights and opportunities. International Women's Day is 8 March.
+E: Girls and boys should both go to school and share house chores.
+M: Equal rights for all genders.
+M: Educate the girl child.
+M: Share chores fairly.
+X: What is gender equality? >> Equal rights and opportunities for men and women
+X: When is International Women's Day? >> 8 March
+X: Give one way to promote gender equality at home. >> Share chores fairly
+Q: Gender equality means | equal opportunities for all | boys only go to school | girls only cook | no rights
+@W 22
+C: Public health policy: government plans to protect people's health — vaccination campaigns, free malaria treatment for children under 5, health centres and health education.
+E: Expanded Programme on Immunisation (EPI) vaccinates children.
+M: Government builds hospitals and health centres.
+M: Vaccination campaigns protect children.
+M: Citizens must follow health rules.
+X: Name one government health programme. >> EPI (malaria control)
+X: Give one duty of citizens in public health. >> Get vaccinated (keep surroundings clean)
+X: Why build health centres in villages? >> To bring care closer to people
+Q: The EPI programme is about | vaccination | roads | elections | schools
+@W 23
+C: Peace and conflict resolution: settle disputes by dialogue, mediation and negotiation, not violence. 21 September is International Day of Peace.
+E: Two pupils quarrel; a prefect helps them talk and agree.
+M: Listen to both sides.
+M: Dialogue, mediation, negotiation.
+M: Forgive and reconcile.
+X: Name three ways to resolve conflicts peacefully. >> Dialogue, mediation, negotiation
+X: What is a mediator? >> A neutral person who helps two sides agree
+X: When is International Day of Peace? >> 21 September
+Q: The best way to solve a quarrel is | dialogue | fighting | insults | revenge
+@W 25
+C: The Constitution is the supreme law of the country. Cameroon's constitution dates from 18 January 1996 (revised 2008).
+E: It states citizens' rights and how the state is organised.
+M: The Constitution is the highest law.
+M: Current constitution: 1996.
+M: It defines rights, duties and institutions.
+X: What is a constitution? >> The highest law of a country
+X: When was Cameroon's current constitution adopted? >> 18 January 1996
+X: Give one thing found in the constitution. >> Citizens' rights (arms of government)
+Q: The highest law of a country is the | constitution | by-law | rule book | school rules
+@W 26
+C: Three arms of government: the Executive (President, Prime Minister, ministers) implements laws; the Legislature (National Assembly 180 MPs, Senate 100 senators) makes laws; the Judiciary (courts, Supreme Court) interprets laws.
+E: Separation of powers stops one arm from having all power.
+M: Executive implements.
+M: Legislature makes laws.
+M: Judiciary interprets laws.
+X: How many members in the National Assembly? >> 180
+X: How many senators? >> 100
+X: Which arm interprets laws? >> The judiciary
+Q: The head of the Executive is the | President | Senate | Supreme Court | Mayor
+@W 27
+C: Decentralisation transfers some powers and resources from the central government to regions and councils. The 2019 General Code of Regional and Local Authorities gave the North West and South West regions a Special Status.
+E: Regional assemblies and councils manage local development.
+M: Decentralisation = sharing power with local authorities.
+M: Councils are led by mayors; regions by Regional Assemblies.
+M: NW and SW have Special Status (2019).
+X: What is decentralisation? >> Transfer of powers to regions and councils
+X: Which regions have Special Status? >> North West and South West
+X: Who heads a council? >> The mayor
+Q: Special Status was given to | North West and South West | Centre and East | Far North and North | Littoral and West
+@W 28
+C: Elections: ELECAM organises them; citizens aged 20 and above register and vote; voting is secret. Elections include presidential, legislative, municipal, senatorial and regional.
+E: A voter shows an ID card, takes ballot papers, votes secretly and inks the finger.
+M: Voting age: 20.
+M: ELECAM runs elections.
+M: Voting is a civic right and duty.
+X: Name three types of elections in Cameroon. >> Presidential, legislative, municipal
+X: What must a voter show? >> A voter card and ID card
+X: Why is ink put on the finger? >> To prevent voting twice
+Q: The voting age in Cameroon is | 20 | 16 | 18 | 25
+@W 29
+C: International organisations: UN (1945, world peace), African Union (2002, replaced the OAU of 1963), Commonwealth (Cameroon joined 1995), Francophonie, CEMAC.
+E: UN agencies: UNICEF (children), WHO (health), UNESCO (education).
+M: UN headquarters: New York.
+M: AU headquarters: Addis Ababa.
+M: Cameroon belongs to both Commonwealth and Francophonie.
+X: Where is the headquarters of the AU? >> Addis Ababa
+X: Which UN agency cares for children? >> UNICEF
+X: When did Cameroon join the Commonwealth? >> 1995
+Q: The WHO deals with | health | football | money | elections
+@W 30
+C: National unity and bilingualism: Cameroon has over 250 ethnic groups and two official languages. National Unity Day is 20 May (unitary state, 1972).
+E: Schools teach English and French; the National Commission for the Promotion of Bilingualism and Multiculturalism was created in 2017.
+M: Unity in diversity.
+M: Official languages: English and French.
+M: 20 May 1972: unitary state.
+X: What happened on 20 May 1972? >> Cameroon became a unitary state
+X: Give one way to promote national unity. >> Learning both languages (respecting cultures)
+X: How many ethnic groups are there? >> Over 250
+Q: National Day (20 May) recalls the | unitary state of 1972 | German annexation | slave trade | first school
+@W 31
+C: Map review: use the key, scale, grid references and compass to read maps of Cameroon and Africa.
+E: On a map with scale 1 cm : 10 km, 4 cm = 40 km.
+M: Key explains symbols.
+M: Scale converts map distance to real distance.
+M: Eight compass points: N, NE, E, SE, S, SW, W, NW.
+X: Scale 1 cm : 5 km. Real distance of 6 cm? >> 30 km
+X: Name the direction between North and East. >> North-East
+X: What shows real distance on a map? >> The scale
+Q: The direction between South and West is | South-West | North-West | South-East | East
+@W 32
+C: History review: early contacts, slave trade, German rule, mandate, trusteeship, independence and reunification.
+E: 1472 Portuguese; 1884 Germans; 1916 defeat; 1922 mandate; 1946 trusteeship; 1960 independence; 1961 reunification.
+M: 1884: German annexation.
+M: 1 Jan 1960: independence.
+M: 1 Oct 1961: reunification.
+X: Put in order: trusteeship, annexation, mandate. >> Annexation, mandate, trusteeship
+X: When did Cameroon become a unitary state? >> 20 May 1972
+X: Who named the Wouri "Rio dos Camarões"? >> The Portuguese
+Q: The plebiscite took place in | 1961 | 1884 | 1922 | 1972
+@W 33
+C: Project presentation: research a topic (e.g. a region of Cameroon), make a poster or model and present it.
+E: "The Littoral Region: capital Douala, port, industries, Ngondo festival."
+M: Research with books and elders.
+M: Use maps and pictures.
+M: Present clearly and answer questions.
+X: Name two sources for research. >> Books, elders (Internet)
+X: Give a project topic. >> Example: Tourism in Cameroon
+X: Name one thing to include on a region poster. >> Its capital (map, products)
+Q: A good presentation is | clear | very long and silent | without pictures | copied
+@W 34
+C: Objective questions: practise multiple-choice questions on history, geography, economy and citizenship.
+E: CEMAC uses the CFA franc.
+M: Read all options.
+M: Remember key dates.
+M: Eliminate wrong answers.
+X: Who organises elections in Cameroon? >> ELECAM
+X: Where is the AU headquarters? >> Addis Ababa
+X: Which river is Cameroon's longest? >> The Sanaga
+Q: The League of Nations mandate began in | 1922 | 1946 | 1884 | 1960
+@W 35
+C: Review of Class 5 Social Studies.
+E: History dates, physical geography, economy, rights and government.
+M: Constitution: 1996.
+M: Three arms of government.
+M: Human rights: UDHR 1948.
+X: Name the three arms of government. >> Executive, legislature, judiciary
+X: Name one CEMAC country other than Cameroon. >> Gabon (Chad, Congo, CAR, Equatorial Guinea)
+X: When was Cameroon reunified? >> 1 October 1961
+Q: Cameroon is in | Central Africa | West Africa | North Africa | East Africa

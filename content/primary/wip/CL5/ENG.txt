@@ -1,0 +1,331 @@
+# Class 5 English Language
+@W 1
+C: Skimming is reading quickly for the general idea. Scanning is looking quickly for a specific fact.
+E: Skim a newspaper page to see what it is about; scan a timetable to find when the bus leaves.
+M: Skim: titles, first sentences, pictures.
+M: Scan: look for key words, numbers, names.
+M: Both save time.
+X: You want the date of an event in a notice. Skim or scan? >> Scan
+X: You want to know what a story is about. Skim or scan? >> Skim
+X: What do you look at when skimming? >> Title, headings, first sentences
+Q: Looking quickly for a phone number in a list is | scanning | skimming | summarising | dictation
+@W 2
+C: A fact can be proved true. An opinion is what someone thinks or feels.
+E: Fact: Yaoundé is the capital of Cameroon. Opinion: Yaoundé is the most beautiful city.
+M: Facts can be checked.
+M: Opinions use words like best, beautiful, I think.
+M: Good readers separate facts from opinions.
+X: "Mount Cameroon is in the South West Region." Fact or opinion? >> Fact
+X: "Mangoes are the tastiest fruit." Fact or opinion? >> Opinion
+X: Give one word that signals an opinion. >> best (I think, beautiful)
+Q: Which is an opinion? | Football is the best sport. | Water boils at 100 °C. | Cameroon has 10 regions. | A week has 7 days.
+@W 3
+C: The author's purpose is why the writer wrote the text: to inform, to persuade or to entertain.
+E: A story entertains; an advert persuades; a science text informs.
+M: Inform = give facts.
+M: Persuade = make you agree or buy.
+M: Entertain = amuse or tell a story.
+X: What is the purpose of an advertisement? >> To persuade
+X: What is the purpose of a folktale? >> To entertain (and teach)
+X: What is the purpose of a textbook? >> To inform
+Q: A poster saying "Buy Fresh Milk Today!" aims to | persuade | inform only | entertain | confuse
+@W 4
+C: Summary writing: pick out the main points, leave out details, and write them in your own words within a word limit.
+E: Answer "In not more than 30 words, say how..."
+M: Read the question and the passage.
+M: List main points only.
+M: Respect the word limit; use your own words.
+X: Should you include examples in a summary? >> No
+X: What must you respect in a summary question? >> The word limit
+X: Should you copy whole sentences? >> No, use your own words
+Q: A good summary | keeps only main points | copies everything | adds new stories | has no verbs
+@W 5
+C: Synonyms are words with similar meanings; antonyms are words with opposite meanings.
+E: rapid = fast; generous ≠ mean.
+M: Use synonyms to avoid repetition.
+M: Prefixes un-, dis-, in- can make antonyms.
+M: A thesaurus lists synonyms.
+X: Give a synonym of "difficult". >> hard
+X: Give the antonym of "honest". >> dishonest
+X: Give the antonym of "increase". >> decrease
+Q: A synonym of "brave" is | courageous | afraid | weak | lazy
+@W 6
+C: A class reader is a book the class reads together, discussing characters, plot, setting and themes.
+E: Discuss: Who is the main character? What problem does he face? What lesson do we learn?
+M: Theme = main message or lesson.
+M: Plot = sequence of events.
+M: Characters can change during a story.
+X: What is a theme? >> The main message of a story
+X: What is a plot? >> The order of events
+X: Who is the main character? >> The most important person in the story
+Q: Where and when a story happens is the | setting | theme | plot | author
+@W 7
+C: Tenses review: simple present, simple past, simple future, present and past continuous.
+E: I eat. I ate. I will eat. I am eating. I was eating.
+M: Simple past of regular verbs: -ed.
+M: Future: will + verb.
+M: Continuous: be + -ing.
+X: Past tense of "bring"? >> brought
+X: Future of "She sings." >> She will sing.
+X: Past continuous: They (play). >> They were playing.
+Q: Yesterday I ___ to the market. | went | go | will go | going
+@W 8
+C: Perfect tenses: present perfect (has/have + past participle), past perfect (had + past participle).
+E: I have finished my work. She had left before I arrived.
+M: Present perfect: has/have + participle.
+M: Past perfect: had + participle.
+M: Past perfect shows the earlier of two past actions.
+X: Present perfect: He (write) a letter. >> He has written a letter.
+X: Past perfect: They (eat) before we came. >> They had eaten before we came.
+X: Past participle of "go"? >> gone
+Q: "By 6 p.m. we ___ finished." | had | have | has | having
+@W 9
+C: Reported (indirect) speech: remove quotation marks, use "that", change pronouns and move tenses back.
+E: She said, "I am going home." → She said that she was going home.
+M: am/is → was; will → would; can → could.
+M: Pronouns change: I → he/she.
+M: here → there; today → that day.
+X: Report: Tom said, "I will come." >> Tom said that he would come.
+X: Report: Ama said, "I can swim." >> Ama said that she could swim.
+X: Report: He said, "I live here." >> He said that he lived there.
+Q: "will" in reported speech becomes | would | shall | can | was
+@W 10
+C: Active voice: the subject does the action. Passive voice: the subject receives it (be + past participle + by).
+E: The farmer planted maize. → Maize was planted by the farmer.
+M: Passive: form of "be" + past participle.
+M: Present: is/are + participle; past: was/were + participle.
+M: Use passive when the doer is unknown or less important.
+X: Passive: The boy broke the window. >> The window was broken by the boy.
+X: Passive: People speak English here. >> English is spoken here.
+X: Active: The letter was written by Bih. >> Bih wrote the letter.
+Q: Passive of "They clean the room" | The room is cleaned by them. | The room cleaned them. | They are cleaned by the room. | The room was clean.
+@W 11
+C: A complex sentence has a main clause and a dependent clause joined by words like because, when, although, who, which, if.
+E: Although it was raining, we went to school.
+M: Main clause can stand alone.
+M: Dependent clause cannot stand alone.
+M: Relative pronouns: who, which, that.
+X: Join with "who": I met a man. He sells fish. >> I met a man who sells fish.
+X: Join with "although": She was ill. She came to school. >> Although she was ill, she came to school.
+X: Underline the main clause: When the bell rang, we went out. >> we went out
+Q: "The book ___ I borrowed is new." | which | who | whom | whose
+@W 13
+C: Narrative composition: tell a story with a clear beginning, middle (problem) and end, in the past tense, with vivid details.
+E: Topic: "An Accident I Witnessed".
+M: Introduction sets the scene.
+M: Use time connectors.
+M: End with how it was solved or a lesson.
+X: Which tense is used for narratives? >> Past tense
+X: Give three time connectors. >> First, then, finally
+X: What part shows the problem? >> The middle (body)
+Q: A narrative composition | tells a story | gives an argument only | is a list | is a letter
+@W 14
+C: Descriptive composition: describe a person, place or event using the senses, adjectives and comparisons.
+E: "The market was a sea of colours, loud with the cries of traders."
+M: Use the five senses.
+M: Use similes and metaphors.
+M: Organise from general to specific.
+X: Give a simile to describe a fast runner. >> as fast as lightning
+X: Name two senses you can use. >> Sight, hearing
+X: Describe your school in one sentence. >> Example: My school is a large, green compound full of happy voices.
+Q: "The classroom was as quiet as a grave" is a | simile | metaphor | question | fact
+@W 15
+C: Argumentative composition: take a side and support it with reasons and examples. Admit the other side, then show why yours is stronger.
+E: Topic: "Girls should be educated as much as boys." For: give 3 points with examples.
+M: State your stand in the introduction.
+M: One point per paragraph.
+M: Conclude by restating your stand.
+X: Where do you state your stand? >> In the introduction
+X: How many points per paragraph? >> One
+X: Give one point for "Every child should go to school." >> Education helps them get good jobs.
+Q: An argumentative essay must | take a side | tell a fairy tale | describe a place only | have no conclusion
+@W 16
+C: Formal letter: writer's address, date, receiver's title and address, salutation, heading, body, "Yours faithfully", signature and name.
+E: The Headmaster, GS Bonadikombo, Limbe. Dear Sir, APPLICATION FOR PERMISSION...
+M: Two addresses.
+M: Include a heading (subject).
+M: Dear Sir/Madam → Yours faithfully.
+X: What closing goes with "Dear Sir"? >> Yours faithfully
+X: Write a heading for a letter asking for a transfer. >> REQUEST FOR TRANSFER
+X: Name one reason to write a formal letter. >> Application (complaint, request)
+Q: A formal letter has a | heading | nickname | joke | drawing
+@W 17
+C: Informal letter: one address, date, friendly greeting, chatty body, friendly closing.
+E: Dear Ngwa, I hope you are well... Your friend, Ewane.
+M: Only the writer's address.
+M: Friendly tone.
+M: Closings: Yours sincerely, Your friend, Love.
+X: How many addresses in an informal letter? >> One
+X: Give a closing for a letter to your mother. >> Your loving son/daughter
+X: Give a topic for an informal letter. >> Telling a friend about your holiday
+Q: An informal letter is written to | a friend | the Mayor | a company | the Minister
+@W 18
+C: Editing and redrafting: check content, organisation, grammar, spelling and punctuation, then rewrite neatly.
+E: First draft → check → correct → final draft.
+M: Read your work aloud.
+M: Check verbs, spelling and punctuation.
+M: Rewrite a clean final copy.
+X: Correct: "Me and him goes to school." >> He and I go to school.
+X: Correct: "their are many books" >> There are many books.
+X: What is a final draft? >> The corrected, neat copy
+Q: Which is correct? | It's raining. | Its' raining. | It raining. | Its raining.
+@W 19
+C: Report writing: title, introduction (what, when, where), body (what happened), conclusion; written in the past tense and passive where useful.
+E: REPORT ON OUR SCHOOL'S TREE-PLANTING DAY. On 15 March 2025, 200 trees were planted...
+M: Give a clear title.
+M: Facts only; past tense.
+M: End with results or recommendations.
+X: Which tense is used in reports? >> Past tense
+X: Give a title for a report on a football match. >> Example: Report on the Inter-Class Football Final
+X: Should a report contain opinions? >> Mostly facts; recommendations at the end
+Q: A report should be | factual | imaginary | a poem | a joke
+@W 20
+C: Notices and announcements give short, clear information: who, what, when, where.
+E: NOTICE: All Class 5 pupils will have a science trip on Friday 10 May at 8 a.m. — The Headmaster.
+M: Clear heading.
+M: What, when, where, who.
+M: Signed by the person in charge.
+X: Name four things in a notice. >> What, when, where, who
+X: Who signs a school notice? >> The headmaster (person in charge)
+X: Write a heading for a lost item notice. >> LOST
+Q: A notice must be | short and clear | very long | secret | without a date
+@W 21
+C: A speech is a talk prepared for an audience: greeting, introduction, main points, conclusion and thanks.
+E: "The Headmaster, teachers, parents, dear pupils, I greet you..."
+M: Greet the audience by rank.
+M: Make clear points.
+M: End with thanks.
+X: How should a speech begin? >> By greeting the audience
+X: How should it end? >> With thanks
+X: Give a speech topic for Youth Day. >> Example: Youths and national unity
+Q: A speech ends with | thanks to the audience | a riddle | a question only | silence
+@W 22
+C: Punctuation and spelling: use full stops, commas, apostrophes, question marks, colons and quotation marks correctly; learn spelling rules.
+E: "i before e except after c": believe, receive.
+M: Apostrophe for possession: the boy's bag; the boys' bags.
+M: Colon before a list.
+M: Learn common spelling rules.
+X: Punctuate: the boys bags (many boys) >> the boys' bags
+X: Spell correctly: recieve >> receive
+X: Punctuate: bring these rice oil and salt >> Bring these: rice, oil and salt.
+Q: Which is spelt correctly? | necessary | neccessary | necesary | nessesary
+@W 23
+C: Idioms have special meanings; proverbs are wise sayings.
+E: Idiom: "a bird in the hand" (certain thing). Proverb: "Where there is a will, there is a way."
+M: Idioms are not literal.
+M: Proverbs give advice.
+M: Use them to enrich writing.
+X: Meaning of "to let the cat out of the bag". >> To reveal a secret
+X: Complete: Too many cooks ___ >> spoil the broth
+X: Meaning of "Where there is a will, there is a way". >> Determination brings success
+Q: "To burn the midnight oil" means | to study or work late | to cook | to waste oil | to sleep early
+@W 25
+C: Poetry analysis: identify subject, theme, mood, rhyme scheme and devices (simile, metaphor, personification, alliteration).
+E: "The wind whispered through the trees" – personification.
+M: Rhyme scheme uses letters: AABB, ABAB.
+M: Personification gives human qualities to things.
+M: Alliteration repeats beginning sounds.
+X: Name the device: "Peter picked purple plums." >> Alliteration
+X: Name the device: "The sun smiled at us." >> Personification
+X: Rhyme scheme of lines ending: cat, hat, dog, log. >> AABB
+Q: "Life is a journey" is a | metaphor | simile | rhyme | alliteration
+@W 26
+C: Prose analysis: discuss characters, setting, plot, theme, point of view and the lessons of a story.
+E: A first-person narrator uses "I".
+M: First person = "I"; third person = "he/she".
+M: Characters show qualities by actions.
+M: Theme is the central message.
+X: Which point of view uses "I"? >> First person
+X: How do we know a character is kind? >> From what he/she does or says
+X: What is the theme of a story about honesty? >> Honesty is the best policy
+Q: A story told with "he" and "she" is in the | third person | first person | second person | no person
+@W 27
+C: Drama: a play with acts and scenes, cast list, dialogue and stage directions; it is meant to be performed.
+E: ACT 1, SCENE 2. CHIEF: (loudly) Bring the culprit!
+M: Cast = list of characters.
+M: Plays are divided into acts and scenes.
+M: Stage directions guide actors.
+X: What is a cast? >> The list of characters (actors) in a play
+X: Into what is a play divided? >> Acts and scenes
+X: What do stage directions show? >> How actors should move or speak
+Q: The list of characters in a play is the | cast | plot | scene | audience
+@W 28
+C: Debate: proposers and opposers argue a motion; a chairperson and timekeeper manage it; judges decide.
+E: Motion: "Mobile phones should be allowed in primary schools."
+M: Address the chair first.
+M: Give reasons and examples.
+M: Rebut (answer) the other side politely.
+X: Who decides the winner? >> The judges
+X: What is rebuttal? >> Answering the other side's points
+X: How do speakers begin? >> "Mr/Madam Chairperson..."
+Q: The topic of a debate is the | motion | judge | timekeeper | audience
+@W 29
+C: Stress is saying one syllable louder; intonation is the rise and fall of the voice.
+E: PHOtograph, phoTOgraphy. "Are you ready?" (rising).
+M: Stress can change word class: REcord (noun), reCORD (verb).
+M: Yes/no questions rise.
+M: Wh- questions usually fall.
+X: Where is the stress in "teacher"? >> TEA-cher (first syllable)
+X: Does "Where are you going?" rise or fall? >> Fall
+X: Stress in "present" as a verb? >> preSENT (second syllable)
+Q: "Is it raining?" has | rising intonation | falling intonation | no sound | stress on "is" only
+@W 30
+C: Media literacy: understanding and judging information from newspapers, radio, TV and the Internet.
+E: Ask: Who made this? Why? Is it true? What is left out?
+M: Check the source.
+M: Separate facts from opinions.
+M: Adverts try to persuade.
+X: Give one question to ask about a news story. >> Who wrote it? / Is it true?
+X: Name three types of media. >> Newspaper, radio, TV (Internet)
+X: What is the aim of an advert? >> To persuade
+Q: Before believing news, check the | source | colour | font | length
+@W 31
+C: Comprehension practice: read carefully, find answers, give meanings of words from context, answer in full sentences.
+E: Word meaning from context: "The arid land had no water." arid = dry.
+M: Use context clues for new words.
+M: Answer in full sentences.
+M: Quote the passage when asked.
+X: Meaning of "arid" in the example. >> Dry
+X: How should you answer comprehension questions? >> In full sentences
+X: What helps you guess a new word? >> Context (surrounding words)
+Q: Context clues help us | find word meanings | draw | count | sing
+@W 32
+C: Grammar practice: tenses, reported speech, passive voice, complex sentences, question tags and concord.
+E: Neither Ali nor his friends were there. (verb agrees with nearer subject)
+M: Concord: subject and verb agree.
+M: Reported speech moves tenses back.
+M: Question tags reverse the statement.
+X: Correct: Each of the boys have a pen. >> Each of the boys has a pen.
+X: Tag: You have eaten, ___? >> haven't you
+X: Passive: Ali is cleaning the board. >> The board is being cleaned by Ali.
+Q: "The news ___ good." | is | are | were | have
+@W 33
+C: Composition practice: plan, write and edit a composition of about 150–200 words.
+E: Topic: "The Day I Will Never Forget". Plan: introduction, 3 body paragraphs, conclusion.
+M: Plan before writing.
+M: Use paragraphs.
+M: Keep to the topic and word count.
+X: How many words should a Class 5 composition have? >> About 150–200
+X: What should come first? >> A plan/outline
+X: Name the three parts of a composition. >> Introduction, body, conclusion
+Q: A composition is divided into | paragraphs | columns | tables | verses only
+@W 34
+C: Objective questions in English: choose the best answer for grammar, vocabulary and comprehension.
+E: "She ___ here since 2020." (has lived)
+M: Read all options.
+M: Eliminate wrong ones.
+M: Check tense and concord.
+X: Choose: He ___ (has lived / lived) here since 2019. >> has lived
+X: Choose the opposite of "ancient": modern / old / aged >> modern
+X: Choose: Neither of them ___ (is/are) late. >> is
+Q: "I have ___ my homework." | done | did | do | doing
+@W 35
+C: Review of Class 5 English: reading skills, grammar, composition, letters, literature and oral English.
+E: Fact vs opinion; passive voice; reported speech; formal letter.
+M: Inform, persuade, entertain.
+M: Past perfect: had + participle.
+M: Formal letter → Yours faithfully.
+X: Report: She said, "I am tired." >> She said that she was tired.
+X: Name the device: "as busy as a bee". >> Simile
+X: Purpose of an advert? >> To persuade
+Q: Scanning is reading to find | a specific fact | the general idea | nothing | pictures only
