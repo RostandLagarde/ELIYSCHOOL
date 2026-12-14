@@ -234,6 +234,7 @@ def main():
         with open(out_index, "w", encoding="utf-8") as fh: json.dump(index, fh, ensure_ascii=False, separators=(",", ":"))
     no_l = [s["id"] for s in S if not any(l["subjectId"] == s["id"] for l in L)]
     no_q = [s["id"] for s in S if not any(q["subjectId"] == s["id"] for q in Q)]
+    os.makedirs(os.path.dirname(out) or ".", exist_ok=True)
     with open(out, "w", encoding="utf-8") as fh: json.dump(data, fh, ensure_ascii=False, separators=(",", ":"))
     print(f"subjects={len(S)} lessons={len(L)} questions={len(Q)} -> {out}")
     if no_l: print("WARN no lessons:", no_l)
