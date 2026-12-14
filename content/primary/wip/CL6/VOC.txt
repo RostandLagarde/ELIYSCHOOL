@@ -1,0 +1,331 @@
+# Class 6 Vocational Studies
+@W 1
+C: Family nutrition means giving each family member the right food for their age and health: babies, growing children, pregnant women, the sick and the elderly.
+E: A pregnant woman needs extra iron (green vegetables, beans) and protein; the elderly need soft, easy-to-digest foods.
+M: Different family members have different food needs.
+M: Children need protein to grow.
+M: Pregnant women need iron, protein and folic acid.
+X: Why do children need protein? >> To grow and build the body
+X: Name a food rich in iron. >> Green vegetables / beans / liver
+X: What kind of food suits the elderly? >> Soft, easy-to-digest, balanced food
+Q: Growing children especially need | protein | only sugar | only fat | only water
+@W 2
+C: Cooking a full meal: plan the menu, list ingredients, prepare in order, cook safely and serve neatly on time.
+E: Menu: rice, tomato stew with fish, sautéed vegetables, fruit salad. Start with the stew because it takes longest.
+M: Plan the order of cooking.
+M: Prepare all ingredients first.
+M: Clean as you work.
+X: Why cook the longest dish first? >> So everything is ready at the same time
+X: Give two kitchen hygiene rules. >> Wash hands; clean surfaces (cover food)
+X: Plan a balanced three-part meal. >> Example: plantain, egusi soup with fish, pawpaw
+Q: Before cooking a full meal you should | plan the menu and ingredients | start without water | skip washing | cook everything raw
+@W 3
+C: A home budget lists expected income and expenses. Savings should be planned, kept safely (bank, mobile money, njangi) and used for goals or emergencies.
+E: Monthly income 150,000 FCFA; expenses 135,000 FCFA; savings 15,000 FCFA (10%).
+M: Savings = income − expenses.
+M: Save at least a small part every month.
+M: Keep an emergency fund.
+X: Income 80,000 FCFA, expenses 68,000 FCFA. Savings? >> 12,000 FCFA
+X: What percentage is 15,000 of 150,000? >> 10%
+X: Name two safe ways to save money. >> Bank, mobile money (njangi, credit union)
+Q: Money kept for unexpected problems is an | emergency fund | debt | tax | gift
+@W 4
+C: Laundry and clothing care: sort clothes, read care labels, wash, rinse, dry, iron and store; mend small tears quickly.
+E: Wash white clothes separately so colours do not run onto them.
+M: Sort by colour and fabric.
+M: Read care labels.
+M: Iron at the right temperature for the fabric.
+X: Why sort clothes before washing? >> So colours do not stain other clothes
+X: Where do you find washing instructions? >> On the care label
+X: Why mend a small tear quickly? >> So it does not become bigger
+Q: White clothes should be washed | separately from coloured ones | with dark clothes | in mud | never
+@W 5
+C: Home safety and first aid: prevent accidents and give first aid for cuts, burns, nosebleeds and fainting. Keep a first-aid box at home.
+E: Nosebleed: sit up, lean forward, pinch the soft part of the nose for 10 minutes.
+M: Keep a first-aid box.
+M: Cool burns with clean water for 10 minutes.
+M: For a nosebleed, lean forward and pinch the nose.
+X: Name three items in a first-aid box. >> Bandages, plasters, antiseptic (gloves, scissors)
+X: What is the first aid for a nosebleed? >> Sit, lean forward, pinch the soft part of the nose
+X: What should you do if someone faints? >> Lay them down, raise legs, give air, call an adult
+Q: For a nosebleed you should lean | forward | backward | sideways and lie down | upside down
+@W 6
+C: Consumer education: buy wisely by comparing prices, checking quality and expiry dates, keeping receipts and knowing consumer rights.
+E: Check the expiry date on milk before buying.
+M: Compare prices before buying.
+M: Check expiry dates and quality.
+M: Keep receipts.
+X: Why check the expiry date? >> To avoid buying spoilt or unsafe products
+X: Give one consumer right. >> Right to safe products / right to information / right to complain
+X: Why keep a receipt? >> As proof of purchase for returns or complaints
+Q: Before buying packaged food check the | expiry date | colour of the shop | seller's name | weather
+@W 7
+C: Sewing a garment item: take measurements, make a paper pattern, cut fabric, tack, sew seams and finish edges.
+E: Sewing an apron: measure, cut, hem edges, attach straps and pocket.
+M: Measure carefully.
+M: Use a pattern to cut.
+M: Tack before final sewing.
+X: Why make a paper pattern? >> To cut the fabric correctly
+X: What is tacking? >> Temporary loose stitches to hold fabric before sewing
+X: Name one garment item you can sew. >> Apron / pillowcase / bag / shorts
+Q: Loose temporary stitches are called | tacking | hemming | knitting | weaving
+@W 8
+C: Crafts from local materials: baskets, mats, brooms, pottery, bead jewellery and calabash decoration.
+E: Raffia baskets, clay pots, bamboo furniture and bead necklaces.
+M: Use local materials sustainably.
+M: Crafts preserve culture.
+M: Crafts can earn income.
+X: Name three local craft materials. >> Raffia, clay, bamboo (beads, calabash)
+X: Name one craft made from clay. >> Pot
+X: Give one benefit of local crafts. >> Income / preserve culture / use local materials
+Q: Pots are made from | clay | glass | plastic bags | paper only
+@W 9
+C: Basic electrical repairs are demonstrated by a qualified adult: changing a bulb, fitting a plug and replacing a fuse, always with power OFF.
+E: Switch off the main switch before changing a bulb.
+M: Always switch off the power first.
+M: Never touch electrical items with wet hands.
+M: Only adults or electricians should do electrical work.
+X: What must be done before any electrical repair? >> Switch off the power
+X: Why are wet hands dangerous near electricity? >> Water conducts electricity and can cause shocks
+X: Who should repair electrical faults? >> A qualified electrician (adult)
+Q: Before changing a bulb you must | switch off the power | wet your hands | touch the wires | stand in water
+@W 10
+C: Basic woodwork: measure, mark, saw, smooth (sandpaper), join (nails, glue) and finish wood to make simple items.
+E: Making a stool or a box: measure and cut pieces, sand them, nail and varnish.
+M: Measure twice, cut once.
+M: Hold work firmly when sawing.
+M: Sand wood to make it smooth.
+X: Name three woodwork tools. >> Saw, hammer, plane (sandpaper, ruler, chisel)
+X: What does "measure twice, cut once" mean? >> Check measurements to avoid mistakes
+X: Why sand wood? >> To make it smooth
+Q: The tool used to cut wood is a | saw | spoon | needle | brush
+@W 11
+C: Product finishing makes items attractive and long-lasting: sanding, painting, varnishing, polishing, labelling and packaging.
+E: Varnish a stool; label soap with name, weight and price.
+M: Finishing adds value.
+M: Labels show name, maker and price.
+M: Good packaging protects and attracts.
+X: Name two ways to finish a wooden item. >> Sanding, varnishing (painting, polishing)
+X: What should a product label show? >> Name, maker, price (weight, date)
+X: Why package products well? >> To protect them and attract buyers
+Q: Varnish is used to | finish and protect wood | cook food | sew cloth | wash clothes
+@W 13
+C: Farm planning: choose crops/animals, the site, the calendar (planting and harvest dates), inputs and costs.
+E: A plan for groundnuts: plant in March, harvest in June; costs: seeds, labour, manure.
+M: Plan before you plant.
+M: Follow the farming calendar.
+M: Budget for inputs.
+X: Name three things in a farm plan. >> Crop, site, calendar (inputs, costs)
+X: Why follow a farming calendar? >> To plant and harvest at the right time
+X: Name two farm inputs. >> Seeds, fertiliser (tools, labour)
+Q: A farm plan includes | crops, calendar and costs | only songs | nothing | only the farmer's name
+@W 14
+C: Crop production: prepare land, select good seeds, plant at correct spacing, weed, apply fertiliser or manure, control pests and harvest.
+E: Improved maize seed, spaced well, weeded twice and given manure gives a high yield.
+M: Good seeds give good yields.
+M: Control weeds and pests.
+M: Harvest at maturity.
+X: Name two ways to increase crop yield. >> Good seeds, manure (weeding, spacing, pest control)
+X: Name one crop pest. >> Locusts / weevils / caterpillars / rats
+X: Why harvest at maturity? >> For best quality and storage
+Q: Removing weeds helps crops to | grow better | die | become pests | stop growing
+@W 15
+C: Livestock care: provide housing, clean water, good feed, vaccination and treatment for animals like goats, pigs, poultry and cattle.
+E: Pigs need a clean sty, balanced feed and deworming.
+M: Clean housing prevents disease.
+M: Vaccinate and deworm animals.
+M: Give clean water daily.
+X: Name three needs of livestock. >> Housing, feed, water (vaccination)
+X: Why deworm animals? >> To remove worms and keep them healthy
+X: Name two products from cattle. >> Meat, milk (hides, manure)
+Q: A house for pigs is a | sty | hive | pen for bees | kennel
+@W 16
+C: Agro-processing changes farm produce into products with more value and longer life: cassava → garri; groundnuts → oil; fruit → juice; milk → yoghurt.
+E: Cassava is peeled, grated, fermented, pressed and roasted to make garri.
+M: Processing adds value.
+M: Processed food keeps longer.
+M: Follow hygiene when processing.
+X: What product is made from cassava? >> Garri (fufu, water fufu, flour)
+X: Give one advantage of agro-processing. >> Adds value / longer shelf life / creates jobs
+X: Name one product from groundnuts. >> Groundnut oil / paste / roasted groundnuts
+Q: Garri is made from | cassava | maize | rice | yam
+@W 17
+C: Marketing produce: grade, package, price fairly, choose the market, advertise and transport carefully.
+E: Pack tomatoes in crates, not sacks, to avoid crushing.
+M: Grade and package produce.
+M: Find the best market.
+M: Transport carefully to reduce losses.
+X: Why grade produce? >> To get better prices for better quality
+X: Give one way to reduce losses during transport. >> Use crates / good roads / avoid heat
+X: Name one way to advertise produce. >> Signboard / radio / phone / word of mouth
+Q: Sorting produce by quality is | grading | weeding | spraying | ploughing
+@W 18
+C: Farm accounts record all income and expenses so the farmer knows profit or loss. Profit = income − expenses; loss = expenses − income.
+E: Expenses 45,000 FCFA; sales 38,000 FCFA → loss of 7,000 FCFA.
+M: Record every expense and sale.
+M: Profit = income − expenses.
+M: Use records to plan better.
+X: Expenses 30,000, income 52,000 FCFA. Profit or loss? >> Profit of 22,000 FCFA
+X: Expenses 25,000, income 20,000 FCFA. Profit or loss? >> Loss of 5,000 FCFA
+X: Why keep farm accounts? >> To know profit or loss and plan
+Q: When expenses are greater than income there is a | loss | profit | bonus | gift
+@W 19
+C: The vocational practical test: choose or receive a task (cooking, sewing, crafts, farming), plan it, work safely and present the finished product.
+E: Task: sew a hem and attach a button in 45 minutes.
+M: Read the task.
+M: Prepare tools and materials.
+M: Work safely and finish neatly.
+X: Name three steps for a practical task. >> Read, plan, do (check, present)
+X: Why prepare materials first? >> To work without interruption
+X: Give one safety rule in practical work. >> Use tools carefully / wear an apron
+Q: In a practical test you should first | read the task | start immediately without reading | leave | play
+@W 20
+C: Home economics practice: nutrition, cooking, laundry, budgeting, home safety and consumer education.
+E: Plan a day's meals for a family of 5 with 3,000 FCFA.
+M: Balanced meals keep families healthy.
+M: Budget carefully.
+M: Keep the home safe and clean.
+X: Name the three food groups. >> Energy-giving, body-building, protective
+X: Give one way to save money when shopping. >> Compare prices / buy in season / make a list
+X: Give one home safety rule. >> Keep medicines away from children
+Q: A food that builds the body is | beans | sugar | oil | water
+@W 21
+C: Crafts practice: weaving, sewing, pottery, beadwork and woodwork with safe use of tools.
+E: Weave a small raffia mat over two lessons.
+M: Use tools safely.
+M: Work neatly.
+M: Finish the product well.
+X: Name two weaving materials. >> Raffia, palm leaves
+X: Name two sewing tools. >> Needle, scissors (thread, tape measure)
+X: Give one way to make a craft attractive. >> Neat finishing / colours / patterns
+Q: A tape measure is used to | measure | cut | sew | weave
+@W 22
+C: Agriculture practice: soil, crops, animals, tools, pests and storage.
+E: Identify farm tools and their uses; describe how to store maize.
+M: Know the uses of farm tools.
+M: Protect crops from pests.
+M: Store produce dry and safe.
+X: What tool is used to dig? >> Hoe / spade
+X: How is maize stored? >> Dried and kept in sacks or cribs off the ground
+X: Name one way to control pests. >> Spraying / crop rotation / traps
+Q: The hoe is used for | digging | cooking | sewing | weaving
+@W 23
+C: Written questions test knowledge of home economics, crafts, agriculture and business.
+E: "Give two reasons why farmers keep records."
+M: Read questions carefully.
+M: Give the number of points asked.
+M: Use correct terms.
+X: Give two reasons for keeping farm records. >> Know profit/loss; plan; get loans
+X: Name two methods of food preservation. >> Drying, salting (smoking, cooling)
+X: What is a budget? >> A plan for spending income
+Q: Drying fish is a method of | preservation | cooking only | marketing | packaging
+@W 25
+C: A business plan for a class enterprise: product, customers, materials, costs, price, expected profit and team roles.
+E: Product: liquid soap; cost per litre 400 FCFA; price 700 FCFA; profit 300 FCFA per litre.
+M: Calculate cost before setting price.
+M: Know your customers.
+M: Share roles in the team.
+X: Cost 400 FCFA, price 700 FCFA. Profit per item? >> 300 FCFA
+X: Name four parts of a business plan. >> Product, customers, costs, price (profit, roles)
+X: Why share roles? >> So work is done efficiently
+Q: A business plan helps to | plan costs and profit | lose money | avoid work | hide information
+@W 26
+C: Production: make the product to good quality, using hygiene, safety and the planned quantities.
+E: Make 10 litres of liquid soap, bottle and label it.
+M: Follow the plan.
+M: Check quality.
+M: Avoid waste.
+X: Why check quality? >> So customers are satisfied and return
+X: Give one hygiene rule in production. >> Clean tools / wash hands
+X: Give one way to reduce waste. >> Measure correctly / reuse materials
+Q: Making goods for sale is | production | consumption | saving | voting
+@W 27
+C: Marketing the product: poster, announcement, samples, fair price and good presentation.
+E: Poster: "Clean Hands Liquid Soap – 700 FCFA/litre – Class 6 stand."
+M: Advertise what, where, price.
+M: Present products attractively.
+M: Be honest in adverts.
+X: What should an advert include? >> Product, place, price
+X: Give two ways to market a product. >> Poster, announcement (samples, word of mouth)
+X: Why must adverts be honest? >> To keep customers' trust
+Q: A poster about a product is | an advertisement | a receipt | a budget | a loan
+@W 28
+C: Sales: serve customers politely, give correct change and record every sale.
+E: Customer pays 1,000 FCFA for a 700 FCFA item: change = 300 FCFA.
+M: Be polite to customers.
+M: Give correct change.
+M: Record every sale.
+X: An item costs 650 FCFA and the customer pays 1,000 FCFA. Change? >> 350 FCFA
+X: Why record every sale? >> To know total sales and profit
+X: Give one rule of good customer service. >> Greet politely / be honest / thank customers
+Q: Price 400 FCFA, paid 500 FCFA, change is | 100 FCFA | 900 FCFA | 50 FCFA | 400 FCFA
+@W 29
+C: Accounts: total sales − total costs = profit; share profit fairly as agreed.
+E: Sales 7,000 FCFA − costs 4,000 FCFA = profit 3,000 FCFA, shared among 6 members = 500 FCFA each.
+M: Profit = sales − costs.
+M: Keep honest accounts.
+M: Share profit as agreed.
+X: Sales 9,000 FCFA, costs 5,400 FCFA. Profit? >> 3,600 FCFA
+X: A profit of 4,800 FCFA is shared by 8 pupils. Each gets? >> 600 FCFA
+X: Why keep honest accounts? >> To build trust and avoid conflict
+Q: Profit = | sales − costs | costs − sales | sales + costs | costs × 2
+@W 30
+C: Evaluation: review the enterprise—what went well, what went wrong and how to improve.
+E: "Our soap sold well, but we ran out of bottles. Next time, buy more bottles."
+M: Identify strengths.
+M: Identify problems.
+M: Plan improvements.
+X: Why evaluate a project? >> To learn and improve next time
+X: Give one possible problem in a class enterprise. >> Running out of materials / low sales
+X: Suggest one improvement. >> Better advertising / more stock / lower costs
+Q: Evaluating a project helps you to | improve next time | forget it | lose money | stop learning
+@W 31
+C: Career awareness: vocational careers include tailor, carpenter, mechanic, electrician, farmer, caterer, hairdresser, plumber and entrepreneur.
+E: Technical secondary schools train students in trades like electricity, mechanics and building.
+M: Vocational skills lead to jobs.
+M: Technical schools train for trades.
+M: Every honest job is valuable.
+X: Name four vocational careers. >> Tailor, carpenter, mechanic, electrician
+X: Where can you learn a trade after primary school? >> Technical school / apprenticeship
+X: What skill does a caterer need? >> Cooking / food hygiene
+Q: A person who repairs pipes is a | plumber | pilot | judge | painter
+@W 32
+C: A skills portfolio shows photos and samples of your vocational work with short descriptions.
+E: Pages: apron I sewed, mat I wove, meal plan, business plan.
+M: Collect your best work.
+M: Add a short description for each.
+M: Keep it neat and organised.
+X: What is a skills portfolio? >> A collection showing your practical work
+X: What should each item have? >> A short description (date)
+X: Why keep a portfolio? >> To show your skills and progress
+Q: A collection of your best practical work is a | portfolio | budget | receipt | menu
+@W 33
+C: Exhibition: display finished products with labels and explain them to visitors.
+E: Class 6 stand with soap, mats, aprons and a poster of the business plan.
+M: Display neatly.
+M: Label each product.
+M: Explain your work confidently.
+X: What should labels show? >> Product name, maker, price
+X: Give one tip for explaining to visitors. >> Speak clearly and politely
+X: Name three products for an exhibition. >> Soap, mats, aprons (baskets, crops)
+Q: At an exhibition products should be | labelled and neat | hidden | dirty | unnamed
+@W 34
+C: Final practical test: complete a vocational task independently, safely and neatly within the time.
+E: Task: prepare a fruit salad hygienically, or sew a button, or plant seedlings correctly.
+M: Plan your time.
+M: Follow safety and hygiene.
+M: Finish neatly.
+X: Name three possible practical tasks. >> Cooking, sewing, planting
+X: Give one hygiene rule for preparing food. >> Wash hands and fruits
+X: Why plan your time? >> To finish within the time
+Q: In a food practical you must first | wash your hands | taste everything | play | sit down
+@W 35
+C: Review of primary vocational studies: home economics, crafts, agriculture, business and careers.
+E: Balanced diet, first aid, sewing, woodwork, crop and livestock care, agro-processing, business plan and accounts.
+M: Profit = sales − costs.
+M: Switch off power before electrical work.
+M: Processing adds value to produce.
+X: Name one product from cassava. >> Garri
+X: Give the first aid for a burn. >> Cool with clean water
+X: Sales 12,000 FCFA, costs 7,500 FCFA. Profit? >> 4,500 FCFA
+Q: Agro-processing | adds value to produce | destroys crops | stops farming | wastes food

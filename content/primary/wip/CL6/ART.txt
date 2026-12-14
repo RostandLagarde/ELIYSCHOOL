@@ -1,0 +1,331 @@
+# Class 6 Arts
+@W 1
+C: Drawing from observation means drawing what you really see: look carefully at shapes, proportions, light and shadow.
+E: Draw a still life of a calabash, a mango and a cup on a table.
+M: Look more than you draw.
+M: Start with light outline shapes.
+M: Compare sizes (proportion).
+X: What is drawing from observation? >> Drawing real objects by looking at them
+X: Why start with light lines? >> So they can be corrected easily
+X: What is proportion? >> The size of parts compared to each other
+Q: A drawing of objects arranged on a table is a | still life | portrait | landscape | mural
+@W 2
+C: Perspective: one-point (one vanishing point) and two-point (two vanishing points on the horizon) make drawings look three-dimensional.
+E: A house drawn at a corner uses two-point perspective.
+M: The horizon line is at eye level.
+M: Two-point perspective has two vanishing points.
+M: Vertical lines stay vertical.
+X: How many vanishing points in two-point perspective? >> Two
+X: Where are the vanishing points placed? >> On the horizon line
+X: Which kind of perspective suits a road going straight away? >> One-point perspective
+Q: In two-point perspective, vertical lines are | vertical | curved | horizontal | dotted
+@W 3
+C: Painting techniques: wash (thin layer), wet-on-wet (blending), dry brush (texture), stippling (dots) and impasto (thick paint).
+E: A sunset sky painted wet-on-wet so orange and red blend.
+M: Wash covers large areas with thin paint.
+M: Wet-on-wet blends colours.
+M: Dry brush gives texture.
+X: Which technique blends colours softly? >> Wet-on-wet
+X: Which technique uses dots of colour? >> Stippling
+X: What is a wash? >> A thin, transparent layer of paint
+Q: Painting with small dots is | stippling | washing | carving | weaving
+@W 4
+C: Portraiture is drawing or painting a person's face. The eyes are halfway down the head; the nose and mouth follow simple guidelines.
+E: Draw an oval, a vertical line in the middle and a horizontal line halfway for the eyes.
+M: Eyes are halfway down the head.
+M: The space between the eyes is about one eye wide.
+M: Ears are between eye level and nose level.
+X: Where are the eyes placed on the head? >> Halfway down
+X: What is a portrait? >> A picture of a person, especially the face
+X: Where are the ears placed? >> Between the eyes and the bottom of the nose
+Q: In a portrait the eyes are about | halfway down the head | at the top | at the chin | on the forehead
+@W 5
+C: Composition is arranging elements in an artwork: balance, focal point, rule of thirds, contrast and unity.
+E: Place the main figure at a third line, with darker colours around to draw the eye.
+M: Have a clear focal point.
+M: Use balance and contrast.
+M: Avoid putting everything in the centre.
+X: What is a focal point? >> The main area that attracts attention
+X: Name two principles of composition. >> Balance, contrast (unity, rhythm)
+X: What is the rule of thirds? >> Placing key elements along lines dividing the picture in thirds
+Q: The main area of interest in an artwork is the | focal point | border | frame | signature
+@W 6
+C: Personal style is the special way an artist works: favourite subjects, colours, techniques and materials.
+E: An artist who always paints market women with bright colours and bold outlines.
+M: Experiment with different styles.
+M: Develop your own way.
+M: Learn from other artists without copying.
+X: What is personal style? >> An artist's special way of creating
+X: Give two things that show an artist's style. >> Subjects, colours (techniques, materials)
+X: Why should you not copy another artist's work? >> It is not your own and is unfair
+Q: An artist's special way of working is their | style | price | address | age
+@W 7
+C: Music theory review: staff, clefs, note values (semibreve 4, minim 2, crotchet 1, quaver ½), time signatures and rests.
+E: In 4/4 a bar can contain: minim + crotchet + two quavers = 4 beats.
+M: Semibreve 4 beats, minim 2, crotchet 1, quaver ½.
+M: Treble clef lines E G B D F; spaces F A C E.
+M: Rests show silence.
+X: How many beats does a minim have? >> Two
+X: How many quavers equal one crotchet? >> Two
+X: Name the notes on the treble staff spaces. >> F A C E
+Q: A semibreve has | 4 beats | 2 beats | 1 beat | ½ beat
+@W 8
+C: Ensemble playing is making music together on instruments: keep time, listen to others and follow the leader.
+E: A school band with drums, shakers, recorders and balafon.
+M: Keep a steady beat.
+M: Listen to the whole group.
+M: Watch the leader for starts and stops.
+X: What is an ensemble? >> A group of musicians performing together
+X: Name three instruments for a school band. >> Drum, shaker, recorder (balafon, xylophone)
+X: Why listen to others in an ensemble? >> To keep together and in balance
+Q: A group of musicians playing together is | an ensemble | a solo | a sculpture | a mural
+@W 9
+C: Choir singing: voices are grouped as soprano (high female), alto (low female), tenor (high male) and bass (low male). Children sing soprano and alto parts.
+E: The choir sings the school song in two parts: soprano and alto.
+M: Warm up the voice.
+M: Breathe at phrase ends.
+M: Blend with your section.
+X: Name the four choir voice parts. >> Soprano, alto, tenor, bass
+X: Which is the highest voice? >> Soprano
+X: Why warm up before singing? >> To prepare the voice
+Q: The lowest male voice is | bass | soprano | alto | tenor
+@W 10
+C: Musical composition: create an 8-bar melody with a clear beginning and ending, using a scale, rhythm and repetition.
+E: Phrase A (4 bars) + Phrase B (4 bars), ending on doh.
+M: Use phrases of equal length.
+M: Repeat ideas to make melodies memorable.
+M: End on doh.
+X: How many beats are in 8 bars of 3/4? >> 24
+X: Why repeat parts of a melody? >> To make it memorable
+X: On which note should the melody end? >> Doh
+Q: A short musical idea in a melody is a | phrase | chapter | stanza | frame
+@W 11
+C: Music of Cameroon and Africa: Makossa, Bikutsi, Assiko, Njang, Mangambeu; African styles such as Highlife, Afrobeat and Soukous. African music uses call-and-response and drums.
+E: Manu Dibango made Makossa famous internationally with "Soul Makossa" (1972).
+M: Cameroon has many music styles.
+M: African music often uses call-and-response.
+M: Drums are central in African music.
+X: Name three Cameroonian music styles. >> Makossa, Bikutsi, Assiko (Njang, Mangambeu)
+X: Name one African music style from another country. >> Highlife / Afrobeat / Soukous
+X: Which Cameroonian musician made Makossa famous worldwide? >> Manu Dibango
+Q: "Soul Makossa" was recorded by | Manu Dibango | a Nigerian band | Mozart | a choir in Paris
+@W 13
+C: Directing: the director guides actors on movement, voice and emotion, and makes decisions about staging so the play tells its story clearly.
+E: The director tells an actor to move downstage and speak louder.
+M: The director leads rehearsals.
+M: Downstage is nearest the audience.
+M: Give clear, kind instructions.
+X: What does a director do? >> Guides actors and stages the play
+X: Which part of the stage is nearest the audience? >> Downstage
+X: Give one quality of a good director. >> Clear / organised / patient
+Q: The part of the stage nearest the audience is | downstage | upstage | backstage | offstage
+@W 14
+C: Playwriting: create characters, a setting, a conflict and a resolution, and write dialogue with stage directions.
+E: Play about a girl who wants to go to school but must help at the market; the conflict is resolved when her mother agrees.
+M: A play needs conflict.
+M: Dialogue moves the story.
+M: Stage directions go in brackets.
+X: What is a conflict in a play? >> The problem the characters face
+X: What is a resolution? >> How the problem is solved
+X: Write one line of dialogue with a stage direction. >> MAMA: (smiling) You may go to school.
+Q: The problem in a play is the | conflict | costume | curtain | audience
+@W 15
+C: Traditional dance: learn and perform dances from different regions with correct steps, costume and music.
+E: Njang dance from the North West, Bikutsi from the Centre, Assiko from the Littoral.
+M: Respect the meaning of traditional dances.
+M: Wear suitable costumes.
+M: Follow the drum rhythm.
+X: Name a traditional dance and its region. >> Bikutsi – Centre (Njang – North West)
+X: Why are traditional dances important? >> They preserve culture and history
+X: What guides dancers in traditional dance? >> The drum rhythm
+Q: Traditional dances help to | preserve culture | destroy history | stop music | end festivals
+@W 16
+C: Contemporary dance is modern, creative dance that mixes styles and expresses ideas and feelings through free movement.
+E: A dance about the water cycle: low movements for water, rising for evaporation, falling for rain.
+M: Contemporary dance expresses ideas.
+M: Use levels, speed and space.
+M: Be creative.
+X: What is contemporary dance? >> Modern creative dance expressing ideas and feelings
+X: Name three elements used in dance. >> Levels, speed, space (direction, energy)
+X: Suggest a theme for a contemporary dance. >> Any (peace, rain, growth)
+Q: Contemporary dance is | modern and creative | only traditional | without movement | only singing
+@W 17
+C: Stagecraft is the technical side of a show: set design, lighting, sound, props, costumes and stage management.
+E: A stage manager makes sure props are ready and actors enter on time.
+M: Stagecraft supports the actors.
+M: The stage manager runs the show backstage.
+M: Safety first with lights and cables.
+X: Name three areas of stagecraft. >> Set, lighting, sound (props, costumes)
+X: What does a stage manager do? >> Organises everything backstage during the show
+X: Give one safety rule backstage. >> Tape down cables / keep exits clear
+Q: The person who runs the show backstage is the | stage manager | audience | ticket buyer | critic
+@W 18
+C: Graduation performance planning: choose items, assign roles, make a timetable for rehearsals and prepare materials.
+E: Items: welcome song, drama, dance, poem, farewell song.
+M: Plan the programme early.
+M: Share roles fairly.
+M: Make a rehearsal schedule.
+X: Name three items for a graduation show. >> Song, drama, dance (poem, speech)
+X: Why make a rehearsal schedule? >> To be ready on time
+X: Name two roles in organising a show. >> Director, stage manager (MC, costume team)
+Q: A list of the items in a show is the | programme | budget | menu | score sheet
+@W 19
+C: The arts assessment includes practical work (drawing, painting, music, drama, dance) and written questions on art terms and culture.
+E: Practical: draw a still life; written: name the primary colours.
+M: Prepare your portfolio.
+M: Learn key art terms.
+M: Practise practical skills.
+X: Name the two parts of the arts assessment. >> Practical and written
+X: Name the primary colours. >> Red, yellow, blue
+X: Give one practical task that may be tested. >> Drawing / singing / dancing
+Q: The primary colours are | red, yellow, blue | green, orange, purple | black, white, grey | pink, brown, gold
+@W 20
+C: Drawing practice: still life, figure, perspective and shading under time.
+E: 30-minute still life with shading.
+M: Plan the layout on the page.
+M: Draw light, then add tone.
+M: Finish within time.
+X: What should you do first in a timed drawing? >> Plan the layout with light lines
+X: Name two shading methods. >> Hatching, cross-hatching (blending, stippling)
+X: Where is the darkest tone on an object? >> Away from the light (in the shadow)
+Q: Shading with crossed lines is | cross-hatching | stippling | washing | tracing
+@W 21
+C: Music practice: rhythm clapping, sight singing, note values and singing set songs.
+E: Clap: crotchet, crotchet, minim | quaver quaver, crotchet, minim.
+M: Count beats while clapping.
+M: Sing with correct pitch.
+M: Know note values.
+X: How many beats in: crotchet + crotchet + minim? >> 4
+X: How many beats in a dotted minim? >> 3
+X: Sing the sol-fa scale. >> Doh ray me fah soh lah te doh
+Q: A dotted minim has | 3 beats | 2 beats | 4 beats | 1 beat
+@W 22
+C: Portfolio preparation: select your best art pieces, mount them neatly and label each with title, date and medium.
+E: Portfolio: still life, portrait, landscape, poster design and a music composition.
+M: Choose your best work.
+M: Label title, date and medium.
+M: Keep work flat and clean.
+X: What three things should a label show? >> Title, date, medium
+X: What is a medium in art? >> The material used (pencil, paint, clay)
+X: Why keep work flat and clean? >> To protect it and present it well
+Q: The material used for an artwork is its | medium | title | frame | price
+@W 23
+C: Written questions on arts: colours, art terms, music theory, Cameroonian culture and drama vocabulary.
+E: "What are complementary colours?" "Name a Cameroonian dance."
+M: Learn definitions.
+M: Give examples.
+M: Write clearly.
+X: Give the complementary colour of red. >> Green
+X: What is a mime? >> Acting without words
+X: How many lines are on a music staff? >> Five
+Q: Acting without words is | mime | choir | portrait | collage
+@W 25
+C: A school mural: plan a theme, design to scale, transfer with a grid and paint as a team.
+E: Theme: "Our school, our future" with pupils reading and planting trees.
+M: Choose a meaningful theme.
+M: Use a grid to enlarge the design.
+M: Work as a team.
+X: Why use a grid to transfer a mural? >> To enlarge the design accurately
+X: Suggest a theme for a school mural. >> Any (unity, education, environment)
+X: Give one rule when painting a mural. >> Get permission / protect the floor / work as a team
+Q: A mural is painted on a | wall | sheet of paper only | plate | shoe
+@W 26
+C: A graduation banner: design lettering, colours and images for "Class 6 Graduation" and make it with paint or fabric.
+E: Banner with the school logo, year and bold lettering.
+M: Lettering must be large and readable.
+M: Use contrasting colours.
+M: Plan spacing before painting.
+X: Why use contrasting colours on a banner? >> So it can be read from far
+X: What information should a graduation banner show? >> School name, class, year
+X: Why plan spacing of letters? >> So letters fit evenly
+Q: Banner lettering should be | large and readable | tiny | faint | upside down
+@W 27
+C: Graduation songs: learn and rehearse songs of thanks and farewell, with harmony and actions.
+E: A farewell song thanking teachers and parents.
+M: Learn the words well.
+M: Sing with expression.
+M: Keep together with the group.
+X: Why sing with expression? >> To show the feeling of the song
+X: Give one theme for a graduation song. >> Thanks / farewell / future
+X: What is harmony? >> Different notes sung together that sound pleasant
+Q: Different notes sung together pleasantly is | harmony | silence | rhythm only | a solo
+@W 28
+C: Graduation drama: a short play about the pupils' journey through primary school, rehearsed and staged.
+E: Scenes: first day in Class 1, exams, sports day, graduation.
+M: Each scene shows one moment.
+M: Speak loudly and clearly.
+M: Use simple costumes and props.
+X: What could a graduation play be about? >> Our journey through primary school (any)
+X: Why speak loudly on stage? >> So the audience can hear
+X: Name one simple prop for a school scene. >> School bag / book / chalk
+Q: On stage actors should speak | loudly and clearly | softly to themselves | facing the wall | never
+@W 29
+C: Graduation dance: a group dance combining traditional and contemporary moves, in formations.
+E: Start in two lines, move into a circle, end in a V-shape.
+M: Use clear formations.
+M: Keep in time with the music.
+M: Smile and perform confidently.
+X: What is a formation in dance? >> The pattern dancers make on stage
+X: Name two formations. >> Line, circle (V-shape, diagonal)
+X: Why rehearse formations? >> So dancers move to the right places together
+Q: Dancers standing in a ring form a | circle formation | line formation | square | stage
+@W 30
+C: Programme design: design the printed programme for the graduation with order of items, names and decoration.
+E: Cover page with the school name; inside: welcome, anthem, songs, speeches, awards, closing.
+M: List items in order.
+M: Spell names correctly.
+M: Design an attractive cover.
+X: Name the first item usually on a programme. >> Welcome / national anthem / prayer
+X: Why spell names correctly? >> Out of respect and accuracy
+X: What goes on the cover? >> School name, event, date
+Q: The order of items at a ceremony is shown on the | programme | invoice | timetable for buses | map
+@W 31
+C: Dress rehearsal: run the whole show in costume, with props, lights and timing, exactly as on the day.
+E: Time each item and fix problems found.
+M: Rehearse as on the real day.
+M: Check costumes and props.
+M: Time each item.
+X: What is a dress rehearsal? >> A full practice in costume as on the real day
+X: Why time each item? >> So the show finishes on time
+X: Give one problem a dress rehearsal can reveal. >> Missing props / late entrances
+Q: The final full practice in costume is the | dress rehearsal | audition | interval | applause
+@W 32
+C: Art exhibition: hang the year's best work, with labels, and guide visitors.
+E: Exhibition of portraits, landscapes, sculptures and banners in the hall.
+M: Hang work at eye level.
+M: Label every artwork.
+M: Explain your work politely.
+X: At what height should art be hung? >> Eye level
+X: What does an artwork label show? >> Title, artist, medium
+X: How should you explain your work to visitors? >> Clearly and politely
+Q: Artworks should be hung at | eye level | the ceiling | the floor | behind doors
+@W 33
+C: Graduation show: perform songs, drama and dance confidently for parents and guests.
+E: The show follows the printed programme with an MC introducing each item.
+M: Be on time and ready.
+M: Perform with confidence.
+M: Respect the audience.
+X: What does an MC do? >> Introduces items and guides the event
+X: Give one way to calm nerves before performing. >> Deep breathing / practice
+X: How should performers thank the audience? >> Bow / say thank you
+Q: The person who introduces items at an event is the | MC | judge | goalkeeper | cashier
+@W 34
+C: Reflection on the arts: think about your growth, favourite activities and how arts can be part of your future.
+E: "I improved in drawing portraits; I want to join the secondary school choir."
+M: Name your strengths.
+M: Name what to improve.
+M: Plan to continue arts.
+X: Name one arts skill you improved this year. >> Any
+X: Name one way to continue arts in secondary school. >> Join a club / choir / drama group
+X: Why reflect on your work? >> To see progress and plan
+Q: Reflection helps you to | see your progress | forget your work | stop creating | ignore feedback
+@W 35
+C: Review of primary arts: drawing, painting, perspective, colour, music theory, Cameroonian music and dance, drama and stagecraft.
+E: Primary colours, complementary colours, FACE/EGBDF, note values, Makossa, Bikutsi, downstage.
+M: Primary colours: red, yellow, blue.
+M: Semibreve 4, minim 2, crotchet 1 beat.
+M: Downstage is nearest the audience.
+X: How many beats does a crotchet have? >> One
+X: Name a Cameroonian music style. >> Makossa / Bikutsi / Assiko / Njang
+X: What is the complementary colour of orange? >> Blue
+Q: A crotchet has | 1 beat | 4 beats | 2 beats | ½ beat
