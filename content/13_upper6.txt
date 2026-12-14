@@ -1,0 +1,721 @@
+@SUBJECT u6_math | UPPER_SIXTH | Mathematics (0765) | math | Integration techniques, differential equations, vectors, statistics & mechanics. | GCE A-Level Exam
+@LESSON Integration techniques | 35
+OBJ: Integrate by substitution, by parts and with partial fractions
+CONCEPT:
+Standard: ∫eˣ dx = eˣ + C; ∫1/x dx = ln|x| + C; ∫sin x dx = −cos x + C; ∫cos x dx = sin x + C; ∫f′(x)/f(x) dx = ln|f(x)| + C.
+By parts: ∫u dv = uv − ∫v du (choose u by LIATE: Log, Inverse trig, Algebraic, Trig, Exponential).
+Substitution: change variable and limits. Partial fractions for rational functions.
+Volume of revolution about x-axis: V = π∫y² dx.
+EXAMPLE:
+∫x eˣ dx: u = x, dv = eˣ dx → x eˣ − ∫eˣ dx = eˣ(x − 1) + C.
+∫2x/(x² + 3) dx = ln(x² + 3) + C.
+KEY: Change limits when substituting in definite integrals.
+MEM: ∫u dv = uv − ∫v du; ∫f′/f = ln|f|; V = π∫y² dx.
+PQ: ∫ 1/(2x + 1) dx = ?
+PO: ln|2x + 1| + C | ½ ln|2x + 1| + C | 2 ln|2x + 1| + C | 1/(2x + 1)² + C
+PA: 1
+PE: Divide by the coefficient of x: ½ ln|2x + 1| + C.
+
+@LESSON First-order differential equations | 30
+OBJ: Solve separable differential equations
+CONCEPT:
+Separable form dy/dx = f(x)g(y) → ∫dy/g(y) = ∫f(x) dx. Use initial conditions to find C.
+Exponential growth/decay: dN/dt = kN → N = N₀e^(kt). Newton's law of cooling: dθ/dt = −k(θ − θₛ).
+EXAMPLE:
+dy/dx = 2xy, y = 3 when x = 0: ∫dy/y = ∫2x dx → ln y = x² + C → y = 3e^(x²).
+A population of 5 000 grows at a rate proportional to its size, doubling in 10 years: N = 5000e^(kt), k = ln2/10.
+KEY: Always include the constant immediately after integrating.
+MEM: dN/dt = kN → N = N₀e^(kt).
+PQ: Solve dy/dx = y with y(0) = 2.
+PO: y = 2eˣ | y = eˣ + 2 | y = 2x | y = e²ˣ
+PA: 0
+PE: ln y = x + C → y = Aeˣ; A = 2.
+
+@LESSON Probability distributions | 30
+OBJ: Use binomial and normal distributions
+CONCEPT:
+Binomial B(n, p): fixed n trials, two outcomes, constant p, independent. P(X = r) = ⁿCᵣ pʳ(1 − p)ⁿ⁻ʳ; mean np; variance np(1 − p).
+Normal N(μ, σ²): standardise Z = (X − μ)/σ and use tables. About 68% within 1σ, 95% within 2σ.
+Poisson Po(λ): P(X = r) = e^(−λ)λʳ/r!; mean = variance = λ.
+EXAMPLE:
+10% of mangoes are bad. In a box of 5, P(exactly 1 bad) = 5 × 0.1 × 0.9⁴ ≈ 0.328.
+Heights ~ N(165, 25): P(X > 175) = P(Z > 2) ≈ 0.0228.
+KEY: Check conditions before choosing a distribution.
+MEM: Binomial mean np, var np(1−p); Z = (X − μ)/σ; Poisson mean = var = λ.
+PQ: X ~ B(20, 0.3). Mean of X?
+PO: 3 | 6 | 4.2 | 14
+PA: 1
+PE: np = 20 × 0.3 = 6.
+
+@LESSON Projectiles and friction | 30
+OBJ: Solve projectile and inclined-plane problems
+CONCEPT:
+Projectile at speed u, angle θ: horizontal ux = u cos θ (constant); vertical uy = u sin θ, a = −g. Time of flight T = 2u sin θ/g; max height H = u² sin²θ/2g; range R = u² sin 2θ/g (max at 45°).
+Friction: F ≤ μR; limiting friction F = μR. On a rough incline: resolve parallel and perpendicular to the plane.
+EXAMPLE:
+A ball kicked at 20 m/s at 30° (g = 10): T = 2 × 20 × 0.5/10 = 2 s; R = 400 × sin 60°/10 ≈ 34.6 m.
+KEY: Horizontal and vertical motions are independent.
+MEM: T = 2u sinθ/g; H = u²sin²θ/2g; R = u²sin2θ/g; F = μR.
+PQ: The maximum range of a projectile occurs at an angle of ...
+PO: 30° | 45° | 60° | 90°
+PA: 1
+PE: sin 2θ is maximum when 2θ = 90°.
+
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: Find ∫ x cos x dx.
+O: x sin x + cos x + C | x sin x − cos x + C | −x sin x + C | sin x + C
+A: 0
+S: u = x, dv = cos x dx → v = sin x.
+S: x sin x − ∫sin x dx = x sin x + cos x + C.
+TIP: LIATE – algebraic before trig.
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: Z = (X − 50)/5. Find Z when X = 60.
+O: 1 | 2 | 10 | 0.5
+A: 1
+S: (60 − 50)/5 = 2.
+TIP: Z counts standard deviations from the mean.
+@Q GCE_A_LEVEL | A-Level style | Hard
+T: A 4 kg block rests on a rough horizontal surface (μ = 0.25, g = 10). Minimum horizontal force to move it?
+O: 1 N | 10 N | 16 N | 40 N
+A: 1
+S: R = mg = 40 N.
+S: F = μR = 0.25 × 40 = 10 N.
+TIP: Limiting friction = μR.
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: For a Poisson distribution with mean 3, the variance is ...
+O: 3 | 9 | √3 | 1.5
+A: 0
+S: Poisson: mean = variance.
+TIP: Useful check for Poisson suitability.
+
+@SUBJECT u6_fmath | UPPER_SIXTH | Further Math (0775) | math | Hyperbolic functions, further calculus, groups, polar coordinates. | GCE A-Level Exam
+@LESSON Hyperbolic functions | 30
+OBJ: Define and use sinh, cosh and tanh
+CONCEPT:
+sinh x = (eˣ − e⁻ˣ)/2; cosh x = (eˣ + e⁻ˣ)/2; tanh x = sinh x / cosh x.
+Identity: cosh²x − sinh²x = 1 (Osborn's rule: change sign of products of two sinh terms from trig identities).
+Derivatives: d(sinh x)/dx = cosh x; d(cosh x)/dx = sinh x. Inverses: arsinh x = ln(x + √(x² + 1)).
+EXAMPLE:
+Solve cosh x = 5/4: eˣ + e⁻ˣ = 5/2 → 2e²ˣ − 5eˣ + 2 = 0 → eˣ = 2 or 1/2 → x = ±ln 2.
+KEY: cosh x ≥ 1 for all real x.
+MEM: cosh²x − sinh²x = 1; d(sinh) = cosh; d(cosh) = sinh.
+PQ: cosh 0 = ?
+PO: 0 | 1 | e | undefined
+PA: 1
+PE: (1 + 1)/2 = 1.
+
+@LESSON Groups | 25
+OBJ: Test group axioms
+CONCEPT:
+A group (G, ∗) satisfies: closure, associativity, identity element, inverse for every element. Abelian if commutative.
+Order of a group = number of elements; order of an element a = smallest n with aⁿ = e. Lagrange's theorem: the order of a subgroup divides the order of the group.
+EXAMPLE:
+{1, −1, i, −i} under multiplication is a cyclic group of order 4 generated by i.
+KEY: Check all four axioms; closure is often shown with a Cayley table.
+MEM: Closure, Associativity, Identity, Inverse (CAII).
+PQ: The identity element of (ℤ, +) is ...
+PO: 1 | 0 | −1 | none
+PA: 1
+PE: a + 0 = a.
+
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: Which identity is correct?
+O: cosh²x + sinh²x = 1 | cosh²x − sinh²x = 1 | sinh²x − cosh²x = 1 | cosh x = 1/sinh x
+A: 1
+S: From definitions: cosh²x − sinh²x = 1.
+TIP: Osborn's rule from cos²+sin²=1.
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: A group has order 12. A possible order of a subgroup is ...
+O: 5 | 7 | 6 | 8
+A: 2
+S: Lagrange: subgroup order divides 12.
+TIP: Divisors: 1, 2, 3, 4, 6, 12.
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: The polar equation r = 2 represents ...
+O: a line | a circle of radius 2 | a spiral | a cardioid
+A: 1
+S: Constant distance 2 from the pole.
+TIP: r = aθ is a spiral.
+
+@SUBJECT u6_phys | UPPER_SIXTH | Physics (0780) | phys | Fields, capacitance, electromagnetism, oscillations, quantum & nuclear. | GCE A-Level Exam
+@LESSON Simple harmonic motion | 30
+OBJ: Describe and analyse SHM
+CONCEPT:
+SHM: acceleration ∝ displacement and directed towards equilibrium: a = −ω²x.
+x = A cos ωt; v = ±ω√(A² − x²); vmax = ωA; amax = ω²A.
+Pendulum: T = 2π√(l/g). Mass–spring: T = 2π√(m/k).
+Energy: total E = ½mω²A², interchanging KE and PE. Damping reduces amplitude; resonance at natural frequency (bridges, radio tuning).
+EXAMPLE:
+A pendulum 1.0 m long (g = 9.8): T = 2π√(1/9.8) ≈ 2.0 s.
+KEY: Period of SHM is independent of amplitude.
+MEM: a = −ω²x; T = 2π√(l/g); T = 2π√(m/k); vmax = ωA.
+PQ: Quadrupling the length of a pendulum makes its period ...
+PO: double | quadruple | half | unchanged
+PA: 0
+PE: T ∝ √l → √4 = 2.
+
+@LESSON Capacitors | 30
+OBJ: Use capacitance, energy and RC time constants
+CONCEPT:
+C = Q/V (farads). Energy stored W = ½QV = ½CV². Parallel: C = C₁ + C₂; series: 1/C = 1/C₁ + 1/C₂.
+Discharge: Q = Q₀e^(−t/RC); time constant τ = RC (charge falls to 37%).
+Parallel-plate: C = ε₀εᵣA/d.
+EXAMPLE:
+A 100 μF capacitor charged to 12 V stores ½ × 100 × 10⁻⁶ × 144 = 7.2 × 10⁻³ J.
+KEY: Capacitor rules are the opposite of resistor rules.
+MEM: C = Q/V; W = ½CV²; τ = RC.
+PQ: Time constant of a 2 μF capacitor with a 500 kΩ resistor?
+PO: 1 s | 0.1 s | 10 s | 250 s
+PA: 0
+PE: τ = 500 000 × 2 × 10⁻⁶ = 1 s.
+
+@LESSON Quantum physics: photoelectric effect | 30
+OBJ: Explain the photoelectric effect and wave–particle duality
+CONCEPT:
+Light consists of photons, E = hf (h = 6.63 × 10⁻³⁴ J s).
+Einstein's equation: hf = φ + ½mv²max, where φ is the work function. Threshold frequency f₀ = φ/h. Intensity increases number of electrons, not their energy.
+De Broglie wavelength λ = h/p = h/mv (electron diffraction shows matter waves).
+Energy levels: photon emitted when an electron falls: hf = E₁ − E₂ (line spectra).
+EXAMPLE:
+Photons of 5.0 eV on a metal with φ = 2.0 eV → KEmax = 3.0 eV.
+KEY: Below threshold frequency, no emission however bright the light.
+MEM: E = hf; hf = φ + KEmax; λ = h/p; 1 eV = 1.6 × 10⁻¹⁹ J.
+PQ: Increasing the intensity of light above threshold increases ...
+PO: maximum KE of electrons | number of electrons emitted | work function | threshold frequency
+PA: 1
+PE: More photons → more electrons, same max KE.
+
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: Energy of a photon of frequency 5 × 10¹⁴ Hz? (h = 6.6 × 10⁻³⁴ J s)
+O: 3.3 × 10⁻¹⁹ J | 1.3 × 10⁻⁴⁸ J | 3.3 × 10⁻²⁰ J | 6.6 × 10⁻¹⁹ J
+A: 0
+S: E = hf = 6.6 × 10⁻³⁴ × 5 × 10¹⁴.
+S: = 3.3 × 10⁻¹⁹ J.
+TIP: Keep track of powers of ten.
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: Two 4 μF capacitors in series have total capacitance ...
+O: 8 μF | 2 μF | 4 μF | 16 μF
+A: 1
+S: 1/C = 1/4 + 1/4 = 1/2 → C = 2 μF.
+TIP: Series capacitors combine like parallel resistors.
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: In SHM, velocity is maximum at ...
+O: maximum displacement | the equilibrium position | half amplitude | the turning points
+A: 1
+S: v = ω√(A² − x²) is largest when x = 0.
+TIP: Acceleration is zero there.
+
+@SUBJECT u6_chem | UPPER_SIXTH | Chemistry (0715) | chem | Transition metals, electrochemistry, acids & bases, organic synthesis & analysis. | GCE A-Level Exam
+@LESSON Acids, bases and buffers | 30
+OBJ: Calculate pH and explain buffer action
+CONCEPT:
+Brønsted–Lowry: acid = proton donor; base = proton acceptor. pH = −log[H⁺]. Kw = [H⁺][OH⁻] = 1 × 10⁻¹⁴ at 25 °C.
+Weak acid: Ka = [H⁺][A⁻]/[HA]; [H⁺] ≈ √(Ka × c). pKa = −log Ka.
+Buffer: resists pH change on adding small amounts of acid/base (weak acid + its salt). pH = pKa + log([A⁻]/[HA]). Blood buffer: H₂CO₃/HCO₃⁻.
+EXAMPLE:
+0.01 M HCl: pH = 2. 0.1 M ethanoic acid (Ka = 1.8 × 10⁻⁵): [H⁺] = √(1.8 × 10⁻⁶) = 1.34 × 10⁻³ → pH ≈ 2.87.
+KEY: Strong acids ionise fully; weak acids partially.
+MEM: pH = −log[H⁺]; Kw = 10⁻¹⁴; pH = pKa + log([A⁻]/[HA]).
+PQ: pH of 0.001 M HCl?
+PO: 1 | 2 | 3 | 11
+PA: 2
+PE: [H⁺] = 10⁻³ → pH 3.
+
+@LESSON Electrochemistry | 30
+OBJ: Use standard electrode potentials
+CONCEPT:
+Standard electrode potential E° measured against the standard hydrogen electrode (0.00 V) at 298 K, 1 mol/dm³, 1 atm.
+Cell e.m.f. E°cell = E°(right/reduction) − E°(left/oxidation). A reaction is feasible if E°cell is positive.
+More negative E° → stronger reducing agent (e.g. Zn); more positive → stronger oxidising agent (e.g. F₂, MnO₄⁻).
+Faraday: Q = It; 1 F = 96 500 C/mol of electrons.
+EXAMPLE:
+Zn²⁺/Zn = −0.76 V, Cu²⁺/Cu = +0.34 V → Daniell cell e.m.f. = 0.34 − (−0.76) = 1.10 V.
+KEY: Electrons flow from the more negative electrode to the more positive.
+MEM: E°cell = E°reduction − E°oxidation; positive → feasible; Q = It; F = 96 500 C/mol.
+PQ: Mass of copper deposited by 2 A for 9 650 s? (Cu = 64, Cu²⁺)
+PO: 3.2 g | 6.4 g | 12.8 g | 64 g
+PA: 1
+PE: Q = 19 300 C = 0.2 mol e⁻ → 0.1 mol Cu = 6.4 g.
+
+@LESSON Transition metals | 25
+OBJ: Explain characteristic properties of d-block elements
+CONCEPT:
+Transition elements form at least one stable ion with a partially filled d subshell (Ti–Cu).
+Properties: variable oxidation states (Fe²⁺/Fe³⁺, Mn +2 to +7), coloured ions (d–d splitting by ligands), complex ions (ligands donate lone pairs: H₂O, NH₃, Cl⁻, CN⁻), catalytic activity (Fe in Haber, V₂O₅ in Contact process, Ni in hydrogenation).
+EXAMPLE:
+[Cu(H₂O)₆]²⁺ (pale blue) + excess NH₃ → [Cu(NH₃)₄(H₂O)₂]²⁺ (deep blue) – ligand exchange.
+KEY: Zn and Sc are d-block but not transition elements (Zn²⁺ 3d¹⁰, Sc³⁺ 3d⁰).
+MEM: Variable oxidation states, coloured ions, complexes, catalysts.
+PQ: Which is NOT a transition element?
+PO: Iron | Copper | Zinc | Chromium
+PA: 2
+PE: Zn²⁺ has a full 3d¹⁰ subshell.
+
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: The catalyst used in the Contact process is ...
+O: Iron | Vanadium(V) oxide | Nickel | Platinum
+A: 1
+S: V₂O₅ catalyses 2SO₂ + O₂ ⇌ 2SO₃.
+TIP: Iron – Haber process.
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: pH of 0.01 M NaOH at 25 °C?
+O: 2 | 10 | 12 | 14
+A: 2
+S: [OH⁻] = 10⁻² → pOH = 2.
+S: pH = 14 − 2 = 12.
+TIP: pH + pOH = 14.
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: A Brønsted–Lowry acid is a ...
+O: proton acceptor | proton donor | electron pair donor | hydroxide donor
+A: 1
+S: Acids donate H⁺.
+TIP: Lewis acids accept electron pairs.
+
+@SUBJECT u6_bio | UPPER_SIXTH | Biology (0710) | bio | Energetics, genetics & evolution, ecology, control & coordination. | GCE A-Level Exam
+@LESSON Photosynthesis and respiration in detail | 35
+OBJ: Outline the stages of photosynthesis and respiration
+CONCEPT:
+Photosynthesis: light-dependent reactions (thylakoids) – photolysis of water, O₂ released, ATP and reduced NADP produced. Light-independent (Calvin cycle, stroma): CO₂ fixed by RuBisCO with RuBP → GP → triose phosphate → glucose.
+Respiration: glycolysis (cytoplasm, glucose → 2 pyruvate, net 2 ATP) → link reaction → Krebs cycle (mitochondrial matrix) → oxidative phosphorylation (electron transport chain, inner membrane, chemiosmosis, ~32 ATP). Oxygen is the final electron acceptor.
+EXAMPLE:
+C4 plants like maize and sugarcane, common in Cameroon, concentrate CO₂ and photosynthesise efficiently in hot conditions.
+KEY: ATP synthase uses the proton gradient (chemiosmosis).
+MEM: Calvin cycle: RuBP + CO₂ → GP → TP. Respiration: glycolysis → link → Krebs → ETC.
+PQ: Where does the Krebs cycle take place?
+PO: Cytoplasm | Mitochondrial matrix | Thylakoid | Stroma
+PA: 1
+PE: In the matrix of mitochondria.
+
+@LESSON Population genetics and evolution | 30
+OBJ: Apply the Hardy–Weinberg principle and explain speciation
+CONCEPT:
+Hardy–Weinberg: p + q = 1; p² + 2pq + q² = 1 (p = dominant allele frequency, q = recessive). Assumes large population, random mating, no mutation, selection or migration.
+Natural selection: variation → overproduction → struggle → survival of the fittest → inheritance. Types: stabilising, directional, disruptive.
+Speciation: allopatric (geographical isolation) and sympatric (reproductive isolation in the same area). The cichlid fish of Lake Barombi Mbo in Cameroon are a classic example of sympatric speciation.
+EXAMPLE:
+If 16% of a population is homozygous recessive: q² = 0.16 → q = 0.4, p = 0.6; carriers 2pq = 0.48.
+KEY: The sickle-cell allele persists where malaria is common (heterozygote advantage).
+MEM: p + q = 1; p² + 2pq + q² = 1.
+PQ: If q = 0.3, the frequency of heterozygotes is ...
+PO: 0.09 | 0.21 | 0.42 | 0.49
+PA: 2
+PE: p = 0.7; 2pq = 2 × 0.7 × 0.3 = 0.42.
+
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: The enzyme that fixes CO₂ in the Calvin cycle is ...
+O: ATP synthase | RuBisCO | amylase | DNA polymerase
+A: 1
+S: RuBisCO combines CO₂ with RuBP.
+TIP: Most abundant enzyme on Earth.
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: The final electron acceptor in aerobic respiration is ...
+O: NAD | oxygen | carbon dioxide | pyruvate
+A: 1
+S: Oxygen combines with electrons and H⁺ to form water.
+TIP: No oxygen → ETC stops.
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: Speciation caused by a geographical barrier is ...
+O: sympatric | allopatric | artificial | convergent
+A: 1
+S: Populations separated physically diverge.
+TIP: Allo = other (place).
+
+@SUBJECT u6_cs | UPPER_SIXTH | Computer Science (0795) | ict | Networks & protocols, databases & SQL, OS, programming paradigms & AI. | GCE A-Level Exam
+@LESSON Networking protocols and the TCP/IP model | 30
+OBJ: Describe TCP/IP layers and common protocols
+CONCEPT:
+TCP/IP layers: Application (HTTP/HTTPS, FTP, SMTP, DNS), Transport (TCP – reliable, connection-oriented; UDP – fast, connectionless), Internet (IP addressing, routing), Link (Ethernet, Wi-Fi).
+Packet switching: data split into packets with headers, routed independently, reassembled.
+IPv4 32-bit (e.g. 192.168.43.1); IPv6 128-bit. Public-key cryptography: encrypt with the public key, decrypt with the private key; key exchange (Diffie–Hellman/ECDH) agrees a shared secret.
+EXAMPLE:
+ELIYSCHOOL's Study Hub opens TCP sockets between phones on a hotspot and uses ECDH plus AES-GCM so messages can't be read by others on the network.
+KEY: DNS translates domain names to IP addresses.
+MEM: Application, Transport, Internet, Link. TCP reliable; UDP fast.
+PQ: Which protocol translates domain names into IP addresses?
+PO: HTTP | DNS | FTP | SMTP
+PA: 1
+PE: Domain Name System.
+
+@LESSON Relational databases and normalisation | 30
+OBJ: Normalise tables and write SQL
+CONCEPT:
+1NF: atomic values, no repeating groups. 2NF: 1NF + no partial dependency on part of a composite key. 3NF: 2NF + no transitive dependency (non-key → non-key).
+SQL: SELECT … FROM … WHERE … ORDER BY; JOIN tables on keys; INSERT, UPDATE, DELETE; aggregate COUNT, SUM, AVG with GROUP BY.
+Referential integrity: foreign keys must match existing primary keys.
+EXAMPLE:
+SELECT Subject.name, COUNT(Lesson.id) FROM Subject JOIN Lesson ON Lesson.subjectId = Subject.id GROUP BY Subject.name;
+KEY: Normalisation reduces redundancy and update anomalies.
+MEM: 1NF atomic; 2NF no partial dependency; 3NF no transitive dependency.
+PQ: Which SQL clause groups rows for aggregate functions?
+PO: ORDER BY | GROUP BY | WHERE | HAVING
+PA: 1
+PE: GROUP BY groups rows; HAVING filters groups.
+
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: Which transport protocol guarantees delivery and order?
+O: UDP | TCP | IP | ARP
+A: 1
+S: TCP uses acknowledgements and sequence numbers.
+TIP: UDP is used for streaming/voice.
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: An IPv4 address is how many bits long?
+O: 16 | 32 | 64 | 128
+A: 1
+S: Four 8-bit octets = 32 bits.
+TIP: IPv6 = 128 bits.
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: In public-key encryption, a message encrypted with Ada's public key is decrypted with ...
+O: Ada's public key | Ada's private key | the sender's private key | any key
+A: 1
+S: Only the matching private key can decrypt.
+TIP: Signatures use the private key to sign.
+
+@SUBJECT u6_econ | UPPER_SIXTH | Economics (0725) | econ | Macroeconomics: income determination, money, inflation, unemployment, trade & development. | GCE A-Level Exam
+@LESSON Keynesian income determination and the multiplier | 30
+OBJ: Use aggregate demand and the multiplier
+CONCEPT:
+Aggregate demand AD = C + I + G + (X − M). Equilibrium where planned expenditure = output (or injections = withdrawals: I + G + X = S + T + M).
+MPC + MPS = 1 (closed, no government). Multiplier k = 1/(1 − MPC) = 1/MPS (open economy: 1/(MPS + MPT + MPM)).
+Change in income = k × change in injection.
+EXAMPLE:
+MPC = 0.8 → k = 5. Government spends an extra 100 bn FCFA on roads → national income rises by up to 500 bn FCFA.
+KEY: Leakages (savings, taxes, imports) reduce the multiplier.
+MEM: k = 1/(1 − MPC); ΔY = k × ΔJ.
+PQ: If MPS = 0.25, the multiplier is ...
+PO: 0.25 | 4 | 1.33 | 25
+PA: 1
+PE: 1/0.25 = 4.
+
+@LESSON Economic development and the CFA franc zone | 30
+OBJ: Discuss development indicators and monetary integration
+CONCEPT:
+Growth = increase in real GDP; development = improved living standards (HDI combines life expectancy, education, income per head).
+Obstacles in Cameroon/Africa: dependence on primary exports, poor infrastructure, corruption, debt, low human capital, insecurity.
+The CFA franc (CEMAC) is pegged to the euro (655.957 FCFA = €1). Advantages: price stability, low inflation, credibility. Disadvantages: loss of independent monetary policy, exchange rate may be overvalued.
+EXAMPLE:
+HIPC completion point (2006) cancelled much of Cameroon's external debt.
+KEY: HDI is a broader measure than GDP per capita.
+MEM: HDI = health + education + income. €1 = 655.957 FCFA.
+PQ: Which is NOT a component of the Human Development Index?
+PO: Life expectancy | Education | GNI per capita | Military spending
+PA: 3
+PE: HDI uses health, education and income.
+
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: Which is a withdrawal (leakage) from the circular flow?
+O: Investment | Exports | Savings | Government spending
+A: 2
+S: Savings leave the flow of spending.
+TIP: Withdrawals: S, T, M. Injections: I, G, X.
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: The Phillips curve shows a trade-off between ...
+O: growth and taxes | inflation and unemployment | exports and imports | savings and investment
+A: 1
+S: Lower unemployment tends to come with higher inflation (short run).
+TIP: Long-run Phillips curve is vertical.
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: The CFA franc is pegged to the ...
+O: US dollar | euro | British pound | Chinese yuan
+A: 1
+S: Fixed parity with the euro.
+TIP: 655.957 FCFA = €1.
+
+@SUBJECT u6_geo | UPPER_SIXTH | Geography (0750) | geo | Economic geography, urbanisation, environmental management & Cameroon studies. | GCE A-Level Exam
+@LESSON Urbanisation in Cameroon | 30
+OBJ: Explain urban growth and its problems
+CONCEPT:
+Over half of Cameroonians live in towns. Douala (economic capital) and Yaoundé (political capital) are primate cities.
+Causes: rural-urban migration (push: poverty, insecurity, lack of amenities; pull: jobs, schools, hospitals), natural increase.
+Problems: slums/unplanned settlements (e.g. on Douala's floodplains), unemployment, traffic congestion, waste, flooding, crime.
+Solutions: urban planning, decentralisation, rural development, affordable housing, waste management (HYSACAM).
+EXAMPLE:
+Unplanned settlements in Mabanda (Douala) flood regularly because they are built on wetlands.
+KEY: Urban primacy concentrates investment in a few cities.
+MEM: Push + pull factors; Douala & Yaoundé primate cities.
+PQ: Which is a pull factor of migration to cities?
+PO: Land shortage in villages | Job opportunities in towns | Insecurity in villages | Poor rural roads
+PA: 1
+PE: Pull factors attract people to the destination.
+
+@LESSON Environmental management | 30
+OBJ: Evaluate environmental problems and management strategies
+CONCEPT:
+Issues: deforestation in the East and South (logging, agriculture), desertification in the Far North (overgrazing, drought, firewood), soil erosion in the Western Highlands, pollution (oil, plastics), climate change, loss of biodiversity.
+Management: Forestry Law (1994), community forests, protected areas, Green Sahel operation (tree planting in the north), REDD+, agroforestry, terracing and contour ploughing, environmental impact assessments.
+EXAMPLE:
+Operation Sahel Vert plants drought-resistant trees to halt desertification around Maroua.
+KEY: Sustainable development meets present needs without compromising future generations.
+MEM: Forestry Law 1994; Sahel Vert; sustainable development definition (Brundtland 1987).
+PQ: Desertification in the Far North is mainly caused by ...
+PO: heavy rainfall | overgrazing and drought | volcanic activity | mangrove planting
+PA: 1
+PE: Overgrazing, firewood cutting and drought degrade the land.
+
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: A city much larger than all others in a country is a ...
+O: satellite town | primate city | conurbation | new town
+A: 1
+S: Primate cities dominate the urban hierarchy.
+TIP: Douala and Yaoundé in Cameroon.
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: Contour ploughing helps to ...
+O: increase runoff | reduce soil erosion | drain swamps | increase salinity
+A: 1
+S: Furrows along contours slow water flow.
+TIP: Also terracing on steep slopes.
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: The Brundtland Report (1987) popularised the term ...
+O: globalisation | sustainable development | green revolution | urban sprawl
+A: 1
+S: "Our Common Future" defined sustainable development.
+TIP: Meet present needs without compromising future generations.
+
+@SUBJECT u6_hist | UPPER_SIXTH | History (0760) | history | Cameroon since 1961, African independence, Cold War & international relations. | GCE A-Level Exam
+@LESSON The Cold War and Africa | 30
+OBJ: Explain the Cold War and its effects on Africa
+CONCEPT:
+Cold War (1947–1991): ideological rivalry between USA (capitalism, NATO) and USSR (communism, Warsaw Pact). Features: arms race, proxy wars, space race.
+Africa: superpowers backed rival groups – Congo crisis (1960–65), Angola civil war, Ethiopia–Somalia. The Non-Aligned Movement (1961) tried to stay neutral.
+End: fall of the Berlin Wall (1989), collapse of the USSR (1991) – led to democratisation pressures in Africa (La Baule speech 1990).
+EXAMPLE:
+The 1990 wave of multipartyism in Cameroon followed the end of the Cold War and Mitterrand's La Baule speech.
+KEY: Proxy wars brought devastation to African states.
+MEM: Cold War 1947–1991; NAM 1961; Berlin Wall fell 1989; La Baule 1990.
+PQ: The Cold War ended with the collapse of the USSR in ...
+PO: 1989 | 1991 | 1975 | 2001
+PA: 1
+PE: The Soviet Union dissolved in December 1991.
+
+@LESSON Cameroon's foreign policy | 25
+OBJ: Describe principles and key events in Cameroon's foreign relations
+CONCEPT:
+Principles: non-alignment, peaceful coexistence, non-interference, respect for sovereignty, African unity, international cooperation.
+Membership: UN (1960), AU, Commonwealth (1995), Francophonie, CEMAC, ECCAS, Organisation of Islamic Cooperation.
+Bakassi dispute with Nigeria: ICJ judgement (10 October 2002) in Cameroon's favour; Greentree Agreement (2006); handover completed 2008.
+EXAMPLE:
+Cameroon's peaceful pursuit of Bakassi through the ICJ illustrates its policy of peaceful settlement of disputes.
+KEY: Cameroon is in both the Commonwealth and La Francophonie, reflecting its bilingual heritage.
+MEM: ICJ 2002; Greentree 2006; Bakassi handover 2008; Commonwealth 1995.
+PQ: The Greentree Agreement on Bakassi was signed in ...
+PO: 2002 | 2006 | 1995 | 2008
+PA: 1
+PE: June 2006, in New York.
+
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: The ICJ ruled on the Bakassi Peninsula in ...
+O: 1994 | 2002 | 2006 | 2008
+A: 1
+S: Judgement of 10 October 2002.
+TIP: Handover completed in 2008.
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: The Non-Aligned Movement was founded in ...
+O: 1945 | 1955 | 1961 | 1975
+A: 2
+S: Belgrade Conference, 1961.
+TIP: Bandung Conference (1955) laid the groundwork.
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: Which organisation did Cameroon join in 1995?
+O: United Nations | Commonwealth | OAU | CEMAC
+A: 1
+S: Cameroon became a Commonwealth member in 1995.
+TIP: UN membership 1960.
+
+@SUBJECT u6_lit | UPPER_SIXTH | Literature (0735) | lit | Set texts revision, unseen criticism, comparative essays & exam technique. | GCE A-Level Exam
+@LESSON Comparative essay technique | 30
+OBJ: Compare two texts effectively
+CONCEPT:
+Structure by theme, not text-by-text: each paragraph compares how both texts handle one aspect (theme, character, setting, style).
+Use comparative connectives: similarly, likewise, whereas, in contrast, on the other hand.
+Support each point with brief quotations from both texts and comment on context and authorial purpose.
+EXAMPLE:
+"Whereas the novel presents the colonial administrator as distant and bureaucratic, the play stages him as a comic figure, using satire to expose the absurdity of colonial rule."
+KEY: Integrated comparison scores higher than two separate essays.
+MEM: Point → Text A evidence → Text B evidence → comparison → context.
+PQ: Which connective introduces a contrast?
+PO: Similarly | Likewise | Whereas | Also
+PA: 2
+PE: "Whereas" signals difference.
+
+@LESSON Unseen prose and poetry criticism | 30
+OBJ: Write a focused critical appreciation
+CONCEPT:
+Read twice; identify speaker/narrator, situation, tone, and central idea. Analyse diction, imagery, syntax, sound, structure. Link every device to meaning and effect.
+Paragraph plan: overview → development/structure → language and imagery → tone and attitude → evaluation.
+EXAMPLE:
+Short, abrupt sentences in a passage about a market fire create urgency and panic.
+KEY: Avoid feature-spotting without explaining effect.
+MEM: Overview → structure → language → tone → evaluation.
+PQ: Short, fragmented sentences in a tense scene usually create ...
+PO: calm | urgency | boredom | humour
+PA: 1
+PE: They mimic rapid, anxious action.
+
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: The emotional atmosphere of a text felt by the reader is its ...
+O: plot | mood | setting | theme
+A: 1
+S: Mood is the feeling evoked in the reader.
+TIP: Tone is the writer's attitude.
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: A recurring image or idea in a text is a ...
+O: motif | caesura | enjambment | prologue
+A: 0
+S: Motifs recur to reinforce themes.
+TIP: Caesura = pause within a line.
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: Enjambment is ...
+O: a pause in the middle of a line | a sentence running over a line break | a rhyme scheme | a type of sonnet
+A: 1
+S: The sense continues into the next line without punctuation.
+TIP: Creates flow or suspense.
+
+@SUBJECT u6_phil | UPPER_SIXTH | Philosophy (0790) | lit | Ethics, political philosophy, philosophy of religion & mind. | GCE A-Level Exam
+@LESSON Ethical theories | 30
+OBJ: Compare utilitarianism, deontology and virtue ethics
+CONCEPT:
+Utilitarianism (Bentham, Mill): right action produces the greatest happiness for the greatest number (consequentialism). Criticism: may justify injustice to minorities.
+Deontology (Kant): act only on maxims you could will as universal law; treat persons as ends, never merely as means (categorical imperative). Criticism: rigid rules.
+Virtue ethics (Aristotle): develop good character (courage, temperance, justice) – the golden mean between extremes; aim at eudaimonia (flourishing).
+EXAMPLE:
+Is lying to protect a friend right? A utilitarian may say yes if it brings more happiness; Kant says no – lying cannot be universalised.
+KEY: Consequences vs duty vs character.
+MEM: Bentham/Mill – utility; Kant – categorical imperative; Aristotle – virtue & golden mean.
+PQ: The "categorical imperative" belongs to ...
+PO: Mill | Kant | Aristotle | Hobbes
+PA: 1
+PE: Immanuel Kant's deontology.
+
+@LESSON Political philosophy: the social contract | 30
+OBJ: Compare Hobbes, Locke and Rousseau
+CONCEPT:
+Hobbes (Leviathan, 1651): state of nature is "solitary, poor, nasty, brutish and short" → people give power to an absolute sovereign for security.
+Locke: natural rights (life, liberty, property); government by consent, can be overthrown if it violates rights → influenced liberal democracy.
+Rousseau (The Social Contract): "Man is born free, and everywhere he is in chains"; sovereignty of the general will.
+EXAMPLE:
+Constitutional limits on power and protection of rights in modern constitutions reflect Locke's ideas.
+KEY: Hobbes favours security; Locke favours rights; Rousseau favours popular sovereignty.
+MEM: Hobbes – Leviathan, absolute sovereign; Locke – natural rights; Rousseau – general will.
+PQ: Who described life in the state of nature as "nasty, brutish and short"?
+PO: Locke | Rousseau | Hobbes | Plato
+PA: 2
+PE: Thomas Hobbes in Leviathan.
+
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: "The greatest happiness of the greatest number" summarises ...
+O: deontology | utilitarianism | existentialism | stoicism
+A: 1
+S: Bentham's principle of utility.
+TIP: Consequentialist theory.
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: Aristotle's "golden mean" refers to ...
+O: average income | virtue as a balance between extremes | a mathematical ratio | the general will
+A: 1
+S: Courage lies between cowardice and recklessness.
+TIP: Virtue ethics.
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: "The general will" is associated with ...
+O: Rousseau | Hobbes | Locke | Kant
+A: 0
+S: Rousseau's Social Contract.
+TIP: Popular sovereignty.
+
+@SUBJECT u6_fr | UPPER_SIXTH | French (0745) | french | Advanced grammar, dissertation, résumé, traduction & littérature. | GCE A-Level Exam
+@LESSON La dissertation | 30
+OBJ: Structure a French argumentative essay
+CONCEPT:
+Introduction: amorce (hook), présentation du sujet, problématique (question), annonce du plan.
+Développement: plan dialectique (thèse – antithèse – synthèse) or analytique; each part has arguments + exemples.
+Conclusion: bilan + ouverture.
+Connecteurs: tout d'abord, de plus, en outre, cependant, néanmoins, en revanche, par conséquent, en somme.
+EXAMPLE:
+Sujet : « Le bilinguisme est-il une chance pour le Cameroun ? » Thèse : unité nationale, ouverture internationale. Antithèse : difficultés pratiques, inégalités. Synthèse : une chance si l'on investit dans l'éducation bilingue.
+KEY: Annonce du plan is essential at A-Level.
+MEM: Thèse – Antithèse – Synthèse.
+PQ: Which connector expresses opposition?
+PO: De plus | Cependant | Par conséquent | Tout d'abord
+PA: 1
+PE: cependant = however.
+
+@LESSON Le discours indirect et la concordance des temps | 25
+OBJ: Transform direct to indirect speech in French
+CONCEPT:
+After a past introducing verb: présent → imparfait; passé composé → plus-que-parfait; futur → conditionnel présent; impératif → de + infinitif.
+Time words: aujourd'hui → ce jour-là; demain → le lendemain; hier → la veille; ici → là.
+EXAMPLE:
+Il a dit : « Je viendrai demain. » → Il a dit qu'il viendrait le lendemain.
+Elle m'a dit : « Ferme la porte ! » → Elle m'a dit de fermer la porte.
+KEY: Questions: « Où vas-tu ? » → Il m'a demandé où j'allais.
+MEM: présent→imparfait; passé composé→plus-que-parfait; futur→conditionnel.
+PQ: Elle a dit : « J'ai fini. » → Elle a dit qu'elle ___ fini.
+PO: a | avait | aura | aurait
+PA: 1
+PE: passé composé → plus-que-parfait: avait fini.
+
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: « Demain » in indirect speech (past) becomes ...
+O: hier | le lendemain | la veille | aujourd'hui
+A: 1
+S: demain → le lendemain.
+TIP: hier → la veille.
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: Il a demandé : « Tu viens ? » →
+O: Il a demandé si je venais. | Il a demandé que je viens. | Il a demandé si tu viens. | Il a demandé de venir.
+A: 0
+S: Yes/no question → si; présent → imparfait; tu → je.
+TIP: Change pronouns to fit the speaker.
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: The plan "thèse – antithèse – synthèse" is called ...
+O: analytique | dialectique | chronologique | thématique
+A: 1
+S: The dialectical plan weighs both sides.
+TIP: Most common for "Pensez-vous que…?" questions.
+
+@SUBJECT u6_ict | UPPER_SIXTH | ICT (0796) | ict | Information systems, e-commerce, project management & digital society. | GCE A-Level Exam
+@LESSON Information systems and e-commerce | 30
+OBJ: Describe types of information systems and e-commerce models
+CONCEPT:
+Types: TPS (transaction processing), MIS (management reports), DSS (decision support), ESS (executive), expert systems.
+E-commerce models: B2B, B2C, C2C, G2C (government services online). Mobile money (MTN MoMo, Orange Money) enables payments without bank accounts.
+Benefits: wider markets, lower costs, 24/7. Risks: fraud, data breaches, digital divide.
+EXAMPLE:
+Paying GCE registration fees through mobile money is a G2C/B2C e-payment.
+KEY: Secure sites use HTTPS (TLS encryption).
+MEM: TPS, MIS, DSS, ESS. B2B, B2C, C2C, G2C.
+PQ: Selling used phones between individuals online is ...
+PO: B2B | B2C | C2C | G2C
+PA: 2
+PE: Consumer-to-consumer.
+
+@LESSON Project management | 25
+OBJ: Use Gantt charts and critical path analysis
+CONCEPT:
+Project stages: initiation, planning, execution, monitoring, closure.
+Gantt chart: bars show tasks against time. Critical path analysis (CPA/PERT): longest path of dependent tasks = minimum project duration; tasks on it have zero float.
+Risk management, budgeting, milestones.
+EXAMPLE:
+Building a school computer lab: wiring (3 days) must finish before installing PCs (2 days); buying furniture (2 days) can run in parallel. Critical path: wiring → PCs = 5 days.
+KEY: Delaying a critical task delays the whole project.
+MEM: Critical path = longest path; zero float.
+PQ: Tasks on the critical path have a float of ...
+PO: 1 day | 0 | maximum | negative
+PA: 1
+PE: No slack is available.
+
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: A system that helps managers make semi-structured decisions is a ...
+O: TPS | DSS | Word processor | Compiler
+A: 1
+S: Decision Support Systems model "what-if" scenarios.
+TIP: TPS records day-to-day transactions.
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: The "digital divide" refers to ...
+O: dividing files into folders | unequal access to technology | splitting networks | dual-core processors
+A: 1
+S: Gap between those with and without ICT access.
+TIP: Rural vs urban, rich vs poor.
+@Q GCE_A_LEVEL | A-Level style | Standard
+T: Which chart shows tasks as horizontal bars against time?
+O: Pie chart | Gantt chart | Flowchart | Histogram
+A: 1
+S: Gantt charts schedule tasks.
+TIP: CPA finds the critical path.

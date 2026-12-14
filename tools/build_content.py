@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Compile ELIYSCHOOL curriculum .txt files (simple tag format) into curriculum.json.
 Usage: build_content.py <content_dir> <out_json>"""
-import json, sys, glob, os
+import json, sys, glob, os, random, hashlib
 
 COLORS = {"math":0xFF3B82F6,"english":0xFFF43F5E,"science":0xFF10B981,"french":0xFF0EA5E9,
           "history":0xFFF59E0B,"ict":0xFF14B8A6,"geo":0xFF84CC16,"phys":0xFF6366F1,
@@ -89,11 +89,20 @@ def parse(path):
     close()
     return subjects, lessons, questions
 
+def shuffle(opts, correct, key):
+    """Deterministically shuffle answer options so the correct answer isn't always in the same place."""
+    rng = random.Random(int(hashlib.sha1(key.encode()).hexdigest()[:8], 16))
+    order = list(range(len(opts)))
+    rng.shuffle(order)
+    return [opts[i] for i in order], order.index(correct)
+
 def main():
     src, out = sys.argv[1], sys.argv[2]
     S, L, Q = [], [], []
     for f in sorted(glob.glob(os.path.join(src, "*.txt"))):
         s, l, q = parse(f); S += s; L += l; Q += q
+    for x in L: x["po"], x["pa"] = shuffle(x["po"], x["pa"], x["id"])
+    for x in Q: x["o"], x["a"] = shuffle(x["o"], x["a"], x["id"])
     ids = [x["id"] for x in S]
     dup = {i for i in ids if ids.count(i) > 1}
     if dup: sys.exit(f"duplicate subjects {dup}")
