@@ -1,0 +1,331 @@
+# Class 2 Arts
+@W 1
+C: To draw objects we look carefully at their shape, size and details, then draw lightly first.
+E: Draw a cup: an oval top, two curved sides, a flat base and a handle.
+M: Look carefully before drawing.
+M: Draw light lines first, then darken.
+M: Add details at the end.
+X: How should first lines be? >> light
+X: What shape is the top of a cup? >> oval
+X: When do we add details? >> at the end
+Q: When drawing an object we first draw | light lines | thick dark lines | details | colours
+@W 2
+C: Primary colours are red, yellow and blue. Secondary colours are made by mixing two primaries: orange, green, purple.
+E: Red + yellow = orange; yellow + blue = green; blue + red = purple.
+M: Primary: red, yellow, blue.
+M: Secondary: orange, green, purple.
+M: Mix two primaries to get a secondary.
+X: Red + blue = ? >> purple
+X: Name the secondary colours. >> orange, green, purple
+X: Which two make green? >> yellow and blue
+Q: Orange is made by mixing | red and yellow | blue and yellow | red and blue | white and black
+@W 3
+C: We paint our home using brushes and colours, painting large areas first and details last.
+E: Paint the sky, then the walls and roof, then the door, windows and flowers.
+M: Paint background first.
+M: Wash brush between colours.
+M: Let paint dry before adding details.
+X: What do we paint first? >> the background (sky)
+X: Why let paint dry? >> so colours do not mix
+X: What do we paint last? >> details
+Q: In painting, we start with the | background | small details | signature | frame
+@W 4
+C: A pattern is a design repeated in order. Patterns can use lines, shapes and colours.
+E: Ndop cloth has blue and white repeated shapes.
+M: A pattern repeats.
+M: Patterns use shapes, lines and colours.
+M: Ndop cloth has traditional patterns.
+X: Continue: △ ○ ○ △ ○ ○ ? >> △
+X: Name a traditional cloth with patterns. >> ndop
+X: What does a pattern do? >> repeats
+Q: Ndop cloth is mainly | blue and white | red and green | black only | yellow
+@W 5
+C: Printing makes copies of a design by pressing an inked or painted object onto paper.
+E: Cut a shape in half a cassava or potato, dip in paint and press on paper many times.
+M: Make a block (potato, cassava, leaf).
+M: Dip in paint and press.
+M: Repeat to make a pattern.
+X: Name an object used for printing. >> potato (or cassava, leaf)
+X: What do we do after dipping in paint? >> press on paper
+X: What do repeated prints make? >> a pattern
+Q: A potato print is a kind of | printing | weaving | sewing | singing
+@W 6
+C: Lettering is writing letters in a decorative, neat way for titles and posters.
+E: Draw block letters for "CLASS TWO" using a ruler, then colour them.
+M: Use guide lines with a ruler.
+M: Keep letters the same height.
+M: Leave equal spaces between letters.
+X: What do we use for guide lines? >> a ruler
+X: Should letters be the same height? >> Yes
+X: Where is lettering used? >> on posters and titles
+Q: Decorative writing for posters is called | lettering | printing | weaving | modelling
+@W 7
+C: We sing the national anthem and the school anthem with respect at assembly.
+E: Stand at attention, hands at your sides, and sing clearly.
+M: Stand at attention for the anthem.
+M: Sing clearly and together.
+M: Learn the words by heart.
+X: How do we stand during the anthem? >> at attention
+X: Name the first line of the national anthem. >> O Cameroon, Cradle of our Forefathers
+X: When do we sing the school anthem? >> at assembly
+Q: During the national anthem we | stand at attention | dance | sit | play
+@W 8
+C: Rhythm patterns are combinations of long and short sounds. We can clap or tap them.
+E: Long-long-short-short-long: ta – ta – ti-ti – ta.
+M: Ta = long beat; ti-ti = two short beats.
+M: Clap rhythm patterns.
+M: Keep a steady beat.
+X: Clap ta ta ti-ti ta. How many claps? >> 5
+X: What is "ta"? >> a long beat (one clap)
+X: What is "ti-ti"? >> two short beats
+Q: "ti-ti" means | two short sounds | one long sound | silence | singing
+@W 9
+C: Local instruments are grouped as percussion (drums, rattles, balafon), wind (flutes, horns) and string (mvet, harp).
+E: The mvet is a string instrument of the Beti people. The talking drum sends messages.
+M: Percussion: drum, rattle, balafon, gong.
+M: Wind: flute, horn.
+M: String: mvet.
+X: To which group does the drum belong? >> percussion
+X: Name a string instrument. >> mvet
+X: Name a wind instrument. >> flute (or horn)
+Q: The mvet is a | string instrument | drum | flute | rattle
+@W 10
+C: Pitch is how high or low a sound is. A bird's whistle is high; a big drum is low.
+E: Small drums give high sounds; big drums give low sounds.
+M: High pitch: whistle, small bell.
+M: Low pitch: big drum.
+M: Pitch is different from loudness.
+X: Is a big drum high or low? >> low
+X: Is a bird's song high or low? >> high
+X: Does small mean higher pitch usually? >> Yes
+Q: A whistle makes a | high sound | low sound | no sound | soft rain
+@W 11
+C: A round is a song where groups start at different times but sing the same tune.
+E: "Frère Jacques" can be sung as a round in two or three groups.
+M: Groups start one after another.
+M: Everyone sings the same tune.
+M: Keep your own part steady.
+X: What is a round? >> the same song started at different times
+X: Name a song sung in rounds. >> Frère Jacques
+X: What must each group do? >> keep its part steady
+Q: In a round, groups | start at different times | sing different songs | stop | dance only
+@W 13
+C: Traditional dances belong to communities: e.g. bikutsi (Centre), makossa (Littoral), assiko (South/Littoral), njang (North West).
+E: Bikutsi is a fast dance from the Beti; makossa comes from the Douala area.
+M: Bikutsi – Centre (Beti).
+M: Makossa – Littoral (Douala).
+M: Njang – North West; assiko – South.
+X: Where does makossa come from? >> the Littoral (Douala)
+X: Which people dance bikutsi? >> the Beti (Centre)
+X: Name a North West dance. >> njang
+Q: Makossa comes from the | Littoral | Far North | East | Adamawa
+@W 14
+C: In folktale drama we act characters from a story with voices, movements and costumes.
+E: Act "Why the tortoise's shell is cracked": tortoise, birds and the narrator.
+M: Choose characters.
+M: Use voices and actions.
+M: A narrator tells the story parts.
+X: Who tells the story parts in drama? >> the narrator
+X: Name a folktale character. >> tortoise
+X: What helps show a character? >> costume (voice, actions)
+Q: The person who tells the story in a play is the | narrator | audience | director only | singer
+@W 15
+C: Masks and costumes are used in traditional ceremonies and in drama. Masks can be made from paper, calabash or wood.
+E: Make a paper mask: cut a face shape, eye holes, decorate with colours, tie a string.
+M: Masks hide or change the face.
+M: Cut eye holes safely.
+M: Decorate with colours and patterns.
+X: What can masks be made from? >> paper (or wood, calabash)
+X: Why cut eye holes? >> to see
+X: Where are masks used? >> in ceremonies and drama
+Q: A mask is worn on the | face | feet | hands | back
+@W 16
+C: Music can tell or support a story: drums for danger, flute for calm, songs for joy.
+E: As the narrator tells of the lion coming, the drums play faster and louder.
+M: Music adds feeling to stories.
+M: Fast loud music = excitement or danger.
+M: Soft slow music = calm or sadness.
+X: What kind of music shows danger? >> fast and loud
+X: What kind shows calm? >> soft and slow
+X: Name an instrument for storytelling. >> drum (or flute)
+Q: Soft, slow music shows | calm | danger | anger | running
+@W 17
+C: Village songs are sung during work, ceremonies, moonlight games and festivals.
+E: A harvest song thanks the land for good crops.
+M: Village songs carry our culture.
+M: Learn the words and meaning.
+M: Sing with the right actions.
+X: Name an occasion for village songs. >> harvest (or festivals)
+X: What does a harvest song do? >> gives thanks for crops
+X: Who teaches village songs? >> elders
+Q: Village songs carry our | culture | money | food | clothes
+@W 18
+C: When we perform for the class we face the audience, speak or sing clearly and bow at the end.
+E: Group A performs a song; Group B claps politely.
+M: Face the audience.
+M: Perform clearly with confidence.
+M: Audience: listen and clap politely.
+X: Where should performers face? >> the audience
+X: What does the audience do at the end? >> clap
+X: What do performers do at the end? >> bow
+Q: A good audience | listens quietly | talks loudly | leaves | laughs at performers
+@W 19
+C: Cameroonian arts and crafts include carving (Foumban), beadwork, pottery, weaving, painting and music.
+E: Foumban is famous for bronze and wood carving. Musicians like Manu Dibango made makossa famous worldwide.
+M: Foumban: carving and bronze.
+M: Grassfields: beadwork and masks.
+M: Manu Dibango: famous saxophone player (makossa).
+X: Which town is famous for carving? >> Foumban
+X: Name a famous Cameroonian musician. >> Manu Dibango
+X: Name a craft. >> beadwork (or pottery)
+Q: Foumban is famous for | carving | fishing | oil | snow
+@W 20
+C: Clay modelling: wedge the clay to remove air, then roll, pinch and join pieces to make figures.
+E: Model a goat: body (oval), head (ball), four legs (rolls), horns (small cones).
+M: Wedge clay to remove air.
+M: Roll, pinch, join.
+M: Smooth joins with water.
+X: Why wedge clay? >> to remove air
+X: How do we smooth joins? >> with a little water
+X: Name a shape for a body. >> oval
+Q: Clay is wedged to remove | air | colour | water | sand
+@W 21
+C: A collage is made by sticking pieces of different materials on paper to make a picture.
+E: A market scene with fabric scraps, seeds, magazine cut-outs and leaves.
+M: Plan the picture first.
+M: Use varied materials and textures.
+M: Glue neatly.
+X: Name three collage materials. >> fabric, seeds, leaves
+X: What should you do first? >> plan the picture
+X: What is texture? >> how a surface feels
+Q: A collage is made by | gluing materials | singing | dancing | cooking
+@W 22
+C: We draw people using simple proportions: the head is about one-seventh of the body.
+E: Draw a stick figure first, then add body shapes and clothes.
+M: Start with a stick figure.
+M: Add body shapes (ovals).
+M: Arms reach to the middle of the thigh.
+X: What do we draw first? >> a stick figure
+X: What do we add next? >> body shapes and clothes
+X: Where do arms reach? >> to the middle of the thigh
+Q: Drawing people often starts with a | stick figure | full colour | shadow | frame
+@W 23
+C: A poster design has a clear title, an eye-catching picture, few words and good colours.
+E: "SAY NO TO LITTER" poster with a dustbin picture and green border.
+M: Big clear title.
+M: Strong picture.
+M: Bright contrasting colours.
+X: Name three parts of a poster. >> title, picture, message
+X: Should a poster have many words? >> No
+X: Write a poster title about water. >> e.g. Save Water!
+Q: A poster should have | few words | many small words | no colour | no title
+@W 25
+C: A health poster teaches a healthy habit: hand washing, sleeping under nets, clean water.
+E: "SLEEP UNDER A TREATED NET" with a picture of a child under a net.
+M: Choose one health message.
+M: Picture shows the action.
+M: Use a short slogan.
+X: Name a health message. >> Sleep under a treated net (or wash hands)
+X: What is a slogan? >> a short catchy phrase
+X: What should the picture show? >> the healthy action
+Q: A health poster teaches | a healthy habit | a song | maths | nothing
+@W 26
+C: In drama "At the Hospital", pupils act a patient, nurse, doctor and parent with props.
+E: Nurse takes temperature; doctor examines; pharmacist gives medicine.
+M: Each actor has a role.
+M: Use realistic words and actions.
+M: Props make it real.
+X: Name three roles. >> patient, nurse, doctor
+X: Name a prop. >> thermometer (or stethoscope)
+X: What does the nurse do? >> takes temperature
+Q: In the hospital drama, the doctor | examines the patient | sells fish | drives a car | teaches maths
+@W 27
+C: Travel songs are sung on journeys: in buses, on canoes and on foot.
+E: Paddling songs keep canoe paddlers in time.
+M: Travel songs keep rhythm.
+M: Sing together to make journeys fun.
+M: Paddling songs help canoe teams.
+X: Why do paddlers sing? >> to keep time together
+X: Name a travel song. >> The wheels on the bus
+X: When are travel songs sung? >> on journeys
+Q: Paddling songs help canoe paddlers to | keep time | sleep | stop | fish
+@W 28
+C: We draw a journey as a picture story or a map: start, road, landmarks and destination.
+E: From home to the village: house → road → bridge → market → grandmother's house.
+M: Show start and end.
+M: Add landmarks (bridge, market).
+M: Use arrows for direction.
+X: What is a landmark? >> an important place you can see
+X: What shows direction? >> arrows
+X: Name a landmark on a journey. >> bridge (or market)
+Q: Arrows on a journey drawing show | direction | colour | size | time
+@W 29
+C: Dance and movement use levels (high, low), speed (fast, slow) and direction.
+E: Move high like a bird, low like a snake, fast like a cheetah, slow like a tortoise.
+M: Levels: high, medium, low.
+M: Speed: fast, slow.
+M: Directions: forward, back, sideways.
+X: Move low like which animal? >> a snake
+X: Name two speeds. >> fast and slow
+X: Name a direction. >> sideways (forward, back)
+Q: Moving like a tortoise is | slow | fast | high | loud
+@W 30
+C: Art critique means talking about artwork: what we see, what we like and how it could improve.
+E: "I see a red market scene. I like the bright colours. The people could be bigger."
+M: Describe what you see.
+M: Say what you like.
+M: Suggest kindly how to improve.
+X: What do we do first in critique? >> describe what we see
+X: How should suggestions be made? >> kindly
+X: Give a polite comment. >> e.g. I like your colours.
+Q: In art critique we should be | kind and honest | rude | silent | unkind
+@W 31
+C: Rehearsal makes songs better: learn words, tune, harmony and actions.
+E: Practise the song in parts, then together, three times.
+M: Learn words and tune.
+M: Practise in parts, then together.
+M: Watch the leader.
+X: Why rehearse? >> to perform well
+X: Whom should singers watch? >> the leader (conductor)
+X: How do we learn a long song? >> part by part
+Q: Rehearsing songs means | practising | sleeping | forgetting | resting
+@W 32
+C: We rehearse drama and dance: positions, entrances, lines and steps.
+E: Practise entering from the left, saying lines clearly and ending with a bow.
+M: Know your lines and steps.
+M: Know where to stand.
+M: Practise many times.
+X: What must actors know? >> their lines
+X: Where do actors enter? >> from the side (as planned)
+X: How do we end a show? >> with a bow
+Q: Words an actor says are | lines | steps | rhythms | colours
+@W 33
+C: An art exhibition shows our best works with labels: name, title and material.
+E: Label: "My Village – Lum Ngwa – crayon on paper".
+M: Choose your best work.
+M: Label with name, title, material.
+M: Display neatly.
+X: What goes on a label? >> name, title, material
+X: Which works do we show? >> our best works
+X: How should work be displayed? >> neatly
+Q: An exhibition label shows the | title and artist | price of food | weather | time
+@W 34
+C: At the end-of-year show, we perform songs, dances and plays for parents.
+E: Programme: anthem, welcome, songs, folktale drama, dance, closing.
+M: Follow the programme.
+M: Perform confidently.
+M: Thank the audience.
+X: What is a programme? >> the order of items in the show
+X: Name one item. >> song (or dance, drama)
+X: What do we do at the end? >> thank the audience
+Q: The list of items in a show is the | programme | exhibition | label | key
+@W 35
+C: This year we learnt drawing, colour mixing, patterns, printing, lettering, music, instruments, dance, drama and crafts.
+E: Secondary colours: orange, green, purple. Mvet = string instrument.
+M: Primary + primary = secondary.
+M: Percussion, wind and string instruments.
+M: Bikutsi – Centre; makossa – Littoral.
+X: Blue + yellow = ? >> green
+X: Name a percussion instrument. >> drum
+X: Which town is famous for carving? >> Foumban
+Q: Purple comes from mixing | red and blue | red and yellow | yellow and blue | black and white

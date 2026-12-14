@@ -1,0 +1,331 @@
+# Class 2 English Language and Literature
+@W 1
+C: A digraph is two letters that make one sound: sh, ch, th.
+E: sh – ship, fish; ch – chair, chop; th – this, thumb.
+M: sh as in ship and fish.
+M: ch as in chair and lunch.
+M: th as in this and thin.
+X: Which digraph is in "shop"? >> sh
+X: Which digraph is in "chicken"? >> ch
+X: Write a word with "th". >> three (or this, mother)
+Q: Which word has the "ch" sound? | church | ship | thin | sit
+@W 2
+C: A magic "e" at the end of a word makes the vowel say its name: a-e, i-e, o-e, u-e.
+E: cap → cape; kit → kite; hop → hope; tub → tube.
+M: Magic e is silent.
+M: It makes the vowel long: cake, bike, home.
+M: cap/cape, pin/pine, not/note.
+X: Add magic e: kit >> kite
+X: Add magic e: hop >> hope
+X: Which word has a long a: cat or cake? >> cake
+Q: Which word has a magic e? | bike | bit | big | bin
+@W 3
+C: Vowel teams are two vowels together that make one long sound: ee, oa, ai.
+E: ee – tree, green; oa – boat, goat; ai – rain, train.
+M: ee says long e: tree, see.
+M: oa says long o: boat, road.
+M: ai says long a: rain, paint.
+X: Which vowel team is in "goat"? >> oa
+X: Which vowel team is in "rain"? >> ai
+X: Write a word with "ee". >> tree (or green, feet)
+Q: Which word has "oa"? | road | read | rain | ride
+@W 4
+C: We read aloud clearly, at a good speed, pausing at full stops and commas.
+E: "The rain fell on the farm. The goats ran into the shed, but the ducks stayed out."
+M: Pause at commas and full stops.
+M: Read with expression.
+M: Point to difficult words and sound them out.
+X: Where do we pause a little? >> at a comma
+X: Where do we stop? >> at a full stop
+X: In the text, where did the goats run? >> into the shed
+Q: When reading aloud we pause at | full stops | every letter | never | the end only
+@W 5
+C: We answer questions using who (person), what (thing), where (place) and when (time).
+E: "On Monday, Ayuk went to the market with his mother." Who? Ayuk. When? On Monday. Where? To the market.
+M: Who → a person.
+M: Where → a place; when → a time.
+M: Answer in a full sentence.
+X: In the example, when did Ayuk go? >> on Monday
+X: Where did he go? >> to the market
+X: Who went with him? >> his mother
+Q: A "when" question asks about | time | a place | a person | a thing
+@W 6
+C: Reading at home with a family member helps us read better and enjoy books.
+E: Ngozi reads a story to her grandmother every evening and they talk about it.
+M: Read a little every day.
+M: Talk about the story.
+M: Ask about new words.
+X: How often should we read? >> every day
+X: Whom can you read with at home? >> a parent (family member)
+X: What do you do with a new word? >> ask its meaning
+Q: Reading every day helps us to | read better | forget words | sleep in class | fight
+@W 7
+C: Common nouns name general things (town, boy). Proper nouns name particular ones and start with capital letters (Buea, Ali).
+E: The boy (common) is called Ewane (proper). He lives in a town (common) called Kumba (proper).
+M: Common nouns: girl, river, school.
+M: Proper nouns: Mary, River Sanaga, Cameroon.
+M: Proper nouns begin with capital letters.
+X: Is "Limbe" common or proper? >> proper
+X: Is "teacher" common or proper? >> common
+X: Correct: i live in bamenda. >> I live in Bamenda.
+Q: Which is a proper noun? | Yaoundé | city | river | boy
+@W 8
+C: Adjectives describe nouns. They tell size, colour, shape, number or feeling.
+E: Our village has tall trees, a busy market and a cool stream.
+M: Adjectives describe nouns.
+M: They often come before the noun: a big house.
+M: They can come after "is": The house is big.
+X: Find the adjective: a cool stream >> cool
+X: Describe a market with an adjective. >> busy (or noisy)
+X: Find the adjective: The goat is fat. >> fat
+Q: In "the tall tree", the adjective is | tall | the | tree | none
+@W 9
+C: Present tense tells about now or habits; past tense tells what already happened.
+E: Every day I walk to school (present). Yesterday I walked to school (past).
+M: Present: I play, she plays.
+M: Past regular: add -ed: played.
+M: Irregular past: go – went, eat – ate, see – saw.
+X: Past of "go" >> went
+X: Present: She … (eat) rice every day. >> eats
+X: Yesterday we … (see) a snake. >> saw
+Q: Yesterday, Tom ___ to the market. | went | goes | go | going
+@W 10
+C: We join sentences with "and" (to add) or "but" (to show contrast).
+E: I like mangoes and I like oranges. I like rice but I do not like beans.
+M: "And" adds ideas.
+M: "But" shows a difference.
+M: Do not repeat the subject if not needed.
+X: Join: Ali sings. Ali dances. >> Ali sings and dances.
+X: Join: It rained. We played. (but) >> It rained but we played.
+X: Choose: I am tired … I will finish. (and/but) >> but
+Q: She is small ___ she is strong. | but | and | so | or
+@W 11
+C: A paragraph is a group of sentences about one topic. We write about our village.
+E: My village is Batibo. It is green and hilly. People grow coffee and maize. I love my village.
+M: One topic per paragraph.
+M: Begin with a topic sentence.
+M: Use capital letters and full stops.
+X: What is a paragraph? >> a group of sentences about one topic
+X: Write a topic sentence about your village. >> e.g. My village is …
+X: Name one thing to write about. >> crops (or people, places)
+Q: A paragraph talks about | one topic | many topics | nothing | only numbers
+@W 13
+C: Job vocabulary helps us talk about work: mechanic, carpenter, nurse, pilot, fisherman, tailor, mason.
+E: A mason builds houses with blocks. A pilot flies aeroplanes.
+M: mason – builds with blocks.
+M: pilot – flies planes.
+M: mechanic – repairs vehicles.
+X: Who builds houses with blocks? >> mason
+X: Who flies an aeroplane? >> pilot
+X: Who repairs cars? >> mechanic
+Q: A person who catches fish is a | fisherman | pilot | mason | tailor
+@W 14
+C: Information texts give facts. We read them and retell the main facts in our own words.
+E: "Bees live in hives. They make honey from flowers. Bees help plants make fruit."
+M: Information texts give facts, not stories.
+M: Find the main idea.
+M: Retell in your own words.
+X: Where do bees live? >> in hives
+X: What do bees make? >> honey
+X: How do bees help plants? >> they help them make fruit
+Q: An information text gives | facts | a fairy tale | a poem | a joke
+@W 15
+C: In an interview we ask a person questions to learn about them. We prepare questions and listen.
+E: "What is your job? Where do you work? What tools do you use? Do you like your job?"
+M: Prepare questions before.
+M: Be polite: greet and thank.
+M: Listen and write short notes.
+X: Write one question for a farmer. >> e.g. What crops do you grow?
+X: What do you say at the end? >> thank you
+X: Why write notes? >> to remember the answers
+Q: In an interview we | ask questions politely | shout | talk only about ourselves | sleep
+@W 16
+C: Subject pronouns do the action (I, you, he, she, it, we, they). Object pronouns receive it (me, you, him, her, it, us, them).
+E: She called him. They helped us. I like it.
+M: Subject: I, you, he, she, it, we, they.
+M: Object: me, you, him, her, it, us, them.
+M: Use pronouns to avoid repeating names.
+X: Replace: Mary helped John. >> She helped him.
+X: Complete: Give the book to … (I/me) >> me
+X: Complete: … are friends. (We/Us) >> We
+Q: The teacher praised ___. | us | we | they | I
+@W 17
+C: A description tells what someone looks like, what they do and where they work.
+E: The tailor is a kind woman. She wears glasses. She sews beautiful kaba in her shop.
+M: Say what the person looks like.
+M: Say what they do.
+M: Use adjectives.
+X: Write one sentence about a driver. >> e.g. The driver wears a cap.
+X: Add an adjective: The … mechanic. >> e.g. busy
+X: Where does a tailor work? >> in a shop (workshop)
+Q: A good description uses | adjectives | only numbers | no verbs | nothing
+@W 18
+C: Many words follow spelling patterns. Learning patterns helps us spell.
+E: -ight: night, light, right. -ing: sing, ring, king. -all: ball, tall, wall.
+M: -ight: light, night, fight.
+M: -ing: sing, bring.
+M: -all: ball, call, small.
+X: Write two -ight words. >> night and light
+X: Add a letter: _all (to make a word) >> ball (or tall)
+X: Spell the word that rhymes with "king" and starts with "s". >> sing
+Q: Which word follows the -ight pattern? | bright | bite | bit | brought
+@W 19
+C: Instructions tell how to do something. They use command verbs and numbers or order words.
+E: How to stay healthy: 1. Wash your hands. 2. Eat fruit. 3. Drink clean water. 4. Sleep early.
+M: Start with a command verb: wash, eat, drink.
+M: Number the steps.
+M: Keep steps short.
+X: Write one healthy instruction. >> e.g. Drink clean water.
+X: What kind of verb starts an instruction? >> a command verb
+X: Why number steps? >> to show the order
+Q: Which is an instruction? | Wash your hands. | I washed my hands. | Hands are clean. | Washing hands?
+@W 20
+C: A story has a beginning (who, where), a middle (what happened) and an end (how it finished).
+E: Last holiday I travelled to Kribi with my uncle. We swam in the sea. At the end, we ate fish and came home tired but happy.
+M: Beginning: characters and setting.
+M: Middle: events.
+M: End: how it finished.
+X: What are the three parts of a story? >> beginning, middle, end
+X: What tense do we use for stories that happened? >> past tense
+X: Write a first sentence for a trip story. >> e.g. Last Saturday I went to …
+Q: The part of a story that tells how it finished is the | end | beginning | title | middle
+@W 21
+C: A question mark (?) ends a question. An exclamation mark (!) shows strong feeling or surprise.
+E: Where are you going? What a big snake! Help!
+M: ? ends a question.
+M: ! shows surprise, joy, fear or command.
+M: . ends a statement.
+X: Add the mark: How old are you >> How old are you?
+X: Add the mark: What a beautiful dress >> What a beautiful dress!
+X: Add the mark: I am eight >> I am eight.
+Q: "Watch out___" needs | ! | ? | , | .
+@W 22
+C: Synonyms have the same meaning. Antonyms have opposite meanings.
+E: Synonyms: big – large, happy – glad. Antonyms: hot – cold, up – down.
+M: Synonym = same meaning.
+M: Antonym = opposite meaning.
+M: big/large; small/tiny; begin/start.
+X: Synonym of "happy" >> glad
+X: Antonym of "tall" >> short
+X: Antonym of "open" >> close (shut)
+Q: An antonym of "hot" is | cold | warm | heat | sunny
+@W 23
+C: A poem uses rhyme, rhythm and imagery. We read it with feeling and recite it.
+E: "The rain is falling on the roof, / Tip, tap, tip, tap, a gentle proof."
+M: Poems have verses (stanzas) and lines.
+M: Rhyming words end with the same sound.
+M: Read with feeling and rhythm.
+X: Find the rhyme: roof / proof / rain >> roof and proof
+X: What is a group of lines in a poem called? >> a stanza (verse)
+X: How should you recite? >> clearly and with feeling
+Q: A group of lines in a poem is a | stanza | paragraph | chapter | page
+@W 25
+C: We give directions with clear words: go straight, turn left, turn right, next to, opposite.
+E: "Go out of the school gate, turn left, walk past the church. The market is opposite the bank."
+M: go straight, turn left, turn right.
+M: next to, opposite, between.
+M: Give steps in order.
+X: What does "opposite" mean? >> facing, on the other side
+X: Give a direction word for turning. >> turn left (or right)
+X: Write directions from your class to the toilet. >> (answers will vary)
+Q: "Go straight then turn right" are | directions | adjectives | a poem | numbers
+@W 26
+C: To explain game rules we say the aim, the players, what to do and what is not allowed.
+E: "In ludo, each player has four counters. Roll the die and move. A six lets a counter start."
+M: Say the aim of the game.
+M: Explain the rules in order.
+M: Say what is not allowed.
+X: What is the aim of football? >> to score more goals
+X: Name a word that shows order. >> first (next, then)
+X: Why do games have rules? >> to be fair
+Q: Explaining a game, we first say the | aim | weather | prize money | time of day
+@W 27
+C: On the phone we greet, say who we are, speak clearly and end politely.
+E: "Hello, good afternoon. This is Brenda. May I speak to Aunty Grace, please? … Thank you. Goodbye."
+M: Greet and say who you are.
+M: Speak clearly and politely.
+M: Say thank you and goodbye.
+X: What do you say first on the phone? >> Hello (a greeting)
+X: How do you ask for someone? >> May I speak to …, please?
+X: How do you end a call? >> Thank you. Goodbye.
+Q: A polite phone call begins with | Hello, this is … | What do you want? | Who are you? | Nothing
+@W 28
+C: In listening comprehension we listen carefully to a text and answer questions.
+E: The teacher reads: "Fon Achirimbi went to the farm at dawn." Q: When did he go? A: At dawn.
+M: Listen quietly and carefully.
+M: Remember who, what, where, when.
+M: Answer in full sentences.
+X: What should you do when the teacher reads? >> listen carefully
+X: In the example, where did he go? >> to the farm
+X: When did he go? >> at dawn
+Q: To answer listening questions well we must | listen carefully | talk | sleep | play
+@W 29
+C: A friendly letter has the address and date, a greeting, the body and a closing.
+E: Dear Nfor, / How are you? I am fine. We have holidays now. / Your friend, Ewane.
+M: Write your address and the date at the top right.
+M: Greeting: Dear …,
+M: Closing: Your friend / Yours sincerely, + name.
+X: Where do you write your address? >> top right
+X: How does a friendly letter begin? >> Dear (name),
+X: Write a closing. >> Your friend, (name)
+Q: A friendly letter ends with | Your friend, | Dear, | Hello | The end
+@W 30
+C: A news report tells what happened, who, where and when, in a clear way.
+E: "Yesterday, Class 2 planted ten trees behind the school. The head teacher thanked us."
+M: Tell who, what, where, when.
+M: Use the past tense.
+M: Speak clearly to the class.
+X: What tense do we use for news? >> past tense
+X: Name the four question words for news. >> who, what, where, when
+X: Report one class event. >> e.g. Today we played a match.
+Q: A news report tells | what happened | a fairy tale | a riddle | a song
+@W 31
+C: In reading review we read texts and answer questions about facts and meaning.
+E: "Mbah keeps chickens. Every morning she collects eggs and sells some at the market."
+M: Read twice.
+M: Look back in the text.
+M: Answer with full sentences.
+X: What does Mbah keep? >> chickens
+X: What does she collect? >> eggs
+X: Where does she sell eggs? >> at the market
+Q: In the text, Mbah sells eggs at the | market | school | church | hospital
+@W 32
+C: Grammar review: nouns, pronouns, adjectives, verbs, tenses, and joining words.
+E: She (pronoun) bought (past verb) a red (adjective) dress (noun) and (joining word) shoes.
+M: Noun names; verb acts; adjective describes.
+M: Pronouns replace nouns.
+M: "And" adds; "but" contrasts.
+X: Find the verb: The dog barked. >> barked
+X: Find the adjective: a red ball >> red
+X: Replace with a pronoun: Ali and I >> We
+Q: In "The small cat sleeps", the verb is | sleeps | small | cat | the
+@W 33
+C: A composition is a piece of writing on a topic with a beginning, middle and end.
+E: Topic: My best friend. Beginning: who. Middle: what we do together. End: why I like her.
+M: Plan before writing.
+M: Use paragraphs.
+M: Check spelling and punctuation.
+X: What should you do before writing? >> plan
+X: Name the three parts. >> beginning, middle, end
+X: What do you check at the end? >> spelling and punctuation
+Q: Before writing a composition we should | plan | sleep | stop | copy a friend
+@W 34
+C: A short talk is a speech to the class on a topic. We prepare, practise and speak clearly.
+E: "Good morning, everyone. My talk is about my pet dog, Simba ..."
+M: Greet the audience.
+M: Speak loudly and clearly.
+M: Thank the audience at the end.
+X: How do you begin a talk? >> greet the audience
+X: How do you end? >> thank the audience
+X: Why practise? >> to speak well
+Q: At the end of a talk we | thank the audience | run away | stay silent | laugh
+@W 35
+C: This year we learnt digraphs, long vowels, nouns, pronouns, adjectives, tenses, punctuation, letters and stories.
+E: sh, ch, th; magic e; ee, oa, ai; ? and !.
+M: Proper nouns start with capitals.
+M: Past of go = went; eat = ate.
+M: Synonyms same, antonyms opposite.
+X: Antonym of "big" >> small
+X: Past of "eat" >> ate
+X: Add the mark: Where is Mum >> Where is Mum?
+Q: Which word has a vowel team? | boat | bat | bit | bet

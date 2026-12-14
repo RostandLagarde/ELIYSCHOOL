@@ -1,0 +1,331 @@
+# Class 2 Science and Technology
+@W 1
+C: Living things share features: they feed, breathe, grow, move, respond, excrete and reproduce.
+E: A goat eats grass, breathes, grows bigger and gives birth to kids.
+M: Living things feed, breathe, grow and move.
+M: They respond to changes and get rid of waste.
+M: They reproduce (have young ones).
+X: Name three features of living things. >> feed, breathe, grow
+X: Does a car breathe? >> No
+X: What does reproduce mean? >> to have young ones
+Q: Which is NOT a feature of living things? | rusting | growing | breathing | feeding
+@W 2
+C: Plants are useful: they give food, medicine, wood, shade, fresh air and beauty.
+E: Mango gives fruit; bitter leaf is food; trees give timber; neem leaves are used as medicine.
+M: Plants give food and fruit.
+M: Plants give wood, shade and medicine.
+M: Plants give oxygen (fresh air).
+X: Name a plant used for building. >> tree (timber)
+X: Name two uses of plants. >> food and medicine
+X: What gas do plants give us? >> oxygen
+Q: Timber for building comes from | trees | grass | stones | animals
+@W 3
+C: Animals live in homes called habitats suited to them.
+E: Fish live in water; birds in nests; bees in hives; rabbits in burrows; spiders in webs.
+M: Habitat = where an animal lives.
+M: Bird – nest; bee – hive; fish – water.
+M: Rabbit – burrow; spider – web.
+X: Where do bees live? >> in a hive
+X: Where does a fish live? >> in water
+X: What is the home of a bird? >> nest
+Q: A bird lives in a | nest | hive | burrow | kennel
+@W 4
+C: Animals move in different ways: walking, running, flying, swimming, crawling, hopping and slithering.
+E: A snake slithers; a frog hops; a fish swims; an eagle flies.
+M: Birds fly; fish swim.
+M: Snakes slither (crawl without legs).
+M: Frogs and kangaroos hop.
+X: How does a snake move? >> slithers
+X: How does a frog move? >> hops
+X: Name an animal that flies. >> bird (eagle)
+Q: A fish moves by | swimming | flying | hopping | walking
+@W 5
+C: Inside our body are organs with special jobs: heart, lungs, stomach and brain.
+E: The heart pumps blood. The lungs help us breathe. The stomach digests food.
+M: Heart – pumps blood.
+M: Lungs – breathing.
+M: Stomach – digests food; brain – controls the body.
+X: Which organ pumps blood? >> heart
+X: Which organs help us breathe? >> lungs
+X: Which organ controls the body? >> brain
+Q: Food is digested in the | stomach | lungs | heart | brain
+@W 6
+C: Teeth help us bite and chew food. We have incisors, canines and molars.
+E: Incisors cut; canines tear; molars grind. Brush twice a day.
+M: Incisors cut, canines tear, molars grind.
+M: Brush teeth morning and night.
+M: Too many sweets cause tooth decay.
+X: Which teeth grind food? >> molars
+X: How often should we brush? >> twice a day
+X: What causes tooth decay? >> too many sweets (sugar)
+Q: The front teeth used for cutting are | incisors | molars | canines | gums
+@W 7
+C: Soil types: sandy soil (large grains, drains fast), clay soil (fine, holds water, sticky), loam (mixture, best for farming).
+E: Pour water on each: it runs through sand quickly, stays on clay, and loam holds just enough.
+M: Sandy soil: drains water quickly.
+M: Clay soil: holds water, sticky; used for pots.
+M: Loam: best for growing crops.
+X: Which soil is best for farming? >> loam
+X: Which soil is used to make pots? >> clay
+X: Which soil drains water fastest? >> sandy soil
+Q: The best soil for crops is | loam | sand | clay | gravel
+@W 8
+C: Water goes round in a cycle: the sun heats water, it rises as vapour, forms clouds, and falls as rain.
+E: Puddles dry in the sun. Clouds gather and it rains.
+M: The sun heats water → vapour (evaporation).
+M: Vapour cools into clouds (condensation).
+M: Water falls as rain (precipitation).
+X: What heats water to make vapour? >> the sun
+X: What forms from cooled water vapour? >> clouds
+X: How does water fall from clouds? >> as rain
+Q: Rain falls from | clouds | the ground | trees | rivers
+@W 9
+C: Pollution is making air, water or land dirty and harmful.
+E: Smoke from burning tyres pollutes air. Rubbish in rivers pollutes water.
+M: Air pollution: smoke, dust, fumes.
+M: Water pollution: rubbish, chemicals in rivers.
+M: Land pollution: plastic, litter.
+X: Name one cause of air pollution. >> smoke
+X: Name one cause of water pollution. >> rubbish in rivers
+X: Is plastic litter land pollution? >> Yes
+Q: Burning tyres causes | air pollution | clean air | rain | food
+@W 10
+C: We sort waste into groups: biodegradable (rots), plastics, glass, metals and paper. Some can be reused or recycled.
+E: Food peels go to compost; bottles can be reused; tins can be recycled.
+M: Biodegradable waste rots (peels, leaves).
+M: Reduce, reuse, recycle.
+M: Never burn plastic.
+X: Name biodegradable waste. >> food peels (or leaves)
+X: What are the three Rs? >> reduce, reuse, recycle
+X: Can plastic rot quickly? >> No
+Q: Which waste rots easily? | banana peels | plastic bags | glass bottles | tins
+@W 11
+C: Trees protect the environment: they give oxygen, shade, prevent soil erosion and provide homes for animals.
+E: On Tree Planting Day, pupils plant trees around the school.
+M: Trees give oxygen and shade.
+M: Tree roots hold soil and stop erosion.
+M: Plant a tree when you cut one.
+X: Name one reason to plant trees. >> they give oxygen (or shade)
+X: What do tree roots hold? >> soil
+X: What should we do when we cut a tree? >> plant another
+Q: Trees stop soil erosion with their | roots | leaves | flowers | fruits
+@W 13
+C: Germination is when a seed begins to grow into a plant. It needs water, air and warmth.
+E: Put beans on wet cotton: after 3 days a root comes out, then a shoot.
+M: Germination = seed starts to grow.
+M: Needs water, air and warmth.
+M: The root comes first, then the shoot.
+X: What three things does a seed need to germinate? >> water, air and warmth
+X: What comes out first? >> the root
+X: What is germination? >> when a seed starts to grow
+Q: Which is needed for germination? | water | salt | oil | darkness only
+@W 14
+C: Cameroon grows many crops and rears many animals (livestock).
+E: Crops: cocoa, coffee, cotton, banana, maize, cassava. Livestock: cattle, goats, sheep, pigs, poultry.
+M: Cash crops: cocoa, coffee, cotton, banana.
+M: Food crops: maize, cassava, plantain, yam.
+M: Livestock: cattle, goats, sheep, pigs, poultry.
+X: Name two cash crops. >> cocoa and coffee
+X: Name two livestock. >> cattle and goats
+X: Where is cotton mainly grown? >> North (Garoua area)
+Q: Which is a cash crop? | coffee | cassava | yam | maize for home
+@W 15
+C: Houses are built with materials: mud, bricks, cement blocks, wood, bamboo, stones and zinc.
+E: Mud bricks are dried in the sun. Zinc is used for roofs.
+M: Walls: mud, brick, cement blocks, wood.
+M: Roofs: zinc, thatch, tiles.
+M: Cement blocks are strong.
+X: Name a roofing material. >> zinc
+X: Name two wall materials. >> bricks and wood
+X: How are mud bricks dried? >> in the sun
+Q: Zinc is used for | roofs | food | clothes | water
+@W 16
+C: We test materials to find their properties: strong, waterproof, transparent, flexible.
+E: Pour water on cloth and plastic: plastic is waterproof. Light passes through glass: it is transparent.
+M: Waterproof: does not let water pass (plastic).
+M: Transparent: we can see through (glass).
+M: Flexible: bends easily (rubber).
+X: Which is waterproof: paper or plastic? >> plastic
+X: Which material is transparent? >> glass
+X: Name a flexible material. >> rubber
+Q: An umbrella should be | waterproof | transparent | heavy | rough
+@W 17
+C: Simple machines make work easier. Examples are levers, wheels, pulleys and inclined planes (ramps).
+E: A bottle opener is a lever. A wheelbarrow uses a wheel and a lever.
+M: Simple machines make work easier.
+M: Lever: bottle opener, see-saw.
+M: Wheel: wheelbarrow, bicycle.
+X: Name a simple machine. >> lever (or wheel)
+X: What kind of machine is a see-saw? >> lever
+X: Why do we use machines? >> to make work easier
+Q: A bottle opener is a | lever | wheel | pulley | ramp
+@W 18
+C: A lever is a bar that turns on a point called the fulcrum. It lifts a load with less effort.
+E: Using a stick and a stone to lift a heavy log: the stone is the fulcrum.
+M: Lever parts: effort, load, fulcrum.
+M: Fulcrum = turning point.
+M: Longer lever = less effort.
+X: What is the turning point of a lever? >> fulcrum
+X: What do we call the thing being lifted? >> load
+X: Name a lever used at home. >> bottle opener (or spoon to open a tin)
+Q: The turning point of a lever is the | fulcrum | load | effort | wheel
+@W 19
+C: Forces are pushes or pulls. Forces can move things, stop them, or change their shape or direction.
+E: Kicking a ball (push) moves it. Squeezing clay changes its shape.
+M: A force is a push or pull.
+M: Forces start or stop movement.
+M: Forces can change shape and direction.
+X: Is opening a door a push or a pull? >> either (push or pull)
+X: What does squeezing clay change? >> its shape
+X: Name a force that stops a ball. >> catching it (a pull/push)
+Q: Kicking a ball is a | push | pull | rest | colour
+@W 20
+C: Friction is a force that slows down moving things when surfaces rub.
+E: A ball rolls farther on smooth cement than on grass. Rough surfaces have more friction.
+M: Friction slows moving things.
+M: Rough surfaces: more friction.
+M: Smooth/oily surfaces: less friction.
+X: Where will a ball roll farther: grass or cement? >> cement
+X: Which has more friction: rough or smooth? >> rough
+X: Why do shoes have patterns underneath? >> to give grip (friction)
+Q: Friction is greatest on a | rough surface | smooth surface | wet soap | ice
+@W 21
+C: Common diseases in Cameroon include malaria, cholera and typhoid.
+E: Malaria is spread by mosquitoes. Cholera and typhoid spread through dirty water and food.
+M: Malaria – mosquito bite.
+M: Cholera – dirty water and food; causes diarrhoea.
+M: Typhoid – dirty food and water; causes fever.
+X: Which insect spreads malaria? >> mosquito
+X: How does cholera spread? >> through dirty water and food
+X: Name one sign of typhoid. >> fever
+Q: Cholera spreads through | dirty water | mosquito bites | sunlight | clean air
+@W 22
+C: We prevent diseases by hygiene, clean water, mosquito nets and vaccination.
+E: Boil drinking water, wash hands with soap and sleep under a treated net.
+M: Sleep under a treated mosquito net.
+M: Drink boiled or treated water.
+M: Wash hands and get vaccinated.
+X: How do we prevent malaria? >> sleep under a treated mosquito net
+X: How do we make water safe? >> boil or treat it
+X: Name another way to prevent disease. >> vaccination (or washing hands)
+Q: Washing hands with soap helps prevent | cholera | broken bones | burns | malaria only
+@W 23
+C: A balanced diet contains all food groups in the right amounts.
+E: Rice (energy) + beans (body-building) + vegetables and fruit (protective) + water.
+M: Energy foods: rice, garri, plantain.
+M: Body-building (proteins): beans, fish, eggs, meat.
+M: Protective foods: fruits and vegetables; drink water.
+X: Name a protective food. >> orange (or vegetables)
+X: What is a balanced diet? >> food with all food groups in the right amounts
+X: Name a body-building food. >> beans (or fish)
+Q: Fish is a | body-building food | energy food | protective food | drink
+@W 25
+C: Light travels in straight lines. When an object blocks light, a shadow forms.
+E: Stand in the sun: your shadow is on the ground opposite the sun.
+M: Light travels in straight lines.
+M: A shadow forms when light is blocked.
+M: Shadows are long in the morning and evening, short at noon.
+X: What makes a shadow? >> an object blocking light
+X: When are shadows shortest? >> at noon
+X: Does light travel in curves? >> No, straight lines
+Q: A shadow is formed when light is | blocked | reflected | coloured | hot
+@W 26
+C: Sound is made when objects vibrate (move quickly back and forth).
+E: Pluck a stretched rubber band: it vibrates and makes a sound.
+M: Sound comes from vibrations.
+M: Sound travels to our ears.
+M: Stronger vibrations = louder sound.
+X: What causes sound? >> vibration
+X: Which organ detects sound? >> ear
+X: How do we make a louder sound on a drum? >> hit it harder
+Q: Sound is produced by | vibration | light | colour | smell
+@W 27
+C: Heat comes from the sun, fire, electricity and rubbing hands (friction).
+E: We cook with firewood or gas. Rubbing your hands makes them warm.
+M: The sun is the main source of heat.
+M: Fire, gas and electricity give heat.
+M: Rubbing (friction) makes heat.
+X: Name the main source of heat. >> the sun
+X: Name a heat source in the kitchen. >> fire (or gas cooker)
+X: What happens when you rub your hands? >> they get warm
+Q: Which is a source of heat? | fire | ice | water | shadow
+@W 28
+C: Phones, radios, TVs and the internet help us communicate over long distances quickly.
+E: A farmer uses a phone to check prices in town before selling.
+M: Phones: talk and send messages.
+M: Radio and TV: news and education.
+M: Communication saves time and travel.
+X: How do phones help farmers? >> to check prices (call buyers)
+X: Name a device for news. >> radio (or TV)
+X: Why is communication useful? >> it saves time
+Q: To speak to someone far away we use a | phone | drum only | mirror | lamp
+@W 29
+C: A string telephone shows that sound travels through a tight string.
+E: Two tins joined by a long tight string: speak into one, your friend hears from the other.
+M: Sound travels through solids (string).
+M: The string must be tight.
+M: A loose string does not carry sound well.
+X: What carries the sound in a string phone? >> the string
+X: Should the string be tight or loose? >> tight
+X: Name the materials. >> two tins (cups) and a string
+Q: In a string telephone the string must be | tight | loose | cut | wet
+@W 30
+C: Magnets attract some metals like iron and steel. They do not attract wood, plastic or paper.
+E: A magnet picks up nails and pins but not a pencil or eraser.
+M: Magnets attract iron and steel.
+M: Magnets do not attract wood, plastic, paper.
+M: A magnet has a north and a south pole.
+X: Will a magnet pick up a nail? >> Yes
+X: Will a magnet pick up a plastic spoon? >> No
+X: Name the two poles of a magnet. >> north and south
+Q: A magnet attracts | iron nails | paper | wood | plastic
+@W 31
+C: A science investigation tests an idea: ask a question, predict, test fairly, observe and conclude.
+E: Question: Which ball bounces highest? Drop each ball from the same height and compare.
+M: Ask a question and predict.
+M: Fair test: change only one thing.
+M: Observe and draw a conclusion.
+X: What is a prediction? >> a guess of what will happen
+X: In a fair test, how many things do we change? >> one
+X: What do we do after testing? >> observe and conclude
+Q: In a fair test we change | only one thing | everything | nothing | two things
+@W 32
+C: Scientists record results in tables, drawings and charts so others can understand.
+E: Draw the bean plant each day and note its height in a table.
+M: Record results carefully.
+M: Use tables, drawings and charts.
+M: Write the date and what you saw.
+X: Name a way to record results. >> table (or drawing)
+X: What should you write with each drawing? >> the date (and what you saw)
+X: Why record results? >> so others understand them
+Q: A good way to show results is a | table | song | dance | story only
+@W 33
+C: At a science fair we present an investigation: question, method, results and conclusion.
+E: "We tested which soil holds most water. Clay held the most."
+M: Say your question.
+M: Explain what you did and found.
+M: Use drawings or models.
+X: Name the parts of a presentation. >> question, method, results, conclusion
+X: What can help you explain? >> drawings or models
+X: How should you speak? >> clearly
+Q: At a science fair we | present our investigation | sell food | sleep | sing only
+@W 34
+C: Practice questions help us revise what we have learnt in science.
+E: Q: Which organ pumps blood? A: the heart. Q: What do magnets attract? A: iron.
+M: Read questions carefully.
+M: Use science words.
+M: Check your answers.
+X: Which soil is best for farming? >> loam
+X: What causes sound? >> vibration
+X: What spreads malaria? >> mosquitoes
+Q: Clouds give us | rain | soil | wind only | sand
+@W 35
+C: This year we learnt about living things, the body, soil, water cycle, pollution, machines, forces, diseases, light, sound, heat and magnets.
+E: Lever: fulcrum, load, effort. Friction slows things. Magnets attract iron.
+M: Water cycle: evaporation, condensation, rain.
+M: Prevent malaria with treated nets.
+M: Balanced diet: energy, body-building, protective foods.
+X: Name the three parts of a lever. >> fulcrum, load, effort
+X: Name three common diseases. >> malaria, cholera, typhoid
+X: What makes a shadow? >> blocking light
+Q: Which slows down moving things? | friction | magnet | light | sound

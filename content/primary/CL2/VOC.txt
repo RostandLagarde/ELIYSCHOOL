@@ -1,0 +1,331 @@
+# Class 2 Vocational Studies
+@W 1
+C: Household chores are tasks we do at home to keep it clean and organised: sweeping, washing plates, fetching water, tidying.
+E: Lum's chores: sweep the parlour, wash plates after supper and feed the chickens.
+M: Chores keep the home clean and tidy.
+M: Everyone shares the chores.
+M: Do chores well and on time.
+X: Name two household chores. >> sweeping and washing plates
+X: Why share chores? >> so that no one is overworked
+X: When should chores be done? >> on time
+Q: Which is a household chore? | sweeping | playing football | watching TV | sleeping
+@W 2
+C: The kitchen has dangers: fire, hot pots, sharp knives, boiling water and gas.
+E: Turn pot handles inward so nobody knocks them. Keep children away from the fire.
+M: Turn pot handles inward.
+M: Use a cloth to hold hot pots.
+M: Keep knives and matches away from small children.
+X: Why turn pot handles inward? >> so nobody knocks them over
+X: What do we use to hold hot pots? >> a cloth (oven glove)
+X: Name one kitchen danger. >> fire (or sharp knife, hot water)
+Q: Hot pots should be held with | a cloth | bare hands | the teeth | a paper
+@W 3
+C: Food groups: carbohydrates (energy), proteins (body-building), vitamins and minerals (protective), fats and oils, and water.
+E: Garri = carbohydrate; groundnuts = protein and fat; oranges = vitamins.
+M: Carbohydrates give energy: rice, garri, yam.
+M: Proteins build the body: beans, fish, eggs.
+M: Vitamins and minerals protect: fruits, vegetables.
+X: Which group gives energy? >> carbohydrates
+X: Name a protein food. >> beans (or fish)
+X: Which group do fruits belong to? >> vitamins (protective foods)
+Q: Eggs are mainly | protein | carbohydrate | water | fat only
+@W 4
+C: A healthy snack is quick to prepare: boiled groundnuts, roasted corn, fruit or bread with egg.
+E: Wash hands, boil eggs for 10 minutes, cool, peel and serve with bread.
+M: Wash hands before preparing food.
+M: Use clean utensils.
+M: Choose healthy snacks.
+X: Name a healthy snack. >> roasted corn (or fruit)
+X: What do you do first? >> wash hands
+X: How long to boil an egg hard? >> about 10 minutes
+Q: A healthy snack is | roasted corn | sweets | soda | chewing gum
+@W 5
+C: Laundry is washing clothes. We sort clothes, soak, wash with soap, rinse and dry.
+E: Wash white clothes separately from coloured ones so colours do not run.
+M: Sort whites from coloured clothes.
+M: Soak, wash, rinse.
+M: Dry in the sun, then fold.
+X: Why sort clothes? >> so colours do not stain whites
+X: Name the steps of laundry. >> soak, wash, rinse, dry
+X: Where do we dry clothes? >> in the sun
+Q: White clothes should be washed | separately | with dark clothes | without water | in mud
+@W 6
+C: Irons are hot and dangerous. We iron under adult supervision and keep the iron upright when not in use.
+E: Set the iron to the right heat, iron on a padded table, switch off and unplug after use.
+M: Iron only with adult supervision.
+M: Stand the iron upright when not ironing.
+M: Unplug the iron after use.
+X: How should you place an iron when resting? >> upright
+X: What do you do after ironing? >> switch off and unplug
+X: Who should supervise? >> an adult
+Q: After ironing we must | unplug the iron | leave it on | touch the base | wet it
+@W 7
+C: Paper craft means making things by folding, cutting and gluing paper: fans, hats, boats, flowers.
+E: Fold a square paper to make a boat that floats for a short time.
+M: Measure and fold carefully.
+M: Use glue sparingly.
+M: Recycle old paper.
+X: Name an item made from paper. >> boat (or hat, fan)
+X: Why use old paper? >> to recycle (save money)
+X: Name a tool used in paper craft. >> scissors
+Q: Making a paper boat is | paper craft | cooking | farming | sewing
+@W 8
+C: Bookbinding joins pages together to make a book or exercise book.
+E: Fold 5 papers in half, punch holes along the fold and sew them with thread.
+M: Fold pages in half.
+M: Punch or pierce holes along the fold.
+M: Sew or staple pages together.
+X: What do we do first? >> fold the pages in half
+X: Name two ways to join pages. >> sewing and stapling
+X: Where are holes made? >> along the fold
+Q: Joining pages into a book is | bookbinding | weaving | pottery | printing
+@W 9
+C: Clay pots are made by the coil or pinch method, dried and then fired to make them strong.
+E: Roll clay into long coils, stack them in circles, smooth the sides, dry and fire.
+M: Coil method: stack clay rolls.
+M: Pinch method: press thumb and fingers.
+M: Dry then fire to harden.
+X: Name two methods of making pots. >> coil and pinch
+X: What makes a clay pot strong? >> firing
+X: What is clay mixed with? >> water
+Q: Pots are made strong by | firing | washing | painting | cutting
+@W 10
+C: Raffia comes from the raffia palm. It is woven into mats, bags, hats and baskets.
+E: Dry raffia strips, then weave over and under to make a small mat.
+M: Raffia comes from the raffia palm.
+M: Weave over and under.
+M: Products: mats, bags, hats, baskets.
+X: Where does raffia come from? >> the raffia palm
+X: Name two raffia products. >> mat and basket
+X: What is the weaving pattern? >> over and under
+Q: Raffia comes from the | raffia palm | cocoa tree | maize | grass
+@W 11
+C: Bead work makes jewellery and decorations by threading beads in patterns.
+E: Cameroonian beaded stools, calabashes and necklaces are famous, especially in the Grassfields.
+M: Thread beads on string or wire.
+M: Use colour patterns.
+M: Beadwork is a Grassfields tradition.
+X: Name an item decorated with beads. >> calabash (or stool, necklace)
+X: Where is beadwork famous in Cameroon? >> the Grassfields (West, North West)
+X: What do we thread beads on? >> string or wire
+Q: Beaded calabashes are a tradition of the | Grassfields | desert | sea | moon
+@W 13
+C: Farm tools: hoe, cutlass, spade, rake, pick-axe, watering can and wheelbarrow. We clean, sharpen and store them well.
+E: After work, wash the hoe, dry it and keep it in the store.
+M: Clean tools after use.
+M: Sharpen cutlasses and hoes.
+M: Store tools in a dry place.
+X: Why clean tools? >> to stop rust and keep them good
+X: Where should tools be kept? >> in a dry store
+X: Name a tool that carries loads. >> wheelbarrow
+Q: Tools should be stored in a | dry place | river | farm in rain | kitchen pot
+@W 14
+C: Land preparation: clear the bush, remove stumps, dig and make ridges or beds.
+E: In March, farmers clear and burn (or compost) grass and make ridges for maize.
+M: Clear bushes and weeds.
+M: Dig to loosen the soil.
+M: Make ridges, mounds or beds.
+X: What is the first step of land preparation? >> clearing
+X: Why dig the soil? >> to loosen it
+X: Name a shape of seedbed. >> ridge (or mound, bed)
+Q: Ridges are made with a | hoe | rake | spoon | knife
+@W 15
+C: We plant crops at the right time and spacing, at the start of the rainy season.
+E: Plant maize 2–3 seeds per hole, about 75 cm between rows.
+M: Plant at the start of the rains.
+M: Use good seeds.
+M: Leave space between plants.
+X: When do we plant? >> at the start of the rainy season
+X: Why space plants? >> so they get enough light, water and food
+X: What kind of seeds should we use? >> good (healthy) seeds
+Q: Crops are planted at the start of the | rainy season | dry season | night | harmattan
+@W 16
+C: Manure feeds the soil. Compost is made from decayed plant waste; farmyard manure is animal droppings.
+E: Heap leaves, peels and animal droppings, turn often, and after weeks it becomes compost.
+M: Manure makes soil fertile.
+M: Compost: decayed plant waste.
+M: Farmyard manure: animal droppings.
+X: What does manure do to soil? >> makes it fertile (rich)
+X: What is compost made from? >> decayed plant waste
+X: Name a source of farmyard manure. >> goat or cow droppings
+Q: Compost is made from | rotten plant waste | plastic | stones | glass
+@W 17
+C: We care for crops by weeding, watering, mulching, staking and protecting them from pests.
+E: Mulch (dry grass) around tomato plants keeps the soil moist.
+M: Weed regularly.
+M: Mulch to keep soil moist.
+M: Protect crops from pests and animals.
+X: What is mulching? >> covering soil with dry grass
+X: Why weed? >> to remove plants that compete with crops
+X: Name a crop pest. >> insects (or rats, birds)
+Q: Covering soil with dry grass is | mulching | weeding | harvesting | planting
+@W 18
+C: Small livestock are animals like chickens, rabbits, goats, pigs and guinea pigs kept at home.
+E: A rabbit hutch must be clean, dry and give the rabbits grass and water.
+M: Small livestock: poultry, rabbits, goats, pigs.
+M: Give clean food, water and shelter.
+M: Keep their houses clean.
+X: Name two small livestock. >> chickens and rabbits
+X: What is a rabbit's house called? >> hutch
+X: Name one need of livestock. >> clean water (or food, shelter)
+Q: Rabbits live in a | hutch | coop | sty | nest
+@W 19
+C: A trade is a skilled job learnt through training: tailoring, carpentry, masonry, hairdressing, mechanics, welding.
+E: An apprentice learns carpentry from a master carpenter.
+M: Trades need skills and training.
+M: An apprentice learns from a master.
+M: Trades create jobs and income.
+X: What is an apprentice? >> someone learning a trade
+X: Name two trades. >> carpentry and tailoring
+X: Who teaches an apprentice? >> a master craftsman
+Q: Someone who learns a trade from a master is an | apprentice | customer | pupil only | trader
+@W 20
+C: Basic sewing stitches: running stitch, backstitch and hemming stitch.
+E: Running stitch: in-out. Backstitch: go back over the last stitch for strength.
+M: Running stitch: in and out.
+M: Backstitch: strong, overlapping.
+M: Hemming: to finish edges.
+X: Which stitch is strongest? >> backstitch
+X: Which stitch finishes edges? >> hemming stitch
+X: Describe a running stitch. >> in and out
+Q: The strongest hand stitch is the | backstitch | running stitch | tacking | knot
+@W 21
+C: We make a simple product to use or sell: a pot holder, bookmark, bead bracelet or broom.
+E: Make a broom: tie palm-frond midribs together tightly with a string.
+M: Choose a useful product.
+M: Gather materials and tools.
+M: Work neatly and finish well.
+X: What is a broom made from? >> palm-frond midribs
+X: Name a product you can make. >> bead bracelet (or broom)
+X: What makes a product sell well? >> good quality
+Q: A local broom is made from | palm fronds | plastic only | glass | stones
+@W 22
+C: Pricing means deciding how much to sell a product for. Price = cost of materials + labour + small profit.
+E: Bracelet: beads 100 F + thread 25 F = 125 F. Sell at 200 F for a 75 F profit.
+M: Cost price = what you spent.
+M: Selling price = what you charge.
+M: Profit = selling price − cost price.
+X: Cost 100 F, sell 150 F. Profit? >> 50 F
+X: What is cost price? >> what you spent to make it
+X: Should the price be fair? >> Yes
+Q: Profit = | selling price − cost price | cost + selling | cost only | nothing
+@W 23
+C: In a class market, pupils buy and sell their products with pretend or small money.
+E: Stalls: bracelets, bookmarks, fruit salad. Sellers call customers politely.
+M: Arrange goods neatly.
+M: Be polite to customers.
+M: Give correct change.
+X: How should sellers treat customers? >> politely
+X: Bracelet 200 F, customer pays 500 F. Change? >> 300 F
+X: Why arrange goods neatly? >> to attract customers
+Q: A good seller is | polite | rude | lazy | dishonest
+@W 25
+C: Food hygiene prevents food poisoning: clean hands, clean tools, fresh food, covered and well cooked.
+E: Wash vegetables in clean water; cook meat well; keep food covered.
+M: Wash hands and utensils.
+M: Cook food well.
+M: Cover and store food properly.
+X: Why cook meat well? >> to kill germs
+X: How do we keep flies off food? >> cover it
+X: What do we wash before cooking? >> hands, vegetables and utensils
+Q: Food poisoning is prevented by | clean, well-cooked food | dirty hands | uncovered food | old food
+@W 26
+C: Fruit salad: wash, peel, cut and mix fruits; serve fresh.
+E: Pineapple, pawpaw, banana, watermelon and orange juice in a clean bowl.
+M: Choose ripe, fresh fruits.
+M: Wash fruits and hands.
+M: Cut safely on a board.
+X: Name four fruits for a salad. >> pineapple, pawpaw, banana, orange
+X: Where should you cut fruits? >> on a board
+X: Why serve fresh? >> to keep vitamins and avoid spoiling
+Q: Fruit salad is rich in | vitamins | oil | sugar only | salt
+@W 27
+C: Setting the table: plate in the middle, fork on the left, knife and spoon on the right, cup at the top right.
+E: Fold a napkin and place it on the plate or beside the fork.
+M: Fork – left.
+M: Knife (blade inward) and spoon – right.
+M: Cup or glass – top right.
+X: Where does the fork go? >> on the left
+X: Where does the knife go? >> on the right
+X: Where does the cup go? >> top right
+Q: When setting the table, the fork goes on the | left | right | plate | floor
+@W 28
+C: Personal grooming: bathing, brushing teeth, combing hair, cutting nails, clean clothes.
+E: Ngum cuts her nails every week and keeps her uniform clean and ironed.
+M: Bath and brush teeth daily.
+M: Cut nails short and clean.
+M: Wear clean, ironed clothes.
+X: How often should we bath? >> every day
+X: Why cut our nails? >> to keep them clean (no germs)
+X: Name one grooming habit. >> combing hair
+Q: Good grooming includes | cutting nails | wearing dirty clothes | not bathing | long dirty nails
+@W 29
+C: For a journey, pack food that does not spoil quickly in clean, covered containers.
+E: Pack boiled eggs, bread, groundnuts, fruit and water in a clean bag.
+M: Choose food that keeps well.
+M: Use clean, covered containers.
+M: Carry clean drinking water.
+X: Name food good for a journey. >> bread (or groundnuts, fruit)
+X: Why cover food? >> to keep it clean
+X: What drink should we carry? >> clean water
+Q: A good journey food is | groundnuts | fresh fish uncovered | ice cream | soup in a bag
+@W 30
+C: Harvest is collecting ripe crops. After harvest we dry, sort and store crops properly.
+E: Maize is dried on a barn, shelled and stored in bags away from rats.
+M: Harvest crops when ripe.
+M: Dry crops before storing.
+M: Store away from pests and damp.
+X: Why dry maize before storing? >> to stop it rotting
+X: Name a storage pest. >> rats (or weevils)
+X: Where is maize dried? >> on a barn (in the sun)
+Q: Crops are dried before storage to prevent | rotting | growing | colour | rain
+@W 31
+C: Toys can be made from local and waste materials: bottles, tins, wires, cloth, wood.
+E: Make a wire car with wheels from bottle tops.
+M: Reuse waste to make toys.
+M: Use safe materials (no sharp edges).
+M: Decorate your toy.
+X: Name a material for toy-making. >> wire (or bottle)
+X: Why avoid sharp edges? >> to prevent cuts
+X: What can be wheels? >> bottle tops
+Q: Toys from waste help to | reduce waste | make pollution | waste money | hurt people
+@W 32
+C: We make greeting cards for occasions using card, colours, cut-outs and a message.
+E: A Christmas card with a star cut-out and "Merry Christmas, Mama!"
+M: Fold the card neatly.
+M: Decorate the front.
+M: Write a kind message inside.
+X: Name an occasion for a card. >> Christmas (or birthday)
+X: Where does the message go? >> inside
+X: What decorates the front? >> a drawing (cut-out)
+Q: Inside a greeting card we write a | message | price | shopping list | phone bill
+@W 33
+C: We present our vocational project: name, materials, steps and use.
+E: "I made a raffia mat. I used raffia and a needle. It can be used for sitting."
+M: Name the product.
+M: List materials and steps.
+M: Say its use and price.
+X: What do you say first? >> the name of the product
+X: Name something else to explain. >> the materials (steps, use)
+X: How should you speak? >> clearly
+Q: A project presentation includes the | materials and steps | weather | your age | a song only
+@W 34
+C: At a skills exhibition, pupils display products and explain them to visitors.
+E: Tables show bead work, clay pots, raffia mats and fruit salad.
+M: Display products neatly.
+M: Label each product.
+M: Explain politely to visitors.
+X: What should each product have? >> a label
+X: How should you talk to visitors? >> politely
+X: Name a product for the exhibition. >> clay pot (or raffia mat)
+Q: At an exhibition, products should be | labelled | hidden | broken | dirty
+@W 35
+C: This year we learnt chores, kitchen safety, food groups, crafts, farming, livestock, trades, pricing and hygiene.
+E: Profit = selling price − cost price. Compost feeds the soil.
+M: Food groups: carbohydrates, proteins, vitamins.
+M: Profit = SP − CP.
+M: Dry crops before storing.
+X: Name a protein food. >> beans
+X: CP 300 F, SP 450 F. Profit? >> 150 F
+X: Where does raffia come from? >> raffia palm
+Q: Which is a trade? | carpentry | sleeping | playing | eating

@@ -1,0 +1,331 @@
+# Class 2 Français
+@W 1
+C: Certains sons s'écrivent avec deux lettres : ou (comme dans « loup »), on (comme dans « bonbon »), an (comme dans « maman »).
+E: la roue, le mouton, le pantalon, la banane, le ballon.
+M: ou : loup, roue, poule.
+M: on : bonbon, mouton, ballon.
+M: an / en : maman, enfant, dent.
+X: Quel son dans « poule » : ou ou on ? >> ou
+X: Quel son dans « ballon » ? >> on
+X: Écris un mot avec « an ». >> maman (ou banane)
+Q: Le mot « mouton » contient les sons | ou et on | an et in | oi et ai | é et è
+@W 2
+C: D'autres sons : in (lapin), oi (roi), ai (lait, se lit è).
+E: le lapin, le matin, le roi, la voiture, le lait, la maison.
+M: in : lapin, matin, sapin.
+M: oi : roi, voiture, poisson.
+M: ai se lit comme è : lait, maison.
+X: Quel son dans « roi » ? >> oi
+X: Quel son dans « lapin » ? >> in
+X: Comment se lit « ai » dans « lait » ? >> comme è
+Q: Le mot « voiture » contient le son | oi | in | ou | an
+@W 3
+C: On lit une phrase mot par mot, puis toute la phrase avec le ton. Elle commence par une majuscule et finit par un point.
+E: Le chat boit du lait. Papa va au champ.
+M: Une phrase commence par une majuscule.
+M: Une phrase finit par un point (. ? !).
+M: On lit en respectant la ponctuation.
+X: Lis et réponds : « Ali mange une mangue. » Que mange Ali ? >> une mangue
+X: Mets en ordre : boit / Le chat / du lait. >> Le chat boit du lait.
+X: Par quoi commence une phrase ? >> une majuscule
+Q: Quelle phrase est bien écrite ? | Maman cuisine. | maman cuisine | Maman cuisine | cuisine maman.
+@W 4
+C: Pour présenter sa famille, on dit qui sont les membres et leurs noms.
+E: Voici ma famille. Mon père s'appelle Paul. Ma mère s'appelle Rose. J'ai deux frères.
+M: mon père, ma mère, mes parents.
+M: mon frère, ma sœur.
+M: mon grand-père, ma grand-mère.
+X: Complète : … père s'appelle Jean. (mon/ma) >> Mon
+X: Complète : … sœur est petite. (mon/ma) >> Ma
+X: « Grandmother » en français ? >> la grand-mère
+Q: ___ mère s'appelle Rose. | Ma | Mon | Mes | Le
+@W 5
+C: Le matériel scolaire : le cahier, le livre, le stylo, le crayon, la règle, la gomme, l'ardoise, le cartable.
+E: Dans mon cartable, il y a un livre, deux cahiers et une trousse.
+M: le cartable = school bag.
+M: l'ardoise = slate; la trousse = pencil case.
+M: le livre = book.
+X: « School bag » en français ? >> le cartable
+X: « Book » en français ? >> le livre
+X: Écris : la gomme. >> la gomme
+Q: Je range mes crayons dans | la trousse | la marmite | le lit | la poule
+@W 6
+C: Dans une dictée, on écoute bien le mot, on le répète dans sa tête, puis on l'écrit avec soin.
+E: Dictée : maison – école – maman – voiture – lapin.
+M: Écoute bien chaque son.
+M: Écris lettre par lettre.
+M: Relis pour corriger.
+X: Écris le mot « école ». >> école
+X: Écris le mot « lapin ». >> lapin
+X: Que fait-on après avoir écrit ? >> on relit (on corrige)
+Q: Le mot dicté « maison » s'écrit | maison | mèson | maizon | mason
+@W 7
+C: Les lieux du village : le marché, l'école, l'église, la mosquée, le dispensaire, la chefferie, le champ.
+E: Le chef habite à la chefferie. On soigne les malades au dispensaire.
+M: la chefferie = chief's palace.
+M: le dispensaire = health centre.
+M: la mosquée = mosque; le champ = farm.
+X: Où habite le chef ? >> à la chefferie
+X: « Health centre » en français ? >> le dispensaire
+X: Où prient les musulmans ? >> à la mosquée
+Q: Le cultivateur travaille au | champ | marché | dispensaire | lit
+@W 8
+C: On compte jusqu'à 50 : trente, quarante, cinquante.
+E: 21 vingt et un, 30 trente, 35 trente-cinq, 40 quarante, 50 cinquante.
+M: 20 vingt, 30 trente, 40 quarante, 50 cinquante.
+M: 21 vingt et un, 31 trente et un.
+M: 25 vingt-cinq, 47 quarante-sept.
+X: Écris 30 en lettres. >> trente
+X: Écris 45 en lettres. >> quarante-cinq
+X: « Cinquante » = ? >> 50
+Q: « Quarante » = | 40 | 14 | 4 | 50
+@W 9
+C: Les noms sont masculins (un, le) ou féminins (une, la).
+E: un garçon, un livre – une fille, une table.
+M: Masculin : un, le.
+M: Féminin : une, la.
+M: Il faut apprendre le genre avec le nom.
+X: … chien (un/une) >> un
+X: … chaise (un/une) >> une
+X: … crayon (un/une) >> un
+Q: ___ maison | une | un | le | les
+@W 10
+C: Au pluriel, on ajoute souvent -s à la fin du nom, et l'article devient les ou des.
+E: un livre → des livres ; la table → les tables.
+M: Pluriel : ajouter -s.
+M: le / la → les ; un / une → des.
+M: Le -s du pluriel ne se prononce pas.
+X: Mets au pluriel : un cahier >> des cahiers
+X: Mets au pluriel : la porte >> les portes
+X: Mets au pluriel : le crayon >> les crayons
+Q: Le pluriel de « une fleur » est | des fleurs | des fleur | les fleur | une fleurs
+@W 11
+C: On décrit son village avec des phrases simples : le nom, ce qu'il y a, ce qu'on y fait.
+E: Mon village s'appelle Bafut. Il y a un grand marché. Les gens cultivent le maïs.
+M: Mon village s'appelle …
+M: Il y a … (un marché, une école).
+M: Les gens cultivent / vendent …
+X: Complète : Mon village s'… Bali. >> appelle
+X: Complète : Il y … une école. >> a
+X: Écris une phrase sur ton village. >> ex. Il y a une église.
+Q: « There is a market » se dit | Il y a un marché | Il est marché | J'ai marché | Il va marché
+@W 13
+C: Les métiers : le médecin, l'infirmière, le maître, le cultivateur, le commerçant, le mécanicien, le menuisier, la couturière.
+E: Le menuisier fabrique des tables. La couturière coud des robes.
+M: le menuisier = carpenter.
+M: la couturière / le tailleur = tailor.
+M: le commerçant = trader.
+X: Qui fabrique des tables ? >> le menuisier
+X: Qui coud les habits ? >> la couturière (le tailleur)
+X: « Mechanic » en français ? >> le mécanicien
+Q: Le mécanicien répare | les voitures | les dents | les robes | les livres
+@W 14
+C: Être et avoir sont des verbes très importants. On les conjugue au présent.
+E: Être : je suis, tu es, il est, nous sommes, vous êtes, ils sont. Avoir : j'ai, tu as, il a, nous avons, vous avez, ils ont.
+M: je suis, tu es, il/elle est.
+M: nous sommes, vous êtes, ils/elles sont.
+M: j'ai, tu as, il a, nous avons, vous avez, ils ont.
+X: Nous … contents. (être) >> sommes
+X: Tu … un livre. (avoir) >> as
+X: Ils … à l'école. (être) >> sont
+Q: J'___ sept ans. | ai | suis | as | est
+@W 15
+C: Pour dire ce que fait quelqu'un, on pose « Que fait-il ? » et on répond avec un verbe.
+E: Que fait le boulanger ? Il fait du pain. Que fait l'infirmière ? Elle soigne les malades.
+M: Que fait-il ? / Que fait-elle ?
+M: Il cultive. Elle vend. Il conduit.
+M: Le verbe dit l'action.
+X: Que fait le chauffeur ? >> Il conduit.
+X: Que fait la commerçante ? >> Elle vend.
+X: Que fait le maître ? >> Il enseigne.
+Q: Que fait le cultivateur ? | Il cultive. | Il conduit. | Il soigne. | Il coud.
+@W 16
+C: On lit un petit texte puis on répond aux questions : qui ? quoi ? où ?
+E: « Monsieur Nfor est boulanger. Il se lève tôt. Il fait du pain pour le village. »
+M: Lis le texte deux fois.
+M: Cherche la réponse dans le texte.
+M: Réponds par une phrase.
+X: Quel est le métier de M. Nfor ? >> Il est boulanger.
+X: Quand se lève-t-il ? >> tôt
+X: Que fait-il ? >> du pain
+Q: Dans le texte, M. Nfor fait | du pain | des tables | des robes | des maisons
+@W 17
+C: On écrit une phrase sur un métier avec un sujet, un verbe et un complément.
+E: Le médecin soigne les malades. La couturière coud une robe.
+M: Sujet + verbe + complément.
+M: Majuscule au début, point à la fin.
+M: Relis ta phrase.
+X: Complète : Le boulanger fait du … >> pain
+X: Écris une phrase sur le maître. >> ex. Le maître enseigne les élèves.
+X: Où met-on le point ? >> à la fin de la phrase
+Q: Quelle phrase est correcte ? | Le chauffeur conduit le car. | le chauffeur conduit le car | Conduit chauffeur le car. | Le chauffeur conduit le car
+@W 18
+C: Au marché, on achète et on vend. On demande le prix et on paie.
+E: — Combien coûtent les tomates ? / — Cent francs le tas. / — Donnez-moi deux tas, s'il vous plaît.
+M: acheter = to buy ; vendre = to sell.
+M: Combien coûte… ? = How much is… ?
+M: Donnez-moi…, s'il vous plaît.
+X: « To sell » en français ? >> vendre
+X: Comment demander le prix ? >> Combien ça coûte ?
+X: Complète : Donnez-moi deux tas, s'il vous … >> plaît
+Q: « Acheter » veut dire | to buy | to sell | to cook | to eat
+@W 19
+C: Les transports : la voiture, le taxi, le car, la moto, le vélo, le train, le bateau, l'avion, la pirogue.
+E: Je vais à Douala en car. Le pêcheur va en mer en pirogue.
+M: On voyage en voiture, en car, en train.
+M: On va à moto, à vélo, à pied.
+M: la pirogue = canoe; le bateau = boat.
+X: « Canoe » en français ? >> la pirogue
+X: Complète : Je vais à l'école … pied. >> à
+X: Qu'est-ce qui vole ? >> l'avion
+Q: Sur l'eau on voyage en | pirogue | moto | vélo | train
+@W 20
+C: Les vêtements : la chemise, le pantalon, la robe, la jupe, les chaussures, le chapeau, l'uniforme.
+E: À l'école je porte mon uniforme. Le dimanche je mets une belle robe.
+M: la chemise = shirt; le pantalon = trousers.
+M: la robe = dress; la jupe = skirt.
+M: les chaussures = shoes.
+X: « Shirt » en français ? >> la chemise
+X: « Shoes » en français ? >> les chaussures
+X: Que porte-t-on à l'école ? >> l'uniforme
+Q: « Dress » se dit | la robe | le pantalon | la chemise | le chapeau
+@W 21
+C: Chez le médecin, on dit ce qu'on a et le médecin donne des conseils et des médicaments.
+E: — Bonjour docteur. J'ai de la fièvre. / — Ouvre la bouche. Tu prends ce médicament trois fois par jour.
+M: J'ai de la fièvre = I have a fever.
+M: J'ai mal au ventre / à la tête.
+M: le médicament = medicine.
+X: « Medicine » en français ? >> le médicament
+X: « I have a fever » ? >> J'ai de la fièvre.
+X: Où va-t-on quand on est malade ? >> chez le médecin (à l'hôpital)
+Q: Le médecin donne des | médicaments | tomates | cahiers | ballons
+@W 22
+C: Les aliments sains : les fruits, les légumes, le poisson, les haricots, le riz, l'eau.
+E: Je mange du riz, du poisson et des légumes. Je bois de l'eau.
+M: Je mange du riz / de la viande / des fruits.
+M: Je bois de l'eau.
+M: Trop de sucre est mauvais pour la santé.
+X: « Fish » en français ? >> le poisson
+X: « Beans » en français ? >> les haricots
+X: Complète : Je bois de l'… >> eau
+Q: Un aliment sain est | la papaye | le bonbon | le soda | le chewing-gum
+@W 23
+C: Les verbes en -er (parler, chanter, manger) se conjuguent avec les terminaisons -e, -es, -e, -ons, -ez, -ent.
+E: Chanter : je chante, tu chantes, il chante, nous chantons, vous chantez, ils chantent.
+M: je -e, tu -es, il -e.
+M: nous -ons, vous -ez, ils -ent.
+M: Le -ent de « ils » ne se prononce pas.
+X: Nous … (parler) >> parlons
+X: Tu … (danser) >> danses
+X: Ils … (jouer) >> jouent
+Q: Vous ___ (chanter) | chantez | chantons | chantent | chante
+@W 25
+C: Pour expliquer un jeu, on dit le nom, les joueurs, les règles et comment on gagne.
+E: « À cache-cache, un enfant compte jusqu'à vingt. Les autres se cachent. Il doit les trouver. »
+M: On dit le nom du jeu.
+M: On explique les règles.
+M: On dit comment on gagne.
+X: À cache-cache, que font les autres enfants ? >> Ils se cachent.
+X: « Rules » en français ? >> les règles
+X: Complète : Il compte jusqu'à … >> vingt
+Q: Pour expliquer un jeu on donne | les règles | la couleur du ciel | son âge | le prix
+@W 26
+C: Les jours de la semaine et les mois de l'année.
+E: Mois : janvier, février, mars, avril, mai, juin, juillet, août, septembre, octobre, novembre, décembre.
+M: 7 jours : lundi … dimanche.
+M: 12 mois : janvier … décembre.
+M: La rentrée est en septembre.
+X: Combien de mois dans l'année ? >> douze
+X: Quel mois vient après mai ? >> juin
+X: La fête nationale est le 20 … >> mai
+Q: Le premier mois de l'année est | janvier | décembre | mars | septembre
+@W 27
+C: Pour poser des questions on utilise qui (une personne), quoi / que (une chose), où (un lieu).
+E: Qui est-ce ? C'est le maître. Où vas-tu ? Je vais au marché. Que manges-tu ? Je mange du riz.
+M: Qui ? = Who?
+M: Que / Quoi ? = What?
+M: Où ? = Where?
+X: … habites-tu ? (où/qui) >> Où
+X: … est ton ami ? (qui/où) >> Qui
+X: … fais-tu ? (que/où) >> Que
+Q: Pour demander un lieu on dit | Où | Qui | Quoi | Quand
+@W 28
+C: Une petite carte contient : le nom de la personne, un message et sa signature.
+E: Chère Maman, / Bonne fête ! Je t'aime. / Ton fils, Ebai.
+M: Cher (garçon) / Chère (fille, femme) …,
+M: Un petit message.
+M: Ta signature à la fin.
+X: Comment commence une carte pour Maman ? >> Chère Maman,
+X: Comment commence une carte pour Papa ? >> Cher Papa,
+X: Que met-on à la fin ? >> sa signature (son nom)
+Q: Une carte pour un ami commence par | Cher ami, | Au revoir | Merci | Bonsoir ami.
+@W 29
+C: On récite un poème avec une voix claire, en respectant les rimes et le rythme.
+E: « Le soleil se lève, / Les oiseaux chantent, / L'école commence, / Les enfants dansent. »
+M: Un poème a des vers et des rimes.
+M: On récite avec une voix claire.
+M: On apprend vers par vers.
+X: Comment s'appelle une ligne de poème ? >> un vers
+X: Comment récite-t-on ? >> avec une voix claire
+X: Comment apprend-on un poème ? >> vers par vers
+Q: Une ligne de poème s'appelle | un vers | un mot | une lettre | un chiffre
+@W 30
+C: On joue un dialogue à deux en parlant chacun à son tour.
+E: — Salut Tabi, où vas-tu ? / — Je vais à la boutique acheter du pain. / — Je viens avec toi !
+M: On parle chacun son tour.
+M: On écoute son camarade.
+M: On utilise les mots de politesse.
+X: Réponds : Où vas-tu ? >> Je vais … (au marché, à l'école)
+X: « Hi » en français familier ? >> Salut
+X: Que fait-on quand l'autre parle ? >> on écoute
+Q: Dans un dialogue on parle | chacun son tour | tous en même temps | jamais | seul
+@W 31
+C: On lit un texte et on répond aux questions en cherchant les informations.
+E: « Lum a huit ans. Elle habite à Kumbo. Le samedi, elle aide sa mère au champ. »
+M: Lis lentement.
+M: Souligne les mots importants.
+M: Réponds par une phrase complète.
+X: Quel âge a Lum ? >> Elle a huit ans.
+X: Où habite-t-elle ? >> à Kumbo
+X: Que fait-elle le samedi ? >> Elle aide sa mère au champ.
+Q: Dans le texte, Lum habite à | Kumbo | Douala | Yaoundé | Buea
+@W 32
+C: Révision de grammaire : masculin/féminin, singulier/pluriel, être et avoir, verbes en -er.
+E: Les filles chantent. Le garçon est grand. Nous avons des livres.
+M: un/une, le/la, les/des.
+M: Pluriel : -s.
+M: être / avoir / verbes en -er au présent.
+X: Mets au pluriel : le chat >> les chats
+X: Elle … contente. (être) >> est
+X: Nous … (manger) >> mangeons
+Q: Ils ___ des cahiers. (avoir) | ont | sont | avons | a
+@W 33
+C: Pour écrire 3 phrases, on choisit un sujet et on écrit qui, quoi, où.
+E: Mon école s'appelle E.P. Mbengwi. Elle est grande. J'aime mon maître.
+M: Une idée par phrase.
+M: Majuscule et point.
+M: Relis et corrige.
+X: Écris une phrase sur ton école. >> ex. Mon école est belle.
+X: Écris une phrase sur ton ami. >> ex. Mon ami s'appelle Ali.
+X: Que fait-on à la fin ? >> on relit et on corrige
+Q: Chaque phrase finit par | un point | une virgule | une majuscule | rien
+@W 34
+C: Pour parler une minute, on prépare ses idées et on parle lentement et clairement.
+E: « Je m'appelle Ngozi. J'ai huit ans. J'habite à Limbé. J'aime le football et la musique. »
+M: Prépare 4 ou 5 phrases.
+M: Parle lentement et fort.
+M: Regarde ton public.
+X: Présente-toi en une phrase. >> Je m'appelle … J'ai … ans.
+X: Dis ce que tu aimes. >> J'aime …
+X: Comment parler devant la classe ? >> lentement et clairement
+Q: Quand on parle devant la classe on parle | clairement | très vite | tout bas | en criant
+@W 35
+C: Cette année nous avons lu des sons, compté jusqu'à 50, conjugué être, avoir et les verbes en -er, et écrit des phrases.
+E: Nous sommes en classe. Vous avez un livre. Ils chantent.
+M: Sons : ou, on, an, in, oi, ai.
+M: être : je suis… avoir : j'ai…
+M: Pluriel : les / des + -s.
+X: Écris 50 en lettres. >> cinquante
+X: Tu … (avoir) un vélo. >> as
+X: Le pluriel de « la fille » ? >> les filles
+Q: Nous ___ contents. (être) | sommes | avons | sont | êtes

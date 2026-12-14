@@ -1,0 +1,331 @@
+# Class 2 ICTs
+@W 1
+C: A computer has a monitor, keyboard, mouse, system unit and speakers.
+E: The system unit is the box that holds the computer's "brain" (the processor).
+M: Monitor – screen; keyboard – typing; mouse – pointing.
+M: System unit – the brain box.
+M: Speakers – sound.
+X: Which part holds the processor? >> system unit
+X: Which part gives sound? >> speakers
+X: Which part shows pictures? >> monitor
+Q: The "brain" of the computer is in the | system unit | mouse | speaker | monitor
+@W 2
+C: Input devices put information into the computer. Output devices give information out.
+E: Input: keyboard, mouse, microphone, camera. Output: monitor, printer, speakers.
+M: Input: keyboard, mouse, microphone, scanner.
+M: Output: monitor, printer, speakers.
+M: Input goes in; output comes out.
+X: Is a printer input or output? >> output
+X: Is a microphone input or output? >> input
+X: Name an input device. >> keyboard (or mouse)
+Q: Which is an output device? | printer | keyboard | mouse | microphone
+@W 3
+C: To start a computer: switch on the socket, press the power button on the system unit and the monitor, then wait.
+E: After pressing power, the computer loads and shows the desktop.
+M: Check the plug and socket.
+M: Press the power button.
+M: Wait for the desktop to load.
+X: What do you press to start? >> the power button
+X: What appears when the computer is ready? >> the desktop
+X: Should you press keys while it loads? >> No, wait
+Q: After switching on, the computer shows the | desktop | printer | mouse | keyboard
+@W 4
+C: The desktop is the first screen. It has icons, the taskbar and the Start button.
+E: The Recycle Bin icon holds deleted files. The taskbar is at the bottom.
+M: Icons are small pictures for programs and files.
+M: The taskbar is at the bottom of the screen.
+M: The Start button opens the menu.
+X: What are icons? >> small pictures for programs and files
+X: Where is the taskbar? >> at the bottom of the screen
+X: What does the Start button open? >> the Start menu
+Q: Small pictures on the desktop are called | icons | windows | keys | cables
+@W 5
+C: We care for computers by keeping them clean, dust-free, dry and switching them off properly.
+E: Cover the computer after use. Never eat near it. Clean the screen with a soft dry cloth.
+M: Cover computers to keep out dust.
+M: No food or drinks near computers.
+M: Shut down properly.
+X: Why cover a computer? >> to keep out dust
+X: How do we clean the screen? >> with a soft dry cloth
+X: Should we drink near a computer? >> No
+Q: Dust can be kept off a computer by | covering it | pouring water | eating near it | hitting it
+@W 6
+C: At home we use computers and phones for school work, games, films, calls and messages.
+E: Ewo's big sister uses a laptop to type her assignment.
+M: Computers help with homework.
+M: We can watch educational videos.
+M: Use devices with permission.
+X: Name a use of a computer at home. >> homework (or watching films)
+X: Whose permission do we need? >> our parents'
+X: Name a device at home besides a computer. >> phone (or TV)
+Q: At home a computer can help us with | homework | cooking rice | washing clothes | sweeping
+@W 7
+C: We practise mouse skills: pointing, clicking, double-clicking, right-clicking and dragging.
+E: Right-click shows a small menu of options.
+M: Click – select.
+M: Double-click – open.
+M: Right-click – show options; drag – move.
+X: What does right-click show? >> a menu of options
+X: What does double-click do? >> opens
+X: How do we move an icon? >> drag it
+Q: To see a menu of options we | right-click | double-click | type | shut down
+@W 8
+C: We practise the keyboard: letter keys, number keys, space bar, Enter, Backspace, Shift and Caps Lock.
+E: Caps Lock makes all letters capitals until you press it again.
+M: Caps Lock – all capitals.
+M: Shift – one capital letter.
+M: Backspace – delete to the left.
+X: Which key types one capital letter? >> Shift
+X: Which key types all capitals? >> Caps Lock
+X: Which key deletes a letter to the left? >> Backspace
+Q: To type ALL CAPITALS we use | Caps Lock | Space | Enter | Tab
+@W 9
+C: We type words correctly in a word processor like WordPad or Word.
+E: Open WordPad and type: mango, cassava, plantain, school.
+M: Look at the keys and the screen.
+M: Correct mistakes with Backspace.
+M: Space between words.
+X: Name a word processor. >> WordPad (or Word)
+X: Type the word "school". >> school
+X: How do you correct a mistake? >> Backspace
+Q: A program for typing text is a | word processor | calculator | game | camera
+@W 10
+C: In Paint we use tools: pencil, brush, shapes, fill, eraser and text.
+E: Draw a sun with the circle tool and fill it yellow.
+M: Shapes tool draws circles, rectangles and more.
+M: Fill tool colours inside a shape.
+M: Eraser removes parts of the drawing.
+X: Which tool removes parts of a drawing? >> eraser
+X: Which tool colours inside a shape? >> fill
+X: How do you draw a perfect circle? >> use the circle (ellipse) tool
+Q: The tool that rubs out in Paint is the | eraser | brush | fill | text
+@W 11
+C: Save your drawing with File → Save As, choose a folder, type a name and click Save.
+E: Save "my_house" in the Pictures folder.
+M: File → Save As.
+M: Choose a folder.
+M: Give a clear name.
+X: Which menu has Save As? >> File
+X: Why give a clear name? >> to find it easily
+X: Name a folder to save pictures. >> Pictures
+Q: To keep a drawing we use | Save | Delete | Exit | Undo
+@W 13
+C: We type full sentences: capital letter at the start, space between words and a full stop at the end.
+E: Type: My name is Ewane. I am in Class 2.
+M: Shift for the first capital letter.
+M: One space between words.
+M: Full stop at the end.
+X: Which key makes the first capital? >> Shift
+X: What ends a sentence? >> a full stop
+X: Type a sentence about yourself. >> e.g. I am eight years old.
+Q: After a full stop, the next sentence starts with | a capital letter | a number | a space only | nothing
+@W 14
+C: We can make text bigger or smaller by changing the font size.
+E: Select the title, click the font size box and choose 24.
+M: Select (highlight) text first.
+M: Choose a bigger number for bigger text.
+M: Titles are usually bigger.
+X: What must you do before changing size? >> select the text
+X: Bigger number means bigger or smaller text? >> bigger
+X: Should a title be big or small? >> big
+Q: To make a title bigger we change the | font size | colour only | printer | mouse
+@W 15
+C: We can insert a picture into a document using Insert → Picture.
+E: Insert a picture of a mango into your page about fruits.
+M: Insert → Picture.
+M: Choose the picture from a folder.
+M: Resize it by dragging the corners.
+X: Which menu inserts a picture? >> Insert
+X: How do you resize a picture? >> drag the corners
+X: Where do you find the picture? >> in a folder
+Q: To add a picture to a document we use | Insert | Delete | Save | Print
+@W 16
+C: A poster combines a big title, a picture and a short message.
+E: Poster: "KEEP OUR SCHOOL CLEAN" with a picture of a dustbin.
+M: Big title.
+M: One clear picture.
+M: Short message.
+X: Name the three parts of a poster. >> title, picture, message
+X: Should the title be big? >> Yes
+X: Write a poster title. >> e.g. Wash Your Hands!
+Q: A good poster has a | big title | tiny title | no message | hundreds of words
+@W 17
+C: We can print work on paper with a printer or share it electronically with permission.
+E: Click File → Print, choose the printer and click Print.
+M: File → Print.
+M: Check before printing to save paper.
+M: Share only with permission.
+X: Which device puts work on paper? >> printer
+X: Why check before printing? >> to save paper
+X: Whose permission is needed to share? >> a teacher's or parent's
+Q: A printer is an | output device | input device | mouse | keyboard
+@W 18
+C: We open saved files from the folder where we saved them.
+E: Open File Explorer → Documents → double-click "my_story".
+M: Remember where you save files.
+M: Use File → Open or File Explorer.
+M: Double-click to open.
+X: How do we open a file in a folder? >> double-click it
+X: Name a folder where documents are saved. >> Documents
+X: Why remember where you save? >> to find the file again
+Q: Files are kept in | folders | pots | bags | drawers only
+@W 19
+C: ICT is used in many jobs: banks, hospitals, schools, shops, offices, airports and media.
+E: Nurses record patients on computers. Journalists type news.
+M: Banks use ICT for money.
+M: Hospitals use ICT for records.
+M: Journalists use ICT for news.
+X: How do hospitals use ICT? >> to keep patient records
+X: Name a job that uses ICT. >> journalist (or banker)
+X: How do banks use ICT? >> to keep money records
+Q: Journalists use computers to | type news | plant crops | catch fish | sew
+@W 20
+C: Mobile phones can call, send SMS, take photos, play radio and use apps.
+E: Papa sends an SMS to tell Grandma he is coming.
+M: Phones call and send SMS.
+M: Smartphones have apps and cameras.
+M: Phones must be used responsibly.
+X: What is an SMS? >> a text message
+X: Name two things a smartphone can do. >> take photos and use apps
+X: Should children use phones without permission? >> No
+Q: A short text message is an | SMS | email only | letter | fax
+@W 21
+C: Educational apps help us learn reading, maths and science through games and lessons.
+E: ELIYSCHOOL helps pupils revise lessons and do quizzes offline.
+M: Choose apps for learning.
+M: Use apps with adult permission.
+M: Balance app time with play and rest.
+X: Name an educational app. >> ELIYSCHOOL
+X: What can apps teach? >> reading, maths, science
+X: Whose permission do you need? >> an adult's
+Q: Educational apps help us | learn | waste time | fight | sleep
+@W 22
+C: Digital photos can be taken, saved, viewed and shared. We ask permission before photographing people.
+E: Take a photo of the school garden, view it in Gallery.
+M: Ask permission to photograph people.
+M: Photos are saved in the Gallery.
+M: Do not share photos without permission.
+X: Where are photos saved on a phone? >> in the Gallery
+X: What must you ask before taking someone's photo? >> permission
+X: Should you share photos of friends without asking? >> No
+Q: Before photographing someone we | ask permission | hide | run | shout
+@W 23
+C: A calculator helps us calculate quickly. We use number keys, +, −, ×, ÷ and =.
+E: To find 45 + 38, press 4 5 + 3 8 =. Answer 83.
+M: Press numbers, then the operation, then =.
+M: C clears the screen.
+M: Check answers mentally.
+X: Which key gives the answer? >> =
+X: Which key clears? >> C
+X: Use a calculator: 56 + 29 = ? >> 85
+Q: On a calculator, the key that clears is | C | = | + | ×
+@W 25
+C: Too much screen time harms eyes, sleep and health. We should limit it.
+E: Follow the 20-20-20 rule: every 20 minutes, look 20 feet away for 20 seconds.
+M: Limit screen time.
+M: Rest your eyes often.
+M: No screens before bed.
+X: Name one harm of too much screen time. >> tired eyes (or poor sleep)
+X: What should you do every 20 minutes? >> look far away for 20 seconds
+X: Should you use screens just before sleeping? >> No
+Q: Too much screen time can harm our | eyes | shoes | books | hair
+@W 26
+C: Good posture at the computer: back straight, feet flat, eyes level with the top of the screen, wrists straight.
+E: Adjust the chair so your feet touch the floor.
+M: Back straight against the chair.
+M: Feet flat on the floor.
+M: Screen at eye level, arm's length away.
+X: How far should the screen be? >> about an arm's length
+X: Where should your eyes be? >> level with the top of the screen
+X: How should your wrists be? >> straight
+Q: The screen should be at | eye level | the floor | the ceiling | your nose
+@W 27
+C: Online safety: keep personal information private, do not talk to strangers online and tell an adult about anything worrying.
+E: A message from an unknown person asks for your photo. You do not reply and tell your parent.
+M: Keep your name, address and school private.
+M: Do not meet online strangers.
+M: Tell a trusted adult about anything worrying.
+X: Name personal information to keep private. >> address (or school, phone number)
+X: What do you do if a stranger messages you? >> do not reply and tell an adult
+X: Should you meet an online friend alone? >> No
+Q: Personal information like your address should be | kept private | shared with all | posted online | given to strangers
+@W 28
+C: A password protects our accounts. A strong password is long and has letters, numbers and symbols.
+E: Weak: 1234. Strong: Mango#2026!
+M: Never share your password except with parents.
+M: Strong passwords mix letters, numbers and symbols.
+M: Do not use your name or birthday.
+X: Is "1234" a strong password? >> No
+X: Who may know your password? >> your parents
+X: What makes a password strong? >> letters, numbers and symbols mixed
+Q: Which password is strongest? | Kola!Nut27 | 1234 | password | abcd
+@W 29
+C: Electricity can cause shocks and fires. We follow safety rules with computers and sockets.
+E: Do not overload a socket with many plugs. Keep liquids away from plugs.
+M: Do not overload sockets.
+M: Keep water away from electrical devices.
+M: Report damaged wires to an adult.
+X: What should you do with a damaged wire? >> report to an adult
+X: Why not overload a socket? >> it can cause fire
+X: Should you touch plugs with wet hands? >> No
+Q: Many plugs in one socket can cause | fire | rain | music | food
+@W 30
+C: When we have a problem with a computer or online, we ask a teacher or parent for help.
+E: The screen freezes. Ali raises his hand and asks the teacher instead of hitting the computer.
+M: Ask for help politely.
+M: Explain the problem clearly.
+M: Never hit or shake a device.
+X: Whom do you ask for help at school? >> the teacher
+X: What should you not do to a frozen computer? >> hit it
+X: How should you explain a problem? >> clearly
+Q: If the computer freezes you should | ask the teacher | hit it | pull the cable | cry
+@W 31
+C: An algorithm is a set of step-by-step instructions to solve a problem.
+E: Algorithm for brushing teeth: 1 wet brush, 2 add paste, 3 brush, 4 rinse.
+M: An algorithm is a list of steps.
+M: Steps must be in the right order.
+M: Computers follow algorithms.
+X: What is an algorithm? >> step-by-step instructions
+X: Order: rinse, add paste, brush, wet brush >> wet brush, add paste, brush, rinse
+X: Do computers follow algorithms? >> Yes
+Q: Step-by-step instructions are called an | algorithm | icon | printer | file
+@W 32
+C: Coding a path means giving a robot or character commands to move to a target.
+E: Grid: robot at start, star 3 squares right. Code: right, right, right.
+M: Commands: forward, back, left, right.
+M: Count squares carefully.
+M: Test the code.
+X: The star is 2 up. Code? >> up, up
+X: What should you do after writing code? >> test it
+X: Name two direction commands. >> left and right
+Q: A list of moves for a robot is | code | a song | a picture | a printer
+@W 33
+C: Debugging means finding and fixing mistakes (bugs) in code.
+E: The code says right, right, but the star is 3 squares right. Bug! Fix: add another right.
+M: A bug is a mistake in code.
+M: Debugging = finding and fixing bugs.
+M: Test again after fixing.
+X: What is a bug? >> a mistake in code
+X: What is debugging? >> finding and fixing mistakes
+X: What do you do after fixing? >> test again
+Q: Fixing mistakes in code is | debugging | printing | saving | typing
+@W 34
+C: We present our ICT project: what we made, how we made it and what we learnt.
+E: "I made a poster about hand washing. I used Insert Picture and changed the font size."
+M: Say what you made.
+M: Say the tools you used.
+M: Say what you learnt.
+X: Name one tool you could mention. >> Insert Picture (or font size)
+X: What do you say at the end? >> what you learnt (thank you)
+X: How should you speak? >> clearly
+Q: When presenting, we explain | how we made it | nothing | only the price | the weather
+@W 35
+C: This year we learnt input and output devices, the desktop, Paint, typing, pictures, posters, safety, passwords and algorithms.
+E: Input: keyboard. Output: printer. Algorithm: steps in order.
+M: Input in, output out.
+M: Strong passwords mix letters, numbers, symbols.
+M: Debugging fixes mistakes.
+X: Is a monitor input or output? >> output
+X: What is an algorithm? >> step-by-step instructions
+X: Which key types one capital? >> Shift
+Q: A microphone is an | input device | output device | printer | screen

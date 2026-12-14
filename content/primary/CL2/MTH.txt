@@ -1,0 +1,331 @@
+# Class 2 Mathematics
+@W 1
+C: We can count to 100 in ones, and skip count in twos, fives and tens.
+E: Twos: 2, 4, 6, 8, 10. Fives: 5, 10, 15, 20. Tens: 10, 20, 30 ... 100.
+M: Count in twos: 2, 4, 6, 8, 10, 12 ...
+M: Count in fives: 5, 10, 15, 20, 25 ...
+M: Count in tens: 10, 20, 30 ... 100.
+X: Count in fives from 5 to 30. >> 5, 10, 15, 20, 25, 30
+X: What comes after 78? >> 79
+X: Count in twos from 10 to 20. >> 10, 12, 14, 16, 18, 20
+Q: Counting in tens, what comes after 60? | 70 | 61 | 65 | 80
+@W 2
+C: Each digit has a place value. In a 2-digit number the left digit is tens and the right digit is units.
+E: In 64, the 6 means 6 tens (60) and the 4 means 4 units. 64 = 60 + 4.
+M: Tens are on the left, units on the right.
+M: 1 ten = 10 units.
+M: 64 = 60 + 4 (expanded form).
+X: What is the value of 7 in 73? >> 70
+X: Write 50 + 8 as a number. >> 58
+X: How many tens in 90? >> 9
+Q: In 46, the digit 4 stands for | 40 | 4 | 400 | 46
+@W 3
+C: We compare numbers with signs: > greater than, < less than, = equal to. The open side faces the bigger number.
+E: 45 > 38. 27 < 72. 50 = 50.
+M: > means greater than.
+M: < means less than.
+M: The open mouth faces the bigger number.
+X: 56 _ 65 (>, < or =) >> <
+X: 90 _ 89 >> >
+X: 40 _ 40 >> =
+Q: Which is correct? | 81 > 18 | 81 < 18 | 18 > 81 | 81 = 18
+@W 4
+C: We order numbers from smallest to largest (ascending) or largest to smallest (descending).
+E: Ascending: 12, 35, 48, 91. Descending: 91, 48, 35, 12.
+M: Ascending = smallest to largest.
+M: Descending = largest to smallest.
+M: Compare tens first, then units.
+X: Order from smallest: 47, 23, 89, 51 >> 23, 47, 51, 89
+X: Order from largest: 16, 61, 36 >> 61, 36, 16
+X: Which is the largest: 79, 97, 77? >> 97
+Q: Which list is in ascending order? | 14, 28, 52, 70 | 70, 52, 28, 14 | 28, 14, 70, 52 | 52, 70, 14, 28
+@W 5
+C: Numbers to 100 can be written in words. Tens words: twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety.
+E: 47 = forty-seven. 100 = one hundred.
+M: 20 twenty, 30 thirty, 40 forty, 50 fifty.
+M: 60 sixty, 70 seventy, 80 eighty, 90 ninety.
+M: Use a hyphen: thirty-six.
+X: Write 58 in words. >> fifty-eight
+X: Write "ninety-one" in figures. >> 91
+X: Spell 40 in words. >> forty
+Q: "Seventy-three" is | 73 | 37 | 703 | 77
+@W 6
+C: Even numbers end in 0, 2, 4, 6 or 8. Odd numbers end in 1, 3, 5, 7 or 9.
+E: 34 is even (ends in 4). 57 is odd (ends in 7).
+M: Even endings: 0, 2, 4, 6, 8.
+M: Odd endings: 1, 3, 5, 7, 9.
+M: Even + even = even; odd + odd = even.
+X: Is 86 odd or even? >> even
+X: Is 63 odd or even? >> odd
+X: Write the odd numbers between 20 and 30. >> 21, 23, 25, 27, 29
+Q: Which number is even? | 48 | 35 | 51 | 77
+@W 7
+C: To add 2-digit numbers, add units first, then tens.
+E: 34 + 25: units 4 + 5 = 9, tens 3 + 2 = 5. Answer 59.
+M: Line up tens under tens and units under units.
+M: Add units first, then tens.
+M: Check by adding again.
+X: 42 + 35 = ? >> 77
+X: 61 + 27 = ? >> 88
+X: 13 + 54 = ? >> 67
+Q: 23 + 45 = ? | 68 | 78 | 58 | 22
+@W 8
+C: When units add up to 10 or more, we carry 1 ten to the tens column.
+E: 38 + 47: 8 + 7 = 15, write 5 carry 1. 3 + 4 + 1 = 8. Answer 85.
+M: If units make 10 or more, carry 1 ten.
+M: Add the carried 1 to the tens.
+M: Write the carry small above the tens.
+X: 29 + 36 = ? >> 65
+X: 48 + 45 = ? >> 93
+X: 57 + 18 = ? >> 75
+Q: 46 + 37 = ? | 83 | 73 | 713 | 81
+@W 9
+C: To subtract 2-digit numbers, subtract units first, then tens.
+E: 87 − 25: units 7 − 5 = 2, tens 8 − 2 = 6. Answer 62.
+M: Start with the units column.
+M: Put the bigger number on top.
+M: Check: answer + small number = big number.
+X: 76 − 34 = ? >> 42
+X: 59 − 26 = ? >> 33
+X: 98 − 51 = ? >> 47
+Q: 68 − 23 = ? | 45 | 91 | 35 | 44
+@W 10
+C: When the top units digit is smaller, we borrow 1 ten from the tens column (exchange it for 10 units).
+E: 52 − 27: 2 − 7 cannot; borrow: 12 − 7 = 5, tens 4 − 2 = 2. Answer 25.
+M: If the top unit is smaller, borrow 1 ten.
+M: 1 ten borrowed = 10 units added.
+M: Reduce the tens digit by 1.
+X: 43 − 18 = ? >> 25
+X: 70 − 36 = ? >> 34
+X: 81 − 47 = ? >> 34
+Q: 62 − 35 = ? | 27 | 33 | 37 | 23
+@W 11
+C: In word problems we read, decide to add or subtract, calculate and answer with units.
+E: A trader had 85 oranges and sold 38. 85 − 38 = 47 oranges left.
+M: Add for "altogether", "total", "in all".
+M: Subtract for "left", "remain", "difference", "how many more".
+M: Write the answer with its name.
+X: Mary has 36 beads and Ann has 45. How many altogether? >> 81 beads
+X: A farmer had 90 eggs; 27 broke. How many are left? >> 63 eggs
+X: Tom has 52 F, Ali has 38 F. How much more has Tom? >> 14 F
+Q: 48 boys and 39 girls are in a school. How many pupils? | 87 | 77 | 9 | 97
+@W 13
+C: Multiplication is repeated addition of equal groups. The sign is ×.
+E: 3 groups of 4 mangoes: 4 + 4 + 4 = 12, so 3 × 4 = 12.
+M: × means "groups of" or "times".
+M: 3 × 4 = 4 + 4 + 4 = 12.
+M: Order does not change the answer: 3 × 4 = 4 × 3.
+X: Write 5 + 5 + 5 as multiplication. >> 3 × 5 = 15
+X: 4 groups of 2 = ? >> 8
+X: 2 × 6 = ? >> 12
+Q: 4 + 4 + 4 + 4 is the same as | 4 × 4 | 4 + 4 | 4 × 2 | 8 × 4
+@W 14
+C: We learn the 2, 5 and 10 times tables by heart.
+E: 2 × 7 = 14; 5 × 6 = 30; 10 × 9 = 90.
+M: Two times table: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20.
+M: Five times table: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50.
+M: Ten times table: add a 0: 10 × 7 = 70.
+X: 2 × 9 = ? >> 18
+X: 5 × 8 = ? >> 40
+X: 10 × 6 = ? >> 60
+Q: 5 × 7 = ? | 35 | 12 | 30 | 57
+@W 15
+C: Division is sharing equally into groups. The sign is ÷.
+E: 12 sweets shared by 3 children: each gets 4. 12 ÷ 3 = 4.
+M: ÷ means share equally.
+M: Division is the opposite of multiplication.
+M: 3 × 4 = 12, so 12 ÷ 3 = 4.
+X: 10 ÷ 2 = ? >> 5
+X: Share 15 pencils among 5 pupils. Each gets? >> 3 pencils
+X: 20 ÷ 10 = ? >> 2
+Q: 18 ÷ 2 = ? | 9 | 16 | 20 | 8
+@W 16
+C: CFA money has coins and notes. Notes: 500 F, 1 000 F. Coins: 5, 10, 25, 50, 100, 500 F.
+E: Two 500 F coins = 1 000 F. Ten 100 F coins = 1 000 F.
+M: Coins: 5, 10, 25, 50, 100, 500 F.
+M: Notes start at 500 F and 1 000 F.
+M: 1 000 F = 2 × 500 F = 10 × 100 F.
+X: How many 100 F coins make 500 F? >> 5
+X: How many 50 F coins make 100 F? >> 2
+X: 500 F + 500 F = ? >> 1 000 F
+Q: How many 100 F coins make 1 000 F? | 10 | 5 | 100 | 2
+@W 17
+C: When shopping, total = sum of prices. Change = money given − total.
+E: Bread 150 F + milk 250 F = 400 F. Pay 500 F, change = 500 − 400 = 100 F.
+M: Total cost = add the prices.
+M: Change = money paid − total cost.
+M: Always count your change.
+X: A pen costs 75 F and a book 200 F. Total? >> 275 F
+X: You pay 500 F for a 300 F item. Change? >> 200 F
+X: 3 sweets at 25 F each cost? >> 75 F
+Q: You buy a 350 F item with 500 F. Your change is | 150 F | 250 F | 850 F | 50 F
+@W 18
+C: Saving means putting money aside regularly. We add the amounts to find the total saved.
+E: Save 50 F each day for 5 days: 5 × 50 = 250 F.
+M: Save a little regularly.
+M: Total saved = amount × number of times.
+M: Saving helps us buy important things.
+X: Save 100 F each week for 4 weeks. Total? >> 400 F
+X: Save 25 F a day for 4 days. Total? >> 100 F
+X: You need 500 F and have 300 F. How much more? >> 200 F
+Q: Saving 10 F a day for 10 days gives | 100 F | 20 F | 10 F | 1 000 F
+@W 19
+C: Length is measured in metres (m) and centimetres (cm). 1 m = 100 cm.
+E: A door is about 2 m tall. A pencil is about 15 cm long.
+M: 1 metre = 100 centimetres.
+M: Use cm for short things, m for long things.
+M: Start measuring from 0 on the ruler.
+X: How many cm in 1 m? >> 100
+X: Would you measure a classroom in m or cm? >> m
+X: 2 m = ? cm >> 200 cm
+Q: 1 metre equals | 100 cm | 10 cm | 1 000 cm | 50 cm
+@W 20
+C: Mass (weight) is measured in kilograms (kg) using a scale.
+E: A bag of rice is 5 kg. A pupil weighs about 25 kg.
+M: Mass is measured in kilograms (kg).
+M: 1 kg = 1 000 grams (g).
+M: Use a scale or balance to weigh.
+X: What unit do we use for a bag of sugar? >> kilograms (kg)
+X: 2 kg + 3 kg = ? >> 5 kg
+X: What do we use to weigh? >> a scale (balance)
+Q: A bag of cement is weighed in | kilograms | metres | litres | hours
+@W 21
+C: Capacity is measured in litres (l). A bottle of water may hold 1 litre.
+E: A bucket holds about 10 litres. A big bottle of oil holds 1 litre.
+M: Capacity is measured in litres (l).
+M: 1 litre = 1 000 millilitres (ml).
+M: Use measuring jugs and bottles.
+X: How many 1-litre bottles fill a 5-litre jug? >> 5
+X: 3 l + 4 l = ? >> 7 l
+X: What unit measures palm oil? >> litres
+Q: Water in a bucket is measured in | litres | kilograms | metres | francs
+@W 22
+C: A half is one of 2 equal parts (½). A quarter is one of 4 equal parts (¼).
+E: Cut an orange into 4 equal parts: each part is ¼. Two quarters make a half.
+M: ½ = one of two equal parts.
+M: ¼ = one of four equal parts.
+M: 2 quarters = 1 half; 4 quarters = 1 whole.
+X: Half of 16 = ? >> 8
+X: A quarter of 12 = ? >> 3
+X: How many quarters in a whole? >> 4
+Q: A quarter of 20 is | 5 | 10 | 4 | 15
+@W 23
+C: Half past means 30 minutes after the hour. The long hand points to 6.
+E: Short hand between 4 and 5, long hand on 6: half past 4 (4:30).
+M: 1 hour = 60 minutes.
+M: Half past = 30 minutes past the hour.
+M: Long hand on 6 = half past.
+X: Long hand on 6, short hand between 2 and 3. Time? >> half past 2
+X: How many minutes in half an hour? >> 30
+X: Write half past 7 in figures. >> 7:30
+Q: When the long hand is on 6, it is | half past | o'clock | quarter past | midnight
+@W 25
+C: 2D shapes are flat. We describe them by sides and corners (vertices).
+E: Triangle: 3 sides, 3 corners. Rectangle: 4 sides, 4 right-angle corners. Circle: 0 corners.
+M: Triangle 3 sides; square 4 equal sides.
+M: Rectangle: opposite sides equal.
+M: Pentagon 5 sides; hexagon 6 sides.
+X: How many sides has a hexagon? >> 6
+X: How many corners has a rectangle? >> 4
+X: Which shape has no corners? >> circle
+Q: A shape with 5 sides is a | pentagon | hexagon | square | triangle
+@W 26
+C: 3D shapes are solid. They have faces, edges and vertices.
+E: A cube has 6 faces, 12 edges, 8 vertices. A cone has 1 flat face and 1 point.
+M: Cube: 6 square faces.
+M: Cylinder: 2 circle faces and a curved face.
+M: Sphere: round, no edges; cone: point on top.
+X: How many faces has a cube? >> 6
+X: What shape is an ice-cream cone? >> cone
+X: Name a cylinder at home. >> tin of milk
+Q: A football is a | sphere | cube | cone | cylinder
+@W 27
+C: A line of symmetry divides a shape into two matching halves, like a mirror.
+E: Fold a heart shape in half: both sides match. The fold is the line of symmetry.
+M: Symmetry = two matching halves.
+M: Fold to find the line of symmetry.
+M: A square has 4 lines of symmetry.
+X: How many lines of symmetry does a rectangle have? >> 2
+X: Does a butterfly show symmetry? >> Yes
+X: Which letter is symmetric: A or F? >> A
+Q: A line that splits a shape into matching halves is a line of | symmetry | sight | number | time
+@W 28
+C: A pictogram uses pictures to show data. A key tells what each picture stands for.
+E: Key: ⚽ = 2 children. Football ⚽⚽⚽ = 6 children.
+M: A pictogram needs a title and a key.
+M: Count pictures and use the key.
+M: Half a picture = half the key value.
+X: If ⚽ = 2, how many is ⚽⚽⚽⚽? >> 8
+X: If ★ = 5, how many is ★★★? >> 15
+X: What tells us the value of a picture? >> the key
+Q: In a pictogram the value of each picture is given by the | key | title | colour | size
+@W 29
+C: Patterns follow a rule. We find the rule and continue.
+E: 3, 6, 9, 12 ... rule +3. Next: 15. 50, 45, 40 ... rule −5. Next: 35.
+M: Find the rule (add or subtract).
+M: Check the rule with every step.
+M: Patterns can grow or shrink.
+X: 4, 8, 12, 16, ? >> 20
+X: 100, 90, 80, ? >> 70
+X: 7, 9, 11, 13, ? >> 15
+Q: What is next: 20, 25, 30, ? | 35 | 31 | 40 | 45
+@W 30
+C: We describe position using left, right, above, below, between, next to, and give directions with turns.
+E: The clock is above the board. Turn right, walk 3 steps, then turn left.
+M: Above / below; left / right.
+M: Between = in the middle of two things.
+M: Quarter turn = 90°; half turn = 180°.
+X: Where is the ceiling: above or below you? >> above
+X: If you turn right twice, how much have you turned? >> a half turn
+X: The book is ___ the pen and the ruler (in the middle). >> between
+Q: A half turn is | 180° | 90° | 360° | 45°
+@W 31
+C: Mental maths means calculating in our head quickly using facts we know.
+E: 40 + 30 = 70. 25 + 25 = 50. 9 + 6 = 15 (9 + 1 + 5).
+M: Use bonds to 10: 7 + 3, 6 + 4.
+M: Add tens first, then units.
+M: Doubles help: 6 + 6 = 12, so 6 + 7 = 13.
+X: 50 + 40 = ? >> 90
+X: 8 + 7 = ? >> 15
+X: 100 − 30 = ? >> 70
+Q: 35 + 15 = ? | 50 | 40 | 45 | 55
+@W 32
+C: To solve mixed problems: read, find the operation (+, −, ×, ÷), calculate and check.
+E: 4 bags with 5 oranges each = 4 × 5 = 20 oranges.
+M: + total; − difference/left.
+M: × equal groups; ÷ share equally.
+M: Check your answer makes sense.
+X: 6 rows of 5 chairs. How many chairs? >> 30 chairs
+X: 40 pencils shared among 10 pupils. Each gets? >> 4 pencils
+X: 75 F − 50 F = ? >> 25 F
+Q: 3 boxes of 10 eggs. How many eggs? | 30 | 13 | 7 | 300
+@W 33
+C: Maths games make practice fun: bingo, dice games, card games and number races.
+E: Roll two dice: 4 and 6. Add: 10. The highest total wins.
+M: Games help us practise quickly.
+M: Follow the rules and take turns.
+M: Check each other's answers.
+X: Dice show 5 and 3. Total? >> 8
+X: Dice show 6 and 6. Total? >> 12
+X: Dice show 2 and 4. Product (×)? >> 8
+Q: Two dice show 3 and 4. The total is | 7 | 12 | 1 | 34
+@W 34
+C: To do well in tests: read questions carefully, show your working and check your answers.
+E: 63 − 27: show borrowing, answer 36. Check: 36 + 27 = 63 ✓.
+M: Read each question twice.
+M: Show your working.
+M: Check answers with the inverse operation.
+X: 47 + 38 = ? >> 85
+X: 5 × 9 = ? >> 45
+X: Half of 50 = ? >> 25
+Q: To check 63 − 27 = 36 we do | 36 + 27 | 36 − 27 | 63 + 27 | 27 − 36
+@W 35
+C: This year we learnt place value to 100, adding and subtracting with carrying/borrowing, tables, sharing, money, measures, time, shapes and data.
+E: 56 + 27 = 83. 70 − 45 = 25. 5 × 6 = 30. 20 ÷ 4 = 5.
+M: Carry when units make 10 or more.
+M: 1 m = 100 cm; 1 kg = 1 000 g; 1 l = 1 000 ml.
+M: Tables of 2, 5, 10.
+X: 39 + 44 = ? >> 83
+X: 10 × 8 = ? >> 80
+X: How many cm in 1 m? >> 100
+Q: 2 × 8 = ? | 16 | 10 | 28 | 18

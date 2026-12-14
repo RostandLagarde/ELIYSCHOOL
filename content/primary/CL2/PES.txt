@@ -1,0 +1,331 @@
+# Class 2 Physical Education and Sports
+@W 1
+C: Locomotor skills move the body from one place to another: walking, running, hopping, skipping, galloping, leaping.
+E: Gallop like a horse across the field, then skip back.
+M: Locomotor = moving from place to place.
+M: Walk, run, hop, skip, gallop, leap.
+M: Control speed and direction.
+X: Name three locomotor skills. >> walk, run, hop
+X: What does "gallop" look like? >> moving like a horse
+X: Is sitting a locomotor skill? >> No
+Q: Which is a locomotor skill? | skipping | sitting | sleeping | standing still
+@W 2
+C: Balance can be static (staying still) or dynamic (moving). We use our core and arms to balance.
+E: Static: stand on one leg for 10 seconds. Dynamic: walk along a line heel to toe.
+M: Static balance: holding still.
+M: Dynamic balance: balance while moving.
+M: Look at a fixed point.
+X: Is standing on one leg static or dynamic? >> static
+X: Walking on a line is what kind of balance? >> dynamic
+X: Where should you look to balance? >> at a fixed point
+Q: Walking on a narrow line uses | dynamic balance | no balance | static balance | sleep
+@W 3
+C: Rolls include the log roll, egg roll and forward roll. Tuck the chin and roll on a soft surface.
+E: Forward roll: squat, hands on mat, tuck chin, push and roll over your back.
+M: Always roll on a mat or soft grass.
+M: Tuck your chin to your chest.
+M: Roll on your back, not your head.
+X: Why tuck the chin? >> to protect the neck
+X: Where do we roll? >> on a mat or soft grass
+X: Name a type of roll. >> forward roll (or log roll)
+Q: In a forward roll you must | tuck your chin | land on your head | roll on stones | keep legs stiff
+@W 4
+C: Jumps: for height (vertical) and for distance (horizontal). Swing arms, push off and land softly.
+E: Standing long jump: swing arms back, then forward, jump and land on both feet.
+M: Swing arms to help the jump.
+M: Push off strongly.
+M: Land softly with bent knees.
+X: What helps you jump farther? >> swinging the arms
+X: How should you land? >> softly with bent knees
+X: Name two kinds of jumps. >> high and long
+Q: Swinging arms in a jump helps us | jump farther | fall | stop | sleep
+@W 5
+C: Warm-up prepares the body; cool-down helps it recover after exercise.
+E: Warm-up: jog, arm circles, leg swings. Cool-down: walk, deep breathing, gentle stretches.
+M: Warm-up before, cool-down after.
+M: Warm-up raises heart rate gently.
+M: Cool-down lowers heart rate slowly.
+X: When do we cool down? >> after exercise
+X: Name a warm-up activity. >> jogging (or arm circles)
+X: Why warm up? >> to prepare the body and avoid injury
+Q: Gentle stretching after exercise is part of the | cool-down | warm-up | race | game
+@W 6
+C: Good posture keeps the spine healthy when sitting, standing, walking and carrying loads.
+E: Carry a bucket close to the body; bend your knees to lift heavy objects.
+M: Back straight, shoulders relaxed.
+M: Bend knees, not back, when lifting.
+M: Carry loads close to your body.
+X: How should you lift a heavy object? >> bend your knees
+X: Where should you carry loads? >> close to your body
+X: How should your back be when sitting? >> straight
+Q: To lift a heavy box we should | bend our knees | bend our back only | jump | throw it
+@W 7
+C: Throwing and catching: step forward, aim, follow through; catch with soft hands.
+E: Overarm throw: arm back, step forward with opposite foot, release high and follow through.
+M: Step with the opposite foot.
+M: Follow through towards the target.
+M: Catch with soft hands and eyes on the ball.
+X: Which foot steps when throwing right-handed? >> left foot
+X: What is follow-through? >> the arm keeps moving towards the target
+X: How do we catch? >> with soft hands, eyes on the ball
+Q: When catching, keep your eyes on the | ball | sky | floor | teacher
+@W 8
+C: Kicking and dribbling: use the inside of the foot for passes and small touches to dribble.
+E: Dribble round cones, then pass to a partner with the inside of the foot.
+M: Inside of foot for accurate passes.
+M: Small touches to keep control.
+M: Head up to see teammates.
+X: Which part of the foot gives accurate passes? >> inside
+X: Why look up while dribbling? >> to see teammates and space
+X: How big should dribbling touches be? >> small
+Q: Accurate short passes use the | inside of the foot | heel | knee | head
+@W 9
+C: Bouncing a ball with one or two hands: push the ball down with fingertips, not slap it.
+E: Bounce the ball 10 times with your right hand, then 10 with your left.
+M: Use fingertips, not palms.
+M: Bounce at waist height.
+M: Practise with both hands.
+X: What part of the hand bounces the ball? >> fingertips
+X: At what height should the ball bounce? >> waist height
+X: Should you practise with both hands? >> Yes
+Q: In bouncing, we push the ball with our | fingertips | feet | head | knees
+@W 10
+C: Small team games (3 against 3) teach passing, moving into space and teamwork.
+E: "Keep-away": a team passes the ball; the other team tries to intercept.
+M: Move into space to receive.
+M: Pass to free teammates.
+M: Talk to your team.
+X: Where should you move to get the ball? >> into space
+X: Name a skill used in team games. >> passing
+X: Why talk to your team? >> to work together
+Q: In team games we should | pass to free teammates | keep the ball always | stand still | push others
+@W 11
+C: Rules make games fair and safe. A referee or umpire makes sure rules are followed.
+E: In football, handball is a foul; the referee gives a free kick.
+M: Rules make games fair and safe.
+M: The referee controls the game.
+M: Accept the referee's decisions.
+X: Who makes sure rules are followed? >> the referee (umpire)
+X: Why do games have rules? >> to be fair and safe
+X: What do we do when the referee decides? >> accept it
+Q: In a football match, rules are enforced by the | referee | spectators | coach only | ball boy
+@W 13
+C: Traditional games: songo, hopscotch, ludo-style games, sack race, tug of war, "Nchi" and moonlight games.
+E: Tug of war: two teams pull a rope; the team that pulls the middle mark over the line wins.
+M: Traditional games build teamwork and skill.
+M: Tug of war uses strength and teamwork.
+M: Learn games from elders.
+X: In tug of war, what do teams pull? >> a rope
+X: Name a traditional game. >> songo (or tug of war)
+X: What do traditional games build? >> teamwork
+Q: In tug of war teams pull a | rope | ball | stick | net
+@W 14
+C: Sprinting is running as fast as possible over a short distance (e.g. 50 m).
+E: Start: on your marks (crouch), set (hips up), go (drive with arms).
+M: Drive with your arms.
+M: Run on the balls of your feet.
+M: Run through the finish line.
+X: What part of the foot do sprinters run on? >> the balls of the feet
+X: What helps you run faster? >> driving with the arms
+X: Name a sprint distance. >> 50 m (or 100 m)
+Q: Sprinting means running | very fast over a short distance | slowly for long | backwards | in water
+@W 15
+C: In a relay, runners pass a baton in a change-over zone without stopping.
+E: The incoming runner shouts "Hand!"; the receiver puts the hand back and takes the baton.
+M: Pass the baton in the change-over zone.
+M: Receiver starts running before the baton arrives.
+M: Do not drop the baton.
+X: Where must the baton be passed? >> in the change-over zone
+X: What do relay runners pass? >> a baton
+X: What happens if you drop it? >> you lose time (may be disqualified)
+Q: The baton is passed in the | change-over zone | stands | finish line only | start line
+@W 16
+C: Rope skipping improves fitness and coordination. Try single jumps, double jumps and running skips.
+E: Count how many skips you can do in 30 seconds.
+M: Turn rope with your wrists.
+M: Jump low, on the balls of your feet.
+M: Breathe steadily.
+X: Which part turns the rope? >> the wrists
+X: How high should you jump? >> low
+X: What does skipping improve? >> fitness and coordination
+Q: Rope skipping improves | fitness | laziness | sleep | eyesight only
+@W 17
+C: Long jump: run up, take off from one foot at the board, fly and land in the sand with both feet.
+E: Measure the jump from the take-off line to the nearest mark in the sand.
+M: Fast run-up.
+M: Take off from one foot.
+M: Land with both feet forward.
+X: Where do we land in long jump? >> in the sand pit
+X: How many feet do we take off from? >> one
+X: Where is the jump measured from? >> the take-off line
+Q: Long jumpers land in a | sand pit | swimming pool | mat on a wall | road
+@W 18
+C: Throwing for distance: use the whole body, a long arm swing and release at an angle.
+E: Throw a small ball or bean bag as far as you can; mark where it lands.
+M: Turn sideways to the target.
+M: Use legs, body and arm.
+M: Release high and follow through.
+X: How should you stand? >> sideways to the target
+X: What should you use to throw far? >> legs, body and arm
+X: Where should you throw? >> in a safe area away from people
+Q: To throw far we use | the whole body | only fingers | eyes closed | no arm
+@W 19
+C: Strength exercises: push-ups, squats, sit-ups, wall-sits and carrying light loads.
+E: Do 3 sets: 5 push-ups, 10 squats, 10 sit-ups.
+M: Strength exercises build muscles.
+M: Use correct form.
+M: Rest between sets.
+X: Name a strength exercise. >> squats (or push-ups)
+X: Why rest between sets? >> to let muscles recover
+X: What do strength exercises build? >> muscles
+Q: Push-ups make our | arms stronger | eyes better | hair longer | teeth whiter
+@W 20
+C: Endurance means exercising for a long time without tiring quickly. It builds a strong heart and lungs.
+E: Jog for 5 minutes at a steady pace.
+M: Steady pace, not sprinting.
+M: Breathe regularly.
+M: Endurance strengthens heart and lungs.
+X: How should you run for endurance? >> at a steady pace
+X: What does endurance build? >> strong heart and lungs
+X: How long can you jog? >> e.g. 5 minutes
+Q: A long steady run builds | endurance | speed only | laziness | weakness
+@W 21
+C: Flexibility is the range of movement of joints. We stretch slowly and hold for 10–20 seconds.
+E: Hamstring stretch: sit, legs straight, reach for toes.
+M: Stretch slowly and gently.
+M: Hold for 10–20 seconds.
+M: Never bounce.
+X: How long do we hold a stretch? >> 10–20 seconds
+X: Should we bounce? >> No
+X: What does stretching improve? >> flexibility
+Q: Stretching improves | flexibility | hunger | anger | sleepiness
+@W 22
+C: Fitness games such as circuit stations, "Simon says" and chasing games make exercise fun.
+E: Circuit: station 1 jumping jacks, station 2 skipping, station 3 sit-ups, 30 seconds each.
+M: Exercise can be fun.
+M: Circuits move from station to station.
+M: Work hard, then rest.
+X: What is a circuit? >> stations of exercises
+X: Name a fitness game. >> Simon says
+X: How long at each station? >> e.g. 30 seconds
+Q: Moving through exercise stations is a | circuit | relay | match | dance
+@W 23
+C: The heart is a muscle that pumps blood. Exercise makes it beat faster and become stronger.
+E: Count your pulse at the wrist before and after running.
+M: Exercise makes the heart beat faster.
+M: Regular exercise makes the heart stronger.
+M: Feel your pulse at the wrist or neck.
+X: Where can you feel your pulse? >> wrist (or neck)
+X: What happens to the heartbeat during exercise? >> it gets faster
+X: What does regular exercise do to the heart? >> makes it stronger
+Q: The pulse can be felt at the | wrist | elbow | knee | hair
+@W 25
+C: After sport we wash, change clothes and drink water to stay clean and healthy.
+E: Bath or wash the face, arms and feet; put on dry clothes.
+M: Wash after sport.
+M: Change sweaty clothes.
+M: Wash your sports kit.
+X: What do we do after sport? >> wash and change clothes
+X: Why change sweaty clothes? >> to stay clean and avoid smell/germs
+X: What else should be washed? >> sports kit
+Q: After sport we should | wash and change | sleep in sweaty clothes | not drink | eat sweets only
+@W 26
+C: The body loses water when we sweat. Drink clean water before, during and after exercise.
+E: Take small sips of water during breaks.
+M: Drink water before, during and after sport.
+M: Thirst and headache are signs of dehydration.
+M: Water is better than soda.
+X: When should we drink water? >> before, during and after sport
+X: Name a sign of dehydration. >> thirst (or headache)
+X: What is the best sports drink? >> clean water
+Q: Losing too much body water is | dehydration | fitness | flexibility | speed
+@W 27
+C: Sports safety: warm up, wear proper clothes, check the playing area, follow rules and play fairly.
+E: Remove stones and broken glass from the field before playing.
+M: Check the playing area.
+M: Wear suitable shoes and clothes.
+M: Follow the rules.
+X: What should you remove from the field? >> stones and broken glass
+X: Name one safety rule. >> warm up (or wear proper shoes)
+X: Why follow rules? >> to prevent injuries
+Q: Before playing we should check the field for | dangerous objects | money | food | birds
+@W 28
+C: Small injuries like cuts and grazes: clean with clean water, cover with a plaster, tell an adult.
+E: For a nosebleed, sit up, lean forward and pinch the soft part of the nose.
+M: Tell an adult when hurt.
+M: Clean a cut with clean water.
+M: Nosebleed: lean forward and pinch the nose.
+X: How do we treat a small cut? >> clean it and cover with a plaster
+X: What do we do for a nosebleed? >> lean forward and pinch the nose
+X: Whom should you tell? >> an adult
+Q: For a nosebleed you should | lean forward and pinch the nose | lie down flat | tilt head back | run
+@W 29
+C: An obstacle course tests many skills: running, jumping, crawling, balancing and climbing.
+E: Course: zig-zag run → jump over a bar → crawl under a net → balance on a bench.
+M: Plan your movements.
+M: Move safely at each obstacle.
+M: Time yourself to improve.
+X: Name two skills in an obstacle course. >> jumping and crawling
+X: How do you go under a net? >> crawl
+X: How can you improve? >> practise and time yourself
+Q: An obstacle course tests | many skills | only reading | singing | sleeping
+@W 30
+C: Dance fitness combines dance steps with exercise to music.
+E: Step-touch, grapevine and jumping jacks to bikutsi or makossa music.
+M: Dancing is exercise.
+M: Follow the beat.
+M: Keep moving for several minutes.
+X: Name a dance fitness step. >> step-touch (or grapevine)
+X: What do we follow? >> the beat
+X: Is dancing exercise? >> Yes
+Q: Dance fitness mixes dancing with | exercise | sleeping | eating | reading
+@W 31
+C: Fair play: respect opponents, the referee and the rules; no cheating; win and lose gracefully.
+E: Ali helps up an opponent who fell. He shakes hands after the match.
+M: Respect everyone in the game.
+M: Never cheat.
+M: Shake hands after the game.
+X: Name one fair-play action. >> shaking hands (or helping a fallen player)
+X: Is cheating fair play? >> No
+X: How should you behave when you lose? >> accept it and congratulate the winners
+Q: Helping a fallen opponent shows | fair play | cheating | anger | laziness
+@W 32
+C: Sports day practice: races, relays, long jump, sack race, tug of war, egg-and-spoon race.
+E: Each house practises its relay change-overs.
+M: Practise your events.
+M: Learn start commands.
+M: Support your house.
+X: Name a sports day event. >> relay (or sack race)
+X: What are the start commands? >> On your marks, get set, go!
+X: Why practise? >> to perform well
+Q: The start command is | On your marks, get set, go | Ready, steady, stop | Sit, stand, run | One, two, sleep
+@W 33
+C: On sports day, houses compete; points are given for 1st, 2nd and 3rd places.
+E: 1st = 5 points, 2nd = 3 points, 3rd = 1 point. The house with the most points wins.
+M: Points for 1st, 2nd and 3rd.
+M: The house with most points wins.
+M: Cheer respectfully.
+X: How is the winning house chosen? >> the most points
+X: If 1st = 5 and 2nd = 3, how many for 1st and 2nd together? >> 8
+X: How should supporters cheer? >> respectfully
+Q: The winning house on sports day has the | most points | fewest points | biggest flag | loudest songs
+@W 34
+C: A fitness check measures speed, strength, endurance and flexibility.
+E: Tests: 30 m sprint (speed), sit-ups in 30 s (strength), sit-and-reach (flexibility).
+M: Fitness has parts: speed, strength, endurance, flexibility.
+M: Record your results.
+M: Try to improve each term.
+X: Which test measures flexibility? >> sit-and-reach
+X: Which test measures speed? >> sprint
+X: Why record results? >> to see improvement
+Q: Sit-and-reach measures | flexibility | speed | strength | balance
+@W 35
+C: This year we learnt locomotor skills, balance, rolls, jumps, ball skills, athletics, fitness, safety and fair play.
+E: Warm-up → activity → cool-down; drink water.
+M: Tuck chin in rolls; land softly in jumps.
+M: Relay baton passes in the change-over zone.
+M: Fair play: respect rules and others.
+X: Where is the pulse felt? >> wrist (or neck)
+X: Name a strength exercise. >> push-ups
+X: What do we do for a nosebleed? >> lean forward and pinch the nose
+Q: Which builds endurance? | steady jogging | sleeping | sitting | eating sweets

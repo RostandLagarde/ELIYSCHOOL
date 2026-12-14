@@ -1,0 +1,331 @@
+# Class 2 Social Studies
+@W 1
+C: The extended family includes the nuclear family plus grandparents, uncles, aunts, cousins, nephews and nieces.
+E: At Christmas, Ndi's grandparents, uncles, aunts and cousins all meet in the village.
+M: Extended family = nuclear family + other relatives.
+M: Your uncle's or aunt's children are your cousins.
+M: Your brother's or sister's children are your nephews and nieces.
+X: Who is your father's father? >> grandfather
+X: Your aunt's son is your … >> cousin
+X: Your sister's daughter is your … >> niece
+Q: Your uncle's daughter is your | cousin | niece | aunt | sister
+@W 2
+C: Families have rules to keep order: respect parents, do your chores, come home early, tell the truth.
+E: In Ebot's family, children wash plates after dinner and must be home before dark.
+M: Rules keep order and safety at home.
+M: Obey parents and elders.
+M: Breaking rules brings punishment.
+X: Name one rule at home. >> e.g. come home before dark
+X: Why do families have rules? >> to keep order and safety
+X: Whom must children obey? >> parents and elders
+Q: A good family rule is | tell the truth | fight your siblings | stay out late | waste food
+@W 3
+C: The school community includes pupils, teachers, the head teacher, parents (PTA), cleaners and watchmen.
+E: The PTA (Parent-Teacher Association) helps build classrooms and pay some teachers.
+M: Head teacher – leads and manages the school.
+M: Teachers – teach and guide pupils.
+M: PTA – parents and teachers working together.
+X: What does PTA stand for? >> Parent-Teacher Association
+X: Who manages the school? >> head teacher
+X: Name one member of the school community. >> pupil (or teacher, watchman)
+Q: The association of parents and teachers is the | PTA | UN | CDC | FIFA
+@W 4
+C: In an election, people vote to choose a leader. In class we elect a class prefect.
+E: Three pupils stand as candidates. Each pupil votes secretly. The one with the most votes wins.
+M: Candidates are people who want to be chosen.
+M: Voting must be free, fair and secret.
+M: The candidate with the most votes wins.
+X: What is a person who stands for election called? >> candidate
+X: How should voting be done? >> freely, fairly and secretly
+X: Who wins the election? >> the candidate with the most votes
+Q: Choosing a leader by voting is an | election | exam | game | punishment
+@W 5
+C: Children have rights: things every child should have and enjoy.
+E: Every child has the right to life, a name, education, health care, food, shelter, play and protection.
+M: Right to education and health care.
+M: Right to a name and nationality.
+M: Right to play and protection from harm.
+X: Name two rights of a child. >> education and health care
+X: Should a child have a name? >> Yes, it is a right
+X: Name one right related to fun. >> right to play
+Q: Going to school is a child's right to | education | vote | drive | work
+@W 6
+C: Children also have duties: things they should do.
+E: Ewo respects his elders, does his homework and helps keep the compound clean.
+M: Respect parents, elders and teachers.
+M: Study hard and do homework.
+M: Help at home and care for the environment.
+X: Name two duties of a child. >> respect elders and do homework
+X: Is helping at home a right or a duty? >> a duty
+X: Name one duty at school. >> obey school rules
+Q: Which is a duty of a child? | respecting elders | having a name | playing | getting health care
+@W 7
+C: Communities have leaders. Traditional leaders: Fon, chief, Lamido. Modern leaders: mayor, councillors, Senior Divisional Officer (SDO).
+E: The mayor leads the council and makes sure roads and markets are kept.
+M: Traditional leaders: Fon, chief, Lamido.
+M: The mayor leads the council.
+M: Councillors are elected to help the mayor.
+X: Who leads the council? >> the mayor
+X: Name a traditional leader. >> Fon (or chief, Lamido)
+X: Who are councillors? >> elected people who help the mayor
+Q: The leader of a council is the | mayor | Fon | head teacher | nurse
+@W 8
+C: Community services are things provided for everyone: water, schools, health centres, roads, electricity, markets.
+E: The council builds a market. The government builds a health centre and schools.
+M: Services: water, schools, health centres.
+M: Roads, electricity and markets.
+M: We must care for public services.
+X: Name two community services. >> schools and health centres
+X: Who provides many services? >> government and council
+X: Should we damage public taps? >> No
+Q: A health centre is a community | service | game | crop | festival
+@W 9
+C: Community work is work people do together for everyone's good, such as cleaning roads or building a bridge.
+E: Every Saturday the quarter cleans gutters. A common initiative group (CIG) builds a water point.
+M: Community work is done together for all.
+M: Examples: cleaning, building bridges, roads, water points.
+M: "Unity is strength."
+X: Name one example of community work. >> cleaning gutters (or building a bridge)
+X: Who benefits from community work? >> everyone
+X: What is a CIG? >> common initiative group
+Q: Cleaning the village road together is | community work | punishment | a game | trade
+@W 10
+C: A map is a drawing of a place seen from above. A key explains the symbols.
+E: Draw your community: school as a square, church with a cross, river as a blue line.
+M: A map shows a place from above.
+M: A key explains symbols.
+M: Maps have a title and show direction (N, S, E, W).
+X: What explains the symbols on a map? >> the key
+X: What colour is often used for rivers? >> blue
+X: Name the four directions. >> north, south, east, west
+Q: The part of a map that explains symbols is the | key | title | road | river
+@W 11
+C: Cultural practices are customs passed down from our ancestors: greetings, dances, ceremonies, food and dress.
+E: In some communities, a newborn baby is presented to the family after some days with a naming ceremony.
+M: Customs are passed from our ancestors.
+M: Examples: naming ceremonies, marriages, funerals, festivals.
+M: Good customs should be kept.
+X: Name a cultural practice. >> naming ceremony (or traditional marriage)
+X: Where do customs come from? >> our ancestors
+X: Should harmful customs be kept? >> No
+Q: Customs are passed down from | ancestors | strangers | television | shops
+@W 13
+C: Cameroonians do many jobs: farming, fishing, trading, teaching, nursing, driving, mining and working in offices.
+E: Fishermen in Limbe catch fish. Cattle herders rear cows in the Adamawa.
+M: Most Cameroonians are farmers.
+M: Fishing is done along the coast and rivers.
+M: Cattle rearing is common in the North and Adamawa.
+X: What is the most common occupation? >> farming
+X: Where do many people fish? >> along the coast (Limbe, Kribi)
+X: Where is cattle rearing common? >> Adamawa and the North
+Q: Cattle rearing is common in the | Adamawa | Littoral only | South only | sea
+@W 14
+C: Agriculture is farming crops and rearing animals. Food crops feed families; cash crops are sold for money.
+E: Food crops: maize, cassava, yam, plantain. Cash crops: cocoa, coffee, cotton, banana, palm oil, rubber.
+M: Food crops: maize, cassava, plantain, yam, beans.
+M: Cash crops: cocoa, coffee, cotton, rubber, palm oil.
+M: Agriculture gives food and money.
+X: Name two food crops. >> maize and cassava
+X: Name two cash crops. >> cocoa and coffee
+X: Why is agriculture important? >> it gives food and money
+Q: Cocoa is a | cash crop | food crop for home only | animal | fish
+@W 15
+C: Trade is buying and selling goods and services. Traders buy goods and sell them for profit.
+E: A trader buys a bag of rice for 15 000 F and sells it for 17 000 F. Profit = 2 000 F.
+M: Trade = buying and selling.
+M: Buyer pays; seller receives money.
+M: Profit = selling price − cost price.
+X: What is trade? >> buying and selling
+X: Bought for 500 F, sold for 700 F. Profit? >> 200 F
+X: Who sells goods? >> a trader (seller)
+Q: Buying and selling is called | trade | farming | fishing | teaching
+@W 16
+C: Money is used to buy goods and services, to save and to pay workers. Cameroon uses the CFA franc.
+E: Papa receives a salary and uses it to buy food and pay school fees.
+M: Money is used to buy and sell.
+M: Money can be saved in a bank.
+M: Cameroon's money is the CFA franc.
+X: Name two uses of money. >> buying food and paying fees
+X: What is Cameroon's money called? >> CFA franc
+X: Where can we keep money safely? >> in a bank
+Q: Money can be kept safely in a | bank | pot | bush | river
+@W 17
+C: Wise spending means buying needs first and avoiding waste.
+E: With 1 000 F, Ama buys exercise books (need) before sweets (want).
+M: Buy needs before wants.
+M: Make a budget (plan for money).
+M: Save part of your money.
+X: What should you buy first: needs or wants? >> needs
+X: What is a budget? >> a plan for spending money
+X: Is a school book a need or a want? >> need
+Q: Wise spending means buying | needs first | only sweets | everything | nothing ever
+@W 18
+C: Hard work brings success. Lazy people suffer. Our motto includes "Work".
+E: Ngum studies every evening and passes her exams. The hardworking farmer has a big harvest.
+M: Hard work brings success.
+M: Our motto: Peace – Work – Fatherland.
+M: Laziness brings poverty.
+X: What does hard work bring? >> success
+X: Which word of our motto is about effort? >> Work
+X: Give one example of hard work at school. >> studying every day
+Q: Hard work leads to | success | poverty | failure | laziness
+@W 19
+C: Cameroon has road, rail, water and air transport. Major roads link cities; the railway links Douala, Yaoundé and Ngaoundéré.
+E: Ships dock at Douala and Kribi ports. Planes land at Douala and Yaoundé–Nsimalen airports.
+M: Railway: Douala – Yaoundé – Ngaoundéré.
+M: Seaports: Douala and Kribi.
+M: Main airports: Douala and Yaoundé–Nsimalen.
+X: Name a seaport in Cameroon. >> Douala (or Kribi)
+X: Which towns does the railway link? >> Douala, Yaoundé, Ngaoundéré
+X: Name an airport. >> Douala (or Nsimalen)
+Q: A seaport in Cameroon is | Kribi | Garoua | Bamenda | Bertoua
+@W 20
+C: Road safety rules protect pedestrians, cyclists and passengers.
+E: Walk on the left facing traffic where there is no pavement. Wear a helmet on a motorbike.
+M: Cross at zebra crossings; look left, right, left.
+M: Walk facing oncoming traffic.
+M: Motorbike passengers wear helmets; car passengers wear seat belts.
+X: Where should you cross the road? >> at a zebra crossing
+X: What should a motorbike passenger wear? >> a helmet
+X: What should car passengers wear? >> seat belts
+Q: On a motorbike you should wear a | helmet | hat | scarf | crown
+@W 21
+C: Health services include hospitals, health centres, pharmacies and vaccination campaigns.
+E: During vaccination campaigns, health workers give children vaccines against polio and measles.
+M: Hospitals and health centres treat the sick.
+M: Pharmacies sell medicines.
+M: Vaccination protects us from diseases.
+X: Where do we buy medicine? >> pharmacy
+X: What protects children from polio? >> vaccination
+X: Who works in a health centre? >> nurses and doctors
+Q: Vaccination protects us from | diseases | rain | hunger | exams
+@W 22
+C: Personal safety means protecting yourself from danger, especially from strangers.
+E: A stranger says "Your mother sent me to collect you." Lum says no and goes to her teacher.
+M: Never go with strangers.
+M: Do not accept gifts or lifts from strangers.
+M: Know your parents' phone number.
+X: What do you do if a stranger offers a lift? >> say no and tell a trusted adult
+X: What phone number should you know? >> your parents'
+X: Should you accept gifts from strangers? >> No
+Q: If a stranger says "come with me", you | refuse and tell an adult | go | keep it secret | follow quietly
+@W 23
+C: Children must be protected from abuse and harm. Trusted adults help keep children safe.
+E: Trusted adults: parents, teachers, a school counsellor, a nurse, a religious leader you know well.
+M: No one has the right to hurt you.
+M: Tell a trusted adult if you are hurt or afraid.
+M: Keep telling until someone helps.
+X: Name two trusted adults. >> parent and teacher
+X: What do you do if someone hurts you? >> tell a trusted adult
+X: Is abuse ever the child's fault? >> No
+Q: If someone hurts you, you should | tell a trusted adult | keep quiet | run from home | blame yourself
+@W 25
+C: Cameroon is in Central Africa. Its neighbours are Nigeria, Chad, Central African Republic, Congo, Gabon and Equatorial Guinea.
+E: Nigeria is to the west; Chad to the north-east; Gabon, Congo and Equatorial Guinea to the south.
+M: Cameroon is in Central Africa.
+M: 6 neighbours: Nigeria, Chad, CAR, Congo, Gabon, Equatorial Guinea.
+M: The Atlantic Ocean is to the south-west.
+X: Name the neighbour to the west. >> Nigeria
+X: How many neighbours does Cameroon have? >> 6
+X: Which ocean touches Cameroon? >> Atlantic Ocean
+Q: Which country is Cameroon's neighbour? | Chad | Ghana | Kenya | Egypt
+@W 26
+C: Cameroon has 10 regions, each with a regional capital.
+E: North West – Bamenda; South West – Buea; Centre – Yaoundé; Littoral – Douala; West – Bafoussam.
+M: NW Bamenda, SW Buea, Littoral Douala, Centre Yaoundé, West Bafoussam.
+M: South Ebolowa, East Bertoua, Adamawa Ngaoundéré.
+M: North Garoua, Far North Maroua.
+X: Capital of the South West Region? >> Buea
+X: Capital of the Far North? >> Maroua
+X: Capital of the East Region? >> Bertoua
+Q: The capital of the North West Region is | Bamenda | Buea | Garoua | Ebolowa
+@W 27
+C: National symbols unite us: the flag, the national anthem, the coat of arms, the motto and the national seal.
+E: The flag has green, red and yellow vertical stripes with a yellow star in the middle.
+M: Flag: green, red, yellow with a yellow star.
+M: Motto: Peace – Work – Fatherland.
+M: Anthem: "O Cameroon, Cradle of our Forefathers".
+X: What is in the middle of the flag? >> a yellow star
+X: Give the national motto. >> Peace – Work – Fatherland
+X: Name another national symbol. >> coat of arms (or anthem)
+Q: The star on our flag is | yellow | green | red | white
+@W 28
+C: Cameroon is bilingual: English and French are official languages with equal status.
+E: Government documents and the national anthem exist in both English and French.
+M: Official languages: English and French.
+M: Both have equal status.
+M: Learning both helps unity.
+X: Name the two official languages. >> English and French
+X: What does bilingual mean? >> using two languages
+X: Why learn both languages? >> to communicate and promote unity
+Q: Cameroon's official languages are | English and French | French and German | English and Pidgin | Duala and Fulfulde
+@W 29
+C: Communities communicate through the town crier, gong, drum, radio, television, phone and notice boards.
+E: The town crier beats a gong and announces a meeting at the palace.
+M: Traditional: town crier, gong, talking drum.
+M: Modern: radio, TV, phone, internet.
+M: Notice boards share written information.
+X: Name a traditional means of communication. >> town crier (or gong)
+X: Name a modern means of communication. >> radio (or phone)
+X: What does the town crier use? >> a gong
+Q: A person who announces news in the village is the | town crier | farmer | trader | pupil
+@W 30
+C: National unity means living together in peace despite our different tribes, languages and religions.
+E: Pupils from many tribes play and study together in the same class.
+M: Cameroon has many tribes and languages.
+M: Respect everyone's culture and religion.
+M: "Peace" is in our motto.
+X: What is national unity? >> living together in peace
+X: Name one way to promote unity. >> respect other cultures
+X: Which word of the motto means living without war? >> Peace
+Q: Living together in peace is | national unity | tribalism | war | fighting
+@W 31
+C: Map skills: title, key, compass directions and symbols.
+E: N = north (top), S = south (bottom), E = east (right), W = west (left).
+M: North is usually at the top.
+M: East on the right, west on the left.
+M: Use the key to read symbols.
+X: Which direction is at the top of a map? >> north
+X: Which direction is on the left? >> west
+X: What does a map key explain? >> the symbols
+Q: On most maps, east is on the | right | left | top | bottom
+@W 32
+C: Citizenship means belonging to a country with rights and duties.
+E: Rights: education, health. Duties: obey laws, respect national symbols, pay taxes (adults).
+M: Rights: what we should have.
+M: Duties: what we should do.
+M: Good citizens respect laws and others.
+X: Name one right. >> education
+X: Name one duty. >> obey the laws
+X: Who is a good citizen? >> someone who respects laws and others
+Q: Obeying the law is a | duty | right | game | crop
+@W 33
+C: A community project solves a problem: planting trees, cleaning the market, making a school garden.
+E: Our class project: we planted 20 trees around the school and water them every week.
+M: Choose a real problem.
+M: Plan, work together, then present.
+M: Say what you learnt.
+X: Name a community project. >> planting trees (or cleaning)
+X: What is the first step? >> choose a problem
+X: Why work together? >> to finish faster and better
+Q: A good class project is | planting trees | breaking desks | wasting water | fighting
+@W 34
+C: We answer practice questions to revise social studies.
+E: Q: What is the capital of Cameroon? A: Yaoundé. Q: Who leads a council? A: the mayor.
+M: Read the question carefully.
+M: Answer in full sentences.
+M: Check spelling of names.
+X: What is the capital of Cameroon? >> Yaoundé
+X: Name a right of a child. >> education
+X: Who leads a council? >> the mayor
+Q: The capital of the Littoral Region is | Douala | Buea | Bertoua | Garoua
+@W 35
+C: This year we learnt about family, school, leaders, rights and duties, work, trade, transport, safety, regions and national unity.
+E: 10 regions; 6 neighbours; Peace – Work – Fatherland.
+M: Rights and duties go together.
+M: 10 regions, capital Yaoundé.
+M: Unity: live in peace with all.
+X: How many regions does Cameroon have? >> 10
+X: Name a neighbour of Cameroon. >> Nigeria (or Chad)
+X: Name a duty of a child. >> respect elders
+Q: The railway links Douala, Yaoundé and | Ngaoundéré | Buea | Bamenda | Kribi
