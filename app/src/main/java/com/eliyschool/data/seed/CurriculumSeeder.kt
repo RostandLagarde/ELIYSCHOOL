@@ -26,7 +26,7 @@ data class SeedBundle(
  * progress are kept when the index is refreshed.
  */
 object CurriculumSeeder {
-    const val CURRENT_SEED_VERSION = 5
+    const val CURRENT_SEED_VERSION = 6
     const val ASSET_NAME = "curriculum_index.json"
 
     suspend fun ensureSeeded(

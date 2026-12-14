@@ -1,0 +1,331 @@
+# Class 6 National Languages and Cultures
+@W 1
+C: Reading and comprehension in my national language: read longer texts with fluency and answer literal and inference questions in full sentences.
+E: Read a story about a village festival and answer: who, what, where, why.
+M: Read with correct tones and pauses.
+M: Answer in full sentences.
+M: Use clues to infer meaning.
+X: What is an inference question? >> A question whose answer is not stated directly
+X: Read a short passage in your language and give its main idea. >> (answer in your language)
+X: Why read with correct tones? >> Tones change meaning
+Q: Answers to comprehension questions should be | full sentences | single letters | drawings | numbers
+@W 2
+C: Grammar review: nouns, pronouns, verbs, tense markers, plurals and word order in my national language compared with English.
+E: Compare how plural is shown in your language (prefix, suffix or tone) with English "-s".
+M: Each language has its own grammar rules.
+M: Learn how plurals and tenses are marked.
+M: Compare with English to avoid mixing.
+X: How is plural marked in English? >> Usually by adding -s
+X: Give a noun in singular and plural in your language. >> (answer in your language)
+X: Why compare grammar with English? >> To understand both languages and avoid mistakes
+Q: Every language has | its own grammar rules | no rules | English rules only | French rules only
+@W 3
+C: Composition in my national language: plan, write a title, introduction, two or three paragraphs and a conclusion, then edit.
+E: Composition: "The day I visited my grandparents".
+M: Plan your ideas.
+M: Write in paragraphs.
+M: Edit spelling and tones.
+X: Name the parts of a composition. >> Title, introduction, body, conclusion
+X: Write a title and opening sentence in your language. >> (answer in your language)
+X: Why edit your work? >> To correct mistakes
+Q: The first part of a composition is the | introduction | conclusion | signature | margin
+@W 4
+C: Translation between my national language and English: translate meaning, idioms and proverbs, not word by word.
+E: Translate a short proverb and explain its meaning in both languages.
+M: Understand meaning first.
+M: Idioms and proverbs need meaning-based translation.
+M: Check that the translation sounds natural.
+X: Why not translate word by word? >> Languages express ideas differently
+X: Translate "Unity is strength" into your language. >> (answer in your language)
+X: What is an idiom? >> An expression whose meaning is different from its words
+Q: Good translation keeps the | meaning | number of letters | same word order always | spelling of English
+@W 5
+C: Vocabulary of modern life: words for phone, computer, internet, money transfer, school and health in my national language (borrowed or created words).
+E: Many languages borrow words like "telephone" or create new descriptive words.
+M: Languages grow by borrowing and creating words.
+M: Learn modern vocabulary.
+M: Use your language in modern contexts.
+X: How do languages get words for new things? >> Borrowing or creating words
+X: Give the word for "telephone" in your language. >> (answer in your language)
+X: Why should national languages develop modern vocabulary? >> To stay useful in modern life
+Q: Taking a word from another language is | borrowing | stealing | spelling | forgetting
+@W 6
+C: Letter writing in my national language: informal letter to a relative and formal letter to a community leader, with the right greetings and closings.
+E: A letter inviting the village chief to the school's culture day.
+M: Use the right greeting for the reader.
+M: Formal letters use respectful language.
+M: Include address and date.
+X: Name two kinds of letters. >> Formal and informal
+X: Write a respectful greeting to a chief in your language. >> (answer in your language)
+X: Why use respectful language in a formal letter? >> To show respect and be taken seriously
+Q: A letter to a chief should be | formal and respectful | rude | without a greeting | in code
+@W 7
+C: Oral literature review: folktales, proverbs, riddles, songs, epics and praise poetry passed by word of mouth.
+E: Tortoise tales, the Mvet epic, proverbs at meetings, riddles at night.
+M: Oral literature is passed by word of mouth.
+M: It teaches values and history.
+M: Elders are its keepers.
+X: Name four forms of oral literature. >> Folktales, proverbs, riddles, songs (epics)
+X: How is oral literature passed on? >> By word of mouth
+X: Give one value taught by folktales. >> Honesty / hard work / respect
+Q: Oral literature is passed on by | word of mouth | email | newspapers only | television only
+@W 8
+C: Written literature in national languages: books, Bible translations, newspapers, school readers and poems written in Cameroonian languages.
+E: Readers and story books exist in languages such as Lamnso', Ewondo, Duala, Ghomálá', Fulfulde and Basaa.
+M: Many Cameroonian languages are now written.
+M: Writing preserves languages.
+M: Read books in your language.
+X: Name two Cameroonian languages with written materials. >> Ewondo, Duala (Lamnso', Basaa, Fulfulde, Ghomálá')
+X: Why is writing a language important? >> It preserves it and helps teaching
+X: Name one type of written material in national languages. >> School readers / Bible / story books
+Q: Writing a language helps to | preserve it | destroy it | hide it | forget it
+@W 9
+C: Poetry in my national language: rhythm, repetition, images and tone patterns; write a short poem.
+E: A short poem about rain using repetition and sounds.
+M: Poems use rhythm and repetition.
+M: Images help the reader see.
+M: Tones can create music in poems.
+X: Name two features of poems. >> Rhythm, repetition (images, rhyme)
+X: Write two lines of a poem in your language. >> (answer in your language)
+X: What is a stanza? >> A group of lines in a poem
+Q: Repeating words in a poem creates | rhythm | silence | a letter | a list
+@W 10
+C: Drama in my national language: write and act short plays that show customs, problems and solutions in the community.
+E: A play about settling a land dispute in the chief's palace.
+M: A play has characters, setting and conflict.
+M: Use your language in dialogue.
+M: Show culture accurately and respectfully.
+X: Name three parts of a play. >> Characters, setting, conflict (resolution)
+X: Suggest a topic for a play about culture. >> Any (marriage, dispute, festival)
+X: Write one line of dialogue in your language. >> (answer in your language)
+Q: The problem in a play is the | conflict | costume | stage | audience
+@W 11
+C: Storytelling performance: tell a folktale with voice changes, gestures, songs and audience participation.
+E: The storyteller sings a chorus and the audience answers.
+M: Change your voice for characters.
+M: Use gestures and songs.
+M: Involve the audience.
+X: Give two techniques of a good storyteller. >> Voice changes, gestures (songs, audience participation)
+X: Why involve the audience? >> To keep them interested
+X: Tell the opening of a folktale in your language. >> (answer in your language)
+Q: A good storyteller | uses voice and gestures | reads silently | turns away | whispers only
+@W 13
+C: Cultural identity is what makes a people unique: language, customs, beliefs, food, dress, music and history.
+E: "I am from Nso: I speak Lamnso' and I celebrate the Ngun festival." (example)
+M: Language is a key part of identity.
+M: Be proud of your culture.
+M: Respect other identities.
+X: Name four parts of cultural identity. >> Language, customs, food, dress (music, beliefs)
+X: Why is language important to identity? >> It carries a people's knowledge and values
+X: Describe your cultural identity in two sentences. >> (any personal answer)
+Q: A key part of cultural identity is | language | the weather | a car | a phone brand
+@W 14
+C: Cultural diversity in Cameroon: more than 250 languages and many peoples (Bantu, semi-Bantu/Grassfields, Sudanic, Fulbe, Baka and others) live together.
+E: Cameroon's diversity is shown on National Day with dances from every region.
+M: Cameroon has over 250 national languages.
+M: Diversity is a richness.
+M: Unity in diversity brings peace.
+X: About how many languages are spoken in Cameroon? >> More than 250
+X: Name three peoples of Cameroon. >> Bamileke, Beti, Sawa (Fulbe, Baka, Bakweri...)
+X: Why is diversity a richness? >> It gives many cultures, ideas and skills
+Q: Cameroon has about | 250 or more languages | 2 languages | 10 languages | 1,000,000 languages
+@W 15
+C: Traditional institutions today: chiefs, Fons and Lamibe still settle disputes, keep customs and work with government as auxiliaries of the administration.
+E: A chief helps organise a vaccination campaign in his village.
+M: Traditional rulers keep customs.
+M: They help settle disputes.
+M: They work with the government.
+X: Give two roles of traditional rulers today. >> Settle disputes, keep customs (help development)
+X: Give the title of a traditional ruler in the North. >> Lamido
+X: How can a chief help development? >> Mobilising people for projects
+Q: In the North a traditional ruler is often called | Lamido | Fon | mayor | governor
+@W 16
+C: Heritage preservation: protecting languages, palaces, sacred sites, crafts, songs and documents for future generations.
+E: Recording elders' stories and keeping museum objects safe.
+M: Heritage belongs to future generations.
+M: Speak and write your language.
+M: Record and protect cultural objects.
+X: What is heritage? >> Culture passed from the past to future generations
+X: Give two ways to preserve heritage. >> Record stories, protect museums (speak the language)
+X: Why speak your language at home? >> To keep it alive
+Q: Recording elders' stories helps to | preserve heritage | waste time | destroy culture | sell secrets
+@W 17
+C: Interviewing an elder: prepare respectful questions, ask permission to record, listen carefully, take notes and thank the elder.
+E: Questions: "How was the village when you were young? Which festivals did you attend?"
+M: Ask permission first.
+M: Prepare open questions.
+M: Listen and thank the elder.
+X: What should you do before recording an elder? >> Ask permission
+X: Write one open question for an elder. >> How did people celebrate harvest long ago? (any)
+X: Why thank the elder? >> To show respect and gratitude
+Q: Before recording someone you should | ask permission | hide the phone | shout | leave
+@W 18
+C: Culture and development: culture supports development through tourism, crafts, festivals, music and local knowledge (medicine, farming).
+E: Festivals like Ngondo and Nguon attract tourists and create income.
+M: Culture can create jobs.
+M: Tourism brings money to communities.
+M: Local knowledge solves local problems.
+X: Give two ways culture supports development. >> Tourism, crafts (music, festivals)
+X: Name one festival that attracts tourists. >> Ngondo / Nguon / Lela
+X: Give one example of local knowledge. >> Traditional farming methods / herbal knowledge
+Q: Cultural festivals can bring | tourism and income | only problems | nothing | war
+@W 19
+C: The assessment format: reading aloud, comprehension, writing, translation and oral questions on culture.
+E: Read a text aloud, answer questions, write a short composition, talk about a custom.
+M: Practise reading aloud.
+M: Revise culture topics.
+M: Write neatly with correct tones.
+X: Name three parts of the assessment. >> Reading, writing, oral (translation, culture)
+X: Why practise reading aloud? >> To read fluently with correct tones
+X: Name one culture topic to revise. >> Festivals / institutions / rites of passage
+Q: The assessment includes | reading, writing and speaking | only drawing | only maths | only sport
+@W 20
+C: Reading practice: read varied texts aloud and silently, then answer questions.
+E: A short legend about the origin of a lake.
+M: Read fluently.
+M: Understand the main idea.
+M: Answer with evidence.
+X: Read a passage in your language aloud. >> (answer in your language)
+X: What is a legend? >> A traditional story about the past, often explaining origins
+X: Give the main idea of a passage you read. >> (any appropriate answer)
+Q: A traditional story explaining the origin of something is a | legend | recipe | letter | report
+@W 21
+C: Writing practice: write sentences, paragraphs, letters and short stories with correct spelling and tones.
+E: Write a paragraph about market day in your language.
+M: Use correct spelling and tone marks.
+M: One idea per paragraph.
+M: Reread and correct.
+X: Write three sentences about market day in your language. >> (answer in your language)
+X: What should each paragraph have? >> One main idea
+X: Why reread your writing? >> To correct mistakes
+Q: After writing you should | reread and correct | tear it up | hide it | never check
+@W 22
+C: Oral practice: greetings, introductions, describing pictures, telling stories and answering questions fluently.
+E: Describe a picture of a family meal in your language.
+M: Speak clearly.
+M: Use correct tones.
+M: Look at your listener.
+X: Introduce yourself in your language. >> (answer in your language)
+X: Describe a picture in three sentences in your language. >> (answer in your language)
+X: Give one tip for speaking well. >> Speak clearly / be confident
+Q: When speaking you should | speak clearly | mumble | look away | shout
+@W 23
+C: Culture questions: festivals, institutions, rites, crafts, foods, music and communication of Cameroonian peoples.
+E: "What is the Ngondo?" "What is njangi?" "Name a talking instrument."
+M: Learn key facts about cultures.
+M: Respect all cultures.
+M: Give examples.
+X: What is njangi? >> A rotating group savings scheme
+X: Name a traditional communication instrument. >> Talking drum / gong
+X: Name one rite of passage. >> Naming / initiation / marriage / funeral
+Q: The Ngondo festival belongs to the | Sawa | Fulbe | Baka | Bamum
+@W 25
+C: Project planning: choose a cultural topic, form groups, list questions, plan sources (elders, books, museums) and set deadlines.
+E: Topic: "Traditional cooking in our community".
+M: Choose a clear topic.
+M: Plan sources and tasks.
+M: Set a timeline.
+X: Suggest a cultural project topic. >> Any (festivals, crafts, songs)
+X: Name two sources of information. >> Elders, books (museums, internet)
+X: Why set deadlines? >> To finish on time
+Q: The first step of a project is to | choose a topic | present it | grade it | forget it
+@W 26
+C: Research: collect information from elders, books and observation; take notes in your language.
+E: Visit a craftsman and note the steps of making a basket.
+M: Ask permission.
+M: Take careful notes.
+M: Check information with more than one source.
+X: Give one way to collect information. >> Interview / observation / reading
+X: Why check with more than one source? >> To be sure it is correct
+X: Write one note from your research in your language. >> (answer in your language)
+Q: Taking notes during research helps you to | remember information | forget | waste paper | copy others
+@W 27
+C: Recording: record interviews or songs (audio, photos, drawings) with permission and label them with date and place.
+E: Audio of an elder singing a harvest song, labelled with name, date and village.
+M: Record only with permission.
+M: Label recordings.
+M: Keep recordings safely.
+X: What should a recording label show? >> Name, date, place
+X: Why keep recordings safely? >> They are valuable heritage
+X: Give one recording tool. >> Phone / audio recorder / camera / notebook
+Q: Recordings should be labelled with | name, date and place | nothing | jokes | prices
+@W 28
+C: Writing up: organise research into a short report with an introduction, findings and conclusion, in your national language.
+E: Report: "Basket weaving in our village".
+M: Organise information clearly.
+M: Use headings.
+M: Write in your language.
+X: Name three parts of a report. >> Introduction, findings, conclusion
+X: Why use headings? >> To organise and make reading easier
+X: Write a heading for your report in your language. >> (answer in your language)
+Q: A report ends with a | conclusion | riddle | greeting | price list
+@W 29
+C: Presentation preparation: choose key points, make visual aids (charts, objects, photos) and rehearse speaking in your language.
+E: Display the baskets and photos while explaining the steps.
+M: Choose key points.
+M: Use visual aids.
+M: Rehearse.
+X: What is a visual aid? >> An object or picture that helps explain
+X: Why rehearse a presentation? >> To speak confidently
+X: Name two visual aids. >> Photos, objects (charts, drawings)
+Q: Pictures used in a presentation are | visual aids | footnotes | rhymes | receipts
+@W 30
+C: Presentation: present your project in your language, answer questions and thank the audience.
+E: Group presents "Traditional cooking" with a demonstration.
+M: Speak clearly and confidently.
+M: Share time among group members.
+M: Answer questions politely.
+X: How should a group share a presentation? >> Each member presents a part
+X: How should you answer questions? >> Politely and clearly
+X: Write a closing sentence in your language. >> (answer in your language)
+Q: At the end of a presentation you should | thank the audience | walk away silently | argue | sleep
+@W 31
+C: Culture day: celebrate cultures with dress, food, dance, music, crafts and presentations in national languages.
+E: Each group shows the culture of a region.
+M: Present your culture with pride.
+M: Respect every culture.
+M: Use national languages.
+X: Name three things shown on culture day. >> Dress, food, dance (music, crafts)
+X: Why respect other cultures on culture day? >> For peace and unity
+X: Greet the audience in your language. >> (answer in your language)
+Q: On culture day pupils should | respect all cultures | mock others | stay away | fight
+@W 32
+C: Reading and writing check: read aloud fluently and write a short text with correct spelling and tones.
+E: Read a passage aloud; write a short letter to a friend in your language.
+M: Read with expression.
+M: Write neatly.
+M: Check spelling and tones.
+X: Read a short passage aloud in your language. >> (answer in your language)
+X: Write a short letter to a friend in your language. >> (answer in your language)
+X: Why check tone marks? >> They change meaning
+Q: Tone marks are important because they | change meaning | decorate only | are optional always | slow you down
+@W 33
+C: Oral check: speak in your language about yourself, your culture and a picture; answer questions.
+E: Talk for two minutes about your village's main festival.
+M: Speak fluently.
+M: Use rich vocabulary.
+M: Answer questions clearly.
+X: Talk about your village festival in your language. >> (answer in your language)
+X: Describe a picture in your language. >> (answer in your language)
+X: Give one tip for an oral test. >> Stay calm / speak clearly
+Q: In an oral test you should | speak clearly and calmly | stay silent | read from your phone | leave
+@W 34
+C: Reflection: think about what you learnt in your language and culture and how you will keep using your language.
+E: "I can now write letters in my language. I will teach my younger brother."
+M: Name what you learnt.
+M: Plan to keep speaking your language.
+M: Share your culture with others.
+X: Name one thing you learnt this year. >> Any
+X: How will you keep your language alive? >> Speak it at home / read and write it
+X: Why share your culture? >> To preserve it and promote understanding
+Q: A good way to keep a language alive is to | speak it daily | stop using it | forget it | hide it
+@W 35
+C: Review of primary national languages and cultures: reading, writing, oral literature, institutions, diversity, heritage and projects.
+E: Proverbs, folktales, Fon and Lamido, 250+ languages, heritage preservation, interviewing elders.
+M: Oral literature passes wisdom.
+M: Cameroon has 250+ languages.
+M: Preserve heritage for future generations.
+X: About how many languages are spoken in Cameroon? >> More than 250
+X: Give two forms of oral literature. >> Folktales, proverbs (riddles, songs)
+X: What should you do before recording an elder? >> Ask permission
+Q: Heritage should be | preserved | destroyed | sold | forgotten
