@@ -1,0 +1,331 @@
+# Class 6 Science and Technology
+@W 1
+C: Body systems work together: digestive (breaks down food), respiratory (breathing), circulatory (moves blood), skeletal (support), nervous (control) and excretory (removes waste).
+E: When you run, the lungs take in more oxygen and the heart pumps faster to carry it to the muscles.
+M: The heart pumps blood round the body.
+M: The lungs take in oxygen and give out carbon dioxide.
+M: The brain controls the body through nerves.
+X: Which system breaks down food? >> Digestive system
+X: Name the organ that pumps blood. >> Heart
+X: Which gas do we breathe out as waste? >> Carbon dioxide
+Q: The organ that controls the body is the | brain | stomach | liver | skin
+@W 2
+C: Puberty is the time when a child's body changes into an adult's (about ages 9–16). Changes include growth spurts, body hair, voice changes in boys and menstruation in girls.
+E: Boys' voices deepen; girls begin menstruation; both grow taller and need more personal hygiene.
+M: Puberty is a normal stage of growth.
+M: Bathe daily and wear clean clothes.
+M: Ask a trusted adult questions about body changes.
+X: What is puberty? >> The stage when a child's body changes into an adult's
+X: Give two changes during puberty. >> Growth spurt, body hair (voice change, menstruation)
+X: Why is hygiene more important during puberty? >> Sweat glands become more active
+Q: Puberty is | a normal stage of growing up | an illness | a punishment | only for girls
+@W 3
+C: Diseases are caused by germs (malaria, cholera, typhoid, HIV) or poor diet. They can be prevented by hygiene, vaccination, clean water and mosquito nets.
+E: Malaria is spread by the female Anopheles mosquito; sleep under a treated net.
+M: Malaria: Anopheles mosquito – use treated nets.
+M: Cholera and typhoid: dirty water and food – boil water, wash hands.
+M: Vaccination prevents many diseases.
+X: Which insect spreads malaria? >> The female Anopheles mosquito
+X: Give two ways to prevent cholera. >> Drink clean/boiled water; wash hands; cover food
+X: Why are children vaccinated? >> To protect them from diseases like measles and polio
+Q: Malaria is spread by | the female Anopheles mosquito | houseflies | dogs | dirty clothes
+@W 4
+C: Drug abuse is using substances like tobacco, alcohol, cannabis (banga) or tramadol wrongly. They damage health, schoolwork and families.
+E: Smoking damages the lungs; drinking alcohol harms the liver; tramadol abuse can cause addiction.
+M: Say NO to drugs.
+M: Drugs damage the brain, lungs and liver.
+M: Take medicines only as prescribed by a doctor.
+X: Name two harmful substances often abused. >> Tobacco, alcohol (cannabis, tramadol)
+X: Give two effects of drug abuse. >> Poor health, addiction (school failure, crime)
+X: How can you refuse drugs from a friend? >> Say no firmly and walk away / tell an adult
+Q: Smoking mainly damages the | lungs | hair | nails | teeth only
+@W 5
+C: Nutrition and health: a balanced diet has carbohydrates, proteins, fats, vitamins, minerals and water. Deficiency diseases come from lack of nutrients.
+E: Kwashiorkor: lack of protein; rickets: lack of vitamin D/calcium; scurvy: lack of vitamin C; goitre: lack of iodine.
+M: Proteins build the body.
+M: Vitamins and minerals protect against disease.
+M: Lack of a nutrient causes deficiency disease.
+X: Which disease is caused by lack of protein? >> Kwashiorkor
+X: Which vitamin prevents scurvy? >> Vitamin C
+X: Name a food rich in protein. >> Beans, fish, eggs, meat
+Q: Goitre is caused by lack of | iodine | sugar | water | fat
+@W 6
+C: Body safety: your body belongs to you. Say NO to unsafe touch, get away and tell a trusted adult. Keep personal information private online.
+E: If someone asks you to keep an unsafe secret, tell a parent or teacher.
+M: Say NO, go away and tell a trusted adult.
+M: It is never the child's fault.
+M: Do not share personal details with strangers online.
+X: What three steps should you take if someone touches you in an unsafe way? >> Say no, get away, tell a trusted adult
+X: Name two trusted adults. >> Parent, teacher (guardian, nurse)
+X: Why should you not share your address online? >> Strangers could use it to harm you
+Q: If someone makes you feel unsafe you should | tell a trusted adult | keep it secret | blame yourself | ignore it
+@W 7
+C: An ecosystem is living things and their environment interacting. Food chains show energy flow: producer → herbivore → carnivore. Decomposers recycle nutrients.
+E: Grass → grasshopper → frog → snake. Fungi and bacteria break down dead matter.
+M: Green plants are producers.
+M: Energy flows along a food chain.
+M: Decomposers return nutrients to the soil.
+X: Give a food chain with four links. >> Grass → grasshopper → frog → snake (any correct)
+X: What are producers? >> Green plants that make their own food
+X: Name one decomposer. >> Fungi / bacteria
+Q: In a food chain, green plants are | producers | consumers | decomposers | predators
+@W 8
+C: Pollution is harmful substances in the environment: air (smoke, exhaust), water (waste, chemicals), land (plastics) and noise.
+E: Dumping waste in streams pollutes water and causes disease.
+M: Pollution harms people, animals and plants.
+M: Do not burn plastics or dump waste in rivers.
+M: Plant trees to clean the air.
+X: Name four types of pollution. >> Air, water, land, noise
+X: Give one cause of water pollution. >> Dumping waste / chemicals / sewage
+X: Give one way to reduce air pollution. >> Plant trees / avoid burning plastics / service vehicles
+Q: Smoke from vehicles causes | air pollution | water pollution | noise only | soil erosion
+@W 9
+C: Climate change is the long-term change in weather patterns caused mainly by greenhouse gases from burning fuels and cutting forests.
+E: Effects in Cameroon: irregular rains, drought in the north, floods, rising sea level at the coast.
+M: Burning fuels and deforestation release greenhouse gases.
+M: Climate change causes floods, droughts and heat.
+M: Plant trees and save energy.
+X: Name one greenhouse gas. >> Carbon dioxide (methane)
+X: Give two effects of climate change. >> Floods, drought (heat, crop failure)
+X: Give one way to reduce climate change. >> Plant trees / save energy / reduce burning
+Q: A main cause of climate change is | burning fuels | planting trees | drinking water | reading
+@W 10
+C: Soil conservation protects soil from erosion and loss of fertility using contour ploughing, terracing, cover crops, mulching, crop rotation and tree planting.
+E: Terraces on hillsides in the North West slow down running water.
+M: Erosion is the washing or blowing away of topsoil.
+M: Plant across the slope (contour ploughing).
+M: Mulch and cover crops protect the soil.
+X: What is soil erosion? >> Removal of topsoil by water or wind
+X: Give three soil conservation methods. >> Terracing, mulching, cover crops (contour ploughing, crop rotation)
+X: Why is bush burning bad for soil? >> It kills soil organisms and exposes soil to erosion
+Q: Building steps on a hillside to stop erosion is | terracing | mulching | irrigation | burning
+@W 11
+C: Waste management: reduce, reuse, recycle; separate biodegradable and non-biodegradable waste; compost organic waste; dispose safely.
+E: Banana peels → compost; plastic bottles → reuse or recycle.
+M: Biodegradable waste rots; plastics do not.
+M: Reduce, reuse, recycle.
+M: Never dump waste in gutters.
+X: Is a plastic bag biodegradable? >> No
+X: What can be made from food waste? >> Compost (manure)
+X: Why do blocked gutters cause floods? >> Water cannot flow away
+Q: Waste that rots naturally is | biodegradable | non-biodegradable | plastic | metal
+@W 13
+C: Matter is anything that has mass and takes up space. It exists as solid, liquid and gas and can change state by heating or cooling.
+E: Ice melts to water; water evaporates to steam; steam condenses to water.
+M: Solids have fixed shape; liquids take the container's shape; gases fill the space.
+M: Melting, evaporation, condensation, freezing.
+M: Heating and cooling change states.
+X: Name the three states of matter. >> Solid, liquid, gas
+X: What is the change from gas to liquid called? >> Condensation
+X: At what temperature does pure water boil? >> 100°C
+Q: Water changing to ice is | freezing | melting | boiling | evaporation
+@W 14
+C: Energy cannot be created or destroyed, only changed from one form to another (energy transformation).
+E: Torch: chemical → electrical → light. Radio: electrical → sound. Burning wood: chemical → heat and light.
+M: Energy changes form.
+M: Forms: heat, light, sound, electrical, chemical, kinetic.
+M: The sun is our main source of energy.
+X: What energy change happens in a torch? >> Chemical → electrical → light
+X: What energy change happens in a radio? >> Electrical → sound
+X: What is the main source of energy on Earth? >> The sun
+Q: A bulb changes electrical energy to | light and heat | sound only | chemical | food
+@W 15
+C: A complete circuit lets current flow (cell, wire, switch, bulb). Conductors let electricity pass (metals); insulators do not (plastic). Magnets attract iron and have north and south poles.
+E: Like poles repel; unlike poles attract.
+M: A circuit must be complete for current to flow.
+M: Metals conduct; plastic, rubber and wood insulate.
+M: Like poles repel, unlike poles attract.
+X: Name two conductors. >> Copper, iron (aluminium, any metal)
+X: What happens when two north poles meet? >> They repel
+X: Why are wires covered with plastic? >> Plastic is an insulator and protects us from shocks
+Q: Unlike magnetic poles | attract | repel | melt | disappear
+@W 16
+C: Simple machines make work easier: lever, pulley, wheel and axle, inclined plane, wedge and screw.
+E: A bottle opener is a lever; a ramp is an inclined plane; a flag pole uses a pulley.
+M: Machines reduce effort or change direction of force.
+M: A lever has a fulcrum, load and effort.
+M: Oiling machines reduces friction.
+X: Name three simple machines. >> Lever, pulley, inclined plane (wheel and axle, wedge, screw)
+X: Which simple machine is a ramp? >> Inclined plane
+X: Name the three parts of a lever. >> Fulcrum, load, effort
+Q: A flag pole uses a | pulley | wedge | screw | ramp
+@W 17
+C: Technology is using science to solve problems. Innovations in Cameroon include mobile money, solar lamps, improved cookstoves and local apps.
+E: Mobile money lets people send money by phone without a bank.
+M: Technology solves everyday problems.
+M: Innovation is a new or better idea.
+M: Use technology safely and responsibly.
+X: What is technology? >> Using science to make tools and solve problems
+X: Give one example of technology used in Cameroon. >> Mobile money / solar lamps / phones
+X: Give one problem technology can solve in your village. >> Lighting with solar lamps (any sensible)
+Q: Sending money with a phone is an example of | technology | farming | pollution | erosion
+@W 18
+C: A design project follows steps: identify a problem, plan, make, test and improve.
+E: Design a simple water filter with sand, gravel and charcoal in a cut bottle.
+M: Identify the problem first.
+M: Draw and plan before making.
+M: Test and improve your design.
+X: List the steps of a design project. >> Identify, plan, make, test, improve
+X: Name three materials for a simple water filter. >> Sand, gravel, charcoal
+X: Should filtered water be drunk without boiling? >> No, boil it first
+Q: After making a design you should | test and improve it | throw it away | hide it | never use it
+@W 19
+C: The FSLC Science paper tests life science, physical science, health, environment and technology with objective and short-answer questions.
+E: Label a diagram of the heart; explain the water cycle.
+M: Read diagrams carefully.
+M: Use scientific words.
+M: Answer all parts of a question.
+X: Why label diagrams neatly? >> To make answers clear and earn marks
+X: Name two areas tested in FSLC Science. >> Health, environment (life science, physical science)
+X: What should you do with a question you are unsure of? >> Make a reasoned choice; return later
+Q: In science answers you should use | scientific words | slang | drawings only | no words
+@W 20
+C: Life science practice: plants (photosynthesis, parts), animals (classification), human body and health.
+E: Photosynthesis: green leaves use sunlight, water and carbon dioxide to make food and give out oxygen.
+M: Plants make food by photosynthesis.
+M: Vertebrates have backbones.
+M: Roots absorb water; leaves make food.
+X: What do plants need for photosynthesis? >> Sunlight, water, carbon dioxide (chlorophyll)
+X: Give two vertebrates. >> Fish, bird (frog, snake, human)
+X: What gas do plants give out during photosynthesis? >> Oxygen
+Q: Photosynthesis takes place mainly in the | leaves | roots | flowers | seeds
+@W 21
+C: Physical science practice: matter, forces, energy, electricity, magnets, light and sound.
+E: Light travels in straight lines; shadows form when light is blocked. Sound travels as vibrations.
+M: Light travels in straight lines.
+M: Sound is made by vibrations.
+M: Friction slows moving objects.
+X: How are shadows formed? >> When an opaque object blocks light
+X: How is sound made? >> By vibrations
+X: Give one use of friction. >> Walking without slipping / brakes
+Q: Sound is produced by | vibrations | light | magnets | colours
+@W 22
+C: Health and environment practice: diseases, hygiene, first aid, pollution, conservation and waste.
+E: First aid for a burn: cool under clean running water for 10 minutes.
+M: Prevention is better than cure.
+M: Cool burns with clean water.
+M: Protect the environment for the future.
+X: What is the first aid for a minor burn? >> Cool it under clean running water
+X: Give one way to prevent typhoid. >> Drink clean water / wash hands / proper toilets
+X: Why should we not cut trees carelessly? >> To prevent erosion and climate change
+Q: The first aid for a minor burn is | cool water | butter | oil | sand
+@W 23
+C: Common Entrance General Knowledge: science facts, Cameroon facts and current general knowledge.
+E: The largest planet is Jupiter; water boils at 100°C; Mount Cameroon is the highest mountain in West/Central Africa.
+M: Read widely and listen to the news.
+M: Learn basic science facts.
+M: Learn Cameroon facts.
+X: Name the largest planet. >> Jupiter
+X: What is the highest mountain in Cameroon? >> Mount Cameroon (Fako)
+X: At what temperature does water freeze? >> 0°C
+Q: The planet closest to the sun is | Mercury | Earth | Jupiter | Mars
+@W 25
+C: Mock Paper 1: a full science paper under exam conditions.
+E: Objective, diagram and short-answer questions within the time limit.
+M: Read every question.
+M: Label diagrams clearly.
+M: Check your answers.
+X: Name the gas needed for burning. >> Oxygen
+X: Which organ cleans the blood and makes urine? >> Kidney
+X: Name one renewable source of energy. >> Sun / wind / water
+Q: Which organ makes urine? | Kidney | Heart | Lungs | Brain
+@W 26
+C: Mock review 1: correct errors and revise weak topics.
+E: A pupil wrote "plants breathe in oxygen to make food" – correct: plants take in carbon dioxide for photosynthesis.
+M: Understand why an answer is wrong.
+M: Revise the weak topic.
+M: Practise similar questions.
+X: Correct: "The heart breathes air." >> The lungs take in air; the heart pumps blood.
+X: Correct: "Plastic is a good conductor." >> Plastic is an insulator.
+X: Why revise weak topics? >> To improve scores
+Q: Plastic is | an insulator | a conductor | a magnet | a metal
+@W 27
+C: Mock Paper 2: second practice paper to measure progress.
+E: Compare section marks with Mock 1.
+M: Apply what you learnt.
+M: Manage time.
+M: Answer all questions.
+X: Name the process by which water vapour turns into water. >> Condensation
+X: Which vitamin is made by skin in sunlight? >> Vitamin D
+X: What is a herbivore? >> An animal that eats only plants
+Q: An animal that eats only plants is a | herbivore | carnivore | omnivore | decomposer
+@W 28
+C: Mock review 2: targeted practice on remaining weak areas.
+E: Weak in electricity: draw and explain three circuits.
+M: Practise weak topics daily.
+M: Use diagrams to understand.
+M: Ask for help.
+X: Draw or describe a simple circuit. >> Cell, wires, switch and bulb in a complete loop
+X: Why does a bulb not light when the switch is open? >> The circuit is incomplete
+X: Give one source of help when revising. >> Teacher / textbook / classmates
+Q: A bulb lights only when the circuit is | complete | broken | wet | open
+@W 29
+C: Practical skills: observing, measuring, recording, using instruments safely (thermometer, ruler, measuring cylinder) and drawing conclusions.
+E: Read a thermometer at eye level; read a measuring cylinder at the bottom of the meniscus.
+M: Measure carefully with the right instrument.
+M: Record results in a table.
+M: Follow safety rules in experiments.
+X: Which instrument measures temperature? >> Thermometer
+X: Which instrument measures volume of a liquid? >> Measuring cylinder
+X: Why record results in a table? >> To organise and compare data
+Q: Temperature is measured with a | thermometer | ruler | balance | clock
+@W 30
+C: Examination techniques in science: read questions, label diagrams, use correct units and explain with key words.
+E: "Explain" means give reasons; "state" means give a short answer.
+M: "State" = short answer; "explain" = give reasons.
+M: Use correct units (°C, cm, kg).
+M: Label diagrams with ruled lines.
+X: What does "explain" mean in a question? >> Give reasons
+X: Give the unit of temperature. >> Degrees Celsius (°C)
+X: How should labelling lines be drawn? >> With a ruler, not crossing
+Q: The unit of mass is | kilogram | metre | litre | second
+@W 31
+C: Biology preview: biology is the study of living things. All living things show MRS GREN: movement, respiration, sensitivity, growth, reproduction, excretion, nutrition.
+E: A plant grows towards light (sensitivity) and makes food (nutrition).
+M: Biology studies living things.
+M: Living things show 7 characteristics (MRS GREN).
+M: The cell is the basic unit of life.
+X: What does biology study? >> Living things
+X: Name four characteristics of living things. >> Movement, respiration, growth, reproduction (sensitivity, excretion, nutrition)
+X: What is the basic unit of life? >> The cell
+Q: The basic unit of life is the | cell | atom | bone | leaf
+@W 32
+C: Chemistry preview: chemistry studies substances, what they are made of and how they change. Mixtures can be separated by filtering, evaporating and decanting.
+E: Salt water: evaporate the water to get salt. Muddy water: filter.
+M: Chemistry studies substances and changes.
+M: Filtering separates insoluble solids from liquids.
+M: Evaporation separates dissolved solids from liquids.
+X: How do you get salt from salt water? >> Evaporation
+X: How do you separate sand from water? >> Filtering (decanting)
+X: Give one chemical change. >> Burning / rusting / cooking
+Q: To obtain salt from salt water you use | evaporation | filtering | a magnet | freezing
+@W 33
+C: Physics preview: physics studies matter, energy, forces and motion. Quantities are measured in SI units: metre, kilogram, second.
+E: Length – metre (m); mass – kilogram (kg); time – second (s).
+M: Physics studies energy, forces and motion.
+M: SI units: m, kg, s.
+M: A force is a push or a pull.
+X: What is a force? >> A push or a pull
+X: Give the SI unit of length. >> Metre
+X: Name one force. >> Gravity / friction / magnetic force
+Q: The SI unit of time is the | second | hour | metre | kilogram
+@W 34
+C: A science fair shows projects that investigate questions: question, hypothesis, experiment, results and conclusion.
+E: Project: "Does salt water freeze faster than tap water?"
+M: Ask a testable question.
+M: Change only one thing at a time (fair test).
+M: Present results clearly.
+X: What is a hypothesis? >> A prediction that can be tested
+X: What is a fair test? >> Changing only one variable at a time
+X: Suggest a science fair project. >> Any testable question
+Q: In a fair test you change | one thing at a time | everything | nothing | the results
+@W 35
+C: Review of primary science: body and health, environment, matter, energy, electricity, machines and technology.
+E: Food chains, malaria prevention, states of matter, energy changes, circuits, levers.
+M: Malaria: treated nets.
+M: Like poles repel.
+M: Energy changes form but is not destroyed.
+X: Name the three states of matter. >> Solid, liquid, gas
+X: Which insect spreads malaria? >> Female Anopheles mosquito
+X: Give the energy change in a torch. >> Chemical → electrical → light
+Q: Green plants in a food chain are | producers | consumers | decomposers | carnivores

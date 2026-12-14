@@ -1,0 +1,331 @@
+# Class 6 Social Studies
+@W 1
+C: Nationalism is love for one's country and the desire for self-rule. In Cameroon, nationalist parties like the UPC (1948, led by Ruben Um Nyobè) and leaders in British Southern Cameroons fought for independence and reunification.
+E: The UPC demanded independence and reunification of British and French Cameroons.
+M: Nationalism is the struggle for self-rule.
+M: The UPC was founded in 1948.
+M: Ruben Um Nyobè was a leading nationalist.
+X: What is nationalism? >> Love for one's country and the desire for self-rule
+X: Name one Cameroonian nationalist party. >> UPC (KNDP, CPNC)
+X: Name one Cameroonian nationalist leader. >> Ruben Um Nyobè (John Ngu Foncha, Felix Moumié)
+Q: The UPC was founded in | 1948 | 1960 | 1972 | 1984
+@W 2
+C: French Cameroun became independent on 1 January 1960, with Ahmadou Ahidjo as its first president.
+E: 1 January 1960: the Republic of Cameroun was proclaimed.
+M: French Cameroun: independence on 1 January 1960.
+M: First president: Ahmadou Ahidjo.
+M: Independence means self-rule.
+X: When did French Cameroun gain independence? >> 1 January 1960
+X: Who was its first president? >> Ahmadou Ahidjo
+X: What does independence mean? >> Freedom to govern yourselves
+Q: French Cameroun became independent on | 1 January 1960 | 20 May 1972 | 1 October 1961 | 11 February 1961
+@W 3
+C: On 11 February 1961, a UN plebiscite was held in British Cameroons. Southern Cameroons voted to join the Republic of Cameroun; Northern Cameroons joined Nigeria. Reunification took place on 1 October 1961.
+E: John Ngu Foncha (KNDP) led Southern Cameroons into reunification.
+M: Plebiscite: 11 February 1961.
+M: Southern Cameroons joined Cameroun; Northern Cameroons joined Nigeria.
+M: Reunification: 1 October 1961.
+X: What is a plebiscite? >> A vote by the people on an important question
+X: When was reunification? >> 1 October 1961
+X: Which part of British Cameroons joined Nigeria? >> Northern Cameroons
+Q: The plebiscite was held on | 11 February 1961 | 1 January 1960 | 20 May 1972 | 6 November 1982
+@W 4
+C: In 1961 the Federal Republic of Cameroon was formed (East and West Cameroon). After the referendum of 20 May 1972 it became the United Republic of Cameroon.
+E: 20 May is celebrated as National Day (Unity Day).
+M: Federal Republic: 1961 (two federated states).
+M: United Republic: 20 May 1972.
+M: 20 May is National Day.
+X: What were the two states of the federation? >> East Cameroon and West Cameroon
+X: When did Cameroon become the United Republic? >> 20 May 1972
+X: Why is 20 May celebrated? >> It is National Day (Unity Day)
+Q: Cameroon's National Day is | 20 May | 1 October | 11 February | 1 January
+@W 5
+C: In 1984 the country's name became the Republic of Cameroon. Paul Biya became president on 6 November 1982 after Ahidjo resigned. Cameroon has 10 regions and two official languages.
+E: Regions include Adamawa, Centre, East, Far North, Littoral, North, North West, West, South and South West.
+M: Republic of Cameroon since 1984.
+M: Cameroon has 10 regions.
+M: Official languages: English and French.
+X: When did the name become the Republic of Cameroon? >> 1984
+X: How many regions does Cameroon have? >> Ten
+X: Name the two official languages. >> English and French
+Q: The capital city of Cameroon is | Yaoundé | Douala | Buea | Bamenda
+@W 6
+C: National heroes and leaders contributed to independence and nation building: Ruben Um Nyobè, John Ngu Foncha, Ahmadou Ahidjo, Felix Moumié, Ernest Ouandié, E. M. L. Endeley and others.
+E: Endeley was the first Premier of Southern Cameroons; Foncha became Vice President of the Federal Republic.
+M: Heroes worked for independence and unity.
+M: Learn their names and roles.
+M: Respect our national history.
+X: Who was the first Premier of Southern Cameroons? >> E. M. L. Endeley
+X: Name the first president of Cameroon. >> Ahmadou Ahidjo
+X: Name one nationalist who led the UPC. >> Ruben Um Nyobè
+Q: The first president of Cameroon was | Ahmadou Ahidjo | John Ngu Foncha | Endeley | Um Nyobè
+@W 7
+C: Map and atlas skills: title, key (legend), scale, compass direction, and grid references (latitude and longitude).
+E: Scale 1 cm : 10 km means 3 cm on the map = 30 km on the ground.
+M: The key explains symbols.
+M: Scale links map distance to real distance.
+M: Latitude runs east–west; longitude north–south.
+X: On a map with scale 1 cm : 5 km, what is the real distance for 4 cm? >> 20 km
+X: What does the key of a map show? >> The meaning of symbols
+X: Name the eight compass points. >> N, NE, E, SE, S, SW, W, NW
+Q: The part of a map that explains symbols is the | key | scale | title | grid
+@W 8
+C: The world has 7 continents (Asia, Africa, North America, South America, Antarctica, Europe, Australia/Oceania) and 5 oceans (Pacific, Atlantic, Indian, Southern, Arctic).
+E: Cameroon is in Central Africa on the Atlantic Ocean (Gulf of Guinea).
+M: Asia is the largest continent.
+M: The Pacific is the largest ocean.
+M: Cameroon borders the Atlantic Ocean.
+X: Name the largest continent. >> Asia
+X: Name the largest ocean. >> Pacific Ocean
+X: Which ocean borders Cameroon? >> Atlantic Ocean
+Q: The number of continents is | 7 | 5 | 10 | 3
+@W 9
+C: Cameroon is called "Africa in miniature" because it has most of Africa's landscapes, climates, vegetation and cultures: coast, forest, savannah, mountains and the Sahel.
+E: Rainforest in the south, grassland in the west, savannah and Sahel in the north, Mount Cameroon at the coast.
+M: Cameroon has almost all of Africa's features.
+M: Highest point: Mount Cameroon (about 4,095 m).
+M: More than 250 ethnic groups live in Cameroon.
+X: Why is Cameroon called "Africa in miniature"? >> It has almost all the landscapes, climates and cultures of Africa
+X: Name the highest mountain in Cameroon. >> Mount Cameroon
+X: Name two vegetation zones in Cameroon. >> Rainforest, savannah (Sahel, grassland)
+Q: The highest mountain in Cameroon is | Mount Cameroon | Mount Kenya | Kilimanjaro | Mount Oku
+@W 10
+C: Population is the number of people in a place. Urbanisation is the movement of people from villages to towns (rural–urban migration), causing growth of cities like Douala and Yaoundé.
+E: Young people move to towns for jobs, schools and hospitals.
+M: Rural–urban migration makes cities grow.
+M: Causes: jobs, schools, hospitals, social amenities.
+M: Problems: overcrowding, unemployment, slums, traffic.
+X: What is rural–urban migration? >> Movement of people from villages to towns
+X: Give two causes of rural–urban migration. >> Jobs, schools (hospitals, electricity)
+X: Give two problems of fast urbanisation. >> Overcrowding, unemployment (slums, pollution)
+Q: The largest city in Cameroon is | Douala | Garoua | Kribi | Limbe
+@W 11
+C: Environmental issues in Cameroon: deforestation, desertification in the north, soil erosion, pollution, floods and loss of wildlife.
+E: Lake Chad has shrunk greatly; forests are cut for timber and farming.
+M: Deforestation destroys forests and wildlife.
+M: Desertification threatens the Far North.
+M: Plant trees and protect parks.
+X: What is desertification? >> Land becoming desert
+X: Give two causes of deforestation. >> Logging, farming (fuel wood, building)
+X: Name one national park in Cameroon. >> Waza / Korup / Dja / Lobéké / Bénoué
+Q: Cutting down forests without replanting is | deforestation | irrigation | afforestation | urbanisation
+@W 13
+C: Sectors of the economy: primary (farming, fishing, mining), secondary (manufacturing, processing), tertiary (services: trade, transport, banking, health, education).
+E: Cocoa farming (primary) → chocolate making (secondary) → selling in shops (tertiary).
+M: Primary: taking raw materials from nature.
+M: Secondary: turning raw materials into goods.
+M: Tertiary: providing services.
+X: Name the sector of a teacher. >> Tertiary
+X: Name the sector of a cocoa farmer. >> Primary
+X: Give an example of the secondary sector. >> A brewery / soap factory / cement factory
+Q: A fisherman works in the | primary sector | secondary sector | tertiary sector | no sector
+@W 14
+C: Development projects improve living conditions: roads, dams, ports, hospitals, schools and electricity.
+E: The Lom Pangar and Memve'ele dams for electricity; the deep-sea port of Kribi.
+M: Development improves people's lives.
+M: Projects include dams, roads and ports.
+M: Citizens should protect public property.
+X: Name one development project in Cameroon. >> Kribi deep-sea port / Lom Pangar dam / Memve'ele dam
+X: Give one benefit of a dam. >> Electricity / water supply / irrigation
+X: Why should citizens protect public property? >> It serves everyone and is paid with public money
+Q: The deep-sea port in Cameroon is at | Kribi | Garoua | Bertoua | Ebolowa
+@W 15
+C: International trade is buying (imports) and selling (exports) goods between countries. Cameroon exports oil, cocoa, coffee, timber, bananas and cotton.
+E: Cameroon imports machines, cars, rice and medicines.
+M: Exports: goods sold to other countries.
+M: Imports: goods bought from other countries.
+M: Trade earns foreign money and creates jobs.
+X: Name three exports of Cameroon. >> Cocoa, coffee, timber (oil, bananas, cotton)
+X: What are imports? >> Goods bought from other countries
+X: Give one advantage of international trade. >> We get goods we cannot produce / earns money
+Q: Goods sold to other countries are | exports | imports | taxes | loans
+@W 16
+C: Regional integration is countries working together. Cameroon belongs to CEMAC, ECCAS, the African Union (AU), the United Nations (UN) and the Commonwealth and Francophonie.
+E: CEMAC countries share one currency, the CFA franc (XAF).
+M: CEMAC shares the CFA franc.
+M: The AU unites African countries.
+M: Cooperation brings trade, peace and development.
+X: Name the currency used in CEMAC. >> The CFA franc
+X: What does AU stand for? >> African Union
+X: Give one benefit of regional integration. >> Free trade / peace / easy movement
+Q: Cameroon uses the currency called | CFA franc | naira | cedi | dollar
+@W 17
+C: Youth and employment: young people can find work through education, vocational training, self-employment and entrepreneurship.
+E: A young tailor trained through apprenticeship opens her own workshop.
+M: Skills help you get a job or create one.
+M: Self-employment creates jobs.
+M: Work hard and be honest.
+X: Give two ways young people can find work. >> Vocational training, self-employment (education, apprenticeship)
+X: What is self-employment? >> Working for yourself
+X: Name one skill that can create a job. >> Tailoring / farming / ICT / hairdressing
+Q: Working for yourself is | self-employment | unemployment | retirement | migration
+@W 18
+C: Financial literacy: earning, spending wisely, saving, budgeting and avoiding unnecessary debt. Mobile money and banks keep money safe.
+E: Save 100 FCFA from 500 FCFA pocket money each week: 20% savings.
+M: Save part of every income.
+M: Spend on needs before wants.
+M: Keep money safely.
+X: What is saving? >> Keeping part of your money for future use
+X: You save 200 FCFA every week. How much after 10 weeks? >> 2,000 FCFA
+X: Name one safe place to keep money. >> Bank / mobile money / savings box
+Q: A plan for spending money is a | budget | debt | tax | loan
+@W 19
+C: The FSLC Social Studies paper covers history, geography, citizenship and economics with objective and short-answer questions.
+E: Questions on reunification dates, map reading and the rights of citizens.
+M: Learn key dates.
+M: Practise map work.
+M: Read questions carefully.
+X: Name two topics in FSLC Social Studies. >> History, geography (citizenship, economics)
+X: Give one key date in Cameroon's history. >> 1 October 1961 / 20 May 1972 / 1 January 1960
+X: Why practise map reading? >> Map questions appear in the exam
+Q: Social Studies includes | history and geography | only maths | only science | only songs
+@W 20
+C: History practice: colonial period, independence, reunification and the history of the nation.
+E: Cameroon was a German colony (1884–1916), then shared between Britain and France under League of Nations mandates and UN trusteeship.
+M: German annexation: 1884.
+M: British and French rule after World War I.
+M: Independence 1960; reunification 1961.
+X: Which country colonised Cameroon in 1884? >> Germany
+X: Which two countries ruled Cameroon after Germany? >> Britain and France
+X: When did British Southern Cameroons reunify with Cameroun? >> 1 October 1961
+Q: Cameroon became a German colony in | 1884 | 1960 | 1916 | 1972
+@W 21
+C: Geography practice: relief, climate, vegetation, rivers, regions and the economy of Cameroon.
+E: The Sanaga is the longest river in Cameroon; Douala has an equatorial climate.
+M: Longest river: Sanaga.
+M: South: equatorial climate; North: tropical/Sahel.
+M: Ten regions with regional capitals.
+X: Name the longest river in Cameroon. >> Sanaga
+X: What is the capital of the North West Region? >> Bamenda
+X: What is the capital of the South West Region? >> Buea
+Q: The longest river in Cameroon is the | Sanaga | Wouri | Nile | Benue
+@W 22
+C: Citizenship practice: rights and duties, the Constitution, government (executive, legislature, judiciary) and national symbols.
+E: Symbols: flag (green, red, yellow with a star), anthem, motto "Peace – Work – Fatherland", coat of arms.
+M: Three arms of government: executive, legislature, judiciary.
+M: Motto: Peace – Work – Fatherland.
+M: Rights come with duties.
+X: Name the three arms of government. >> Executive, legislature, judiciary
+X: State the national motto. >> Peace – Work – Fatherland
+X: Give one duty of a citizen. >> Pay taxes / obey laws / vote / respect the flag
+Q: The arm of government that makes laws is the | legislature | judiciary | executive | army
+@W 23
+C: Common Entrance General Knowledge: history, geography and current facts about Cameroon, Africa and the world.
+E: The headquarters of the African Union is in Addis Ababa; the UN headquarters is in New York.
+M: Read and listen to the news.
+M: Learn capitals of countries.
+M: Learn key organisations.
+X: Where is the AU headquarters? >> Addis Ababa (Ethiopia)
+X: What is the capital of Nigeria? >> Abuja
+X: Where is the UN headquarters? >> New York
+Q: The capital of Chad is | N'Djamena | Libreville | Bangui | Malabo
+@W 25
+C: Mock Paper 1: a full Social Studies paper under exam conditions.
+E: Objective questions, map work and short answers.
+M: Read each question carefully.
+M: Use correct dates and names.
+M: Check your answers.
+X: When is National Day? >> 20 May
+X: Name the colour of the star on the national flag. >> Yellow
+X: Name a neighbouring country of Cameroon. >> Nigeria / Chad / CAR / Congo / Gabon / Equatorial Guinea
+Q: Which country does NOT border Cameroon? | Ghana | Nigeria | Chad | Gabon
+@W 26
+C: Mock review 1: correct mistakes, especially dates and names, and revise weak topics.
+E: Make a timeline of key dates to revise.
+M: Use timelines for dates.
+M: Learn from mistakes.
+M: Revise weak topics.
+X: Put in order: 1972, 1961, 1960, 1984. >> 1960, 1961, 1972, 1984
+X: Correct: "Reunification was in 1972." >> Reunification was in 1961.
+X: Why use a timeline? >> To remember dates in order
+Q: Which came first? | Independence of French Cameroun | United Republic | Republic of Cameroon name | Paul Biya's presidency
+@W 27
+C: Mock Paper 2: a second practice paper to measure progress.
+E: Compare results with Mock 1.
+M: Apply lessons from the first mock.
+M: Manage your time.
+M: Answer every question.
+X: Name the sector of a bank worker. >> Tertiary
+X: What is rural–urban migration? >> Movement from villages to towns
+X: Name one export of Cameroon. >> Cocoa / coffee / timber / oil
+Q: A bank worker works in the | tertiary sector | primary sector | secondary sector | mining sector
+@W 28
+C: Mock review 2: targeted revision of weak areas.
+E: Weak in map work: practise scale and direction questions daily.
+M: Practise weak areas daily.
+M: Use past questions.
+M: Ask for help.
+X: Map scale 1 cm : 2 km. Real distance of 7 cm? >> 14 km
+X: Which direction is opposite north-east? >> South-west
+X: Name the capital of the Littoral Region. >> Douala
+Q: The direction opposite north-west is | south-east | south-west | north-east | east
+@W 29
+C: Current affairs: factual knowledge of important national and world events from reliable sources (radio, TV, newspapers).
+E: Listen to the evening news and write three facts in a news diary.
+M: Use reliable sources.
+M: Separate facts from rumours.
+M: Keep a news diary.
+X: Name two reliable sources of news. >> Radio, newspapers (TV, official websites)
+X: What is a rumour? >> Information that has not been confirmed
+X: Why should you check news before sharing it? >> To avoid spreading false information
+Q: Before sharing news you should | check that it is true | share at once | add stories | change it
+@W 30
+C: Examination techniques for Social Studies: read carefully, use exact dates and names, label maps and manage time.
+E: For map questions, use the key and scale carefully.
+M: Write dates and names exactly.
+M: Label maps neatly.
+M: Check answers.
+X: Why must dates be exact? >> A wrong date is a wrong answer
+X: Give one tip for map questions. >> Use the key and scale
+X: What should you do if you finish early? >> Check your answers
+Q: In map questions you should use | the key and scale | guesses | colours only | nothing
+@W 31
+C: Leadership: a good leader is honest, fair, responsible, listens and serves others. Leaders exist in families, schools, communities and the nation.
+E: A class prefect who helps classmates and reports fairly.
+M: A leader serves others.
+M: Good leaders are honest and fair.
+M: Leaders listen and set examples.
+X: Give three qualities of a good leader. >> Honest, fair, responsible (listens, hardworking)
+X: Name two leaders in a school. >> Headteacher, prefect
+X: Why should a leader listen? >> To understand people's needs
+Q: A good leader is | honest and fair | selfish | lazy | rude
+@W 32
+C: Community service is voluntary work to help the community: cleaning, tree planting, helping the elderly and supporting projects.
+E: Pupils clean the market square on a Saturday.
+M: Community service is voluntary.
+M: It builds a better community.
+M: Everyone can contribute.
+X: What is community service? >> Voluntary work to help the community
+X: Give two examples of community service. >> Cleaning, tree planting (helping the elderly)
+X: Why is community service important? >> It improves the community and unites people
+Q: Cleaning the market voluntarily is | community service | a job interview | a punishment | trade
+@W 33
+C: Living together: Cameroon has many cultures, languages and religions. Peace needs tolerance, respect, dialogue and bilingualism.
+E: Celebrating National Day together; learning both English and French.
+M: Respect other cultures and religions.
+M: Solve conflicts by dialogue.
+M: Bilingualism unites Anglophones and Francophones.
+X: What is tolerance? >> Accepting and respecting differences
+X: Give one way to promote peace. >> Dialogue / respect / tolerance
+X: Why is bilingualism important in Cameroon? >> It unites people and helps communication
+Q: Solving conflicts by talking is | dialogue | war | fighting | revenge
+@W 34
+C: My future: set goals, choose secondary school options (general or technical), and plan for a career.
+E: Goal: become a nurse → study sciences in secondary school.
+M: Set clear goals.
+M: Choose subjects that lead to your career.
+M: Work hard and stay disciplined.
+X: Name the two types of secondary education in Cameroon. >> General and technical
+X: Give one career and a subject it needs. >> Doctor – science (any correct pair)
+X: Why set goals? >> To give direction and motivation
+Q: Setting goals helps you to | plan your future | waste time | stop learning | forget things
+@W 35
+C: Review of primary Social Studies: history of Cameroon, geography, economy, citizenship and regional cooperation.
+E: 1884 German colony; 1960 independence; 1961 reunification; 1972 United Republic; 1984 Republic of Cameroon.
+M: Learn the key dates in order.
+M: Ten regions, two official languages.
+M: Peace – Work – Fatherland.
+X: Give the date of reunification. >> 1 October 1961
+X: Name the three sectors of the economy. >> Primary, secondary, tertiary
+X: Name the currency used in Cameroon. >> CFA franc
+Q: Cameroon was a German colony from | 1884 | 1961 | 1972 | 2000
