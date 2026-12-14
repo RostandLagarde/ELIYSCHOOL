@@ -1,0 +1,331 @@
+# Class 5 Arts
+@W 1
+C: One-point perspective makes a drawing look deep. All lines going away from you meet at one vanishing point on the horizon line.
+E: A straight road drawn so its two edges meet at one point on the horizon.
+M: The horizon line is at eye level.
+M: Lines going away meet at the vanishing point.
+M: Objects look smaller as they go further away.
+X: Where do receding lines meet in one-point perspective? >> At the vanishing point
+X: What is the horizon line? >> A line at eye level where land and sky seem to meet
+X: Why do far trees look smaller in a drawing? >> Objects look smaller with distance
+Q: In one-point perspective there is | one vanishing point | no horizon | three vanishing points | no lines
+@W 2
+C: Tone is how light or dark a part of a drawing is. Shading with a pencil (hatching, cross-hatching, blending) makes objects look solid.
+E: Shading a ball: darkest on the side away from the light, lightest where the light falls.
+M: Light side is light; shadow side is dark.
+M: Hatching is parallel lines; cross-hatching crosses them.
+M: Press lightly for light tone, harder for dark tone.
+X: What is tone? >> How light or dark an area is
+X: Name two shading methods. >> Hatching, cross-hatching (blending, stippling)
+X: Which side of a ball is darkest? >> The side away from the light
+Q: Lines crossing each other to shade is called | cross-hatching | colouring | tracing | cutting
+@W 3
+C: Complementary colours are opposite each other on the colour wheel: red–green, blue–orange, yellow–purple. Together they look bright and strong.
+E: An orange fruit on a blue cloth stands out clearly.
+M: Primary colours: red, yellow, blue.
+M: Complementary pairs: red–green, blue–orange, yellow–purple.
+M: Complementary colours side by side look bright.
+X: What is the complementary colour of red? >> Green
+X: Name the three primary colours. >> Red, yellow, blue
+X: Which two colours make orange? >> Red and yellow
+Q: The complementary colour of blue is | orange | green | purple | red
+@W 4
+C: A landscape painting shows outdoor scenery. It has a foreground (near), middle ground and background (far).
+E: Mount Cameroon in the background, farms in the middle ground, a path in the foreground.
+M: Paint the sky and background first.
+M: Far objects are smaller and paler.
+M: Near objects are larger and more detailed.
+X: Name the three parts of a landscape. >> Foreground, middle ground, background
+X: Why are far mountains painted paler? >> Distance makes colours look lighter and bluer
+X: What should be painted first? >> The sky / background
+Q: In a landscape, the part nearest to you is the | foreground | background | horizon | sky
+@W 5
+C: Figure drawing shows the human body. An adult is about 7 to 8 heads tall; we start with simple shapes and a stick figure.
+E: Draw an oval for the head, a line for the spine, then add ovals for arms and legs.
+M: Start with light basic shapes.
+M: An adult body is about 7–8 heads tall.
+M: Elbows reach the waist; hands reach mid-thigh.
+X: About how many heads tall is an adult? >> 7 to 8 heads
+X: Where do the elbows reach when arms hang down? >> The waist
+X: Why start with light lines? >> So mistakes can be erased easily
+Q: Figure drawing is drawing | the human body | only houses | only cars | maps
+@W 6
+C: Illustration is a picture that explains or decorates a story. It shows the main characters, setting and action.
+E: Illustrating "Tortoise and the Birds": Tortoise falling from the sky with birds above.
+M: Read the story and choose the key moment.
+M: Show characters, setting and action.
+M: Pictures must match the text.
+X: What is an illustration? >> A picture that explains or decorates a text
+X: Name three things an illustration should show. >> Characters, setting, action
+X: Why must an illustration match the story? >> To help readers understand it
+Q: A picture that goes with a story is an | illustration | equation | invoice | anthem
+@W 7
+C: Music is written on a staff of five lines and four spaces. The treble clef shows high notes. Lines E G B D F, spaces F A C E.
+E: "Every Good Boy Deserves Fruit" for lines; spaces spell "FACE".
+M: The staff has 5 lines and 4 spaces.
+M: Treble clef lines: E G B D F.
+M: Treble clef spaces: F A C E.
+X: How many lines are on a staff? >> Five
+X: Name the notes on the spaces of the treble staff. >> F A C E
+X: What is the note on the bottom line of the treble staff? >> E
+Q: The spaces of the treble staff spell | FACE | EGBDF | CAGE | BEAD
+@W 8
+C: A time signature shows how many beats are in each bar. 2/4 = two beats (march), 3/4 = three beats (waltz), 4/4 = four beats (common time).
+E: Clap "ONE-two-three, ONE-two-three" for 3/4.
+M: The top number is beats per bar.
+M: The bottom 4 means a crotchet gets one beat.
+M: 4/4 is called common time.
+X: How many beats are in a bar of 3/4? >> Three
+X: What is 4/4 time also called? >> Common time
+X: Which time signature suits a march? >> 2/4
+Q: In 3/4 time each bar has | three beats | four beats | two beats | one beat
+@W 9
+C: A major scale is eight notes going up step by step: doh ray me fah soh lah te doh. C major uses only white keys.
+E: C D E F G A B C sung as doh ray me fah soh lah te doh.
+M: A scale has 8 notes from doh to doh.
+M: Sing up and down smoothly.
+M: C major has no sharps or flats.
+X: Sing or write the sol-fa of a major scale. >> Doh ray me fah soh lah te doh
+X: How many notes are in a major scale from doh to doh? >> Eight
+X: Which major scale has no sharps or flats? >> C major
+Q: The fifth note of a major scale in sol-fa is | soh | me | lah | ray
+@W 10
+C: Composing is creating your own music. A short melody uses notes from a scale, a time signature and ends on doh.
+E: 4-bar melody in 4/4: d d s s | l l s - | f f m m | r r d -.
+M: Choose a time signature first.
+M: Use notes from the scale.
+M: End the melody on doh to sound finished.
+X: What is a melody? >> A tune made of single notes one after another
+X: On which note should a simple melody end? >> Doh
+X: How many beats are in 4 bars of 4/4? >> 16
+Q: Creating your own music is called | composing | copying | tuning | conducting
+@W 11
+C: Cameroon's national anthem is "O Cameroon, Cradle of our Forefathers" (French: "Ô Cameroun, berceau de nos ancêtres"). We stand still and respectful when it is sung.
+E: The anthem is sung at school assemblies and national celebrations like 20 May.
+M: Stand at attention when the anthem is played.
+M: Sing clearly with correct words in English and French.
+M: The anthem shows love for our country.
+X: What is the first line of the English anthem? >> O Cameroon, Cradle of our Forefathers
+X: How should you stand during the anthem? >> At attention, still and respectful
+X: Name one occasion when the anthem is sung. >> National Day (20 May) / school assembly
+Q: During the national anthem you should | stand still and sing | play | sit and talk | run
+@W 13
+C: Drama techniques: freeze frame (a still picture made with bodies) and mime (acting without words using gestures and faces).
+E: Freeze frame of a market scene; miming eating hot pepper soup.
+M: In a freeze frame, nobody moves or speaks.
+M: Mime uses gestures and facial expressions only.
+M: Exaggerate actions so the audience understands.
+X: What is mime? >> Acting without words, using actions and facial expressions
+X: What is a freeze frame? >> A still picture made by actors' bodies
+X: Mime drinking hot tea: what actions would you show? >> Blowing, sipping carefully, pulling a face
+Q: Acting without speaking is | mime | singing | shouting | reading
+@W 14
+C: A script is the written form of a play. It lists characters, has stage directions in brackets and dialogue after each name.
+E: MAMA: (calling) Ngozi, come and eat! / NGOZI: Coming, Mama!
+M: Write the character's name before each line.
+M: Stage directions go in brackets.
+M: A play has a beginning, middle and end.
+X: What are stage directions? >> Instructions in brackets telling actors what to do
+X: Name the three parts of a play's story. >> Beginning, middle, end
+X: Write one line of dialogue for a teacher. >> TEACHER: Good morning, class. (any correct format)
+Q: In a script, instructions to actors are written | in brackets | in songs | in numbers | nowhere
+@W 15
+C: Rehearsal is practising a play many times. Staging is planning where actors stand, enter and exit so the audience can see and hear.
+E: Actors face the audience, speak loudly and do not stand in front of each other.
+M: Face the audience and speak clearly.
+M: Learn your lines and cues.
+M: Rehearse until the play runs smoothly.
+X: Why do actors rehearse? >> To learn lines and make the play run smoothly
+X: Give one staging rule. >> Face the audience / do not block other actors
+X: What is a cue? >> The signal for an actor to speak or move
+Q: Practising a play before the show is | rehearsal | applause | interval | costume
+@W 16
+C: Cameroon has many traditional dances such as Bikutsi (Centre), Makossa (Littoral), Assiko, Ben-skin and Njang. Dances are performed at festivals, funerals and celebrations.
+E: Bikutsi is danced with fast stamping steps to xylophone (balafon) rhythms.
+M: Each region has its own traditional dances.
+M: Dances express joy, sorrow and history.
+M: Follow the drum rhythm.
+X: Name two traditional dances of Cameroon. >> Bikutsi, Makossa (Assiko, Ben-skin, Njang)
+X: Give one occasion where traditional dances are performed. >> Festivals / funerals / weddings / enthronement
+X: Which instrument is common in Bikutsi music? >> Balafon (xylophone)
+Q: Bikutsi is a dance from the | Centre Region | Sahara | Far East | sea
+@W 17
+C: Dance composition is creating your own dance by joining steps (motifs), using levels (high, middle, low), directions and tempo.
+E: A 16-count dance: 4 steps forward, turn, 4 claps low, jump high.
+M: A dance has a beginning, middle and end.
+M: Use different levels and directions.
+M: Move in time with the music.
+X: Name the three levels in dance. >> High, middle, low
+X: What is a motif in dance? >> A short movement that is repeated or developed
+X: Why must dancers count? >> To keep together and in time with the music
+Q: A dance should move | in time with the music | without music ever | randomly only | backwards only
+@W 18
+C: Costumes and props help the audience understand characters and setting. They can be made from local, recycled materials.
+E: A king's crown from cardboard and gold paper; a raffia skirt for a traditional dance.
+M: Costumes show who the character is.
+M: Props are objects actors use on stage.
+M: Use cheap, recycled materials safely.
+X: What is a prop? >> An object used by actors on stage
+X: Make a list of costume items for a chief. >> Gown, cap/crown, beads, staff
+X: Give one recycled material for making props. >> Cardboard / bottles / old cloth
+Q: An object an actor holds on stage is a | prop | script | cue | curtain
+@W 19
+C: Graphic design communicates with pictures and words. A logo is a simple symbol for a group or business; a flyer gives information.
+E: A school logo with a book and a torch; a flyer for a football match with date, time and venue.
+M: Keep logos simple and easy to remember.
+M: Flyers show what, when, where.
+M: Use clear lettering and strong colours.
+X: What is a logo? >> A simple symbol that represents a group or business
+X: What information must a flyer for an event show? >> What, when, where
+X: Why should a logo be simple? >> So people remember and recognise it easily
+Q: A symbol that represents a company is a | logo | flyer | poster frame | script
+@W 20
+C: Fashion design is creating clothes. Cameroonian designers use local fabrics like the Toghu (North West) and kaba ngondo, and Ndop cloth.
+E: Sketch a shirt with Toghu embroidery on the collar and sleeves.
+M: Start with a figure sketch then draw the outfit.
+M: Choose fabric, colour and pattern.
+M: Local fabrics show our culture.
+X: Name one traditional Cameroonian fabric or outfit. >> Toghu / kaba ngondo / Ndop
+X: What does a fashion designer do? >> Designs clothes
+X: Name two things to choose when designing an outfit. >> Fabric, colour, style, pattern
+Q: The Toghu is a traditional outfit from the | North West Region | Sahara | Arctic | moon
+@W 21
+C: Sculpture is making three-dimensional art by carving (removing material), modelling (clay) or assembling. Carving uses soap or soft wood with supervision.
+E: Carving a fish shape from a bar of soap with a blunt knife.
+M: Sculpture is 3-D: it has height, width and depth.
+M: Carving removes material; modelling adds it.
+M: Cut away from your body and work under supervision.
+X: What is sculpture? >> Making three-dimensional art
+X: Give one material for carving at school. >> Soap / soft wood
+X: Give one safety rule when carving. >> Cut away from your body / work with an adult
+Q: Removing material to make a shape is | carving | modelling | painting | weaving
+@W 22
+C: Photography is making pictures with a camera. Good composition: hold steady, use good light, and use the rule of thirds.
+E: Place the person on a third line, not in the middle, with light coming from behind the camera.
+M: Hold the camera steady.
+M: Keep the light behind you, not behind the subject.
+M: Ask permission before photographing people.
+X: Why should you ask before photographing someone? >> It respects their privacy
+X: What is the rule of thirds? >> Placing the subject on lines dividing the picture in thirds
+X: Where should the light be when taking a photo? >> Behind the photographer, on the subject
+Q: Before photographing a person you should | ask permission | hide | run | shout
+@W 23
+C: Art careers include painter, sculptor, musician, actor, dancer, fashion designer, graphic designer, photographer and art teacher.
+E: Many Cameroonian musicians and designers are known around the world.
+M: Art skills can become a job.
+M: Artists need practice and creativity.
+M: Art careers serve the community and economy.
+X: Name three art careers. >> Painter, musician, fashion designer (actor, photographer...)
+X: Which artist designs clothes? >> Fashion designer
+X: Which career creates logos and posters? >> Graphic designer
+Q: A person who makes sculptures is a | sculptor | doctor | pilot | farmer
+@W 25
+C: A mural is a large painting on a wall. Designing one: choose a theme, sketch to scale, use a grid to enlarge, then paint.
+E: A school mural on "Keep our school clean" with pupils planting trees.
+M: Choose a clear theme.
+M: Use a grid to enlarge the sketch.
+M: Work as a team with permission.
+X: What is a mural? >> A large painting on a wall
+X: Why use a grid? >> To enlarge the sketch accurately
+X: Suggest a theme for a school mural. >> Cleanliness / peace / unity / health (any sensible theme)
+Q: A painting on a wall is a | mural | flyer | scale | sculpture
+@W 26
+C: A health campaign uses art (posters, songs, drama) to teach good health habits, such as handwashing or malaria prevention.
+E: Poster: "Sleep under a treated mosquito net every night!"
+M: Have one clear message.
+M: Use pictures, colour and short slogans.
+M: Target your audience.
+X: Write a slogan for handwashing. >> "Clean hands save lives!" (any short slogan)
+X: Name two art forms for a health campaign. >> Poster, song (drama, dance)
+X: Why use pictures on health posters? >> People understand quickly, even if they cannot read
+Q: A health poster should have | a clear message | no picture | tiny words | no subject
+@W 27
+C: Cameroon's music styles include Makossa (Douala), Bikutsi (Beti), Assiko (Bassa), Ben-skin (Bamileke) and Njang (North West). They differ in rhythm and instruments.
+E: Makossa uses guitar and bass; Bikutsi uses the balafon rhythm.
+M: Each style belongs to a region.
+M: Styles differ in rhythm, instruments and dance.
+M: Cameroonian music is famous worldwide.
+X: Name three music styles of Cameroon. >> Makossa, Bikutsi, Assiko (Ben-skin, Njang)
+X: Which style is associated with Douala? >> Makossa
+X: Name one way two music styles can differ. >> Rhythm / instruments / dance / language
+Q: Makossa music comes from | Douala (Littoral) | Paris | Garoua | the moon
+@W 28
+C: A song on a social issue has a message, verses that tell the story, and a chorus that repeats the main idea.
+E: Chorus: "Say no to drugs, say yes to life!"
+M: Choose a clear social issue.
+M: The chorus repeats the main message.
+M: Use a simple melody and rhythm.
+X: What part of a song is repeated? >> The chorus
+X: Name one social issue for a song. >> Drugs / littering / child labour / peace
+X: Write one line of a chorus on cleanliness. >> "Keep it clean, keep it green!" (any)
+Q: The repeated part of a song is the | chorus | verse | title | bar line
+@W 29
+C: Art appreciation means describing, analysing, interpreting and judging a work of art politely.
+E: "I see a market scene. Bright colours show it is busy. I think it shows hard work. I like the colours."
+M: Describe what you see.
+M: Say what it means and how it makes you feel.
+M: Give reasons and be respectful.
+X: Give the four steps of art appreciation. >> Describe, analyse, interpret, judge
+X: Why should criticism be polite? >> To respect the artist and help them improve
+X: Write one sentence describing a painting. >> Any descriptive sentence
+Q: The first step in art appreciation is to | describe what you see | tear the picture | ignore it | copy it
+@W 30
+C: A travel sketchbook records places quickly with line drawings and notes about colours, sounds and people.
+E: Quick sketch of the chief's palace with notes "red brick, carved pillars".
+M: Draw quickly, focus on main shapes.
+M: Add notes on colours and details.
+M: Date and name each sketch.
+X: What is a sketchbook used for? >> Recording ideas and places in drawings
+X: Why add notes to a sketch? >> To remember colours and details
+X: What two things should each sketch have? >> Date and place name
+Q: Quick drawings of places are called | sketches | murals | sculptures | photos only
+@W 31
+C: Music rehearsal prepares songs for performance: warm up voices, practise parts, keep time with the conductor.
+E: Choir warms up with scales, then sings the school song in two parts.
+M: Warm up your voice before singing.
+M: Watch the conductor.
+M: Breathe at the end of phrases.
+X: Why warm up before singing? >> To prepare the voice and avoid strain
+X: Who keeps the choir together? >> The conductor
+X: When should singers breathe? >> At the end of phrases
+Q: The person who directs a choir is the | conductor | referee | driver | judge
+@W 32
+C: Drama and dance rehearsal: practise entrances, exits, lines and dance moves with music and costumes (dress rehearsal).
+E: A dress rehearsal is the final practice in full costume.
+M: Know your cues and positions.
+M: Practise with costumes and props.
+M: Support your teammates.
+X: What is a dress rehearsal? >> The final practice in full costume
+X: Why practise with props? >> To get used to using them on stage
+X: Give one quality of a good team member in rehearsal. >> Punctual / listens / supportive
+Q: The last rehearsal in costume is the | dress rehearsal | first reading | interval | audition
+@W 33
+C: An art exhibition displays finished artworks with labels (title, artist, material) for visitors to view.
+E: Label: "Market Day – by Class 5 – poster paint on paper".
+M: Display finished, neat work.
+M: Label each work.
+M: Arrange work at eye level.
+X: What should an artwork label show? >> Title, artist, material
+X: Why hang work at eye level? >> So visitors can see it easily
+X: Name one type of artwork you could exhibit. >> Painting, sculpture, weaving, drawing
+Q: Artworks at an exhibition should have | labels | no names | water on them | holes
+@W 34
+C: An end-of-year show presents music, drama and dance to an audience. Performers must be confident, punctual and respectful.
+E: Programme: national anthem, choir song, short play, traditional dance, closing.
+M: Arrive early and prepared.
+M: Speak and sing clearly to the audience.
+M: Bow and thank the audience.
+X: What is a programme? >> The list of items in a show in order
+X: Give one quality of a good performer. >> Confident / punctual / clear voice
+X: What should the audience do at the end of an item? >> Clap / applaud
+Q: The list of items in a show is the | programme | budget | menu | receipt
+@W 35
+C: Review of Class 5 arts: drawing and painting, music theory, drama, dance, design and Cameroonian culture.
+E: Perspective, complementary colours, the treble staff, time signatures, mime, Makossa and Bikutsi.
+M: Treble staff lines E G B D F, spaces F A C E.
+M: Complementary colours are opposites on the colour wheel.
+M: Mime is acting without words.
+X: What is the complementary colour of yellow? >> Purple
+X: How many beats are in a bar of 2/4? >> Two
+X: Name one Cameroonian music style. >> Makossa / Bikutsi / Assiko / Ben-skin / Njang
+Q: The treble staff spaces spell | FACE | GOOD | BEAD | DEAF

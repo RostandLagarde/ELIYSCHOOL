@@ -1,0 +1,331 @@
+# Class 5 Vocational Studies
+@W 1
+C: Meal planning means deciding in advance what the family will eat each day of the week, using balanced, affordable local foods.
+E: Monday: pap and beans; Tuesday: rice with fish and vegetables; Wednesday: plantain and egusi soup.
+M: A weekly menu saves time and money.
+M: Every meal should contain energy, body-building and protective foods.
+M: Use foods that are in season and cheap in the local market.
+X: Why should a family plan meals for the week? >> To eat balanced food, save money and save time
+X: Give a balanced supper using local food. >> Example: plantain, beans, garden eggs/vegetables and an orange
+X: Name one thing to consider when planning meals. >> Money available / ages and health of family members / foods in season
+Q: A weekly menu helps a family to | eat balanced meals and save money | waste food | skip meals | eat only sweets
+@W 2
+C: Cooking methods: boiling (in water), frying (in hot oil), steaming (over boiling water) and roasting (dry heat over fire or in an oven).
+E: Boiled yams, fried plantains (dodo), steamed koki, roasted corn and fish.
+M: Boiling and steaming keep food light and healthy.
+M: Frying uses oil, so eat fried food in small amounts.
+M: Roasting uses dry heat from fire or an oven.
+X: Name the method used to cook koki. >> Steaming
+X: Which cooking method uses hot oil? >> Frying
+X: Give one food that is often roasted. >> Corn / fish / plantain / groundnuts
+Q: Cooking food over boiling water is called | steaming | frying | roasting | grilling
+@W 3
+C: Food preservation stops food from spoiling so it can be kept longer. Methods include drying, salting, smoking and cooling.
+E: Fish is smoked or salted; cassava is dried into flour; maize is sun-dried before storage.
+M: Germs need water to grow, so drying preserves food.
+M: Salt removes water from meat and fish.
+M: Store preserved food in clean, dry, covered containers.
+X: Why does drying preserve food? >> It removes the water that germs need to grow
+X: Name two ways of preserving fish. >> Smoking, salting (drying)
+X: Give one food that is preserved by sun drying. >> Maize / cassava / pepper / cocoa beans
+Q: Salting fish helps to | preserve it | spoil it | cook it | colour it
+@W 4
+C: Table setting is arranging plates, cutlery and cups neatly. Table manners are polite ways of eating with others.
+E: Fork on the left, knife on the right with the blade facing the plate, spoon beside the knife, cup at the top right.
+M: Wash your hands before eating.
+M: Do not talk with food in your mouth.
+M: Wait until everyone is served before eating.
+X: Where is the fork placed when setting a table? >> On the left of the plate
+X: Give two good table manners. >> Chew with your mouth closed; say thank you; wait for others; do not reach across
+X: Where is the cup or glass placed? >> At the top right of the plate
+Q: The knife is placed | on the right of the plate | under the plate | on the chair | on the floor
+@W 5
+C: A household budget is a plan of how the family will spend its income on needs like food, rent, school fees and savings.
+E: Income 100,000 FCFA: food 40,000, rent 25,000, school 15,000, transport 10,000, savings 10,000.
+M: Needs come before wants.
+M: Income must be equal to or more than spending.
+M: Always save a little part of the income.
+X: What is a household budget? >> A plan of how a family spends its income
+X: Income is 50,000 FCFA and spending is 45,000 FCFA. How much is left to save? >> 5,000 FCFA
+X: Is a new phone a need or a want? >> A want (unless needed for work)
+Q: In a budget, needs such as food come | before wants | after wants | never | only at Christmas
+@W 6
+C: Home safety means preventing accidents such as burns, falls, cuts, poisoning and electric shocks at home.
+E: Keep medicines and kerosene out of reach of children; never touch sockets with wet hands.
+M: Keep dangerous things out of the reach of small children.
+M: Turn pot handles inwards on the stove.
+M: Never touch electrical appliances with wet hands.
+X: Give one way to prevent burns at home. >> Turn pot handles inwards / keep children away from fire
+X: Why should kerosene not be kept in a drink bottle? >> A child may drink it and be poisoned
+X: What should you do if someone gets a small cut? >> Wash it with clean water and cover with a clean bandage
+Q: Medicines should be kept | out of reach of children | on the floor | in the kitchen pot | in a school bag
+@W 7
+C: Hand sewing uses a needle and thread to join fabric. Common stitches are running stitch, back stitch and hemming stitch.
+E: Sewing a handkerchief: cut the cloth, fold the edges and hem all round.
+M: Thread the needle and tie a knot at the end.
+M: Running stitch is quick; back stitch is strong.
+M: Keep needles and pins in a pin cushion.
+X: Name two hand stitches. >> Running stitch, back stitch (hemming, tacking)
+X: Which stitch is stronger, running or back stitch? >> Back stitch
+X: Where should needles be kept after use? >> In a pin cushion / needle case
+Q: The stitch used to finish the edge of a cloth is | hemming | jumping | knotting | painting
+@W 8
+C: Knitting uses two needles and wool to make loops; crochet uses one hook. Both make warm items like caps and scarves.
+E: Making a small square: cast on 15 stitches, knit every row, cast off.
+M: Knitting uses two needles; crochet uses one hook.
+M: Casting on starts the work; casting off finishes it.
+M: Keep the wool tension even.
+X: How many needles are used in knitting? >> Two
+X: What tool is used in crochet? >> A crochet hook
+X: Name one item made by knitting. >> Cap / scarf / sweater / baby bootees
+Q: Finishing a piece of knitting is called | casting off | casting on | weaving | sewing in
+@W 9
+C: Weaving is crossing strips over and under each other to make mats, baskets and cloth.
+E: Raffia or palm leaves are woven into mats and baskets in many parts of Cameroon.
+M: Strips going up and down are the warp; strips going across are the weft.
+M: Go over one, under one.
+M: Local materials include raffia, palm leaves and bamboo.
+X: Name two local materials used for weaving. >> Raffia, palm leaves (bamboo, grass, cane)
+X: What are the strips going across called? >> Weft
+X: Name one item made by weaving. >> Mat / basket / hat / fan
+Q: In weaving, the strips going up and down are the | warp | weft | hook | knot
+@W 10
+C: Leather and fabric crafts produce useful items such as bags, wallets, sandals and purses.
+E: A simple wallet: cut two pieces of fabric, sew the sides, fold and add a button.
+M: Measure and mark before cutting.
+M: Use sharp scissors carefully.
+M: Finish edges neatly so the item lasts.
+X: Name two items made from leather. >> Bag, sandals (wallet, belt)
+X: Why should you measure before cutting? >> To avoid waste and get the right size
+X: Give one safety rule when using scissors. >> Cut away from your body / carry with points down
+Q: Before cutting fabric you should | measure and mark it | wet it | burn it | throw it
+@W 11
+C: Soap is made by mixing oil with a strong alkali (caustic soda). Because caustic soda burns skin, only an adult does it, in a supervised demonstration.
+E: Palm oil soap is made in many Cameroonian homes and sold in local markets.
+M: Soap is made from oil and an alkali.
+M: Caustic soda burns the skin and eyes.
+M: Wear gloves and goggles and let only adults handle it.
+X: Name the two main materials for making soap. >> Oil (fat) and caustic soda (alkali)
+X: Why must pupils not handle caustic soda? >> It burns skin and eyes
+X: Give one use of soap. >> Washing hands / bathing / washing clothes
+Q: Caustic soda should be handled by | an adult with gloves | small children | anyone barefoot | nobody ever
+@W 13
+C: Crop farming starts with a plan: choose the crop, prepare the land, plant at the right spacing, weed, apply manure and harvest.
+E: A maize plot: clear, till, plant 2 seeds per hole at 75 cm by 25 cm, weed after 3 weeks.
+M: Prepare the land before the rains.
+M: Correct spacing gives plants enough light and food.
+M: Weeding and manure increase yield.
+X: List three steps in crop farming. >> Clearing, tilling, planting, weeding, harvesting
+X: Why should crops be well spaced? >> So each plant gets enough light, water and nutrients
+X: Name one type of manure. >> Compost / animal dung / green manure
+Q: Removing unwanted plants from a farm is called | weeding | harvesting | planting | watering
+@W 14
+C: Animal husbandry is rearing animals. Poultry and rabbits need clean housing, food, water and protection from disease.
+E: Chickens are kept in a clean pen with feeders and drinkers; vaccinate against Newcastle disease.
+M: Keep animal houses clean and dry.
+M: Give clean water every day.
+M: Vaccinate animals to prevent diseases.
+X: Name two things poultry need. >> Food, water, clean housing (vaccination)
+X: Name one disease of poultry. >> Newcastle disease (coccidiosis, fowl pox)
+X: Give one product we get from rabbits. >> Meat (fur, manure)
+Q: Newcastle disease affects | poultry | cassava | fish | maize
+@W 15
+C: Bee keeping (apiculture) is keeping bees in hives to get honey and wax. Bees also pollinate crops.
+E: In the North West, bees are kept in hives in highland forests; Oku honey is famous.
+M: Bees give honey and wax.
+M: Bees pollinate flowers and crops.
+M: Wear protective clothing and use smoke to calm bees.
+X: What is bee keeping called? >> Apiculture
+X: Name two products from bees. >> Honey, wax
+X: Why is smoke used when harvesting honey? >> It calms the bees
+Q: A box where bees are kept is called a | hive | pen | nest box | barn
+@W 16
+C: Farm tools include the hoe, cutlass, spade, rake, wheelbarrow and watering can. Maintaining them makes them last longer.
+E: After work, wash the hoe, dry it, oil the metal and store it in a shed.
+M: Clean tools after use.
+M: Oil metal parts to prevent rust.
+M: Sharpen cutting tools and store them safely.
+X: Name three farm tools. >> Hoe, cutlass, spade (rake, wheelbarrow)
+X: Why do we oil metal tools? >> To prevent rust
+X: What tool is used to carry soil or manure? >> Wheelbarrow
+Q: Oiling a cutlass prevents | rust | growth | rain | weeding
+@W 17
+C: Agricultural marketing is getting farm produce to buyers at a good price through grading, packaging, transport and advertising.
+E: Sorting tomatoes into big and small, packing them in clean crates and selling at the market.
+M: Grade produce by size and quality.
+M: Good packaging protects produce.
+M: Sell where and when prices are good.
+X: Why do farmers grade produce? >> To sell good quality at better prices
+X: Name one place to sell farm produce. >> Market / cooperative / roadside / shop
+X: Give one way to advertise farm produce. >> Signboard / radio / word of mouth / social media
+Q: Sorting produce by size and quality is | grading | weeding | ploughing | storing
+@W 18
+C: Farm accounts are records of money spent (expenses) and money received (income). Profit = income − expenses.
+E: Seeds 5,000 + fertiliser 7,000 = 12,000 FCFA spent; maize sold for 30,000 FCFA; profit = 18,000 FCFA.
+M: Write every expense and every sale.
+M: Profit = income − expenses.
+M: Records help the farmer plan better.
+X: A farmer spends 8,000 FCFA and sells crops for 20,000 FCFA. What is the profit? >> 12,000 FCFA
+X: Why keep farm records? >> To know profit or loss and plan better
+X: Give one farm expense. >> Seeds / fertiliser / labour / tools
+Q: Profit is | income minus expenses | expenses plus income | only expenses | only income
+@W 19
+C: A business idea is something people need that you can make or sell. Choose ideas that are needed, cheap to start and that you can do well.
+E: Ideas for pupils: selling groundnuts, making doormats, rearing chickens, repairing bags.
+M: A good idea solves a need in the community.
+M: Start small with the money you have.
+M: Choose something you have the skill to do.
+X: Give two business ideas for your community. >> Selling roasted groundnuts, making soap (any sensible ideas)
+X: What makes a business idea good? >> People need it, it is cheap to start, you can do it
+X: Why start small? >> To reduce risk and learn
+Q: A good business idea | meets a need in the community | has no buyers | costs too much | is unsafe
+@W 20
+C: A simple business plan states the product, customers, materials and costs, selling price and expected profit.
+E: Product: doormats; customers: neighbours; cost per mat 500 FCFA; price 1,000 FCFA; profit 500 FCFA per mat.
+M: Know your product and your customers.
+M: Calculate costs before setting a price.
+M: Price must be above cost to make profit.
+X: Name three parts of a business plan. >> Product, customers, costs, price, profit
+X: A cake costs 150 FCFA to make and sells for 250 FCFA. Profit per cake? >> 100 FCFA
+X: Why should the price be above cost? >> To make a profit
+Q: A business plan helps you to | plan costs and profit | lose money | avoid customers | stop working
+@W 21
+C: Production is making goods or providing services. Good quality, safety and hygiene make customers come back.
+E: Making peanut cookies: clean kitchen, measure ingredients, bake, pack neatly.
+M: Use clean materials and follow steps.
+M: Check quality before selling.
+M: Work safely and avoid waste.
+X: What is production? >> Making goods or providing services
+X: Why is quality important? >> Customers buy again and tell others
+X: Give one way to avoid waste during production. >> Measure correctly / reuse offcuts / plan quantities
+Q: Making goods for sale is called | production | consumption | saving | borrowing
+@W 22
+C: Marketing is telling people about your product so they buy it, through posters, signboards, radio, word of mouth and social media.
+E: A poster: "Fresh Moi-Moi, 100 FCFA, at the school gate every Friday."
+M: Say what, where, when and the price.
+M: Make advertisements short and attractive.
+M: Advertisements must be truthful.
+X: Name two ways to advertise. >> Poster, radio (word of mouth, social media)
+X: What four things should a poster show? >> What, where, when, price
+X: Why should adverts be truthful? >> To keep customers' trust
+Q: A poster that tells people about a product is an | advertisement | invoice | budget | receipt
+@W 23
+C: Selling means exchanging goods for money. A sales record shows the date, item, quantity, price and total.
+E: 12 May: 10 doormats × 1,000 FCFA = 10,000 FCFA.
+M: Give correct change and a receipt.
+M: Record every sale on the day.
+M: Total = quantity × price.
+X: 8 bars of soap at 250 FCFA each. Total sales? >> 2,000 FCFA
+X: Name three columns in a sales record. >> Date, item, quantity, price, total
+X: Why give a receipt? >> As proof of payment
+Q: Total sales = | quantity × price | price − quantity | quantity + price | price ÷ 2
+@W 25
+C: Hair care and grooming services include hair cutting, plaiting, washing and nail care. Hygiene stops the spread of infections.
+E: A barber disinfects clippers between customers.
+M: Clean and disinfect tools after each customer.
+M: Use clean towels for every client.
+M: Grooming businesses need skill and good manners.
+X: Why must a barber disinfect tools? >> To stop the spread of infections (ringworm, etc.)
+X: Name two grooming services. >> Hair cutting, plaiting (washing, nail care)
+X: Give one quality of a good hairdresser. >> Clean / polite / skilled / punctual
+Q: Barbers clean their tools to | prevent infections | make them heavy | change colour | save water
+@W 26
+C: Repair trades fix broken items: phone repairers, bicycle repairers, cobblers, tailors and mechanics. Repairing saves money and reduces waste.
+E: A cobbler re-stitches a torn shoe; a bicycle repairer patches a punctured tube.
+M: Repairing saves money and reduces waste.
+M: Repairers need the right tools and skills.
+M: Many repair trades are learnt by apprenticeship.
+X: Name two repair trades. >> Phone repair, bicycle repair (cobbler, tailor, mechanic)
+X: Who repairs shoes? >> A cobbler
+X: Give one advantage of repairing items. >> Saves money / less waste
+Q: A person who repairs shoes is a | cobbler | baker | farmer | carpenter
+@W 27
+C: Basic childcare is helping to look after younger siblings: keeping them clean, fed, safe and happy, and calling an adult when they are ill.
+E: Wash a baby's hands before meals and keep small objects out of reach to prevent choking.
+M: Never leave a small child alone near water or fire.
+M: Keep small objects away from babies.
+M: Tell an adult when a child is sick.
+X: Give two ways to keep a small child safe. >> Keep away from fire and water; keep small objects away
+X: What should you do if your little brother has a high fever? >> Tell an adult immediately
+X: Name one need of a baby. >> Food / sleep / cleanliness / love / vaccination
+Q: Small objects should be kept away from babies because they can | choke on them | grow faster | sleep better | learn to read
+@W 28
+C: Waste management is collecting, sorting and disposing of waste safely: reduce, reuse, recycle, compost and use bins.
+E: Food peels go to a compost pit; plastic bottles are reused; paper goes in a separate bin.
+M: Reduce, reuse, recycle.
+M: Rotting waste can be composted.
+M: Never burn plastics in the open.
+X: What are the 3 Rs? >> Reduce, reuse, recycle
+X: Where should food peels go? >> Compost pit
+X: Why is burning plastic bad? >> It releases poisonous smoke
+Q: Making manure from food waste is | composting | burning | dumping | littering
+@W 29
+C: Harvest crops at the right time and store them in dry, clean, airy places free from pests, to avoid post-harvest losses.
+E: Maize is dried, shelled and stored in sacks on raised platforms or in cribs.
+M: Harvest when crops are mature.
+M: Dry grains well before storage.
+M: Protect stores from rats, insects and moisture.
+X: Why must maize be dried before storing? >> To prevent moulds and rotting
+X: Name one storage pest. >> Rats / weevils
+X: Give one storage structure. >> Barn / crib / granary / sacks on a platform
+Q: Grains should be stored | dry and off the ground | wet and on the floor | in the river | in the sun forever
+@W 30
+C: Customer service is how we treat buyers: greet politely, listen, be honest, serve quickly and say thank you.
+E: "Good morning, madam. How can I help you? ... Thank you, come again."
+M: Greet and smile at customers.
+M: Be honest about price and quality.
+M: Thank customers so they return.
+X: Give two rules of good customer service. >> Greet politely; be honest; serve quickly; say thank you
+X: Why should a seller be polite? >> Customers come back and recommend the business
+X: What should you do if a customer complains? >> Listen calmly and try to solve the problem
+Q: A good seller | greets customers politely | shouts at them | cheats on change | ignores them
+@W 31
+C: A group enterprise is a small business run by a team. Members share tasks, money and profit and keep records.
+E: A class sells juice: one buys fruit, one makes juice, one sells and one keeps records.
+M: Share tasks fairly among members.
+M: Keep honest records of money.
+M: Share profit as agreed.
+X: Give one advantage of a group enterprise. >> More ideas, shared work, more money to start
+X: Why must a group keep records? >> To know the money and avoid quarrels
+X: Name three tasks in a group business. >> Buying, producing, selling, record keeping
+Q: In a group enterprise members | share tasks and profit | work alone | hide money | stop working
+@W 32
+C: Preparing for an exhibition: finish products, check quality, label with name and price, and arrange them attractively.
+E: Labels: "Raffia mat – made by Class 5 – 1,500 FCFA."
+M: Display only good-quality products.
+M: Label each product with name and price.
+M: Arrange the stand neatly and attractively.
+X: What should a product label show? >> Name of product, maker, price
+X: Why arrange products neatly? >> To attract buyers
+X: Give one item Class 5 could exhibit. >> Mats, baskets, soap, bags, crops
+Q: Products at an exhibition should be | labelled and neat | dirty | hidden | broken
+@W 33
+C: A trade fair is an event where producers show and sell goods. It teaches selling, record keeping and teamwork.
+E: The school trade fair: each class has a stand, sells products and records sales.
+M: Explain your product clearly to visitors.
+M: Record every sale.
+M: Work as a team and keep the stand clean.
+X: What is a trade fair? >> An event where producers show and sell goods
+X: Give one thing learnt at a trade fair. >> Selling, record keeping, teamwork, customer service
+X: A stand sold 15 items at 500 FCFA. Total? >> 7,500 FCFA
+Q: At a trade fair producers | show and sell goods | only sleep | close shops | hide products
+@W 34
+C: A practical test checks vocational skills: choose a task, plan, follow safety rules, work neatly and finish on time.
+E: Task: sew a hem on a handkerchief, plant seedlings, or make a balanced meal plan.
+M: Read the task carefully and plan.
+M: Follow safety rules.
+M: Finish neatly and on time.
+X: Name one practical task you could be tested on. >> Sewing, planting, cooking, weaving, budgeting
+X: Why should you plan before starting a practical task? >> To work in order and finish on time
+X: Give one safety rule for practical work. >> Handle tools carefully / wear protective clothing
+Q: Before a practical task you should | read and plan | start without reading | play | run away
+@W 35
+C: Review: Class 5 vocational studies covered home economics, crafts, agriculture, small business and services.
+E: Meal planning, sewing, weaving, crop farming, poultry, farm accounts, business plans and trade fairs.
+M: Balanced meals and safe homes keep families healthy.
+M: Profit = income − expenses.
+M: Good records and customer service grow a business.
+X: Name one cooking method and one preservation method. >> Boiling/frying/steaming/roasting; drying/salting/smoking
+X: Income 25,000 FCFA, expenses 17,000 FCFA. Profit? >> 8,000 FCFA
+X: Name one product from bees. >> Honey (wax)
+Q: Smoking fish is a method of | preservation | weaving | marketing | sewing
