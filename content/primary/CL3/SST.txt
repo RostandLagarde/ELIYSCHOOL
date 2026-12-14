@@ -1,0 +1,331 @@
+# Class 3 Social Studies
+@W 1
+C: History is the study of past events. It helps us understand how people lived and why things are the way they are.
+E: Elders tell us how our village was founded; old buildings and objects show how people lived.
+M: History = study of the past.
+M: Sources: elders (oral), written records, objects, buildings.
+M: History helps us learn from the past.
+X: What is history? >> the study of past events
+X: Name a source of history. >> elders (or old objects, books)
+X: Why study history? >> to learn from the past
+Q: The study of past events is | history | geography | science | arithmetic
+@W 2
+C: Family history tells where our family came from, our ancestors and important events.
+E: Ask your grandparents: Where were they born? What work did they do? How did the family move?
+M: Ancestors are family members who lived long ago.
+M: A family tree shows generations.
+M: Grandparents are a good source of family history.
+X: Who are ancestors? >> family members who lived long ago
+X: What shows generations of a family? >> a family tree
+X: Whom can you ask about family history? >> grandparents
+Q: A diagram of family generations is a | family tree | map | timetable | graph
+@W 3
+C: Our school has a history: when it was founded, by whom, its first head teacher and how it has grown.
+E: "G.S. Small Mankon was founded in 1965 with two classrooms. Today it has 12 classrooms."
+M: Find the year your school was founded.
+M: Find who founded it (government, mission, community).
+M: Note how it has changed.
+X: Name a source for school history. >> old records (head teacher, elders)
+X: Who can found a school? >> government, church (mission) or community
+X: Write one change in your school. >> e.g. more classrooms
+Q: A school started by a church is a | mission school | government school | private bank | market
+@W 4
+C: A timeline shows events in the order they happened, from earliest to latest.
+E: Ali's timeline: 2017 born → 2020 nursery → 2022 Class 1 → 2024 Class 3.
+M: Timelines go from earliest to latest.
+M: Mark dates evenly.
+M: Write short labels.
+X: Which comes first on a timeline: 2010 or 2015? >> 2010
+X: What does a timeline show? >> events in order
+X: Make a timeline of 3 events in your life. >> (answers will vary)
+Q: A line showing events in date order is a | timeline | map | bar graph | table
+@W 5
+C: Oral tradition is history passed by word of mouth: stories, songs, proverbs and legends.
+E: Griots and elders tell the history of kingdoms like Bamum and Bafut.
+M: Oral tradition = history by word of mouth.
+M: Includes stories, songs, praise poems, legends.
+M: Elders and griots keep it.
+X: What is oral tradition? >> history passed by word of mouth
+X: Who keeps oral traditions? >> elders and griots
+X: Name a form of oral tradition. >> legend (or song, proverb)
+Q: History passed by word of mouth is | oral tradition | written history | science | a newspaper
+@W 6
+C: At school we have rights (education, safety, respect) and duties (obey rules, respect others, care for property).
+E: Every pupil has the right to learn in a safe classroom and the duty to keep it clean.
+M: Rights: education, safety, respect, play.
+M: Duties: obey rules, punctuality, respect, care for property.
+M: Rights go with duties.
+X: Name a right at school. >> education (or safety)
+X: Name a duty at school. >> obeying rules (or cleaning the class)
+X: Do rights come without duties? >> No
+Q: Keeping the classroom clean is a pupil's | duty | right | hobby | punishment
+@W 7
+C: Maps use a title, key, scale, compass and grid to show places.
+E: Compass points: N, S, E, W and NE, NW, SE, SW.
+M: Title, key, scale, compass.
+M: 8 compass points: N, NE, E, SE, S, SW, W, NW.
+M: Scale shows real distance.
+X: What is between north and east? >> north-east
+X: What does a scale show? >> real distance
+X: What explains map symbols? >> the key
+Q: The direction between south and west is | south-west | north-east | south-east | north-west
+@W 8
+C: Landforms are natural shapes on the earth's surface: mountains, hills, plateaus, valleys, plains, rivers, lakes.
+E: Mount Cameroon (over 4 000 m) is the highest mountain in West and Central Africa. The Adamawa is a plateau.
+M: Mountain: very high land; hill: lower.
+M: Plateau: high flat land (Adamawa).
+M: Valley: low land between hills; plain: flat low land.
+X: Name the highest mountain in Cameroon. >> Mount Cameroon
+X: What is a plateau? >> high flat land
+X: Name a plateau in Cameroon. >> Adamawa
+Q: High, flat land is called a | plateau | valley | plain | lake
+@W 9
+C: Our division and region: each region has divisions; each division has subdivisions.
+E: Fako Division (Limbe, Buea) is in the South West Region. Mezam Division (Bamenda) is in the North West Region.
+M: Cameroon has 10 regions and 58 divisions.
+M: A Governor heads a region; a Senior Divisional Officer (SDO) heads a division.
+M: A Divisional Officer (DO) heads a subdivision.
+X: Who heads a region? >> the Governor
+X: Who heads a division? >> the Senior Divisional Officer (SDO)
+X: How many divisions does Cameroon have? >> 58
+Q: A region is headed by a | Governor | Fon | mayor | head teacher
+@W 10
+C: The local council manages a town or rural area. Councillors are elected; they elect the mayor.
+E: The council builds markets, roads, schools and keeps the town clean.
+M: Councillors are elected by the people.
+M: The mayor leads the council.
+M: Councils provide markets, roads, water, sanitation.
+X: Who leads the council? >> the mayor
+X: How do councillors get their seats? >> they are elected
+X: Name one service of a council. >> building markets (or cleaning the town)
+Q: Councillors are | elected | born leaders | appointed by pupils | chosen by lot
+@W 11
+C: Traditional authority: Fons, chiefs and Lamibe lead their people with notables and councils.
+E: First-class chiefdoms include Bafut, Bali Nyonga, Foumban (Sultanate) and the Lamidat of Ngaoundéré.
+M: Traditional rulers keep customs and settle disputes.
+M: They work with notables and councils.
+M: Chiefdoms are classed as first, second or third class.
+X: Name two roles of traditional rulers. >> keep customs and settle disputes
+X: Who helps the Fon rule? >> notables (council)
+X: Name a famous chiefdom. >> Bafut (or Foumban)
+Q: The Sultan of the Bamum lives in | Foumban | Garoua | Kribi | Buea
+@W 13
+C: Economic activities are what people do to earn money: farming, fishing, trading, mining, manufacturing, services.
+E: Oil is produced off the coast; timber in the East; cotton in the North.
+M: Primary: farming, fishing, mining, lumbering.
+M: Secondary: factories (manufacturing).
+M: Tertiary: services (teaching, banking, transport).
+X: Name a primary activity. >> farming (or fishing)
+X: Where is timber produced? >> the East (forest regions)
+X: Is teaching a service? >> Yes
+Q: Lumbering is mainly done in the | East | Far North | Littoral sea | desert
+@W 14
+C: Cash crops are sold for money (cocoa, coffee, cotton, rubber, banana, palm oil, tea). Food crops feed families.
+E: Tea plantations are at Tole (South West) and Ndu (North West). Cotton grows in the North.
+M: Cocoa – Centre, South, South West.
+M: Cotton – North and Far North.
+M: Tea – Tole and Ndu.
+X: Where is cotton grown? >> the North (Far North)
+X: Name a place with tea plantations. >> Tole (or Ndu)
+X: Name a food crop. >> cassava (or maize)
+Q: Tea plantations are found at | Tole | Garoua | Maroua | Bertoua
+@W 15
+C: Trade is buying and selling. Internal trade is within the country; external trade is with other countries (imports and exports).
+E: Cameroon exports cocoa, coffee, oil and timber; it imports cars, machines and rice.
+M: Exports: goods sold to other countries.
+M: Imports: goods bought from other countries.
+M: Douala is the main port for trade.
+X: Name an export of Cameroon. >> cocoa (or coffee, oil, timber)
+X: What are imports? >> goods bought from other countries
+X: Name the main port. >> Douala
+Q: Goods sold to other countries are | exports | imports | taxes | savings
+@W 16
+C: Savings are money kept for future use. Banks and credit unions keep money safe and give interest.
+E: Families also save through njangi (tontine) groups.
+M: Save money for future needs.
+M: Banks and credit unions keep money safe.
+M: Njangi / tontine: group savings.
+X: Name a place to save money. >> bank (or credit union)
+X: What is a njangi? >> a group savings meeting
+X: Why save? >> for future needs
+Q: A group savings system in Cameroon is a | njangi | market | council | court
+@W 17
+C: An entrepreneur starts and runs a business, taking risks to make profit and create jobs.
+E: Bih starts selling puff-puff after school. She buys flour and oil, sells, and keeps the profit.
+M: Entrepreneurs start businesses.
+M: They take risks and create jobs.
+M: Good entrepreneurs are creative and hardworking.
+X: What is an entrepreneur? >> someone who starts a business
+X: Name a quality of an entrepreneur. >> creative (hardworking)
+X: Give an example of a small business. >> selling puff-puff
+Q: A person who starts a business is an | entrepreneur | employee | pupil | patient
+@W 18
+C: Taxes are money people and businesses pay to the government. Taxes pay for roads, schools, hospitals and salaries.
+E: Traders pay market dues to the council; workers pay income tax.
+M: Taxes fund public services.
+M: Paying taxes is a civic duty.
+M: Councils collect market dues.
+X: What are taxes used for? >> roads, schools, hospitals
+X: Who collects market dues? >> the council
+X: Is paying taxes a duty? >> Yes
+Q: Money paid to the government for public services is | tax | profit | salary | gift
+@W 19
+C: Transport routes link towns: roads, railway, rivers and air routes.
+E: Douala–Yaoundé is a busy highway. The railway runs Douala–Yaoundé–Ngaoundéré. Airports: Douala, Yaoundé-Nsimalen, Garoua.
+M: Main roads link major towns.
+M: Railway: Douala–Yaoundé–Ngaoundéré.
+M: International airports: Douala, Nsimalen, Garoua.
+X: Name an international airport. >> Douala (Nsimalen, Garoua)
+X: Which towns does the railway link? >> Douala, Yaoundé, Ngaoundéré
+X: Name a busy highway. >> Douala–Yaoundé
+Q: The railway reaches the north at | Ngaoundéré | Maroua | Kousseri | Bamenda
+@W 20
+C: Road safety: obey traffic lights and signs, use crossings, wear helmets and seat belts, never play on roads.
+E: Triangle signs warn; circle signs give orders; blue signs give information.
+M: Red = stop; amber = get ready; green = go.
+M: Triangle signs warn; circles give orders.
+M: Helmets and seat belts save lives.
+X: What shape are warning signs? >> triangle
+X: What does amber mean? >> get ready (to stop)
+X: What should car passengers wear? >> seat belts
+Q: Warning road signs are usually | triangles | squares | stars | circles with blue
+@W 21
+C: Health services: hospitals, health centres, pharmacies, vaccination, health education and ambulances.
+E: District hospitals serve divisions; regional hospitals serve regions; referral hospitals in big cities.
+M: Health centres – first level of care.
+M: District and regional hospitals – bigger services.
+M: Vaccination and health education prevent disease.
+X: Where do we go first when sick? >> the health centre
+X: What prevents diseases like measles? >> vaccination
+X: Name a health worker. >> nurse (doctor, midwife)
+Q: The first level of health care in a village is the | health centre | referral hospital | pharmacy factory | market
+@W 22
+C: Child protection keeps children safe from abuse, neglect and exploitation (e.g. child labour).
+E: Children should not do dangerous work or be kept from school to work.
+M: Children must be protected from abuse and child labour.
+M: Tell a trusted adult about any abuse.
+M: Social welfare officers help protect children.
+X: What is child labour? >> children doing harmful work instead of school
+X: Whom should a child tell about abuse? >> a trusted adult
+X: Who helps protect children? >> social welfare officers (teachers, police)
+Q: Keeping a child from school to sell all day is | child labour | education | play | rest
+@W 23
+C: Security services keep peace and order: police, gendarmerie, army, fire brigade.
+E: The police keep order in towns; gendarmes in rural areas; the army defends the country.
+M: Police – order in towns.
+M: Gendarmerie – order mainly in rural areas.
+M: Army – defends the country; fire brigade – fights fires.
+X: Who defends the country? >> the army
+X: Who fights fires? >> the fire brigade
+X: Emergency number for police? >> 117
+Q: The service that defends the country's borders is the | army | council | court | market
+@W 25
+C: Cameroon has six neighbours: Nigeria (W), Chad (NE), Central African Republic (E), Congo, Gabon and Equatorial Guinea (S).
+E: Lake Chad is shared by Cameroon, Chad, Niger and Nigeria.
+M: West: Nigeria.
+M: North-east: Chad; east: CAR.
+M: South: Congo, Gabon, Equatorial Guinea.
+X: Which neighbour is to the east? >> Central African Republic
+X: Name a southern neighbour. >> Gabon (Congo, Equatorial Guinea)
+X: Which lake is shared with Chad? >> Lake Chad
+Q: Cameroon's neighbour to the west is | Nigeria | Chad | Gabon | Congo
+@W 26
+C: The 10 regions and their capitals.
+E: Adamawa–Ngaoundéré, Centre–Yaoundé, East–Bertoua, Far North–Maroua, Littoral–Douala, North–Garoua, North West–Bamenda, West–Bafoussam, South–Ebolowa, South West–Buea.
+M: Centre–Yaoundé; Littoral–Douala; West–Bafoussam.
+M: NW–Bamenda; SW–Buea; South–Ebolowa; East–Bertoua.
+M: Adamawa–Ngaoundéré; North–Garoua; Far North–Maroua.
+X: Capital of the West Region? >> Bafoussam
+X: Capital of the Adamawa Region? >> Ngaoundéré
+X: Capital of the South Region? >> Ebolowa
+Q: The capital of the North Region is | Garoua | Maroua | Ngaoundéré | Bertoua
+@W 27
+C: National symbols: flag, anthem, coat of arms, motto, seal. They represent unity and sovereignty.
+E: Green = forests of the South; red = unity; yellow = savannah and sun of the North; star = unity.
+M: Green – forests (hope).
+M: Red – unity; yellow – sun and savannah.
+M: The star stands for unity.
+X: What does the red in the flag stand for? >> unity
+X: What does the yellow stand for? >> the sun and the savannah (North)
+X: Name another national symbol. >> coat of arms (anthem, motto)
+Q: The green on our flag represents | forests | blood | sea | desert
+@W 28
+C: Cameroon is bilingual (English and French) and multicultural (many tribes, languages and religions).
+E: The National Commission for the Promotion of Bilingualism and Multiculturalism promotes living together.
+M: Official languages: English and French.
+M: Over 250 ethnic groups.
+M: Respect all cultures and religions.
+X: What does multicultural mean? >> having many cultures
+X: Name the official languages. >> English and French
+X: Why respect other cultures? >> to live in peace
+Q: Cameroon has two official languages, so it is | bilingual | monolingual | trilingual | silent
+@W 29
+C: Media inform, educate and entertain: radio, television, newspapers, internet, social media.
+E: CRTV is the national radio and television. Community radios serve local areas.
+M: Media: radio, TV, newspapers, internet.
+M: CRTV is the national broadcaster.
+M: Check if information is true before sharing.
+X: Name the national broadcaster. >> CRTV
+X: Name three types of media. >> radio, TV, newspapers
+X: What should you do before sharing information? >> check if it is true
+Q: CRTV is Cameroon's national | broadcaster | bank | airline | school
+@W 30
+C: National days: 11 February (Youth Day), 1 May (Labour Day), 20 May (National Day), 8 March (Women's Day).
+E: On 20 May, citizens march past to celebrate national unity (since 1972).
+M: 11 February – Youth Day.
+M: 20 May – National Day (Unity).
+M: 1 May – Labour Day; 8 March – Women's Day.
+X: When is Labour Day? >> 1 May
+X: When is Women's Day? >> 8 March
+X: What does 20 May celebrate? >> national unity
+Q: Youth Day is celebrated on | 11 February | 20 May | 1 May | 8 March
+@W 31
+C: Map skills review: compass points, key, scale, and locating places in Cameroon.
+E: Yaoundé is south of Ngaoundéré and east of Douala.
+M: 8 compass points.
+M: Use the key and scale.
+M: Locate regions and capitals.
+X: Is Douala east or west of Yaoundé? >> west
+X: Is Maroua north or south of Garoua? >> north
+X: What does a scale help measure? >> distance
+Q: Maroua is in the | north | south | west | centre
+@W 32
+C: History review: sources of history, timelines, oral tradition, school and family history.
+E: Sources: oral (elders), written (books), material (objects).
+M: Three kinds of sources: oral, written, material.
+M: Timelines show order.
+M: Oral tradition keeps history alive.
+X: Name three kinds of historical sources. >> oral, written, material
+X: What shows events in order? >> a timeline
+X: Who keeps oral tradition? >> elders, griots
+Q: An old pot found in the ground is a | material source | oral source | written source | song
+@W 33
+C: A project presentation shares what a group studied: topic, method, findings and recommendations.
+E: Project: "Water in our community" – sources, problems, solutions.
+M: State the topic.
+M: Explain how you got information.
+M: Give findings and suggestions.
+X: What do you give at the end? >> findings and suggestions
+X: Name a way to get information. >> interviews (observation)
+X: Name a possible community project. >> water sources (cleaning)
+Q: A project presentation ends with | findings and suggestions | a song | nothing | jokes
+@W 34
+C: Practice questions revise history, geography, economics and citizenship.
+E: Q: Who heads a division? A: The SDO. Q: Name an export. A: Cocoa.
+M: Read questions carefully.
+M: Use correct names and spellings.
+M: Answer in full sentences.
+X: Who heads a region? >> the Governor
+X: Name a cash crop. >> cocoa
+X: When is National Day? >> 20 May
+Q: Which is a security service? | gendarmerie | market | church | bank
+@W 35
+C: This year: history, timelines, landforms, administration, economic activities, trade, savings, taxes, transport, safety, neighbours, regions, symbols and national days.
+E: 10 regions, 58 divisions; Mount Cameroon; exports and imports.
+M: Governor – region; SDO – division; DO – subdivision.
+M: Exports: cocoa, coffee, oil, timber.
+M: 11 Feb, 1 May, 20 May.
+X: Capital of the East Region? >> Bertoua
+X: What is an entrepreneur? >> a person who starts a business
+X: Highest mountain in Cameroon? >> Mount Cameroon
+Q: A Divisional Officer heads a | subdivision | region | country | village

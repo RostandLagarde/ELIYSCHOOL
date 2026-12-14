@@ -1,0 +1,331 @@
+# Class 3 Mathematics
+@W 1
+C: Numbers to 1 000 have hundreds, tens and units. 1 000 is ten hundreds.
+E: 345 = 3 hundreds + 4 tens + 5 units = three hundred and forty-five.
+M: 100 = ten tens; 1 000 = ten hundreds.
+M: Read 3-digit numbers: "three hundred and forty-five".
+M: Count in hundreds: 100, 200 ... 1 000.
+X: Write 608 in words. >> six hundred and eight
+X: What comes after 999? >> 1 000
+X: Write "four hundred and twenty" in figures. >> 420
+Q: Seven hundred and six is | 706 | 760 | 7006 | 76
+@W 2
+C: Numbers to 10 000 have thousands, hundreds, tens and units.
+E: 4 352 = four thousand, three hundred and fifty-two.
+M: 1 000 = one thousand; 10 000 = ten thousand.
+M: Leave a space between thousands and hundreds: 4 352.
+M: Read thousands first, then hundreds.
+X: Write 7 045 in words. >> seven thousand and forty-five
+X: Write "three thousand, two hundred" in figures. >> 3 200
+X: What is 1 000 more than 5 600? >> 6 600
+Q: Nine thousand and nine is | 9 009 | 9 900 | 909 | 9 090
+@W 3
+C: Place value tells the value of a digit by its position: thousands (Th), hundreds (H), tens (T), units (U).
+E: In 6 274: 6 = 6 000, 2 = 200, 7 = 70, 4 = 4.
+M: Th H T U from left to right.
+M: The value of a digit = digit × place.
+M: Expanded form: 6 274 = 6 000 + 200 + 70 + 4.
+X: Value of 5 in 3 518? >> 500
+X: Expand 4 906. >> 4 000 + 900 + 6
+X: Which digit is in the tens place in 8 361? >> 6
+Q: In 2 845, the value of 8 is | 800 | 80 | 8 | 8 000
+@W 4
+C: To compare numbers, compare the highest place first. Order numbers ascending or descending.
+E: 4 562 vs 4 526: thousands equal, hundreds equal, tens 6 > 2, so 4 562 > 4 526.
+M: Compare from the left (highest place).
+M: More digits = bigger number (for whole numbers).
+M: Use >, <, =.
+X: 3 089 _ 3 098 >> <
+X: Order ascending: 1 205, 1 052, 1 520 >> 1 052, 1 205, 1 520
+X: Largest: 7 899, 7 989, 7 998 >> 7 998
+Q: Which is greatest? | 5 310 | 5 103 | 5 031 | 5 130
+@W 5
+C: Rounding gives a number close to the real one. Look at the digit to the right: 5 or more, round up; less than 5, round down.
+E: 47 → 50 (to nearest 10). 432 → 400 (to nearest 100).
+M: 5 or more → round up.
+M: Less than 5 → round down.
+M: Round to the nearest 10 or 100.
+X: Round 63 to the nearest 10. >> 60
+X: Round 285 to the nearest 10. >> 290
+X: Round 750 to the nearest 100. >> 800
+Q: 346 rounded to the nearest 100 is | 300 | 350 | 400 | 340
+@W 6
+C: Roman numerals use letters: I = 1, V = 5, X = 10, L = 50, C = 100. A smaller letter before a bigger one is subtracted.
+E: IV = 4, VI = 6, IX = 9, XIV = 14, XL = 40.
+M: I 1, V 5, X 10, L 50, C 100.
+M: Smaller before bigger = subtract (IV = 4).
+M: Smaller after bigger = add (VI = 6).
+X: Write 9 in Roman numerals. >> IX
+X: What is XII? >> 12
+X: Write 19 in Roman numerals. >> XIX
+Q: XV equals | 15 | 5 | 16 | 105
+@W 7
+C: To add 3- and 4-digit numbers, line up places and add from units, carrying when needed.
+E: 2 465 + 1 378: U 5+8 = 13 (3 carry 1); T 6+7+1 = 14 (4 carry 1); H 4+3+1 = 8; Th 2+1 = 3. = 3 843.
+M: Line up Th, H, T, U.
+M: Start from units.
+M: Carry when a column makes 10 or more.
+X: 356 + 487 = ? >> 843
+X: 2 309 + 1 794 = ? >> 4 103
+X: 4 050 + 2 875 = ? >> 6 925
+Q: 1 256 + 2 375 = | 3 631 | 3 521 | 3 621 | 3 531
+@W 8
+C: To subtract, line up places and subtract from units, borrowing when the top digit is smaller.
+E: 5 000 − 2 347: borrow across zeros: 4 9 9 10 → 2 653.
+M: Line up places.
+M: Borrow 1 from the next place when needed.
+M: Check: answer + small number = big number.
+X: 724 − 358 = ? >> 366
+X: 3 000 − 1 456 = ? >> 1 544
+X: 6 482 − 2 917 = ? >> 3 565
+Q: 900 − 475 = | 425 | 535 | 475 | 525
+@W 9
+C: Times tables 2 to 10 must be known by heart for quick calculation.
+E: 7 × 8 = 56; 6 × 9 = 54; 8 × 8 = 64.
+M: 6 × 7 = 42, 7 × 8 = 56, 8 × 9 = 72.
+M: 9 × table: digits add to 9 (9 × 6 = 54 → 5 + 4 = 9).
+M: Any number × 10 = add a 0.
+X: 7 × 6 = ? >> 42
+X: 9 × 8 = ? >> 72
+X: 6 × 6 = ? >> 36
+Q: 8 × 7 = | 56 | 54 | 64 | 48
+@W 10
+C: To multiply a large number by a 1-digit number, multiply each place from units and carry.
+E: 346 × 4: 6×4 = 24 (4 carry 2); 4×4+2 = 18 (8 carry 1); 3×4+1 = 13 → 1 384.
+M: Multiply units first.
+M: Carry the tens to the next place.
+M: Check by estimating.
+X: 125 × 3 = ? >> 375
+X: 208 × 5 = ? >> 1 040
+X: 417 × 6 = ? >> 2 502
+Q: 234 × 3 = | 702 | 692 | 612 | 732
+@W 11
+C: In division, sometimes there is a remainder (r) – what is left over.
+E: 17 ÷ 5 = 3 r 2 (5 × 3 = 15, 17 − 15 = 2).
+M: Remainder = what is left after sharing equally.
+M: The remainder must be smaller than the divisor.
+M: Check: divisor × quotient + remainder = number.
+X: 23 ÷ 4 = ? >> 5 r 3
+X: 50 ÷ 7 = ? >> 7 r 1
+X: 38 ÷ 6 = ? >> 6 r 2
+Q: 29 ÷ 5 = | 5 r 4 | 4 r 9 | 6 r 1 | 5 r 2
+@W 13
+C: A fraction shows parts of a whole. The denominator (bottom) is the number of equal parts; the numerator (top) is the parts taken.
+E: A shape cut into 8 equal parts with 3 shaded = 3/8.
+M: Numerator = top; denominator = bottom.
+M: Parts must be equal.
+M: 3/8 = three eighths.
+X: A shape has 5 equal parts, 2 shaded. Fraction? >> 2/5
+X: In 4/7, what is the denominator? >> 7
+X: Write "three quarters" as a fraction. >> 3/4
+Q: In the fraction 5/9, 5 is the | numerator | denominator | whole | remainder
+@W 14
+C: Equivalent fractions have the same value. Multiply or divide top and bottom by the same number.
+E: 1/2 = 2/4 = 3/6 = 4/8. 6/9 = 2/3 (divide by 3).
+M: Multiply top and bottom by the same number.
+M: Divide top and bottom by the same number to simplify.
+M: 1/2 = 2/4 = 4/8.
+X: 1/3 = ?/6 >> 2
+X: Simplify 4/8. >> 1/2
+X: 3/4 = ?/12 >> 9
+Q: Which is equal to 1/2? | 3/6 | 2/3 | 1/3 | 2/5
+@W 15
+C: To find a fraction of a quantity, divide by the denominator and multiply by the numerator.
+E: 3/4 of 20 = (20 ÷ 4) × 3 = 5 × 3 = 15.
+M: Divide by the bottom.
+M: Multiply by the top.
+M: 1/2 of 30 = 15.
+X: 1/5 of 35 = ? >> 7
+X: 2/3 of 18 = ? >> 12
+X: 3/10 of 50 = ? >> 15
+Q: 3/4 of 40 = | 30 | 10 | 34 | 120
+@W 16
+C: Money calculations use addition, subtraction, multiplication and division with francs.
+E: 3 exercise books at 250 F each = 750 F. Change from 1 000 F = 250 F.
+M: Total = price × quantity.
+M: Change = money paid − total.
+M: Write F (or FCFA) with answers.
+X: 4 pens at 125 F each = ? >> 500 F
+X: Change from 2 000 F for 1 350 F? >> 650 F
+X: 600 F shared by 3 = ? >> 200 F each
+Q: 5 loaves at 150 F each cost | 750 F | 155 F | 650 F | 700 F
+@W 17
+C: Profit happens when selling price > cost price. Loss happens when selling price < cost price.
+E: Bought at 800 F, sold at 1 000 F: profit 200 F. Bought at 800 F, sold at 600 F: loss 200 F.
+M: Profit = SP − CP.
+M: Loss = CP − SP.
+M: SP = selling price; CP = cost price.
+X: CP 1 500 F, SP 1 800 F. Profit or loss, and how much? >> profit 300 F
+X: CP 900 F, SP 700 F. Profit or loss? >> loss 200 F
+X: CP 500 F, profit 150 F. SP? >> 650 F
+Q: Bought for 2 000 F and sold for 1 600 F gives a | loss of 400 F | profit of 400 F | profit of 3 600 F | loss of 3 600 F
+@W 18
+C: A budget is a plan of how to spend money. Total spending should not be more than money available.
+E: Pocket money 1 000 F: books 500 F, transport 300 F, savings 200 F. Total 1 000 F.
+M: Budget = plan for money.
+M: Needs first, then wants.
+M: Spending ≤ income; save some.
+X: Income 2 000 F, spending 1 500 F. Savings? >> 500 F
+X: What should come first in a budget? >> needs
+X: Is it wise to spend more than you have? >> No
+Q: A plan for spending money is a | budget | profit | loss | bill
+@W 19
+C: Length units: km, m, cm, mm. 1 km = 1 000 m, 1 m = 100 cm, 1 cm = 10 mm. Perimeter is the distance round a shape.
+E: Rectangle 6 cm by 4 cm: perimeter = 6 + 4 + 6 + 4 = 20 cm.
+M: 1 km = 1 000 m; 1 m = 100 cm; 1 cm = 10 mm.
+M: Perimeter = add all the sides.
+M: Rectangle: P = 2 × (L + W).
+X: 3 m = ? cm >> 300 cm
+X: Perimeter of a square of side 5 cm? >> 20 cm
+X: Perimeter of a rectangle 8 m by 3 m? >> 22 m
+Q: The perimeter of a square with side 7 cm is | 28 cm | 14 cm | 49 cm | 21 cm
+@W 20
+C: Area is the space covered by a shape. We find it by counting unit squares (cm²).
+E: A rectangle covering 4 rows of 6 squares has an area of 24 cm².
+M: Area is measured in square units (cm², m²).
+M: Count the squares inside the shape.
+M: Rectangle: rows × columns.
+X: A shape covers 3 rows of 5 squares. Area? >> 15 square units
+X: What unit is area measured in? >> square units (cm², m²)
+X: A square of 4 by 4 squares. Area? >> 16 square units
+Q: A rectangle of 2 rows and 9 columns of squares has area | 18 | 11 | 22 | 29
+@W 21
+C: Mass: 1 kg = 1 000 g. Capacity: 1 l = 1 000 ml.
+E: A bag of rice 2 kg 500 g = 2 500 g. A bottle of 750 ml + 250 ml = 1 l.
+M: 1 kg = 1 000 g.
+M: 1 l = 1 000 ml.
+M: Half a kilogram = 500 g.
+X: 3 kg = ? g >> 3 000 g
+X: 2 l = ? ml >> 2 000 ml
+X: 500 ml + 500 ml = ? l >> 1 l
+Q: 1 litre equals | 1 000 ml | 100 ml | 10 ml | 500 ml
+@W 22
+C: We read time to the minute. The long hand counts minutes (each number = 5 minutes).
+E: Short hand past 3, long hand on 4 → 3:20. Long hand 2 small marks after 4 → 3:22.
+M: 1 hour = 60 minutes.
+M: Each number on the clock = 5 minutes.
+M: Quarter past = 15 min; quarter to = 45 min.
+X: Long hand on 9, short hand after 6. Time? >> 6:45 (quarter to 7)
+X: How many minutes in 2 hours? >> 120
+X: Write quarter past 8. >> 8:15
+Q: Quarter to 5 is | 4:45 | 5:15 | 5:45 | 4:15
+@W 23
+C: A year has 12 months, 52 weeks and 365 days (366 in a leap year). Duration is how long something lasts.
+E: A lesson from 8:00 to 9:15 lasts 1 hour 15 minutes.
+M: 1 year = 12 months = 365 days.
+M: 30 days: September, April, June, November.
+M: February has 28 days (29 in a leap year).
+X: How many days in April? >> 30
+X: A trip from 7:30 to 10:00 lasts? >> 2 hours 30 minutes
+X: How many weeks in a year? >> 52
+Q: Which month has 30 days? | June | July | August | January
+@W 25
+C: An angle is the amount of turn between two lines. A right angle is a quarter turn (90°).
+E: The corner of a book is a right angle. Smaller than a right angle: acute. Bigger: obtuse.
+M: Right angle = 90° (square corner).
+M: Acute < 90°; obtuse > 90° and < 180°.
+M: Straight angle = 180°.
+X: What is a quarter turn? >> a right angle (90°)
+X: Is 120° acute or obtuse? >> obtuse
+X: Is 45° acute or obtuse? >> acute
+Q: An angle smaller than a right angle is | acute | obtuse | straight | reflex
+@W 26
+C: 2D shapes have properties: number of sides, angles, equal sides and parallel lines.
+E: Square: 4 equal sides, 4 right angles. Rectangle: opposite sides equal, 4 right angles.
+M: Triangle 3 sides; quadrilateral 4 sides.
+M: Square: 4 equal sides, 4 right angles.
+M: Parallel lines never meet.
+X: How many right angles in a rectangle? >> 4
+X: Name a 4-sided shape. >> square (rectangle, quadrilateral)
+X: What are parallel lines? >> lines that never meet
+Q: A shape with 8 sides is an | octagon | hexagon | pentagon | heptagon
+@W 27
+C: 3D shapes have faces, edges and vertices (corners).
+E: Cuboid: 6 faces, 12 edges, 8 vertices. Square-based pyramid: 5 faces, 8 edges, 5 vertices.
+M: Cube/cuboid: 6 faces, 12 edges, 8 vertices.
+M: Cylinder: 3 faces (2 flat, 1 curved).
+M: Pyramid: point at the top (apex).
+X: How many edges does a cube have? >> 12
+X: How many vertices does a cuboid have? >> 8
+X: Name a 3D shape with a curved face. >> cylinder (or cone, sphere)
+Q: A cuboid has how many faces? | 6 | 8 | 12 | 4
+@W 28
+C: A bar graph uses bars to show data. The height of each bar shows the amount.
+E: Favourite fruit: mango 8, orange 5, banana 3. Mango has the tallest bar.
+M: Bar graphs have a title and labelled axes.
+M: Read the scale carefully.
+M: Tallest bar = most popular.
+X: Mango 8, orange 5. How many more chose mango? >> 3
+X: What does the tallest bar show? >> the biggest amount
+X: Name two things a bar graph needs. >> a title and labels
+Q: In a bar graph, the tallest bar shows the | largest amount | smallest amount | title | key
+@W 29
+C: Tables organise information in rows and columns so we can find facts quickly.
+E: Class timetable: Monday row, 8:00 column → Mathematics.
+M: Rows go across; columns go down.
+M: Read headings first.
+M: Find where the row and column meet.
+X: Do rows go across or down? >> across
+X: What do we read first? >> the headings
+X: Where is the answer in a table? >> where the row and column meet
+Q: In a table, columns go | down | across | round | diagonally
+@W 30
+C: Coordinates give the position of a point on a grid: (across, up).
+E: Point A at (3, 2): go 3 across, then 2 up.
+M: Read across first, then up.
+M: Write coordinates in brackets: (x, y).
+M: The starting point is (0, 0).
+X: Point at 4 across and 1 up. Coordinates? >> (4, 1)
+X: What is the starting point called? >> the origin (0, 0)
+X: In (5, 3), how far up? >> 3
+Q: To plot (2, 6) we go | 2 across, 6 up | 6 across, 2 up | 2 up, 6 across | 8 across
+@W 31
+C: Mental maths strategies: partition, round and adjust, double and halve.
+E: 99 + 46 = 100 + 46 − 1 = 145. 25 × 4 = 100.
+M: Round and adjust: 99 = 100 − 1.
+M: Partition: 47 + 35 = 40 + 30 + 7 + 5.
+M: Double to multiply by 2; halve to divide by 2.
+X: 199 + 25 = ? >> 224
+X: Double 45 = ? >> 90
+X: Half of 86 = ? >> 43
+Q: 98 + 37 = | 135 | 125 | 145 | 133
+@W 32
+C: Word problems: read, underline key information, choose the operation, calculate, answer with units.
+E: A farmer packs 456 oranges into bags of 8. 456 ÷ 8 = 57 bags.
+M: Underline the numbers and question.
+M: Choose +, −, × or ÷.
+M: Answer in a sentence with units.
+X: 3 classes of 48 pupils. Total? >> 144 pupils
+X: 1 200 F shared equally among 4 children. Each? >> 300 F
+X: A rope 500 cm, cut 185 cm. Left? >> 315 cm
+Q: A school has 325 boys and 298 girls. Total pupils? | 623 | 613 | 27 | 523
+@W 33
+C: Maths games build speed and strategy: number bingo, times-table races, fraction dominoes.
+E: Bingo: the caller says "7 × 8"; players cover 56.
+M: Practise facts through games.
+M: Play fairly and take turns.
+M: Explain your answers.
+X: Bingo call: 9 × 6. Cover? >> 54
+X: Bingo call: half of 70. Cover? >> 35
+X: Bingo call: 100 − 37. Cover? >> 63
+Q: Times-table race: 6 × 8 = | 48 | 46 | 54 | 42
+@W 34
+C: Assessment practice: work carefully, show your method and check answers.
+E: 2 304 + 1 897 = 4 201. Check: 4 201 − 1 897 = 2 304 ✓.
+M: Show all working.
+M: Check with the inverse operation.
+M: Use the time well.
+X: 4 000 − 1 286 = ? >> 2 714
+X: 3/5 of 45 = ? >> 27
+X: Round 3 749 to the nearest 100. >> 3 700
+Q: 156 × 4 = | 624 | 604 | 524 | 644
+@W 35
+C: This year: numbers to 10 000, Roman numerals, four operations, fractions, money, measures, time, angles, shapes and data.
+E: XIV = 14; 3/4 of 24 = 18; perimeter of 5 × 3 rectangle = 16.
+M: Perimeter = add all sides.
+M: Profit = SP − CP; loss = CP − SP.
+M: 1 kg = 1 000 g; 1 l = 1 000 ml; 1 km = 1 000 m.
+X: Write 40 in Roman numerals. >> XL
+X: 2/5 of 30 = ? >> 12
+X: 7 × 9 = ? >> 63
+Q: A right angle measures | 90° | 180° | 45° | 360°

@@ -1,0 +1,331 @@
+# Class 3 National Languages and Cultures
+@W 1
+C: The General Alphabet of Cameroon Languages includes special letters and tone marks. Tones change meaning.
+E: High tone ´, low tone `, falling ˆ, rising ˇ. Some letters: ɓ, ɗ, ɛ, ɔ, ŋ, ə, ʉ.
+M: Tones: high (´), low (`), falling (ˆ), rising (ˇ).
+M: Special letters: ɛ, ɔ, ŋ, ə, ʉ.
+M: Tone can change the meaning of a word.
+X: Name the four tone marks. >> high, low, falling, rising
+X: Write a special letter. >> ŋ (ɛ, ɔ, ə)
+X: Can tone change meaning? >> Yes
+Q: The mark ` shows a | low tone | high tone | rising tone | question
+@W 2
+C: We read words in our language by syllables and with the correct tones.
+E: Read 10 words from your language textbook, clapping syllables.
+M: Break words into syllables.
+M: Pay attention to tones.
+M: Read aloud clearly.
+X: How do we read a long word? >> syllable by syllable
+X: Read a word in your language. >> (read)
+X: Why pay attention to tones? >> they change meaning
+Q: Clapping helps us count | syllables | tones only | letters only | sentences
+@W 3
+C: We read short sentences in our language, understanding the meaning.
+E: Read a sentence like "The child goes to school" in your language and translate it.
+M: Read word by word, then the whole sentence.
+M: Understand the meaning.
+M: Translate into English.
+X: Read a sentence in your language. >> (read)
+X: Translate it into English. >> (answer)
+X: Why translate? >> to check understanding
+Q: Translating means | changing from one language to another | copying | singing | drawing
+@W 4
+C: We write sentences in our language using correct letters, tones and punctuation.
+E: Write: "My mother cooks." "My father farms." in your language.
+M: Start with a capital letter.
+M: Use correct letters and tones.
+M: End with a full stop.
+X: Write "My mother cooks" in your language. >> (answer in your language)
+X: How does a sentence start? >> with a capital letter
+X: How does it end? >> with a full stop
+Q: A written sentence ends with | a full stop | a tone | a comma only | nothing
+@W 5
+C: Family and home vocabulary: house, room, door, fire, pot, bed, family members.
+E: Label a drawing of your home with words in your language.
+M: Learn words for home objects.
+M: Learn words for family members.
+M: Use them in sentences.
+X: Say "house" in your language. >> (answer in your language)
+X: Say "fire" in your language. >> (answer in your language)
+X: Say "brother" in your language. >> (answer in your language)
+Q: Labelling a drawing helps us | learn vocabulary | forget words | waste time | sleep
+@W 6
+C: We count to 50 in our language. Many languages build numbers from 10s and 20s.
+E: Learn the words for 10, 20, 30, 40, 50 and how to say 25 (20 + 5).
+M: Learn the tens first.
+M: Combine tens and units.
+M: Count objects aloud.
+X: Count 10, 20, 30 in your language. >> (answer in your language)
+X: How might 25 be built? >> 20 + 5
+X: Say 50 in your language. >> (answer in your language)
+Q: Many languages build 25 as | 20 + 5 | 5 × 5 only | 30 − 5 only | 100 ÷ 4
+@W 7
+C: Folktales have morals – lessons about good behaviour.
+E: The tortoise who wanted all the food for himself ended up with nothing – greed is bad.
+M: Every folktale has a moral.
+M: Morals teach honesty, kindness, patience, sharing.
+M: Tell tales in order.
+X: What is the moral of the greedy tortoise tale? >> greed is bad
+X: Name a value folktales teach. >> honesty (sharing)
+X: Retell a folktale you know. >> (retell)
+Q: The lesson of a folktale is its | moral | title | setting | song
+@W 8
+C: Proverbs give wisdom in few words. We learn their meanings and when to use them.
+E: "When two elephants fight, the grass suffers" – innocent people suffer from others' quarrels.
+M: Proverbs are short wise sayings.
+M: Learn the meaning, not only the words.
+M: Elders use proverbs to advise.
+X: What does "When two elephants fight, the grass suffers" mean? >> innocent people suffer from others' quarrels
+X: Who uses proverbs to advise? >> elders
+X: Say a proverb in your language. >> (answer)
+Q: Proverbs teach | wisdom | maths | spelling only | nothing
+@W 9
+C: Riddles sharpen thinking. They describe something in a clever way.
+E: "I am taller than a house but have no legs." – A tree.
+M: Listen to the clues.
+M: Think of the object.
+M: Riddles are often told in the evening.
+X: "I have a mouth but cannot eat; I run but have no legs." What am I? >> a river
+X: "Taller than a house, no legs." >> a tree
+X: Tell a riddle in your language. >> (answer)
+Q: "I run but have no legs and a mouth but cannot eat" is a | river | goat | car | child
+@W 10
+C: Songs in our language preserve history and values.
+E: Learn a traditional song and explain its meaning.
+M: Learn the words and meaning.
+M: Sing with rhythm.
+M: Songs teach history and values.
+X: Sing a song in your language. >> (sing)
+X: What can songs teach? >> history and values
+X: Who can teach traditional songs? >> elders
+Q: Traditional songs preserve | history | rubbish | noise | nothing
+@W 11
+C: Poems in our language use rhythm, repetition and imagery.
+E: Recite a short poem in your language about nature or the family.
+M: Recite clearly with feeling.
+M: Notice repeated words.
+M: Explain the meaning.
+X: Recite a short poem in your language. >> (recite)
+X: Name a feature of poems. >> repetition (rhythm)
+X: What should you explain? >> the meaning
+Q: Poems often use | repetition | numbers | maps | prices
+@W 13
+C: Traditional institutions: chieftaincy, council of elders, regulatory societies, age groups and women's societies.
+E: In many Grassfields kingdoms, the Kwifon enforces laws; women's societies like Takumbeng have important roles.
+M: The Fon/chief rules with notables.
+M: Regulatory societies enforce laws.
+M: Age groups organise community work.
+X: Name a traditional institution. >> chieftaincy (council of elders)
+X: What do regulatory societies do? >> enforce laws
+X: What do age groups do? >> organise community work
+Q: In many Grassfields kingdoms laws are enforced by the | Kwifon | council of pupils | market | radio
+@W 14
+C: Secret societies and masquerades are respected cultural institutions. We appreciate their role in culture and ceremonies.
+E: Masquerades appear at funerals and festivals; people show respect and follow rules.
+M: Masquerades are part of our culture.
+M: Show respect and follow customs.
+M: They appear at festivals and ceremonies.
+X: When do masquerades appear? >> at festivals and ceremonies
+X: How should we behave around masquerades? >> with respect
+X: What do masquerades show? >> our culture and traditions
+Q: Masquerades should be treated with | respect | laughter | stones | fear only
+@W 15
+C: Traditional ceremonies: birth, naming, twins' ceremonies, initiation, marriage, death celebrations, enthronement.
+E: In many Grassfields cultures, twins are celebrated with special rites.
+M: Ceremonies mark stages of life.
+M: Families and communities participate.
+M: Each has songs, food and rituals.
+X: Name a ceremony for babies. >> naming ceremony
+X: Name a ceremony for a new chief. >> enthronement
+X: What do ceremonies include? >> songs, food, rituals
+Q: The ceremony for a new chief is | enthronement | wedding | naming | graduation
+@W 16
+C: Traditional architecture: round huts with thatch (Grassfields, North), square mud houses, chief's palaces with carved pillars.
+E: The Bafut palace and the Foumban palace show traditional architecture.
+M: Materials: mud, bamboo, thatch, wood.
+M: Palaces have carved pillars and doors.
+M: Houses suit the climate.
+X: Name a traditional building material. >> mud (bamboo, thatch)
+X: Name a famous palace. >> Bafut (Foumban)
+X: Why are houses built differently? >> to suit the climate and materials
+Q: Carved pillars are found in traditional | palaces | markets | roads | rivers
+@W 17
+C: Cultural values: respect, hospitality, solidarity, honesty, hard work, sharing.
+E: Visitors are welcomed with kola nuts or water – hospitality.
+M: Respect elders and others.
+M: Hospitality to visitors.
+M: Solidarity – helping one another.
+X: What is hospitality? >> welcoming visitors warmly
+X: What is solidarity? >> helping one another
+X: Name a cultural value. >> respect (honesty)
+Q: Welcoming a visitor with kola nuts shows | hospitality | greed | anger | laziness
+@W 18
+C: Traditional foods of different areas and how they are prepared.
+E: Achu (cocoyam pounded) with yellow soup; ndolé (bitter leaf with groundnuts); eru with waterleaf; koki (beans steamed in leaves).
+M: Achu – pounded cocoyam.
+M: Ndolé – bitter leaf and groundnuts.
+M: Koki – steamed beans in leaves.
+X: What is achu made from? >> cocoyam
+X: What are the main ingredients of ndolé? >> bitter leaf and groundnuts
+X: How is koki cooked? >> steamed in leaves
+Q: Koki is made from | beans | cassava | yam | maize only
+@W 19
+C: Traditional occupations: farming, hunting, fishing, herding, blacksmithing, weaving, carving, trading, medicine.
+E: Fulani herders in the Adamawa; Sawa fishermen on the coast.
+M: Farming – main occupation.
+M: Fishing – coast and rivers.
+M: Herding – North, Adamawa, NW highlands.
+X: Name an occupation of the coast. >> fishing
+X: Who herd cattle in the Adamawa? >> Fulani (Mbororo) herders
+X: Who makes iron tools? >> blacksmiths
+Q: Cattle herding is common among the | Fulani | Sawa fishermen | Bakweri only | Beti only
+@W 20
+C: Crafts: weaving, carving, pottery, beadwork, leather, brass casting, basketry.
+E: Bamum brass casting; Bamileke beadwork; Maroua leather.
+M: Carving – wood, bronze.
+M: Beadwork – Grassfields.
+M: Leatherwork – North.
+X: Name a Bamileke craft. >> beadwork
+X: Name a craft from Maroua. >> leatherwork
+X: What do the Bamum cast? >> brass (bronze)
+Q: Leather crafts are famous in | Maroua | Kribi | Limbe | Ebolowa
+@W 21
+C: Markets and trade: periodic markets, barter in the past, bargaining today.
+E: Long ago people exchanged goods (barter): salt for kola nuts.
+M: Barter = exchanging goods without money.
+M: Periodic markets meet on set days.
+M: Bargaining agrees a price.
+X: What is barter? >> exchanging goods without money
+X: What is bargaining? >> discussing to agree on a price
+X: Give an example of barter. >> salt for kola nuts
+Q: Exchanging goods without money is | barter | saving | tax | profit
+@W 22
+C: Work songs coordinate group work and make it lighter.
+E: Songs when building a house roof, pounding, paddling or farming.
+M: Work songs keep rhythm.
+M: They encourage workers.
+M: Different tasks have different songs.
+X: Name a task with work songs. >> pounding (farming)
+X: Why sing while working? >> to keep rhythm and encourage
+X: Sing a work song in your language. >> (sing)
+Q: Work songs mainly help people | work together | sleep | argue | stop
+@W 23
+C: The traditional calendar: many communities have an 8-day week with named market days and rest days (country Sunday).
+E: On country Sunday, farming is forbidden; people rest or attend meetings.
+M: Many communities use an 8-day week.
+M: Each day has a name.
+M: Country Sunday is a rest day.
+X: How many days in many traditional weeks? >> 8
+X: What is country Sunday? >> a traditional rest day
+X: Name your village's market day. >> (answer)
+Q: A traditional rest day is often called | country Sunday | Monday | holiday abroad | sports day
+@W 25
+C: Traditional communication: talking drums, gongs, horns, town criers, smoke, symbols (peace plant, raffia, palm fronds).
+E: A palm frond tied on a path may signal "do not pass".
+M: Drums and gongs send messages.
+M: Town criers announce news.
+M: Symbols: peace plant, palm fronds.
+X: What does a peace plant show? >> peace
+X: What do town criers do? >> announce news
+X: Name a traditional communication tool. >> talking drum (gong)
+Q: A town crier announces news with a | gong | phone | newspaper | TV
+@W 26
+C: Traditional medicine uses plants and knowledge from healers. Some remedies help; serious illness needs a hospital.
+E: Bitter leaf, lemon grass, ginger and neem are used in home remedies.
+M: Many plants have medicinal value.
+M: Use remedies with adult guidance.
+M: Go to hospital for serious illness.
+X: Name a medicinal plant. >> neem (lemon grass, ginger)
+X: Who should guide use of remedies? >> an adult (health worker)
+X: Where should serious illness be treated? >> hospital
+Q: For serious illness we should go to | hospital | the market | the farm | the river
+@W 27
+C: Greetings and respect: correct greetings for elders, chiefs and visitors; posture and gestures.
+E: Bow, clap or kneel according to custom; use titles when addressing elders.
+M: Greet elders with respect.
+M: Use titles (Pa, Ma, Mola, Mbanya…).
+M: Follow local customs.
+X: How do you address an elder respectfully? >> with a title (Pa, Ma)
+X: Name a respectful gesture. >> bowing (kneeling, clapping)
+X: Greet an elder in your language. >> (answer)
+Q: Using titles like "Pa" or "Ma" shows | respect | rudeness | anger | pride
+@W 28
+C: Festivals: Ngondo (Sawa), Nguon (Bamum), Lela (Bali), Fantasia (North), Mbam festivals and many annual dances.
+E: Nguon is a festival where the Bamum people review the Sultan's rule.
+M: Ngondo – Sawa (Douala).
+M: Nguon – Bamum (Foumban).
+M: Lela – Bali Nyonga.
+X: Which festival belongs to the Bamum? >> Nguon
+X: Where is Ngondo held? >> Douala
+X: Name a festival in your area. >> (answer)
+Q: Nguon is celebrated in | Foumban | Douala | Bali | Garoua
+@W 29
+C: Dialogue in the national language: greetings, asking for directions, buying, polite closing.
+E: A: Greeting. B: Reply. A: Where is the market? B: Go straight… A: Thank you.
+M: Greet first.
+M: Ask and answer politely.
+M: Close with thanks.
+X: Ask "Where is the market?" in your language. >> (answer in your language)
+X: Say "thank you" in your language. >> (answer in your language)
+X: What do you do first in a dialogue? >> greet
+Q: A polite dialogue ends with | thanks | insults | silence | running away
+@W 30
+C: Translation: changing sentences between our language and English while keeping the meaning.
+E: Translate "I am going to the farm" into your language and back.
+M: Keep the meaning.
+M: Some words have no exact translation.
+M: Check with an elder or teacher.
+X: Translate "Good morning" into your language. >> (answer)
+X: Translate "Thank you" into your language. >> (answer)
+X: Why check with an elder? >> to make sure the meaning is correct
+Q: A good translation keeps the | meaning | spelling only | length only | colour
+@W 31
+C: Storytelling contest: tell a folktale with expression, songs and audience participation.
+E: Judges look at clarity, expression, language and moral.
+M: Use expression and gestures.
+M: Include songs.
+M: State the moral.
+X: What do judges look for? >> clarity, expression, language, moral
+X: How do you involve the audience? >> songs (call and response)
+X: What ends the story? >> the moral
+Q: A good storyteller uses | expression and gestures | a flat voice | no moral | silence
+@W 32
+C: Culture day: pupils present dress, food, music, dance, crafts and language from their communities.
+E: Stalls for regions; performances of songs and dances.
+M: Present proudly.
+M: Explain meanings.
+M: Respect all cultures.
+X: Name something to present. >> traditional dress (food, dance)
+X: What should you explain? >> the meaning
+X: How should we treat other cultures? >> with respect
+Q: Culture day promotes | unity and pride | fighting | forgetting | laziness
+@W 33
+C: Writing check: write words and sentences in our language with correct letters and tones.
+E: Dictation of 5 words and 2 sentences.
+M: Listen carefully.
+M: Use correct letters and tones.
+M: Check your work.
+X: Write "water" in your language. >> (answer)
+X: Write "My name is …" in your language. >> (answer)
+X: What should you check? >> letters and tones
+Q: In writing our language we check | letters and tones | colours | prices | drawings
+@W 34
+C: Oral check: greet, introduce yourself, tell a short story or proverb in your language.
+E: "Greeting. My name is… I live in… My father is…"
+M: Speak clearly.
+M: Use correct pronunciation and tones.
+M: Be confident.
+X: Introduce yourself in your language. >> (answer)
+X: Tell a proverb in your language. >> (answer)
+X: What should your voice be like? >> clear and confident
+Q: In an oral check we must | speak clearly | whisper | stay silent | shout
+@W 35
+C: This year: alphabet and tones, reading and writing, numbers to 50, folktales, proverbs, institutions, ceremonies, architecture, values, festivals.
+E: Kwifon, country Sunday, Nguon, barter, hospitality.
+M: Tones change meaning.
+M: Barter = exchange without money.
+M: Hospitality and solidarity are key values.
+X: What is country Sunday? >> traditional rest day
+X: What is barter? >> exchanging goods without money
+X: Name a festival. >> Ngondo (Nguon, Lela)
+Q: Tones in our languages can change a word's | meaning | colour | price | size

@@ -1,0 +1,331 @@
+# Class 3 Français
+@W 1
+C: La lecture courante, c'est lire sans s'arrêter à chaque mot, en respectant la ponctuation et l'intonation.
+E: « Le matin, Paul se lève tôt. Il se lave, il s'habille et il part à l'école. »
+M: On lit de façon fluide.
+M: On marque une pause à la virgule.
+M: On s'arrête au point.
+X: Que fait-on à la virgule ? >> une petite pause
+X: Que fait-on au point ? >> on s'arrête
+X: Dans le texte, que fait Paul en premier ? >> Il se lève tôt.
+Q: Lire couramment, c'est lire | de façon fluide | lettre par lettre | sans regarder | en criant
+@W 2
+C: Comprendre un texte, c'est savoir répondre aux questions : qui ? quoi ? où ? quand ? pourquoi ?
+E: « Samedi, Aïcha est allée au marché avec sa tante pour acheter des tomates. » Qui ? Aïcha. Quand ? Samedi.
+M: Qui ? = une personne.
+M: Où ? = un lieu ; Quand ? = un moment.
+M: Pourquoi ? = une raison.
+X: Où est allée Aïcha ? >> au marché
+X: Avec qui ? >> avec sa tante
+X: Pourquoi ? >> pour acheter des tomates
+Q: « Quand » demande | le moment | le lieu | la personne | la couleur
+@W 3
+C: Le vocabulaire de la maison : la cuisine, la chambre, le salon, la douche, la cour, le toit, la fenêtre, la porte.
+E: Dans le salon, il y a des fauteuils. Dans la cuisine, il y a un réchaud.
+M: le toit = roof ; la cour = compound.
+M: la douche = shower ; la fenêtre = window.
+M: le fauteuil = armchair.
+X: « Window » en français ? >> la fenêtre
+X: « Roof » en français ? >> le toit
+X: Où prend-on sa douche ? >> dans la douche (la salle de bain)
+Q: « Compound » se dit | la cour | le toit | la porte | le lit
+@W 4
+C: Le vocabulaire de l'école : la salle de classe, le tableau, la craie, le banc, le directeur, la récréation, la cloche.
+E: À la récréation, les élèves jouent dans la cour. Le directeur sonne la cloche.
+M: le directeur = head teacher.
+M: la récréation = break time.
+M: la craie = chalk ; le banc = bench.
+X: « Head teacher » en français ? >> le directeur (la directrice)
+X: « Break time » en français ? >> la récréation
+X: Avec quoi écrit-on au tableau ? >> la craie
+Q: « Chalk » se dit | la craie | le banc | la cloche | le cahier
+@W 5
+C: Les sons complexes : ch, gn, ill, eu, au/eau, ph.
+E: chat, montagne, fille, feu, bateau, photo.
+M: ch : chat, chemise.
+M: gn : montagne, ligne ; ill : fille, famille.
+M: au / eau se lisent « o » ; ph se lit « f ».
+X: Comment se lit « ph » dans « photo » ? >> f
+X: Trouve un mot avec « gn ». >> montagne (ligne)
+X: Comment se lit « eau » ? >> o
+Q: Dans « bateau », « eau » se lit | o | é | a | u
+@W 6
+C: La dictée : on écoute la phrase, on l'écrit sans erreur, puis on relit (accents, pluriels, majuscules).
+E: Dictée : « Les enfants jouent dans la cour. »
+M: Écoute toute la phrase.
+M: Fais attention aux accords (les enfants jouent).
+M: Relis à la fin.
+X: Écris : La fille chante. >> La fille chante.
+X: Écris : Les garçons mangent. >> Les garçons mangent.
+X: Que vérifie-t-on en relisant ? >> accents, pluriels, majuscules
+Q: Dans « Les élèves écrivent », le verbe se termine par | -ent | -e | -es | -ons
+@W 7
+C: Le nom désigne une personne, un animal ou une chose. L'article (le, la, les, un, une, des) se place devant.
+E: le chien, une table, des enfants.
+M: Articles définis : le, la, l', les.
+M: Articles indéfinis : un, une, des.
+M: L'article s'accorde avec le nom.
+X: … arbre (le/l') >> l'
+X: … cahiers (un/des) >> des
+X: … maison (un/une) >> une
+Q: ___ élèves | les | le | la | une
+@W 8
+C: L'adjectif qualificatif donne une qualité au nom. Il s'accorde en genre et en nombre.
+E: un grand garçon, une grande fille, des grands garçons, des grandes filles.
+M: Féminin : souvent + e (grand → grande).
+M: Pluriel : + s (grand → grands).
+M: Couleurs : un sac noir, une robe noire.
+X: Accorde : une (petit) maison >> petite
+X: Accorde : des chiens (noir) >> noirs
+X: Accorde : une fille (gentil) >> gentille
+Q: Une ___ voiture. | belle | beau | beaux | bel
+@W 9
+C: Au présent, les verbes en -er prennent les terminaisons -e, -es, -e, -ons, -ez, -ent.
+E: parler : je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent.
+M: je -e, tu -es, il/elle -e.
+M: nous -ons, vous -ez, ils/elles -ent.
+M: Verbes : manger, jouer, chanter, travailler.
+X: Nous … (jouer) >> jouons
+X: Elles … (travailler) >> travaillent
+X: Tu … (chanter) >> chantes
+Q: Vous ___ (danser) bien. | dansez | dansons | dansent | danse
+@W 10
+C: Être et avoir au présent sont très utilisés. Ils servent aussi à former d'autres temps.
+E: Je suis élève. J'ai un frère. Nous sommes au CE1. Ils ont faim.
+M: être : suis, es, est, sommes, êtes, sont.
+M: avoir : ai, as, a, avons, avez, ont.
+M: « avoir faim / soif / peur ».
+X: Vous … (être) gentils. >> êtes
+X: Nous … (avoir) une maison. >> avons
+X: « I am hungry » en français ? >> J'ai faim.
+Q: Ils ___ peur du chien. (avoir) | ont | sont | avons | a
+@W 11
+C: Pour décrire son village, on parle du lieu, des gens, des activités et de ce qu'on aime.
+E: Mon village s'appelle Bandjoun. Il est situé à l'Ouest. Les habitants cultivent le maïs et le café. J'aime la grande fête du village.
+M: Il est situé …
+M: Les habitants cultivent / élèvent …
+M: J'aime …
+X: Complète : Mon village est … à l'Ouest. >> situé
+X: Écris une phrase sur les habitants. >> ex. Les habitants sont accueillants.
+X: Que cultivent les gens de ton village ? >> (réponse libre)
+Q: « Les habitants » veut dire | les gens qui vivent là | les animaux | les maisons | les arbres
+@W 13
+C: Les métiers : l'enseignant, l'infirmier, le policier, le pompier, l'agriculteur, le boulanger, le pêcheur, l'éleveur.
+E: Le pompier éteint le feu. Le boulanger fait le pain. L'éleveur garde les bœufs.
+M: le pompier = fireman.
+M: le policier = police officer.
+M: l'éleveur = herder (livestock farmer).
+X: Qui éteint le feu ? >> le pompier
+X: Qui garde les bœufs ? >> l'éleveur
+X: « Baker » en français ? >> le boulanger
+Q: Le pêcheur attrape | des poissons | des voleurs | du pain | des bœufs
+@W 14
+C: Le futur proche exprime une action qui va bientôt se passer : aller (au présent) + infinitif.
+E: Je vais manger. Nous allons partir. Il va pleuvoir.
+M: aller + infinitif.
+M: je vais, tu vas, il va, nous allons, vous allez, ils vont.
+M: Exemple : Ils vont jouer.
+X: Futur proche : Je (chanter). >> Je vais chanter.
+X: Futur proche : Nous (voyager). >> Nous allons voyager.
+X: Futur proche : Il (pleuvoir). >> Il va pleuvoir.
+Q: Demain, tu ___ voir ta grand-mère. | vas | vais | va | allons
+@W 15
+C: Pour parler de son avenir, on dit : « Je voudrais être … parce que … »
+E: Je voudrais être médecin parce que je veux soigner les malades.
+M: Je voudrais être … = I would like to be …
+M: parce que = because.
+M: Plus tard = later.
+X: Complète : Je voudrais … pilote. >> être
+X: Traduis « because ». >> parce que
+X: Dis ton rêve. >> Je voudrais être … parce que …
+Q: « Je voudrais être enseignant » veut dire | I would like to be a teacher | I am a teacher | I was a teacher | I like teachers
+@W 16
+C: On lit un texte, on trouve le titre, les personnages et les idées principales.
+E: « Le petit cultivateur » : Tabi aide son père au champ. Ils plantent du maïs. À la récolte, ils sont fiers.
+M: Le titre annonce le sujet.
+M: Les personnages : qui agit.
+M: L'idée principale : ce que dit le texte.
+X: Qui aide son père ? >> Tabi
+X: Que plantent-ils ? >> du maïs
+X: Comment se sentent-ils à la récolte ? >> fiers
+Q: Dans le texte, Tabi et son père plantent | du maïs | du riz | du café | des fleurs
+@W 17
+C: Pour écrire un petit texte, on écrit 3 à 5 phrases sur un même sujet, avec un début et une fin.
+E: Ma meilleure amie s'appelle Lum. Elle a neuf ans. Elle est gentille. Nous jouons ensemble à la récréation.
+M: Un sujet, plusieurs phrases.
+M: Majuscules et points.
+M: Relire et corriger.
+X: Écris une phrase sur ton ami(e). >> ex. Mon ami est drôle.
+X: Combien de phrases écrire ? >> 3 à 5
+X: Que faire à la fin ? >> relire et corriger
+Q: Un petit texte doit parler | d'un même sujet | de tout | de rien | des chiffres seulement
+@W 18
+C: On compte jusqu'à 100 : soixante, soixante-dix (60 + 10), quatre-vingts (4 × 20), quatre-vingt-dix, cent.
+E: 70 soixante-dix, 75 soixante-quinze, 80 quatre-vingts, 90 quatre-vingt-dix, 99 quatre-vingt-dix-neuf.
+M: 60 soixante ; 70 soixante-dix.
+M: 80 quatre-vingts ; 90 quatre-vingt-dix.
+M: 100 cent.
+X: Écris 72 en lettres. >> soixante-douze
+X: Écris 85 en lettres. >> quatre-vingt-cinq
+X: « Quatre-vingt-dix » = ? >> 90
+Q: « Soixante-dix-sept » = | 77 | 67 | 87 | 97
+@W 19
+C: Les transports et les verbes de mouvement : aller, venir, partir, arriver, monter, descendre.
+E: Je monte dans le car à Bamenda. Je descends à Douala. Le train arrive à Yaoundé.
+M: monter dans / descendre de.
+M: en car, en train, en avion ; à moto, à pied.
+M: la gare (train), l'aéroport (avion).
+X: Où prend-on le train ? >> à la gare
+X: Où prend-on l'avion ? >> à l'aéroport
+X: Complète : Je vais à l'école … pied. >> à
+Q: L'avion décolle de | l'aéroport | la gare | le marché | l'école
+@W 20
+C: Le passé composé raconte une action passée : avoir (ou être) au présent + participe passé.
+E: J'ai mangé. Tu as joué. Nous avons fini. Il est allé au marché.
+M: avoir + participe passé : j'ai chanté.
+M: Verbes en -er : participe en -é.
+M: Aller, venir, partir : avec être (je suis allé).
+X: Passé composé : Je (manger) >> J'ai mangé.
+X: Passé composé : Nous (danser) >> Nous avons dansé.
+X: Passé composé : Elle (aller) au marché. >> Elle est allée au marché.
+Q: Hier, j'___ joué au ballon. | ai | suis | as | avons
+@W 21
+C: Chez le médecin, on décrit ses symptômes et on suit les conseils.
+E: — Qu'est-ce qui ne va pas ? / — J'ai de la fièvre et je tousse. / — Prends ce sirop trois fois par jour.
+M: Je tousse = I cough.
+M: J'ai de la fièvre / mal à la gorge.
+M: une ordonnance = prescription.
+X: « I cough » en français ? >> Je tousse.
+X: « Sore throat » en français ? >> mal à la gorge
+X: Que donne le médecin ? >> une ordonnance (des médicaments)
+Q: « J'ai de la fièvre » veut dire | I have a fever | I am hungry | I am happy | I have a book
+@W 22
+C: L'hygiène : se laver les mains, se brosser les dents, couper ses ongles, boire de l'eau propre.
+E: Je me lave les mains avec du savon avant de manger.
+M: se laver, se brosser, se peigner.
+M: le savon, la brosse à dents, le dentifrice.
+M: L'eau propre évite les maladies.
+X: Complète : Je me … les dents. >> brosse
+X: « Toothpaste » en français ? >> le dentifrice
+X: Pourquoi boire de l'eau propre ? >> pour éviter les maladies
+Q: On se lave les mains avec | du savon | de l'huile | du sable | du sel
+@W 23
+C: La ponctuation : le point (.), la virgule (,), le point d'interrogation (?), le point d'exclamation (!).
+E: Où vas-tu ? Quelle belle robe ! J'achète du riz, des haricots et du sel.
+M: ? pour une question.
+M: ! pour l'étonnement ou la joie.
+M: , pour séparer les mots d'une liste.
+X: Ponctue : Comment t'appelles-tu >> Comment t'appelles-tu ?
+X: Ponctue : Quel beau temps >> Quel beau temps !
+X: Ponctue : J'aime les mangues les oranges et les bananes. >> J'aime les mangues, les oranges et les bananes.
+Q: Une question finit par | ? | ! | . | ,
+@W 25
+C: Pour expliquer un jeu : le nom, le nombre de joueurs, le matériel, les règles, le gagnant.
+E: « Le songo se joue à deux. Il faut un plateau et des graines. On sème les graines ; celui qui en prend le plus gagne. »
+M: Le nombre de joueurs.
+M: Le matériel nécessaire.
+M: Les règles et le gagnant.
+X: Combien de joueurs au songo ? >> deux
+X: Quel matériel faut-il ? >> un plateau et des graines
+X: « The winner » en français ? >> le gagnant
+Q: Pour expliquer un jeu on donne | les règles | la météo | son nom de famille | l'heure
+@W 26
+C: Une lettre a : le lieu et la date, une formule d'appel, le message, une formule de politesse et la signature.
+E: Bamenda, le 10 mars. / Chère Mamie, / Je vais bien… / Je t'embrasse. / Ta petite-fille, Lum.
+M: Lieu et date en haut à droite.
+M: Formule d'appel : Cher / Chère …,
+M: Formule finale : Je t'embrasse / Amitiés + signature.
+X: Où écrit-on la date ? >> en haut à droite
+X: Commence une lettre à ton oncle. >> Cher Oncle,
+X: Termine une lettre à un ami. >> Amitiés, (ton nom)
+Q: « Chère Maman » est une formule | d'appel | de fin | de date | de lieu
+@W 27
+C: Un poème a des vers, des strophes et des rimes. On le récite avec expression.
+E: « Petit oiseau, où vas-tu ? / Je vais au bois, tu l'as vu ! »
+M: Un vers = une ligne.
+M: Une strophe = un groupe de vers.
+M: Les rimes = mêmes sons à la fin.
+X: Qu'est-ce qu'une strophe ? >> un groupe de vers
+X: Trouve la rime : tu / vu >> tu et vu
+X: Comment récite-t-on ? >> avec expression
+Q: Un groupe de vers s'appelle | une strophe | une phrase | un paragraphe | un titre
+@W 28
+C: Au téléphone : on salue, on se présente, on demande la personne, on laisse un message, on dit au revoir.
+E: — Allô, bonjour ! C'est Ewane. Est-ce que je peux parler à Tonton Paul ? / — Il est absent. / — Dites-lui de me rappeler, s'il vous plaît.
+M: Allô, bonjour !
+M: C'est … (ton nom).
+M: Est-ce que je peux parler à … ?
+X: Que dit-on en décrochant ? >> Allô !
+X: Comment se présenter ? >> C'est … (ton nom)
+X: Demande à parler à Maman. >> Est-ce que je peux parler à Maman ?
+Q: Au téléphone, on commence par | Allô | Au revoir | Merci | Bonne nuit
+@W 29
+C: Les synonymes ont le même sens ; les contraires ont un sens opposé.
+E: Synonymes : content = heureux ; maison = demeure. Contraires : grand ≠ petit ; jour ≠ nuit.
+M: Synonyme = même sens.
+M: Contraire = sens opposé.
+M: chaud ≠ froid ; ouvrir ≠ fermer.
+X: Synonyme de « content » >> heureux
+X: Contraire de « grand » >> petit
+X: Contraire de « ouvrir » >> fermer
+Q: Le contraire de « jour » est | nuit | matin | soleil | midi
+@W 30
+C: Chanter en français aide à apprendre le vocabulaire et la prononciation.
+E: « Alouette, gentille alouette » ; « Une souris verte ».
+M: On apprend les paroles.
+M: On respecte le rythme.
+M: On chante ensemble.
+X: Cite une chanson française. >> Une souris verte (Alouette)
+X: Pourquoi chanter ? >> pour apprendre des mots
+X: « Lyrics » en français ? >> les paroles
+Q: Chanter aide à apprendre | le vocabulaire | les maths | la géographie | rien
+@W 31
+C: Lecture : on lit un texte et on répond à des questions de compréhension.
+E: « Le chien de Ngozi s'appelle Rex. Il garde la maison la nuit et joue avec les enfants le jour. »
+M: Lis deux fois.
+M: Cherche dans le texte.
+M: Réponds par une phrase.
+X: Comment s'appelle le chien ? >> Il s'appelle Rex.
+X: Que fait-il la nuit ? >> Il garde la maison.
+X: Que fait-il le jour ? >> Il joue avec les enfants.
+Q: Dans le texte, le chien garde la maison | la nuit | le matin | à midi | jamais
+@W 32
+C: Révision de grammaire et conjugaison : articles, adjectifs, présent, futur proche, passé composé.
+E: Les petites filles chantent. Demain, nous allons partir. Hier, il a plu.
+M: Accord de l'adjectif : + e, + s.
+M: Futur proche : aller + infinitif.
+M: Passé composé : avoir/être + participe passé.
+X: Accorde : des (grand) maisons >> grandes
+X: Futur proche : Tu (partir). >> Tu vas partir.
+X: Passé composé : Ils (finir). >> Ils ont fini.
+Q: Nous ___ mangé du riz. | avons | sommes | allons | ont
+@W 33
+C: Expression écrite : écrire un petit texte de 5 phrases sur un sujet donné.
+E: Sujet : « Mon jour préféré ». Mon jour préféré est le samedi. Je me lève tard…
+M: Introduction, développement, conclusion.
+M: Utilise des mots variés.
+M: Relis et corrige.
+X: Écris une phrase d'introduction sur ton jour préféré. >> ex. Mon jour préféré est le dimanche.
+X: Quelles sont les trois parties ? >> introduction, développement, conclusion
+X: Que fait-on après ? >> on relit et on corrige
+Q: Un texte commence par | une introduction | une conclusion | une signature | un titre seulement
+@W 34
+C: Expression orale : parler deux minutes sur un sujet, clairement et avec confiance.
+E: « Je vais vous parler de mon école. Elle s'appelle… Elle a six classes… »
+M: Prépare tes idées.
+M: Parle lentement et fort.
+M: Regarde ton public.
+X: Comment commencer ? >> Je vais vous parler de …
+X: Comment parler ? >> lentement et fort
+X: Que faire à la fin ? >> dire merci
+Q: Pour bien parler devant la classe, il faut | préparer ses idées | crier | parler très vite | regarder par terre
+@W 35
+C: Révision de l'année : sons complexes, nombres jusqu'à 100, articles, adjectifs, présent, futur proche, passé composé, lettre.
+E: Quatre-vingt-dix-neuf ; une belle maison ; nous allons partir ; j'ai fini.
+M: 70 soixante-dix, 80 quatre-vingts, 90 quatre-vingt-dix.
+M: aller + infinitif = futur proche.
+M: avoir/être + participe = passé composé.
+X: Écris 80 en lettres. >> quatre-vingts
+X: Contraire de « froid » >> chaud
+X: Passé composé : Je (parler). >> J'ai parlé.
+Q: « Je vais partir » est au | futur proche | présent | passé composé | imparfait

@@ -1,0 +1,331 @@
+# Class 3 Arts
+@W 1
+C: Observational drawing means drawing exactly what you see, looking often at the object.
+E: Place a calabash on a table; look at its shape, highlights and shadows, then draw.
+M: Look more than you draw.
+M: Draw outlines lightly.
+M: Add shading and details last.
+X: What is observational drawing? >> drawing what you actually see
+X: How should outlines be drawn? >> lightly
+X: What is added last? >> shading and details
+Q: Observational drawing means drawing | what you see | from memory only | without looking | only shapes
+@W 2
+C: Shading shows light and dark to make drawings look 3D. Methods: hatching, cross-hatching, stippling, blending.
+E: Shade the side of a ball away from the light darker.
+M: Light side: little shading.
+M: Dark side: more shading.
+M: Hatching = parallel lines; stippling = dots.
+X: Which side of an object is darker? >> the side away from the light
+X: What is cross-hatching? >> lines crossing each other
+X: What is stippling? >> shading with dots
+Q: Shading with dots is | stippling | hatching | blending | lettering
+@W 3
+C: The colour wheel shows primary, secondary and tertiary colours. Complementary colours are opposite.
+E: Red–green, blue–orange, yellow–purple are complementary pairs.
+M: Primary: red, yellow, blue.
+M: Secondary: orange, green, purple.
+M: Complementary: opposite on the wheel.
+X: What is the complementary colour of red? >> green
+X: Name a tertiary colour. >> red-orange (yellow-green)
+X: Blue + yellow = ? >> green
+Q: The complementary colour of blue is | orange | green | purple | red
+@W 4
+C: A landscape shows natural scenery: foreground (near), middle ground and background (far).
+E: Foreground: grass and a goat; middle: huts; background: Mount Cameroon and sky.
+M: Foreground – close, big, detailed.
+M: Background – far, small, pale.
+M: Horizon line separates land and sky.
+X: Where are big, detailed objects? >> foreground
+X: How are far objects drawn? >> smaller and paler
+X: What is the horizon line? >> where land meets sky
+Q: Objects far away in a landscape look | smaller | bigger | brighter | closer
+@W 5
+C: A portrait is a picture of a person's face. Eyes are halfway down the head.
+E: Draw an oval, a line halfway for the eyes, nose halfway between eyes and chin, mouth below.
+M: Eyes are halfway down the head.
+M: Ears line up between eyes and nose.
+M: Look carefully at your model.
+X: Where are the eyes on a face? >> halfway down the head
+X: What is a portrait? >> a picture of a person's face
+X: What shape is the head outline? >> oval
+Q: In a portrait, the eyes are | halfway down the head | at the top | at the chin | on the forehead
+@W 6
+C: Lettering styles include block, bubble and serif letters for posters and titles.
+E: Draw "PEACE" in bubble letters and colour them in the national colours.
+M: Use guide lines.
+M: Keep spacing equal.
+M: Choose a style that suits the message.
+X: Name a lettering style. >> block (bubble, serif)
+X: Why use guide lines? >> to keep letters even
+X: Where is lettering used? >> posters and titles
+Q: Rounded, puffy letters are | bubble letters | block letters | small letters | numbers
+@W 7
+C: Music notes show how long sounds last: semibreve (4 beats), minim (2), crotchet (1), quaver (½).
+E: Two quavers = one crotchet; two crotchets = one minim.
+M: Semibreve = 4 beats.
+M: Minim = 2 beats; crotchet = 1 beat.
+M: Quaver = ½ beat.
+X: How many beats is a minim? >> 2
+X: How many quavers make a crotchet? >> 2
+X: How many beats is a semibreve? >> 4
+Q: A crotchet lasts | 1 beat | 2 beats | 4 beats | ½ beat
+@W 8
+C: We write rhythms with notes and bars. Each bar in 4/4 time has 4 beats.
+E: Bar: crotchet, crotchet, minim = 1 + 1 + 2 = 4 beats.
+M: Bars are separated by bar lines.
+M: 4/4 = 4 crotchet beats per bar.
+M: Clap the rhythm to check.
+X: In 4/4, how many beats per bar? >> 4
+X: Minim + minim = ? beats >> 4
+X: Crotchet + crotchet + crotchet + ? = 4 >> crotchet
+Q: In 4/4 time, a bar with a minim and two crotchets has | 4 beats | 3 beats | 5 beats | 2 beats
+@W 9
+C: Singing in parts means groups sing different notes at the same time to make harmony.
+E: Sopranos sing the melody; altos sing lower notes.
+M: Harmony = different notes sung together.
+M: Soprano = high; alto = lower.
+M: Listen to your part and others.
+X: What is harmony? >> different notes sung together
+X: Which part sings high? >> soprano
+X: Which part sings lower? >> alto
+Q: Different notes sung together make | harmony | silence | rhythm only | noise
+@W 10
+C: Instruments of Cameroon: balafon, mvet, drums (talking drum, ngoma), flutes, horns, rattles, gongs, xylophones.
+E: The mvet (Beti) is a harp-zither; the balafon is played in many regions.
+M: Mvet – string (Beti, Centre/South).
+M: Balafon – wooden xylophone.
+M: Talking drum – sends messages.
+X: Which instrument sends messages? >> talking drum
+X: What type of instrument is the balafon? >> percussion (xylophone)
+X: Which people play the mvet? >> the Beti
+Q: The balafon is a | wooden xylophone | string instrument | horn | flute
+@W 11
+C: Playing together in an ensemble requires listening, keeping the same tempo and following a leader.
+E: Drums keep the beat, rattles add rhythm, balafon plays the tune.
+M: Keep the same tempo.
+M: Follow the leader.
+M: Listen to each other.
+X: What is tempo? >> the speed of music
+X: Who keeps the group together? >> the leader
+X: Name an instrument that keeps the beat. >> drum
+Q: Playing together, musicians must keep the same | tempo | colour | clothes | height
+@W 13
+C: Traditional dances express culture and are performed at ceremonies with costumes and music.
+E: Bend skin (Bamileke), bikutsi (Beti), makossa (Sawa), njang (Bamenda Grassfields).
+M: Bend skin – West.
+M: Bikutsi – Centre.
+M: Dances have costumes and music.
+X: Which region is bend skin from? >> West
+X: Name a Centre dance. >> bikutsi
+X: When are traditional dances performed? >> at ceremonies (festivals)
+Q: Bikutsi is a dance from the | Centre | Far North | Littoral | Adamawa
+@W 14
+C: Drama skills: voice (loud, clear), facial expression, gestures, movement and staying in character.
+E: Show anger with a frown and stamping; show joy with a smile and jumping.
+M: Project your voice.
+M: Use face and body to show feelings.
+M: Stay in character.
+X: How do you show anger? >> frown, stamp feet
+X: What does "project your voice" mean? >> speak loudly and clearly
+X: Name a drama skill. >> gestures
+Q: Showing feelings with your face is | facial expression | lettering | rhythm | printing
+@W 15
+C: A short play has a script with characters, dialogue and stage directions.
+E: SCENE 1. (Market. Ama enters.) AMA: "How much are the tomatoes?"
+M: Script = written play.
+M: Dialogue = what characters say.
+M: Stage directions are in brackets.
+X: What is a script? >> the written form of a play
+X: What are stage directions? >> instructions in brackets
+X: What is dialogue? >> what characters say
+Q: Instructions in brackets in a script are | stage directions | dialogue | songs | costumes
+@W 16
+C: Masks and costumes show characters. Traditional masks represent spirits, animals or ancestors.
+E: Elephant masks of the Grassfields are famous at ceremonies.
+M: Masks hide identity and show characters.
+M: Traditional masks: elephant, buffalo, ancestors.
+M: Respect traditional masks.
+X: Name a famous Grassfields mask. >> elephant mask
+X: What do masks represent? >> spirits, animals or ancestors
+X: Make a mask from what? >> paper (calabash)
+Q: Famous beaded elephant masks come from the | Grassfields | coast | desert | forest of the East only
+@W 17
+C: Performing a folktale: narrator, characters, songs and audience participation.
+E: Narrator: "Once upon a time…" Audience answers the song chorus.
+M: Narrator links scenes.
+M: Songs add life.
+M: Involve the audience.
+X: Who links the scenes? >> the narrator
+X: How can the audience join? >> sing the chorus
+X: How do folktales start? >> Once upon a time…
+Q: In a folktale performance, songs often have a | chorus | price | map | label
+@W 18
+C: Village songs: work songs, praise songs, lullabies, dirges and moonlight songs.
+E: A praise song honours the Fon at the annual dance.
+M: Different songs for different occasions.
+M: Learn meanings from elders.
+M: Sing with correct rhythm.
+X: Name a song sung at funerals. >> dirge
+X: What is a praise song? >> a song honouring someone
+X: Name a song for babies. >> lullaby
+Q: A song honouring a ruler is a | praise song | lullaby | dirge | march
+@W 19
+C: Cameroonian art includes sculpture, painting, beadwork, textiles, pottery and music. Artists show our culture.
+E: Foumban bronze, Bamileke beadwork, ndop cloth, Manu Dibango's music.
+M: Foumban – bronze and wood.
+M: Ndop – indigo cloth.
+M: Music: makossa, bikutsi, njang.
+X: What is ndop? >> an indigo-dyed cloth
+X: Name a Cameroonian musical style. >> makossa (bikutsi)
+X: Name a craft from Foumban. >> bronze casting
+Q: Ndop cloth is dyed with | indigo | palm oil | coffee | mud only
+@W 20
+C: Printing methods: block printing, stencil printing, leaf printing, monoprinting.
+E: Carve a design into a cassava or rubber block, ink it and press.
+M: Block printing – carved block.
+M: Stencil – paint through a cut-out.
+M: Prints can be repeated.
+X: What is a stencil? >> a cut-out shape to paint through
+X: Name a material for blocks. >> cassava (rubber, wood)
+X: Can prints be repeated? >> Yes
+Q: Painting through a cut-out shape is | stencil printing | block printing | weaving | carving
+@W 21
+C: Poster design: clear message, strong image, few words, contrasting colours and balance.
+E: "SAVE WATER" – blue drop, white background, bold letters.
+M: One message.
+M: Strong image and contrast.
+M: Easy to read from far.
+X: Why use contrasting colours? >> to be easy to see
+X: How many messages? >> one
+X: Write a poster slogan. >> e.g. Save Water!
+Q: A poster should be readable | from far | only up close | never | with a microscope
+@W 22
+C: Clay sculpture: wedge, model, join with slip (wet clay), smooth, dry slowly and fire.
+E: Model a seated figure; join arms with slip and scoring.
+M: Score and slip to join pieces.
+M: Dry slowly to avoid cracks.
+M: Fire to harden.
+X: What is slip? >> wet clay used as glue
+X: Why dry slowly? >> to avoid cracks
+X: How do we join clay pieces? >> score and slip
+Q: Wet clay used to join pieces is | slip | glue | paint | water only
+@W 23
+C: Textile patterns: tie-dye, batik, ndop and toghu embroidery.
+E: Tie-dye: tie cloth with string, dip in dye, untie to reveal patterns.
+M: Tie-dye uses tied cloth and dye.
+M: Batik uses wax to resist dye.
+M: Ndop and toghu are traditional textiles.
+X: What does batik use to resist dye? >> wax
+X: How is tie-dye done? >> tie cloth, dye, untie
+X: Name a traditional textile. >> ndop (toghu)
+Q: Batik uses | wax | string only | beads | paper
+@W 25
+C: Health campaign art uses posters, banners and songs to teach health messages.
+E: Campaign: "Stop Malaria" – posters of nets, songs at assembly.
+M: Choose a health message.
+M: Use posters, banners and songs.
+M: Make it clear and positive.
+X: Name a health message. >> Stop Malaria (Wash hands)
+X: Name a way to spread the message. >> posters (songs)
+X: Should the message be positive? >> Yes
+Q: Health campaign art aims to | teach healthy habits | sell sweets | scare people | hide information
+@W 26
+C: Travel drawings record journeys: landscapes, vehicles, people and places.
+E: Sketch the bus park, the road through the hills and the river bridge.
+M: Sketch quickly what you see.
+M: Add notes and labels.
+M: Show perspective (near big, far small).
+X: Why add labels? >> to remember places
+X: How do we show distance? >> far objects smaller
+X: Name something to draw on a journey. >> bridge (bus park)
+Q: In perspective drawings, near objects are | bigger | smaller | invisible | grey
+@W 27
+C: Songs about health teach good habits: hand washing, nets, clean water, vaccination.
+E: "Wash, wash, wash your hands, with soap and water…" (to a known tune).
+M: Songs help remember health messages.
+M: Use simple words and a catchy tune.
+M: Sing with actions.
+X: Why use songs for health? >> to remember messages
+X: Name a health habit for a song. >> washing hands
+X: What makes a song catchy? >> a simple tune and repetition
+Q: Health songs help people | remember good habits | forget | fight | sleep
+@W 28
+C: Road safety drama shows dangers and safe behaviour on the road.
+E: Scene: a child runs across the road; a driver brakes; a police officer teaches the zebra crossing.
+M: Show the danger.
+M: Show the safe behaviour.
+M: End with a clear message.
+X: Name a road danger to act. >> crossing without looking
+X: What should the play end with? >> a clear safety message
+X: Who could teach the rule in the play? >> police officer (teacher)
+Q: A road safety play should end with | a clear safety message | a fight | nothing | a song only
+@W 29
+C: Dance composition: create a dance using steps, formations, levels and music.
+E: Start in a circle, move to lines, use high and low levels, end in a pose.
+M: Choose music and theme.
+M: Plan steps and formations.
+M: Practise and perform together.
+X: Name a formation. >> circle (line)
+X: What are levels? >> high, medium, low
+X: How should a dance end? >> in a pose (bow)
+Q: Arranging dancers in circles or lines is | formation | lettering | shading | printing
+@W 30
+C: Art talk: describe, analyse, interpret and judge artworks politely.
+E: "This painting shows a market. Bright colours make it lively. I think it shows joy."
+M: Describe what you see.
+M: Say how it is made.
+M: Give your opinion kindly.
+X: What is the first step of art talk? >> describe
+X: How should opinions be given? >> kindly
+X: Give one word to describe a painting. >> lively (bright, calm)
+Q: In art talk we first | describe the artwork | criticise rudely | tear it | ignore it
+@W 31
+C: Rehearsing songs: warm up voices, learn parts, practise dynamics and expressions.
+E: Warm up: hum, sing "ma-me-mi-mo-mu".
+M: Warm up the voice.
+M: Learn your part.
+M: Practise loud and soft parts.
+X: How do you warm up the voice? >> humming (ma-me-mi)
+X: What are dynamics? >> loud and soft
+X: Why rehearse? >> to perform well
+Q: Loud and soft in music are called | dynamics | rhythm | pitch | tempo
+@W 32
+C: Rehearsing drama and dance: blocking (positions), timing, entrances, exits and costumes.
+E: Mark positions on the floor with chalk.
+M: Know positions and movements.
+M: Practise entrances and exits.
+M: Have a dress rehearsal.
+X: What is blocking? >> planning actors' positions
+X: What is a dress rehearsal? >> practice in full costume
+X: Why mark positions? >> to remember where to stand
+Q: A practice in full costume is a | dress rehearsal | show | exhibition | test
+@W 33
+C: An art exhibition shows finished artworks with labels: title, artist, medium.
+E: Label: "Market Day – Ndi Che – watercolour".
+M: Select best works.
+M: Label clearly.
+M: Arrange neatly and safely.
+X: What is the medium? >> the material used (paint, clay)
+X: Name three label items. >> title, artist, medium
+X: How should works be arranged? >> neatly and safely
+Q: The material used to make art is the | medium | title | frame | price
+@W 34
+C: End-of-year show: songs, dances, drama and exhibitions for parents and guests.
+E: Programme: national anthem, welcome, choir, play, dance, prizes.
+M: Follow the programme.
+M: Perform confidently.
+M: Thank the audience.
+X: What is a programme? >> the order of events
+X: Name an item in the show. >> choir (play, dance)
+X: How should you perform? >> confidently
+Q: The order of items in a show is the | programme | script | label | key
+@W 35
+C: This year: drawing, shading, colour wheel, landscapes, portraits, music notes, part-singing, instruments, dance, drama, crafts.
+E: Crotchet = 1 beat; minim = 2; complementary colours are opposite.
+M: Complementary colours are opposite.
+M: Semibreve 4, minim 2, crotchet 1, quaver ½.
+M: Score and slip to join clay.
+X: Complementary of yellow? >> purple
+X: How many beats in a semibreve? >> 4
+X: What is batik? >> wax-resist dyeing
+Q: A minim lasts | 2 beats | 1 beat | 4 beats | ½ beat

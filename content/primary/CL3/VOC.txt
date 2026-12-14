@@ -1,0 +1,331 @@
+# Class 3 Vocational Studies
+@W 1
+C: Home management is planning and using time, money and resources to keep the home running well.
+E: A family plans who cooks, who cleans and how money is spent each week.
+M: Plan tasks and share them.
+M: Use money and resources wisely.
+M: Keep the home clean and orderly.
+X: What is home management? >> planning time, money and resources at home
+X: Name one resource at home. >> money (time, water, food)
+X: Why share tasks? >> so the work is done well and fairly
+Q: Good home management means | planning and sharing tasks | wasting money | doing nothing | fighting
+@W 2
+C: Food preparation: wash, peel, cut, cook (boil, fry, roast, steam) and serve hygienically.
+E: Boil rice; fry plantains; roast corn; steam koki in leaves.
+M: Cooking methods: boil, fry, roast, steam, bake.
+M: Wash food and hands first.
+M: Cook food well to kill germs.
+X: How is koki cooked? >> steamed in leaves
+X: Name a food we fry. >> plantains (puff-puff)
+X: Why cook food well? >> to kill germs
+Q: Cooking food in hot oil is | frying | boiling | steaming | roasting
+@W 3
+C: Food preservation keeps food from spoiling: drying, smoking, salting, refrigerating, canning.
+E: Fish is smoked; cassava is dried into garri or flour; meat is salted.
+M: Drying: maize, beans, cassava.
+M: Smoking: fish and meat.
+M: Cooling: refrigerator.
+X: How is fish preserved in villages? >> smoking
+X: Name a food preserved by drying. >> maize (cassava)
+X: Why preserve food? >> to stop it spoiling
+Q: Smoking is used to preserve | fish | bread | milk | eggs
+@W 4
+C: Kitchen hygiene: clean hands, utensils, surfaces and floor; covered food and dustbins; no pests.
+E: Wipe the table, wash pots, empty the bin daily.
+M: Wash hands and utensils.
+M: Cover food and the dustbin.
+M: Keep away flies, rats and cockroaches.
+X: Name a kitchen pest. >> cockroach (rats, flies)
+X: How often should the bin be emptied? >> daily
+X: Why cover food? >> to keep pests and dirt away
+Q: Cockroaches in the kitchen are | pests | pets | food | tools
+@W 5
+C: Laundry skills: sort, remove stains, wash, rinse, dry, iron and fold.
+E: Remove palm oil stains with soap before washing; dry whites in the sun.
+M: Sort by colour.
+M: Treat stains first.
+M: Iron at the right heat; fold neatly.
+X: What do we do before washing stained clothes? >> treat the stain
+X: Why sort clothes? >> to stop colours running
+X: What comes after drying? >> ironing and folding
+Q: Removing stains is done | before washing | after ironing | never | after folding
+@W 6
+C: A home budget lists income and expenses. Needs come first; save some money.
+E: Income 50 000 F: food 25 000, rent 10 000, school 8 000, transport 4 000, savings 3 000.
+M: Income = money coming in.
+M: Expenses = money going out.
+M: Income − expenses = savings.
+X: Income 20 000 F, expenses 17 000 F. Savings? >> 3 000 F
+X: What are expenses? >> money spent
+X: What should come first? >> needs
+Q: Money coming into a family is | income | expense | debt | tax
+@W 7
+C: Basketry is weaving baskets from cane, bamboo, raffia or palm fronds.
+E: Baskets are used to carry crops, store food and as decorations.
+M: Materials: cane, bamboo, raffia, palm.
+M: Weave over and under.
+M: Baskets carry and store goods.
+X: Name a basketry material. >> cane (raffia, bamboo)
+X: Name a use of baskets. >> carrying crops
+X: What is the weaving pattern? >> over and under
+Q: Baskets are woven from | cane and raffia | glass | metal sheets | plastic bottles only
+@W 8
+C: Pottery: dig and soak clay, knead, shape (coil/pinch/wheel), dry, then fire.
+E: Pots in many villages are fired in open fires or kilns.
+M: Knead clay to remove air.
+M: Shape by coil, pinch or wheel.
+M: Dry, then fire.
+X: Why knead clay? >> to remove air
+X: Name a pottery method. >> coil (pinch, wheel)
+X: What makes pots hard? >> firing
+Q: Pots are hardened by | firing | washing | painting | cooling
+@W 9
+C: Bead work: choose beads and thread, plan a pattern, thread and tie securely.
+E: A bracelet pattern: red, red, white, black, repeat.
+M: Plan a pattern.
+M: Use strong thread or wire.
+M: Tie secure knots.
+X: Why plan a pattern? >> to make it beautiful
+X: What thread should be used? >> strong thread (wire)
+X: Name a beaded product. >> bracelet (necklace)
+Q: A repeated design of beads is a | pattern | knot | needle | bowl
+@W 10
+C: Paper bags can replace plastic bags. Fold and glue paper to make a strong bag.
+E: Fold newspaper in half, glue the sides, fold the bottom and add a handle.
+M: Paper bags are eco-friendly.
+M: Glue edges firmly.
+M: Strengthen the bottom.
+X: Why use paper bags? >> they protect the environment
+X: Which part needs to be strong? >> the bottom
+X: What do we join paper with? >> glue
+Q: Paper bags are better for the environment than | plastic bags | baskets | cloth bags | boxes
+@W 11
+C: Decorating makes things attractive: painting, beading, stencils, embroidery, patterns.
+E: Decorate a calabash with painted patterns.
+M: Choose colours that go well together.
+M: Use patterns and designs.
+M: Finish neatly.
+X: Name a way to decorate. >> painting (beading)
+X: What is a stencil? >> a cut-out to paint shapes
+X: Name an object to decorate. >> calabash
+Q: Painting patterns on a pot is | decorating | farming | cooking | sweeping
+@W 13
+C: Soil improvement: add manure/compost, mulch, rotate crops, plant cover crops, prevent erosion.
+E: Beans add nitrogen to soil, so farmers rotate maize with beans.
+M: Manure and compost add nutrients.
+M: Mulch keeps moisture.
+M: Contour ridges stop erosion on slopes.
+X: Name a crop that improves soil. >> beans (legumes)
+X: How do we stop erosion on slopes? >> contour ridges (terraces)
+X: What does mulch do? >> keeps soil moist
+Q: Washing away of topsoil by rain is | erosion | mulching | rotation | weeding
+@W 14
+C: A nursery bed raises young seedlings before transplanting: shade, good soil and regular watering.
+E: Tomato and cabbage seeds are sown in nurseries, then transplanted.
+M: Nursery = place for raising seedlings.
+M: Provide shade and water.
+M: Sow seeds in lines.
+X: What is a nursery bed? >> a bed for raising seedlings
+X: Name a crop raised in a nursery. >> tomato (cabbage)
+X: Why give shade? >> to protect young plants from strong sun
+Q: Seedlings are raised in a | nursery | barn | market | river
+@W 15
+C: Transplanting moves seedlings from the nursery to the field, usually in the evening, with soil around the roots.
+E: Water the nursery first, lift seedlings with soil, plant them, and water them.
+M: Water before lifting.
+M: Lift with soil around the roots.
+M: Transplant in the evening or on a cloudy day.
+X: When is the best time to transplant? >> evening (cloudy day)
+X: Why keep soil around roots? >> to avoid damage
+X: What do you do after planting? >> water
+Q: Seedlings should be transplanted | in the evening | at midday sun | at midnight only | never
+@W 16
+C: Poultry are birds kept for meat and eggs: chickens, ducks, turkeys, guinea fowl.
+E: Layers produce eggs; broilers are raised for meat.
+M: Layers lay eggs; broilers give meat.
+M: Give feed, clean water and a clean house.
+M: Vaccinate against diseases (e.g. Newcastle).
+X: What are layers kept for? >> eggs
+X: What are broilers kept for? >> meat
+X: Name a poultry disease. >> Newcastle disease
+Q: Chickens raised mainly for meat are | broilers | layers | cocks only | chicks
+@W 17
+C: Farm records note what was done, costs, sales and yields so farmers can plan and see profit.
+E: Record: 10 March – planted 2 kg maize seed, cost 2 000 F. July – sold 5 bags, 50 000 F.
+M: Record dates, activities, costs and sales.
+M: Records show profit or loss.
+M: Keep records in a notebook.
+X: Why keep farm records? >> to know profit and plan
+X: Name one thing to record. >> costs (sales, dates)
+X: Cost 10 000 F, sales 25 000 F. Profit? >> 15 000 F
+Q: Farm records help farmers know their | profit or loss | shoe size | favourite song | age
+@W 18
+C: Irrigation supplies water to crops in the dry season: watering cans, buckets, channels, drip bottles.
+E: A drip bottle with a small hole waters a tomato plant slowly.
+M: Irrigation = watering crops artificially.
+M: Methods: watering can, furrows, drip.
+M: Water early morning or evening.
+X: What is irrigation? >> giving water to crops artificially
+X: Name an irrigation method. >> drip (furrows, watering can)
+X: When is irrigation most needed? >> dry season
+Q: Supplying water to crops in the dry season is | irrigation | erosion | harvesting | pruning
+@W 19
+C: Trades in Cameroon: tailoring, carpentry, masonry, plumbing, electrical installation, mechanics, hairdressing, welding.
+E: Technical colleges and apprenticeship teach trades.
+M: Trades are skilled jobs.
+M: Learnt through apprenticeship or technical school.
+M: Trades create self-employment.
+X: Name a trade that installs pipes. >> plumbing
+X: Where can trades be learnt? >> technical school (apprenticeship)
+X: What does a welder do? >> joins metal
+Q: A person who fixes water pipes is a | plumber | welder | tailor | baker
+@W 20
+C: Sewing: thread a needle, sew running stitch, backstitch and hemming; sew on a button.
+E: Sew a button: knot thread, sew through the holes several times, tie off at the back.
+M: Knot the thread end.
+M: Sew buttons through holes many times.
+M: Use a thimble to protect your finger.
+X: What protects the finger when sewing? >> a thimble
+X: How do we start sewing? >> knot the thread
+X: Name a hand stitch. >> backstitch (running, hemming)
+Q: A thimble protects the | finger | eye | toe | nose
+@W 21
+C: A business idea meets a need people have. Good ideas are simple, needed and possible with available resources.
+E: Ideas: selling drinking water at a busy place, a small vegetable garden, making bead bracelets.
+M: Find a need.
+M: Use resources you have.
+M: Start small.
+X: Give a business idea. >> selling vegetables (any reasonable idea)
+X: What should a business meet? >> a need
+X: Should you start big or small? >> small
+Q: A good business idea | meets a need | is impossible | wastes money | needs no work
+@W 22
+C: Costing a product: add the cost of materials, labour and other costs; then add profit to set a price.
+E: Bracelet: beads 150 F + thread 50 F + labour 100 F = 300 F. Sell at 400 F.
+M: Cost = materials + labour + other costs.
+M: Selling price = cost + profit.
+M: Price must be fair.
+X: Materials 200 F, labour 100 F. Cost? >> 300 F
+X: Cost 300 F, profit 100 F. Price? >> 400 F
+X: What is labour cost? >> payment for work
+Q: Selling price = | cost + profit | cost − profit | profit only | materials only
+@W 23
+C: Class market: display products, greet customers, give prices, collect money and give correct change; record sales.
+E: Sales record: 5 bracelets × 400 F = 2 000 F.
+M: Display neatly with prices.
+M: Be polite and honest.
+M: Record every sale.
+X: 3 items at 250 F. Total? >> 750 F
+X: Customer pays 1 000 F for 750 F. Change? >> 250 F
+X: Why record sales? >> to know how much was sold
+Q: A good seller is | honest | rude | careless | dishonest
+@W 25
+C: A balanced meal contains energy food, body-building food, protective food and water.
+E: Fufu and njama-njama with fish: energy (fufu), protective (njama-njama), protein (fish).
+M: Include all food groups.
+M: Eat fruits and vegetables daily.
+M: Avoid too much oil, salt and sugar.
+X: Name the protein in fufu, njama-njama and fish. >> fish
+X: Name a protective food. >> njama-njama (vegetables)
+X: What should we avoid too much of? >> oil, salt, sugar
+Q: Njama-njama is a | vegetable | protein | fat | drink
+@W 26
+C: A journey snack should be nutritious, not spoil quickly and be easy to carry.
+E: Groundnuts, boiled eggs, bread, bananas and water.
+M: Choose foods that keep.
+M: Pack in clean, covered containers.
+M: Carry water.
+X: Name a snack that keeps well. >> groundnuts
+X: How should food be packed? >> in clean, covered containers
+X: What drink should be carried? >> water
+Q: A good journey snack is | groundnuts | uncovered soup | ice cream | raw fish
+@W 27
+C: Grooming: daily bath, oral care, hair care, nail care, clean clothes and good posture.
+E: Plait or comb hair neatly; trim nails weekly.
+M: Bath daily; brush teeth twice.
+M: Keep hair neat and nails short.
+M: Wear clean clothes.
+X: How often should nails be trimmed? >> weekly
+X: How often should teeth be brushed? >> twice a day
+X: Name one grooming habit. >> combing hair
+Q: Good grooming includes | keeping nails short | dirty clothes | no bathing | long dirty nails
+@W 28
+C: Care of clothes: wash regularly, mend tears, sew buttons, iron and store neatly.
+E: Mend a small tear quickly before it grows.
+M: Wash and dry properly.
+M: Mend tears and replace buttons.
+M: Store in a clean, dry place.
+X: What should you do with a small tear? >> mend it quickly
+X: Where should clothes be stored? >> clean, dry place
+X: Name one way to care for clothes. >> ironing
+Q: Mending a torn shirt is part of | caring for clothes | cooking | farming | trading
+@W 29
+C: Harvest crops when mature; dry, sort, clean and store them away from pests and moisture.
+E: Groundnuts are uprooted, dried, shelled and stored in bags on raised platforms.
+M: Harvest at maturity.
+M: Dry well before storage.
+M: Store on raised platforms away from pests.
+X: Why dry crops before storing? >> to prevent rotting
+X: Where should crops be stored? >> raised platforms, dry place
+X: Name a storage pest. >> weevil (rat)
+Q: Crops are stored on raised platforms to | protect from damp and pests | make them grow | sell them | wash them
+@W 30
+C: Consumer skills: compare prices, check expiry dates and quality, keep receipts, avoid waste.
+E: Check the expiry date on a tin of milk before buying.
+M: Compare prices and quality.
+M: Check expiry dates.
+M: Keep receipts.
+X: What should you check on packaged food? >> the expiry date
+X: Why keep receipts? >> as proof of payment
+X: Why compare prices? >> to save money
+Q: Before buying canned food, check the | expiry date | colour of the shop | seller's name | weather
+@W 31
+C: Recycled products: make useful items from waste: bottle-pot plants, tin pencil holders, bag mats.
+E: Cut a plastic bottle to make a plant pot; decorate a tin as a pencil holder.
+M: Reuse waste to make products.
+M: Clean materials first.
+M: Smooth sharp edges.
+X: Make a product from a tin. >> pencil holder
+X: Make a product from a bottle. >> plant pot
+X: Why smooth edges? >> to avoid cuts
+Q: A plastic bottle can be reused as a | plant pot | food | fuel | toy only for babies
+@W 32
+C: Project planning: choose a project, list materials, steps, time and cost, and share tasks.
+E: Project: school vegetable garden – tools, seeds, plan of beds, watering roster.
+M: Set a clear goal.
+M: List materials, steps and costs.
+M: Share tasks and set dates.
+X: What is the first step of a project? >> choose a goal (project)
+X: Name something to list. >> materials (steps, costs)
+X: Why share tasks? >> to finish on time
+Q: A project plan includes | materials and steps | only the name | nothing | jokes
+@W 33
+C: Present a project: goal, process, results, problems, lessons learnt.
+E: "We grew cabbages. Problem: insects. Solution: neem spray. We sold 20 cabbages."
+M: State the goal.
+M: Explain process and results.
+M: Mention problems and solutions.
+X: What do you say first? >> the goal
+X: Name a problem and solution. >> insects – neem spray
+X: What else do you share? >> results (lessons learnt)
+Q: A project presentation should include | problems and solutions | only jokes | nothing | prices of cars
+@W 34
+C: At the exhibition we display products, explain how they were made and may sell them.
+E: Stalls: baskets, pots, bead work, paper bags, recycled crafts, snacks.
+M: Display neatly with labels.
+M: Explain to visitors.
+M: Keep the stall clean.
+X: What goes on each product? >> a label
+X: How should you treat visitors? >> politely
+X: Name a product for the exhibition. >> basket
+Q: Products at an exhibition should be | labelled and neat | dirty | hidden | broken
+@W 35
+C: This year: home management, food preparation and preservation, crafts, farming, poultry, records, trades, business, consumer skills.
+E: Profit = selling price − cost. Smoke fish to preserve it.
+M: Preserve food by drying, smoking, salting.
+M: Layers lay eggs; broilers give meat.
+M: Cost + profit = selling price.
+X: Name a preservation method. >> drying (smoking, salting)
+X: What is a nursery? >> place to raise seedlings
+X: What should consumers check? >> expiry dates
+Q: Farm records show | profit or loss | rainfall only | names only | colours

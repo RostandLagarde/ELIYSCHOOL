@@ -1,0 +1,331 @@
+# Class 3 English Language and Literature
+@W 1
+C: Fluent reading is smooth, accurate and expressive, at a good speed, with attention to punctuation.
+E: Read: "Oh no!" cried Bih. "The goats have eaten my cabbages!" – show surprise in your voice.
+M: Read smoothly, not word by word.
+M: Pause at commas; stop at full stops.
+M: Show feeling at ! and ?.
+X: Where do you pause briefly? >> at a comma
+X: How should "Oh no!" be read? >> with surprise (strong feeling)
+X: Name one quality of fluent reading. >> smooth (accurate, expressive)
+Q: Fluent reading is | smooth and expressive | very slow | word by word | silent always
+@W 2
+C: The main idea is what a passage is mostly about. Supporting details explain it.
+E: "Bees are useful. They make honey. They help flowers make fruit." Main idea: Bees are useful.
+M: The main idea is often in the first sentence.
+M: Details support the main idea.
+M: A good title reflects the main idea.
+X: Main idea: "Trees are important. They give shade, fruit and wood." >> Trees are important.
+X: What do supporting details do? >> explain the main idea
+X: Give a title for a passage about bees. >> Useful Bees
+Q: The main idea of a passage is | what it is mostly about | the last word | a small detail | the title page
+@W 3
+C: To answer comprehension questions, find the key words, locate the answer in the text, and answer in full sentences.
+E: Text: "The market opens at six." Q: When does the market open? A: The market opens at six.
+M: Underline key words in the question.
+M: Scan the text for the answer.
+M: Answer in full sentences.
+X: Text: "Abi's goat is brown." What colour is the goat? >> The goat is brown.
+X: What should you underline? >> key words
+X: How should you answer? >> in full sentences
+Q: When answering comprehension questions, look for the answer in the | text | sky | dictionary only | title only
+@W 4
+C: We can guess the meaning of a new word from the words around it (context).
+E: "The farmer was exhausted after working all day, so he slept early." Exhausted = very tired.
+M: Read the whole sentence.
+M: Look for clues before and after the word.
+M: Check with a dictionary.
+X: "The soup was scalding; it burnt my tongue." Scalding means? >> very hot
+X: "The tiny ant carried a crumb." Tiny means? >> very small
+X: What are context clues? >> words around a new word that help its meaning
+Q: In "She was jubilant when she won", jubilant means | very happy | sad | tired | hungry
+@W 5
+C: A dictionary lists words in alphabetical order with their meanings, spellings and word classes.
+E: Guide words at the top of the page show the first and last words on that page.
+M: Words are in alphabetical order.
+M: Guide words help find words quickly.
+M: A dictionary gives meaning, spelling and word class.
+X: Put in alphabetical order: cat, ant, bat >> ant, bat, cat
+X: Which comes first: "pen" or "pan"? >> pan
+X: What do guide words show? >> first and last words on the page
+Q: In a dictionary, words are arranged in | alphabetical order | number order | size order | colour order
+@W 6
+C: Reading for pleasure means choosing books we enjoy. It improves vocabulary, spelling and imagination.
+E: Read a storybook, then tell a friend your favourite part.
+M: Choose books you enjoy.
+M: Read every day.
+M: Share and discuss books.
+X: Name a benefit of reading for pleasure. >> better vocabulary (spelling, imagination)
+X: How often should you read? >> every day
+X: Tell your favourite book. >> (answer)
+Q: Reading for pleasure improves our | vocabulary | height | weight | eyesight only
+@W 7
+C: Countable nouns can be counted (one book, two books). Uncountable nouns cannot (water, rice, sugar).
+E: How many oranges? (countable) How much rice? (uncountable)
+M: Countable: a/an, many, few.
+M: Uncountable: much, little, some.
+M: Uncountable nouns have no plural: water, not waters.
+X: Countable or uncountable: salt >> uncountable
+X: Choose: How (many/much) pens? >> many
+X: Choose: How (many/much) water? >> much
+Q: Which noun is uncountable? | rice | mango | chair | pupil
+@W 8
+C: Comparative adjectives compare two things (-er/more). Superlatives compare three or more (-est/most).
+E: Ali is tall. Ben is taller. Che is the tallest. Beautiful → more beautiful → most beautiful.
+M: Short adjectives: -er, -est (tall, taller, tallest).
+M: Long adjectives: more, most.
+M: Irregular: good, better, best; bad, worse, worst.
+X: Comparative of "big" >> bigger
+X: Superlative of "good" >> best
+X: Comparative of "beautiful" >> more beautiful
+Q: Mount Cameroon is the ___ mountain in West Africa. | highest | higher | high | most high
+@W 9
+C: Adverbs describe verbs: how, when or where an action happens. Many end in -ly.
+E: She sang beautifully. He came early. They played outside.
+M: Adverbs of manner: slowly, quickly (how).
+M: Adverbs of time: now, early, yesterday (when).
+M: Adverbs of place: here, outside (where).
+X: Find the adverb: The tortoise walked slowly. >> slowly
+X: Make an adverb from "quick". >> quickly
+X: What kind of adverb is "yesterday"? >> time
+Q: In "He ran fast", the adverb is | fast | ran | he | none
+@W 10
+C: Prepositions show position or relationship: in, on, under, beside, between, behind, at.
+E: The book is on the table. The cat is under the bed. I sit between Ali and Ema.
+M: in, on, under, over.
+M: beside, between, behind, in front of.
+M: at (time/place): at 8 o'clock, at school.
+X: The ball is ___ the box (inside). >> in
+X: The picture is ___ the wall. >> on
+X: I sit ___ Ndi and Abi. >> between
+Q: The dog sleeps ___ the table. | under | at | of | from
+@W 11
+C: Many verbs have irregular past forms that do not end in -ed.
+E: go – went, eat – ate, see – saw, take – took, come – came, buy – bought, write – wrote.
+M: go/went, come/came, see/saw.
+M: eat/ate, take/took, give/gave.
+M: buy/bought, bring/brought, write/wrote.
+X: Past of "buy" >> bought
+X: Past of "write" >> wrote
+X: Yesterday I … (take) my book. >> took
+Q: Past tense of "bring" is | brought | bringed | brang | bring
+@W 13
+C: A paragraph has a topic sentence, supporting sentences and a concluding sentence.
+E: Topic: "Market day is exciting." Support: traders, noise, food. Conclusion: "I love market day."
+M: Topic sentence: main idea.
+M: Supporting sentences: details.
+M: Concluding sentence: closes the idea.
+X: What does a topic sentence give? >> the main idea
+X: What follows the topic sentence? >> supporting sentences
+X: Write a topic sentence about rain. >> e.g. The rainy season is important.
+Q: A paragraph begins with a | topic sentence | conclusion | full stop | title only
+@W 14
+C: To describe a person, include appearance, character and what they do.
+E: My grandmother is short and kind. She has grey hair and a warm smile. She tells us stories every evening.
+M: Appearance: height, hair, face, clothes.
+M: Character: kind, honest, funny.
+M: Actions: what they like to do.
+X: Give two words for appearance. >> tall, curly-haired
+X: Give two words for character. >> kind, honest
+X: Write one sentence describing a friend. >> e.g. My friend is cheerful.
+Q: Which word describes character? | honest | tall | thin | short
+@W 15
+C: An informal letter is to a friend or relative. It has the address, date, greeting, body and friendly closing.
+E: Dear Uncle Peter, / Thank you for the bicycle... / Your loving nephew, Ebai.
+M: Address and date: top right.
+M: Greeting: Dear …,
+M: Closing: Your loving nephew / Your friend, + name.
+X: Where is the address written? >> top right
+X: Write a friendly closing. >> Your loving niece, (name)
+X: To whom do we write informal letters? >> friends and relatives
+Q: An informal letter is written to | a friend | the President | a company | a bank
+@W 16
+C: Commas separate items in a list, follow introductory words and separate parts of a sentence.
+E: I bought rice, beans, oil and salt. Yes, I will come. After school, we played.
+M: Commas separate items in a list.
+M: No comma before "and" in a simple list (British style).
+M: Use a comma after "Yes," "No," and introductory phrases.
+X: Add commas: I like mangoes oranges and pawpaw. >> I like mangoes, oranges and pawpaw.
+X: Add a comma: No I am not tired. >> No, I am not tired.
+X: What do commas separate in a list? >> the items
+Q: Which is correct? | We need pens, books and rulers. | We need, pens books and rulers. | We need pens books, and, rulers. | We, need pens.
+@W 17
+C: Editing means checking writing for spelling, punctuation, grammar and meaning, then correcting it.
+E: "i goed to the market yesterday" → "I went to the market yesterday."
+M: Check capital letters and punctuation.
+M: Check spelling and verb tenses.
+M: Read aloud to check meaning.
+X: Correct: she dont like rice. >> She doesn't like rice.
+X: Correct: we goed home. >> We went home.
+X: Name one thing to check when editing. >> spelling (punctuation, grammar)
+Q: Correct the sentence: "him is my brother." | He is my brother. | Him is my brother. | He are my brother. | His is my brother.
+@W 18
+C: Spelling rules help us spell correctly: doubling consonants, dropping e, changing y to i.
+E: run → running; make → making; baby → babies; happy → happiness.
+M: Short vowel + one consonant: double it (sit → sitting).
+M: Drop silent e before -ing (come → coming).
+M: Consonant + y → change y to i (cry → cries).
+X: Add -ing: swim >> swimming
+X: Add -ing: write >> writing
+X: Plural of "lady" >> ladies
+Q: The correct spelling is | running | runing | runnig | runeing
+@W 19
+C: A narrative tells a story with characters, setting, problem and solution, in the past tense.
+E: Ngwa got lost in the market (problem). A kind trader helped him find his mother (solution).
+M: Characters, setting, problem, solution.
+M: Use the past tense.
+M: Use time words: first, then, later, finally.
+X: What are the parts of a story? >> characters, setting, problem, solution
+X: Which tense do narratives use? >> past tense
+X: Name a time word. >> then (finally, later)
+Q: The place and time of a story is the | setting | problem | moral | title
+@W 20
+C: Instructions explain how to do something. They use a title, materials list, numbered steps and command verbs.
+E: How to make a paper boat. You need: a sheet of paper. Steps: 1. Fold... 2. Turn...
+M: Title and list of materials.
+M: Numbered steps in order.
+M: Begin steps with command verbs.
+X: Write a command verb. >> fold (mix, cut)
+X: Why number steps? >> to show order
+X: What comes before the steps? >> list of materials
+Q: Instructions are written with | command verbs | past tense only | questions | rhymes
+@W 21
+C: The future tense talks about what will happen: will + verb, or going to + verb.
+E: I will visit my grandmother. It is going to rain.
+M: will + base verb: I will go.
+M: be going to + verb: She is going to sing.
+M: Use future time words: tomorrow, next week.
+X: Make future: I (travel) tomorrow. >> I will travel tomorrow.
+X: Make future with "going to": They (play). >> They are going to play.
+X: Name a future time word. >> tomorrow
+Q: Next week, we ___ visit the zoo. | will | did | were | have
+@W 22
+C: An apostrophe shows possession (Ali's book) or contraction (don't = do not).
+E: The girl's bag (one girl). The girls' bags (many girls). It's = it is.
+M: Possession: add 's (Ama's pen).
+M: Plural ending in s: add ' (the boys' room).
+M: Contractions: don't, can't, it's.
+X: Write with an apostrophe: the book of Ewo >> Ewo's book
+X: Short form of "do not" >> don't
+X: Short form of "it is" >> it's
+Q: Which shows the bag belongs to Mary? | Mary's bag | Marys bag | Marys' bag | Mary bag's
+@W 23
+C: Poems use rhyme, rhythm, repetition and imagery. We read them aloud and discuss their meaning.
+E: "Rain, rain on the zinc roof, / Drumming songs we cannot prove..."
+M: Rhyme: same ending sounds.
+M: Rhythm: the beat of the lines.
+M: Imagery: words that create pictures.
+X: What is imagery? >> words that create pictures in the mind
+X: Find the rhyme: roof/prove? >> (near rhyme) roof and prove
+X: Name a sound word in poems. >> drumming (or splash)
+Q: Words that make pictures in our minds are | imagery | rhythm | rhyme | stanza
+@W 25
+C: A debate is a formal discussion where two sides give reasons for and against a topic.
+E: Topic: "Boarding school is better than day school." Proposers support; opposers argue against.
+M: Proposers support the motion; opposers argue against.
+M: Give reasons and examples.
+M: Speak politely; respect the chairperson.
+X: What is the topic of a debate called? >> the motion
+X: Who argues against? >> the opposers
+X: How should debaters speak? >> politely, with reasons
+Q: In a debate, those who support the motion are | proposers | opposers | judges | timekeepers
+@W 26
+C: In listening comprehension we listen for key information and answer questions.
+E: Teacher reads a short weather report; pupils answer: "What will the weather be like tomorrow?"
+M: Listen carefully, no talking.
+M: Note key words (who, what, where, when).
+M: Answer in full sentences.
+X: What should you note while listening? >> key words
+X: Name the question words for key information. >> who, what, where, when
+X: Should you talk while listening? >> No
+Q: Good listeners | pay attention | chat | sleep | play
+@W 27
+C: On the telephone, we speak politely, take messages accurately and write them down.
+E: Message: "To Papa. Uncle John called at 3 p.m. Please call him back on 6XX XXX XXX. – Brenda."
+M: Greet and say who you are.
+M: Write who called, the message, time and number.
+M: Read the message back to check.
+X: What four things should a message include? >> who called, message, time, number
+X: How should you begin a call? >> greet and say who you are
+X: Why read the message back? >> to check it is correct
+Q: A telephone message should include | who called | your favourite food | the weather | a song
+@W 28
+C: Prefixes are added at the start of words; suffixes at the end. They change meaning.
+E: un + happy = unhappy; re + write = rewrite; help + ful = helpful; care + less = careless.
+M: un-, dis- mean "not".
+M: re- means "again".
+M: -ful means "full of"; -less means "without".
+X: Add a prefix to make the opposite: kind >> unkind
+X: Add a suffix: hope + ful = ? >> hopeful
+X: What does "re" in "redo" mean? >> again
+Q: "Careless" means | without care | full of care | care again | not care
+@W 29
+C: Homophones sound the same but have different spellings and meanings.
+E: there/their/they're; to/two/too; sea/see; son/sun; right/write.
+M: there (place), their (belonging), they're (they are).
+M: to (direction), two (2), too (also/very).
+M: sea (ocean), see (look).
+X: Choose: I can (sea/see) the boat. >> see
+X: Choose: (Their/There) house is big. >> Their
+X: Choose: I have (to/two) pens. >> two
+Q: Which completes "The ___ is shining"? | sun | son | soon | sone
+@W 30
+C: A presentation is a short talk to an audience using clear voice, eye contact and sometimes pictures.
+E: "Good morning. Today I will talk about the Ngondo festival..."
+M: Introduce your topic.
+M: Speak clearly with eye contact.
+M: Conclude and thank the audience.
+X: What should you do first? >> greet and introduce the topic
+X: Why make eye contact? >> to connect with the audience
+X: How do you end? >> conclude and thank the audience
+Q: During a presentation we should | look at the audience | look at the floor | whisper | read very fast
+@W 31
+C: Comprehension practice: read passages and answer literal (in the text) and inferential (think) questions.
+E: "Ema took her umbrella." Why? (inference: it looked like rain)
+M: Literal answers are in the text.
+M: Inferential answers need thinking.
+M: Use evidence from the text.
+X: What is an inferential question? >> one where you think beyond the text
+X: Where are literal answers found? >> in the text
+X: "Tom wore a thick coat." What is the weather? >> cold
+Q: An answer found directly in the text is | literal | inferential | imaginary | wrong
+@W 32
+C: Grammar practice: nouns, adjectives, adverbs, prepositions, tenses, pronouns.
+E: The (article) tall (adjective) boy (noun) ran (verb) quickly (adverb) to (preposition) school.
+M: Comparative -er, superlative -est.
+M: Irregular past forms.
+M: Prepositions show position.
+X: Superlative of "small" >> smallest
+X: Past of "see" >> saw
+X: Find the preposition: The cup is on the shelf. >> on
+Q: Which is an adverb? | happily | happy | happiness | happier
+@W 33
+C: Composition practice: plan, write with paragraphs, edit and rewrite neatly.
+E: Topic: "A Visit to the Hospital." Plan: why, who, what happened, how I felt.
+M: Plan with a mind map or list.
+M: Write in paragraphs.
+M: Edit and rewrite neatly.
+X: Name a way to plan. >> mind map (or list)
+X: What do you do after writing? >> edit
+X: How many paragraphs for a short composition? >> about three
+Q: The first step in writing a composition is | planning | rewriting | editing | submitting
+@W 34
+C: A spelling bee is a competition to spell words correctly aloud.
+E: Teacher: "Spell 'necessary'." Pupil: "N-E-C-E-S-S-A-R-Y."
+M: Listen to the word carefully.
+M: Say it, spell it, say it again.
+M: Learn tricky words: necessary, beautiful, friend.
+X: Spell "beautiful". >> beautiful
+X: Spell "friend". >> friend
+X: Spell "because". >> because
+Q: Correct spelling is | necessary | neccessary | necesary | nesessary
+@W 35
+C: This year: fluent reading, main idea, dictionary, nouns, adjectives, adverbs, prepositions, tenses, punctuation, letters and stories.
+E: Taller/tallest; quickly; under; went; Ali's; don't.
+M: Comparatives and superlatives.
+M: Apostrophes: possession and contraction.
+M: Homophones: their/there/they're.
+X: Superlative of "bad" >> worst
+X: Short form of "cannot" >> can't
+X: Past of "go" >> went
+Q: Which is a prefix? | un- | -ful | -less | -ly

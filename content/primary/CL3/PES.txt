@@ -1,0 +1,331 @@
+# Class 3 Physical Education and Sports
+@W 1
+C: Gymnastic balances use small or large body parts as bases: one foot, two hands, knees, seat.
+E: Hold a "stork" (one foot) and a "bridge" (hands and feet) for 5 seconds each.
+M: Hold balances still for 3–5 seconds.
+M: Tighten your core (stomach) muscles.
+M: Fewer bases = harder balance.
+X: Name a balance on one foot. >> stork
+X: How long should you hold a balance? >> 3–5 seconds
+X: Is balancing on one foot harder than on two? >> Yes
+Q: In gymnastic balances we should | keep still | wobble | run | talk
+@W 2
+C: Rolls: log roll, egg roll, forward roll and backward roll (with care), always on mats.
+E: Forward roll: squat, hands flat, chin tucked, push, roll on the back, stand up.
+M: Always roll on mats.
+M: Tuck chin to chest.
+M: Push with hands to protect the neck.
+X: Why tuck the chin? >> to protect the neck
+X: Name two kinds of rolls. >> forward roll and log roll
+X: Where should you roll? >> on mats
+Q: Before a forward roll you should | tuck your chin | lift your head | close your hands | stand on a chair
+@W 3
+C: Gymnastic jumps: straight jump, tuck jump, star jump, half-turn jump; land softly with bent knees.
+E: Star jump: arms and legs spread wide in the air, land with feet together.
+M: Take off with both feet.
+M: Make a clear shape in the air.
+M: Land softly, knees bent.
+X: Describe a tuck jump. >> knees pulled to chest
+X: Describe a star jump. >> arms and legs spread wide
+X: How do you land? >> softly with bent knees
+Q: In a tuck jump, the knees are pulled to the | chest | floor | back | head
+@W 4
+C: A sequence links balances, rolls and jumps smoothly with a clear start and finish.
+E: Start pose → star jump → forward roll → stork balance → finish pose.
+M: Start and finish with a pose.
+M: Link movements smoothly.
+M: Practise to make it neat.
+X: How should a sequence start and end? >> with a pose
+X: Name three movements for a sequence. >> jump, roll, balance
+X: Why practise? >> to make it smooth and neat
+Q: A gymnastic sequence should be | smooth and linked | messy | very long | silent always
+@W 5
+C: Apparatus (benches, boxes, mats, ropes) are used for climbing, jumping and balancing safely.
+E: Walk along a bench, jump off onto a mat, land and roll.
+M: Check apparatus is safe.
+M: Carry equipment correctly with help.
+M: One person at a time on apparatus.
+X: How many people at a time on a bench? >> one
+X: Name a piece of apparatus. >> bench (box, mat)
+X: Why check apparatus? >> to make sure it is safe
+Q: Before using apparatus we should | check it is safe | jump on it at once | push friends | climb in groups
+@W 6
+C: Gym safety: warm up, wear proper clothing, remove jewellery, use mats, follow the teacher.
+E: Tie long hair and take off watches before gymnastics.
+M: Remove jewellery and watches.
+M: Wear suitable clothes.
+M: Follow instructions.
+X: Why remove jewellery? >> it can cause injury
+X: Should you warm up? >> Yes
+X: Whose instructions do you follow? >> the teacher's
+Q: Before gymnastics we should | remove jewellery | wear sandals | eat a big meal | skip warm-up
+@W 7
+C: Football skills: passing, receiving, dribbling, shooting and heading (light balls only).
+E: Pass with the inside of the foot; control the ball with the sole; shoot with the laces.
+M: Pass with the inside of the foot.
+M: Shoot with the laces (instep).
+M: Keep your head up.
+X: Which part of the foot shoots powerfully? >> the laces (instep)
+X: How do you receive the ball? >> cushion it (with the inside or sole)
+X: Why keep the head up? >> to see teammates
+Q: Powerful shots in football are made with the | laces | heel | toe tip | knee
+@W 8
+C: Handball skills: passing, catching, dribbling (bouncing), shooting into the goal; 7 players per team.
+E: Take no more than 3 steps holding the ball; dribble to move further.
+M: 7 players per team.
+M: Maximum 3 steps with the ball.
+M: Shoot with an overarm throw.
+X: How many players in a handball team on court? >> 7
+X: How many steps may you take holding the ball? >> 3
+X: How do you shoot in handball? >> overarm throw
+Q: In handball you may take at most | 3 steps with the ball | 10 steps | 1 step | no steps
+@W 9
+C: Volleyball basics: dig (forearm pass), set (finger pass), serve (underarm) and the net.
+E: Serve underarm over the net; the receiving team digs, sets and hits back.
+M: Dig = forearm pass.
+M: Set = finger pass.
+M: Serve to start a rally.
+X: What is a dig? >> a forearm pass
+X: What is a set? >> a finger pass
+X: How do beginners serve? >> underarm
+Q: A volleyball pass using forearms is a | dig | set | spike | kick
+@W 10
+C: Team tactics: attack (move into space, pass forward) and defence (mark players, cover space).
+E: When your team has the ball, spread out; when the other team has it, mark a player.
+M: Attack: spread out and move into space.
+M: Defence: mark players and close space.
+M: Communicate with teammates.
+X: What do you do in attack? >> move into space
+X: What is marking? >> staying close to an opponent
+X: Why communicate? >> to work together
+Q: Staying close to an opponent in defence is | marking | dribbling | serving | shooting
+@W 11
+C: Rules and fair play: know the rules, respect officials and opponents, no cheating or violence.
+E: In football, a foul gives a free kick; a handball in the box gives a penalty.
+M: Learn the rules of each game.
+M: Respect the referee's decisions.
+M: Shake hands after games.
+X: What happens after a foul in football? >> a free kick
+X: What is given for handball in the penalty box? >> a penalty
+X: Name a fair-play action. >> shaking hands
+Q: Respecting the referee's decision is | fair play | cheating | fighting | complaining
+@W 13
+C: Sprinting: crouch start, drive with arms, high knees, run on the balls of the feet, dip at the finish.
+E: 60 m race: "On your marks, set, go!"
+M: Crouch start.
+M: Pump arms and lift knees.
+M: Lean (dip) at the finish line.
+X: What start do sprinters use? >> crouch start
+X: What should arms do? >> pump forwards and back
+X: What do you do at the finish? >> dip (lean forward)
+Q: Sprinters start races from a | crouch | sitting position | lying down | jump
+@W 14
+C: Middle-distance running (e.g. 400 m, 800 m) needs pacing: not too fast at the start.
+E: Run 400 m: steady first 300 m, then speed up for the last 100 m.
+M: Pace yourself.
+M: Breathe rhythmically.
+M: Speed up near the end.
+X: What is pacing? >> controlling your speed
+X: When should you speed up? >> near the end
+X: Name a middle-distance race. >> 800 m (400 m)
+Q: In middle-distance races you should | pace yourself | sprint all the way | stop often | walk
+@W 15
+C: Long jump: run-up, take-off from the board on one foot, flight, landing with feet forward.
+E: Measure from the take-off board to the nearest mark in the sand.
+M: Accurate run-up.
+M: Take off from one foot on the board.
+M: Land with both feet forward, fall forward.
+X: Where is the jump measured from? >> the take-off board
+X: How many feet for take-off? >> one
+X: Which way should you fall when landing? >> forward
+Q: In long jump, the jump is measured to the | nearest mark in the sand | farthest mark | board only | end of the pit
+@W 16
+C: High jump: curved run-up, take off on one foot, scissors or other technique, land safely on mats.
+E: Scissors jump: lead leg swings up, the other follows, land on feet.
+M: Curved run-up.
+M: Take off on one foot.
+M: Always land on a soft mat.
+X: Name a high-jump technique for beginners. >> scissors
+X: Where must you land? >> on a soft mat
+X: How many feet for take-off? >> one
+Q: Beginners in high jump use the | scissors technique | crouch start | dig | relay
+@W 17
+C: Throwing events: shot put (push from the neck), javelin and discus (with care and supervision).
+E: Shot put: hold at the neck, push the shot, don't throw it like a ball.
+M: Shot is pushed, not thrown.
+M: Throw only on the teacher's signal.
+M: Never stand in the throwing area.
+X: How is the shot released? >> pushed from the neck
+X: When do you throw? >> on the teacher's signal
+X: Where should others stand? >> outside/behind the throwing area
+Q: In shot put, the shot is | pushed | thrown underarm | kicked | rolled
+@W 18
+C: Relay: 4 runners, baton changes in the zone, upsweep or downsweep passes.
+E: 4 × 100 m relay: each runner runs 100 m.
+M: 4 runners per team.
+M: Pass in the change-over zone.
+M: Receiver starts running early.
+X: How many runners in a relay team? >> 4
+X: In 4 × 100 m, how far does each run? >> 100 m
+X: Where is the baton passed? >> in the change-over zone
+Q: A 4 × 100 m relay has | 4 runners | 100 runners | 2 runners | 1 runner
+@W 19
+C: Components of fitness: speed, strength, endurance (stamina), flexibility, agility, balance, coordination.
+E: Agility = changing direction quickly (zig-zag run).
+M: Speed – moving fast.
+M: Strength – force of muscles; endurance – lasting long.
+M: Flexibility, agility, balance, coordination.
+X: What is agility? >> changing direction quickly
+X: Which component is tested by sit-and-reach? >> flexibility
+X: Name two components of fitness. >> speed and strength
+Q: Changing direction quickly is | agility | balance | strength | flexibility
+@W 20
+C: Circuit training: several exercise stations done in turn for a set time.
+E: Stations: skipping, push-ups, step-ups, sit-ups, shuttle runs – 30 s each, 30 s rest.
+M: Several stations, set time each.
+M: Rest between stations.
+M: Works many fitness parts.
+X: What is circuit training? >> exercise stations done in turn
+X: Name a station exercise. >> push-ups (skipping)
+X: Why rest between stations? >> to recover
+Q: Moving through exercise stations is | circuit training | relay | high jump | dance only
+@W 21
+C: Flexibility exercises stretch muscles: hamstring, quadriceps, shoulder and calf stretches.
+E: Quad stretch: stand, hold your foot behind you, knees together, 15 seconds.
+M: Stretch warm muscles.
+M: Hold 15–30 seconds.
+M: No bouncing.
+X: How long should you hold a stretch? >> 15–30 seconds
+X: Should muscles be warm? >> Yes
+X: Name a stretch. >> hamstring stretch
+Q: Stretches should be held | still | bouncing | for 1 second | while running
+@W 22
+C: Fitness tests measure fitness: 30 m sprint, shuttle run, sit-ups, sit-and-reach, 600 m run.
+E: Record: sprint 6.2 s, sit-ups 18 in 30 s, sit-and-reach 20 cm.
+M: Do each test the same way each time.
+M: Record results.
+M: Compare to improve.
+X: Which test measures endurance? >> 600 m run
+X: Which test measures flexibility? >> sit-and-reach
+X: Why record results? >> to see progress
+Q: A shuttle run tests | agility and speed | reading | singing | balance only
+@W 23
+C: Traditional games develop fitness and teamwork: wrestling, tug of war, hopscotch, songo, sack race.
+E: Traditional wrestling: push the opponent to the ground fairly.
+M: Traditional games are part of our culture.
+M: They build strength and teamwork.
+M: Play fairly and safely.
+X: Name a traditional game. >> wrestling (tug of war)
+X: What do they build? >> strength and teamwork
+X: How should they be played? >> fairly and safely
+Q: Tug of war mainly builds | strength | reading | singing | drawing
+@W 25
+C: Hydration: drink water before, during and after sport. Signs of dehydration: thirst, headache, dark urine, dizziness.
+E: Drink small sips during breaks in a match.
+M: Drink water often.
+M: Dark urine = drink more water.
+M: Water is the best drink.
+X: Name a sign of dehydration. >> headache (dark urine)
+X: When should you drink? >> before, during and after sport
+X: What is the best drink? >> water
+Q: Dark urine can be a sign of | dehydration | good health | fitness | strength
+@W 26
+C: Nutrition for sport: carbohydrates for energy, proteins for muscles, fruits and vegetables for health, water.
+E: Before a match: rice and beans, fruit and water – not sweets or fizzy drinks.
+M: Carbohydrates give energy.
+M: Proteins repair muscles.
+M: Eat 2–3 hours before sport.
+X: What food gives energy for sport? >> carbohydrates (rice, yam)
+X: What repairs muscles? >> protein
+X: When should you eat before sport? >> 2–3 hours before
+Q: Muscles are repaired by | protein | sugar | soda | salt
+@W 27
+C: First aid for small injuries: R.I.C.E. for sprains (Rest, Ice, Compression, Elevation); clean cuts; tell an adult.
+E: Twisted ankle: rest, cold pack, bandage, raise the leg.
+M: R.I.C.E. = Rest, Ice, Compression, Elevation.
+M: Clean small cuts with clean water.
+M: Get adult help for serious injuries.
+X: What does R.I.C.E. stand for? >> Rest, Ice, Compression, Elevation
+X: How do you treat a small cut? >> clean it and cover it
+X: Who must you call for serious injuries? >> an adult (first aider)
+Q: R.I.C.E. is used for | sprains | headaches | hunger | colds
+@W 28
+C: Common sports injuries: sprains, strains, cuts, bruises, cramps. Prevent with warm-up and correct technique.
+E: Cramp: stop, stretch gently and massage the muscle.
+M: Sprain – joint ligament injury.
+M: Strain – muscle injury.
+M: Warm-up helps prevent injuries.
+X: What is a sprain? >> an injury to a joint (ligament)
+X: How do you ease cramp? >> stretch and massage gently
+X: How can injuries be prevented? >> warm-up and good technique
+Q: A twisted ankle is usually a | sprain | cramp | bruise | cut
+@W 29
+C: Personal hygiene for sport: wash after exercise, clean sports clothes, own water bottle, clean feet.
+E: Don't share water bottles or towels.
+M: Shower after sport.
+M: Wash sports kit regularly.
+M: Don't share bottles or towels.
+X: Why not share water bottles? >> to avoid spreading germs
+X: What should you do after sport? >> wash (shower)
+X: How often should kit be washed? >> after use (regularly)
+Q: To avoid spreading germs we should not share | water bottles | ideas | balls | smiles
+@W 30
+C: Dance fitness: aerobic dance to music improves the heart, coordination and mood.
+E: 10 minutes of bikutsi steps, arm swings and jumps.
+M: Dance raises heart rate.
+M: Improves coordination.
+M: Fun way to exercise.
+X: What does dance fitness improve? >> heart, coordination, mood
+X: How long could a session last? >> e.g. 10–20 minutes
+X: Name a music style for dance fitness. >> bikutsi (makossa)
+Q: Dance fitness is a fun way to | exercise | sleep | study maths | eat
+@W 31
+C: Sports day practice: events, timing, lanes, starter commands, relay changes, house organisation.
+E: Practise the 4 × 100 m relay with real baton changes.
+M: Practise your events.
+M: Know your lane and start commands.
+M: Support your house.
+X: What are the start commands? >> On your marks, set, go!
+X: Why practise relay changes? >> to avoid dropping the baton
+X: What do supporters do? >> cheer respectfully
+Q: Runners must stay in their | lane | house | class | seat
+@W 32
+C: On sports day, athletes compete and houses earn points; everyone follows rules and shows sportsmanship.
+E: 1st = 5 points, 2nd = 3, 3rd = 1.
+M: Compete fairly.
+M: Respect officials and opponents.
+M: Celebrate and congratulate.
+X: What does sportsmanship mean? >> fair and respectful behaviour
+X: 1st (5) + 3rd (1) = ? points >> 6
+X: Whom do we congratulate? >> winners (all competitors)
+Q: Good sportsmanship means | respecting others | cheating | insulting | fighting
+@W 33
+C: Fitness re-test: repeat the tests and compare with earlier results to see improvement.
+E: Sprint: Term 1 6.2 s → Term 3 5.8 s = 0.4 s faster.
+M: Do tests the same way.
+M: Compare results.
+M: Set new goals.
+X: Sprint 7.0 s then 6.5 s. Improvement? >> 0.5 s faster
+X: Why re-test? >> to see improvement
+X: What do you set after re-testing? >> new goals
+Q: A lower sprint time means you are | faster | slower | the same | tired
+@W 34
+C: Fair play awards recognise pupils who show respect, honesty and team spirit.
+E: Award: "Pupil who helped an injured opponent and always shook hands."
+M: Fair play is as important as winning.
+M: Respect, honesty, teamwork.
+M: Encourage others.
+X: Name a quality for a fair play award. >> honesty (respect)
+X: Is winning the only thing that matters? >> No
+X: Give an example of fair play. >> helping an injured opponent
+Q: Fair play awards reward | respect and honesty | cheating | winning only | shouting
+@W 35
+C: This year: gymnastics, games skills, athletics, fitness components, circuits, hydration, nutrition, first aid and fair play.
+E: R.I.C.E. for sprains; 7 players in handball; dig and set in volleyball.
+M: Fitness: speed, strength, endurance, flexibility, agility.
+M: R.I.C.E. for sprains.
+M: Pace yourself in middle distance.
+X: What does a set mean in volleyball? >> a finger pass
+X: How many runners in a relay? >> 4
+X: What is agility? >> changing direction quickly
+Q: Shot put is | pushed from the neck | kicked | thrown underarm | rolled

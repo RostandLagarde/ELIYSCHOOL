@@ -1,0 +1,331 @@
+# Class 3 ICTs
+@W 1
+C: Hardware is the physical parts of a computer we can touch. Software is the programs that tell the computer what to do.
+E: Hardware: keyboard, monitor, printer. Software: Windows, Paint, Word, games.
+M: Hardware = parts you can touch.
+M: Software = programs (instructions).
+M: Both are needed for a computer to work.
+X: Is a mouse hardware or software? >> hardware
+X: Is Paint hardware or software? >> software
+X: Name two pieces of software. >> Word and Paint
+Q: Which is software? | Microsoft Word | keyboard | printer | monitor
+@W 2
+C: A computer works in three stages: input (data in), processing (the CPU works on it), output (results out).
+E: Type 5 + 3 (input), the CPU calculates (processing), 8 appears on screen (output).
+M: Input → Processing → Output.
+M: The CPU (processor) does the processing.
+M: Output devices show the results.
+X: What does the CPU do? >> processes data
+X: In a calculator, pressing keys is …? >> input
+X: Name an output device. >> monitor (printer, speakers)
+Q: The part of the computer that processes data is the | CPU | mouse | monitor | speaker
+@W 3
+C: Storage keeps data and programs. Examples: hard disk, flash drive (USB), memory card, CD, cloud.
+E: Save your work on the hard disk; copy it to a flash drive to take it home.
+M: Hard disk – main storage inside the computer.
+M: Flash drive (USB) and memory cards – portable.
+M: Storage size is measured in MB, GB, TB.
+X: Name a portable storage device. >> flash drive (memory card)
+X: Where is the main storage inside a computer? >> the hard disk
+X: Name a unit of storage size. >> GB (MB, TB)
+Q: A small portable storage device is a | flash drive | monitor | mouse | keyboard
+@W 4
+C: An operating system (OS) manages the computer and lets us use programs. Examples: Windows, Android, macOS, Linux.
+E: When you switch on a laptop, Windows loads; a phone uses Android.
+M: The OS controls the computer.
+M: Examples: Windows, Android, macOS, Linux.
+M: Programs run on the OS.
+X: Name an operating system for phones. >> Android (iOS)
+X: What does an OS do? >> manages the computer
+X: Name a computer OS. >> Windows (macOS, Linux)
+Q: Android is an | operating system | input device | printer | game only
+@W 5
+C: Files store our work; folders organise files. We can create, rename, move and delete them.
+E: Make a folder "Class 3", put files "story.docx" and "drawing.png" inside.
+M: A file holds work; a folder holds files.
+M: Give files clear names.
+M: Right-click → New → Folder to create one.
+X: What holds files? >> a folder
+X: How do you create a folder? >> right-click → New → Folder
+X: Why use clear names? >> to find files easily
+Q: Files are organised in | folders | printers | keyboards | windows
+@W 6
+C: Computer care: keep clean and dust-free, protect from heat and water, shut down properly, use a voltage stabiliser.
+E: Power cuts and surges can damage computers – a stabiliser or UPS protects them.
+M: Use a stabiliser or UPS for power problems.
+M: Keep away from water, food and dust.
+M: Shut down properly.
+X: What protects a computer from power surges? >> stabiliser (UPS)
+X: Should you eat near a computer? >> No
+X: Name one way to care for a computer. >> cover it from dust
+Q: A device that keeps power going during a cut is a | UPS | mouse | scanner | speaker
+@W 7
+C: Good typing uses the home row keys: ASDF for the left hand and JKL; for the right hand.
+E: Fingers rest on ASDF and JKL; thumbs on the space bar. F and J have small bumps.
+M: Home row: ASDF JKL;
+M: F and J have bumps to guide fingers.
+M: Thumbs press the space bar.
+X: Which keys are the left-hand home row? >> A S D F
+X: Which keys have bumps? >> F and J
+X: Which finger presses the space bar? >> thumb
+Q: The home row keys for the right hand are | J K L ; | A S D F | Q W E R | Z X C V
+@W 8
+C: Editing text: insert, delete, copy, cut and paste.
+E: Select a word, press Ctrl+C to copy, click elsewhere, Ctrl+V to paste.
+M: Ctrl+C copy; Ctrl+X cut; Ctrl+V paste.
+M: Backspace deletes left; Delete deletes right.
+M: Ctrl+Z undoes a mistake.
+X: Which shortcut copies? >> Ctrl+C
+X: Which shortcut pastes? >> Ctrl+V
+X: Which shortcut undoes? >> Ctrl+Z
+Q: Ctrl+X is used to | cut | copy | paste | print
+@W 9
+C: Formatting text changes its look: bold, italic, underline, alignment.
+E: Make the title bold (Ctrl+B) and centred.
+M: Bold Ctrl+B; italic Ctrl+I; underline Ctrl+U.
+M: Alignment: left, centre, right, justify.
+M: Select text before formatting.
+X: Shortcut for bold? >> Ctrl+B
+X: Shortcut for underline? >> Ctrl+U
+X: How do you centre a title? >> select it and click Centre
+Q: Ctrl+I makes text | italic | bold | underlined | bigger
+@W 10
+C: We can change the font (style), size and colour of text.
+E: Title: Arial, size 24, blue. Body: Times New Roman, size 12, black.
+M: Font = style of letters.
+M: Font size makes text bigger or smaller.
+M: Use colours that are easy to read.
+X: What is a font? >> the style of letters
+X: Name a font. >> Arial (Times New Roman, Calibri)
+X: Which is bigger: size 12 or size 24? >> 24
+Q: The style of letters is called the | font | margin | page | file
+@W 11
+C: A class notice gives information clearly: title, what, when, where, who.
+E: NOTICE – Class 3 Football Match – Friday 3 p.m. – School field – All pupils welcome.
+M: Big bold title.
+M: Say what, when, where and who.
+M: Keep it short and clear.
+X: Name the four details on a notice. >> what, when, where, who
+X: How should the title be? >> big and bold
+X: Why keep it short? >> so people read it quickly
+Q: A good notice tells | what, when and where | a long story | nothing | jokes only
+@W 13
+C: Digital drawing tools let us draw with shapes, lines, brushes, fill, text and layers.
+E: Draw a Cameroon flag: three rectangles (green, red, yellow) and a yellow star.
+M: Use shape tools for neat drawings.
+M: Fill colours with the bucket.
+M: Undo mistakes with Ctrl+Z.
+X: How would you draw the flag's stripes? >> with rectangles
+X: How do you undo a mistake? >> Ctrl+Z
+X: Which tool adds words to a drawing? >> text tool
+Q: To colour a closed shape in Paint we use the | fill tool | eraser | pencil | select
+@W 14
+C: Insert pictures into documents and resize or move them.
+E: Insert → Pictures → choose "mango.jpg"; drag the corner to resize without stretching.
+M: Insert → Pictures.
+M: Drag corners to keep the shape.
+M: Use pictures that fit the topic.
+X: Which menu inserts a picture? >> Insert
+X: How do you resize without stretching? >> drag a corner
+X: Should pictures match the topic? >> Yes
+Q: To resize a picture evenly we drag a | corner | middle | title | menu
+@W 15
+C: We take good photos: hold the device steady, keep light behind you, fill the frame and ask permission.
+E: Photograph a flower with the sun behind you, close enough to fill the screen.
+M: Hold steady.
+M: Light behind you, not behind the subject.
+M: Ask permission before photographing people.
+X: Where should the light be? >> behind the photographer
+X: What must you do before photographing people? >> ask permission
+X: Why hold steady? >> to avoid blurry photos
+Q: A blurry photo is often caused by | shaking | good light | permission | a tripod
+@W 16
+C: Photo editing: crop, rotate, adjust brightness, add filters.
+E: Crop a photo to remove the extra sky; rotate a sideways photo.
+M: Crop removes unwanted parts.
+M: Rotate turns the photo.
+M: Brightness makes it lighter or darker.
+X: What does crop do? >> removes unwanted parts
+X: What does rotate do? >> turns the photo
+X: How do you make a dark photo lighter? >> increase brightness
+Q: Cutting off unwanted edges of a photo is | cropping | rotating | printing | saving
+@W 17
+C: A digital story uses pictures, text and sometimes sound to tell a story on a computer.
+E: Make 4 slides: title, beginning, middle, end, each with a picture and a sentence.
+M: Plan the story first.
+M: One idea per slide/page.
+M: Add pictures and short text.
+X: How many parts should a story have? >> beginning, middle, end
+X: What goes on each slide? >> a picture and a sentence
+X: What should you do first? >> plan the story
+Q: A digital story combines | pictures and text | only numbers | only sounds | nothing
+@W 18
+C: Saving and organising: save often, use folders, name files clearly, back up important work.
+E: Folder: Documents → Class 3 → English → "My_story_v2.docx".
+M: Save often (Ctrl+S).
+M: Use folders by subject.
+M: Back up to a flash drive.
+X: Shortcut to save? >> Ctrl+S
+X: What is a back-up? >> a copy kept somewhere else
+X: How should you organise files? >> in folders by subject
+Q: Ctrl+S is used to | save | copy | print | close
+@W 19
+C: ICT in workplaces: banks (ATMs), hospitals (records), shops (barcodes), offices (email), farms (weather information), schools.
+E: A cashier scans barcodes; a bank customer withdraws at an ATM.
+M: Banks use ATMs and computers.
+M: Shops use barcode scanners.
+M: Offices use email and printers.
+X: What do shops use to read prices? >> barcode scanners
+X: What is an ATM used for? >> withdrawing money
+X: How can farmers use ICT? >> to get weather and price information
+Q: Machines that give cash from bank accounts are | ATMs | printers | scanners | radios
+@W 20
+C: Mobile devices: smartphones, tablets, laptops. They have touchscreens, cameras, apps and internet.
+E: A tablet can be used to read e-books and run learning apps.
+M: Smartphones and tablets use touchscreens.
+M: Apps add functions.
+M: Charge devices safely.
+X: Name a mobile device. >> tablet (smartphone, laptop)
+X: What is an app? >> a program on a mobile device
+X: How do you use a touchscreen? >> tap and swipe
+Q: A touchscreen is controlled by | touching it | a mouse only | shouting | shaking
+@W 21
+C: Calculators do fast arithmetic. Spreadsheets organise numbers in rows and columns of cells and can calculate.
+E: In a spreadsheet, cell A1 holds 5, A2 holds 7, A3 =A1+A2 shows 12.
+M: A spreadsheet has rows (numbers) and columns (letters).
+M: A cell is where a row and column meet (e.g. B3).
+M: Formulas start with =.
+X: What is a cell? >> where a row and column meet
+X: How do formulas start? >> with =
+X: Name a spreadsheet program. >> Excel
+Q: In a spreadsheet, columns are named with | letters | numbers | colours | pictures
+@W 22
+C: The internet is a worldwide network of computers. It lets us find information, communicate and learn.
+E: Websites, email, video calls and online learning all use the internet.
+M: The internet links computers worldwide.
+M: Uses: information, email, learning.
+M: A browser opens websites (Chrome, Firefox).
+X: What is the internet? >> a worldwide network of computers
+X: Name a browser. >> Chrome (Firefox, Edge)
+X: Name one use of the internet. >> finding information
+Q: A program used to open websites is a | browser | printer | spreadsheet | scanner
+@W 23
+C: Searching online: use a search engine with key words, always with an adult, and check if information is reliable.
+E: Search "capital of Cameroon" → Yaoundé. Compare two trusted sites.
+M: Use key words.
+M: Search with an adult.
+M: Check information on trusted sites.
+X: What is a search engine? >> a website for finding information (e.g. Google)
+X: Who should be with you when searching? >> an adult
+X: Why check two sites? >> to be sure information is true
+Q: Google is a | search engine | printer | operating system | virus
+@W 25
+C: Online safety rules: protect personal information, use strong passwords, do not meet online strangers, tell an adult.
+E: SMART rules: Safe, don't Meet, Accepting files can be dangerous, Reliable?, Tell.
+M: Never share address, school or phone number.
+M: Never meet online strangers.
+M: Tell a trusted adult if worried.
+X: Name personal information to protect. >> address (phone number, school)
+X: Should you meet someone you met online? >> No
+X: Whom do you tell if worried? >> a trusted adult
+Q: If an online stranger asks to meet you | tell a trusted adult | go alone | keep it secret | send photos
+@W 26
+C: Cyberbullying is using phones or the internet to hurt, threaten or embarrass someone.
+E: Sending mean messages or sharing embarrassing photos is cyberbullying.
+M: Do not post mean messages.
+M: Do not reply to bullies; save evidence.
+M: Tell a trusted adult.
+X: What is cyberbullying? >> bullying using phones or the internet
+X: What should you do if cyberbullied? >> save evidence and tell an adult
+X: Should you reply angrily? >> No
+Q: Sending mean messages online is | cyberbullying | kindness | homework | research
+@W 27
+C: Healthy screen use: limit time, take breaks, keep good posture, no screens before sleep, balance with play.
+E: After 30 minutes, stand up, stretch and look far away.
+M: Take regular breaks.
+M: No screens 1 hour before bed.
+M: Balance screen time with outdoor play.
+X: When should you stop screens before bed? >> about 1 hour before
+X: What should you do during breaks? >> stretch and rest eyes
+X: Name an activity instead of screens. >> playing outside
+Q: Healthy screen use includes | taking breaks | using screens all night | no sleep | no play
+@W 28
+C: Ergonomics is arranging work so the body is comfortable and safe: chair height, screen distance, wrist position.
+E: Screen at arm's length, top at eye level, feet flat, wrists straight.
+M: Screen at eye level, arm's length away.
+M: Feet flat; back supported.
+M: Wrists straight while typing.
+X: How far should the screen be? >> arm's length
+X: How should wrists be? >> straight
+X: What is ergonomics? >> arranging work for comfort and safety
+Q: The top of the screen should be at | eye level | knee level | the ceiling | the floor
+@W 29
+C: A computer virus is a harmful program that can damage files and spread. Antivirus software protects computers.
+E: Do not open unknown flash drives or email attachments; keep antivirus updated.
+M: Viruses damage files and spread.
+M: Use and update antivirus software.
+M: Do not open unknown files or links.
+X: What is a computer virus? >> a harmful program
+X: What protects against viruses? >> antivirus software
+X: Should you open unknown attachments? >> No
+Q: Software that protects against viruses is | antivirus | a browser | a game | Paint
+@W 30
+C: When something goes wrong with a computer or online, ask for help from a teacher or parent and explain clearly.
+E: "The printer shows a red light and is not printing."
+M: Describe the problem clearly.
+M: Don't hit or force devices.
+M: Report worrying online content.
+X: Whom do you ask for help? >> a teacher or parent
+X: How should you describe a problem? >> clearly
+X: Should you force a stuck CD out? >> No
+Q: If the computer shows an error, you should | ask for help | hit it | unplug everything | hide
+@W 31
+C: An algorithm is a precise list of steps to solve a problem. Algorithms can include decisions (if…then).
+E: If it is raining, take an umbrella; else wear a cap.
+M: Algorithms are step-by-step.
+M: Steps must be clear and in order.
+M: Decisions use IF … THEN … ELSE.
+X: Write an algorithm to make tea (3 steps). >> boil water, add tea, add sugar
+X: Complete: IF hungry THEN … >> eat
+X: Why must steps be clear? >> so the computer (person) can follow exactly
+Q: "If it rains, take an umbrella" is a | decision | loop | file | font
+@W 32
+C: Block coding uses drag-and-drop blocks (like Scratch) to make programs.
+E: "When green flag clicked → move 10 steps → say Hello!"
+M: Blocks snap together like puzzle pieces.
+M: Events start programs (green flag).
+M: Test and improve your code.
+X: Name a block coding program. >> Scratch
+X: What starts a Scratch program? >> clicking the green flag
+X: How are blocks joined? >> they snap together
+Q: Scratch uses | blocks | typed long code only | paint | photos
+@W 33
+C: A loop repeats instructions. It makes code shorter.
+E: Instead of "move, move, move, move", use "repeat 4: move".
+M: A loop repeats steps.
+M: Repeat n times or forever.
+M: Loops make code shorter.
+X: Rewrite "jump, jump, jump" with a loop. >> repeat 3 times: jump
+X: What does a loop do? >> repeats steps
+X: Why use loops? >> to make code shorter
+Q: Repeating instructions in code is a | loop | bug | file | virus
+@W 34
+C: Present an ICT project: show your work, explain tools used and what you learnt.
+E: "I made a digital story about Ngondo with 5 slides, pictures and text."
+M: Show the work.
+M: Explain tools and steps.
+M: Say what you learnt and could improve.
+X: What do you show first? >> the work
+X: Name one thing to explain. >> the tools used
+X: What else should you say? >> what you learnt
+Q: In an ICT presentation we explain | the tools used | our shoe size | the weather | nothing
+@W 35
+C: This year: hardware/software, IPO, storage, OS, files, typing, editing, formatting, photos, internet, safety, viruses, coding and loops.
+E: Ctrl+C copy, Ctrl+V paste, Ctrl+S save; loops repeat.
+M: Input → Process → Output.
+M: Hardware vs software.
+M: SMART online safety.
+X: Is Windows hardware or software? >> software
+X: Shortcut to paste? >> Ctrl+V
+X: What does a loop do? >> repeats instructions
+Q: A flash drive is used for | storage | input | printing | sound

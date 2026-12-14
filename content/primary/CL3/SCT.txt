@@ -1,0 +1,331 @@
+# Class 3 Science and Technology
+@W 1
+C: The skeleton is the frame of bones that supports the body, protects organs and helps movement. An adult has 206 bones.
+E: The skull protects the brain; the ribs protect the heart and lungs.
+M: Skeleton: supports, protects, helps movement.
+M: Skull protects the brain; ribs protect heart and lungs.
+M: An adult has 206 bones.
+X: Which bones protect the brain? >> the skull
+X: Name one function of the skeleton. >> support (or protection, movement)
+X: What protects the heart and lungs? >> the ribs (rib cage)
+Q: The skull protects the | brain | heart | stomach | lungs
+@W 2
+C: Muscles are attached to bones. They contract (shorten) to pull bones and make us move. Joints are where bones meet.
+E: When you bend your arm, the biceps contracts.
+M: Muscles move bones by contracting.
+M: Joints: knee, elbow, shoulder, hip.
+M: Exercise keeps muscles strong.
+X: What do muscles do to move bones? >> contract (pull)
+X: Name a joint. >> knee (or elbow)
+X: Which muscle bends the arm? >> biceps
+Q: The place where two bones meet is a | joint | muscle | vein | skull
+@W 3
+C: Digestion breaks food into small parts the body can use. Food passes from mouth → gullet → stomach → small intestine → large intestine.
+E: Teeth chew, saliva softens, the stomach churns, the small intestine absorbs nutrients.
+M: Mouth: chewing and saliva.
+M: Stomach: churns and digests.
+M: Small intestine: absorbs food into the blood.
+X: Where does digestion begin? >> in the mouth
+X: What absorbs food into the blood? >> the small intestine
+X: What softens food in the mouth? >> saliva
+Q: Food goes from the mouth to the stomach through the | gullet | windpipe | heart | kidney
+@W 4
+C: We breathe in oxygen and breathe out carbon dioxide. Air goes through the nose, windpipe and into the lungs.
+E: Your chest rises when you breathe in and falls when you breathe out.
+M: Breathe in oxygen; breathe out carbon dioxide.
+M: Air path: nose → windpipe → lungs.
+M: Smoking damages the lungs.
+X: Which gas do we breathe in? >> oxygen
+X: Which gas do we breathe out? >> carbon dioxide
+X: Name the organs of breathing. >> lungs
+Q: We breathe out | carbon dioxide | oxygen only | water only | nitrogen only
+@W 5
+C: We have milk teeth (20) and later permanent teeth (32 in adults). Plaque and sugar cause tooth decay.
+E: Brush twice a day with fluoride toothpaste and visit a dentist.
+M: Milk teeth: 20; permanent teeth: 32.
+M: Types: incisors, canines, premolars, molars.
+M: Brush twice daily; reduce sugar.
+X: How many milk teeth do children have? >> 20
+X: How many permanent teeth do adults have? >> 32
+X: Who treats teeth? >> a dentist
+Q: Tooth decay is caused mainly by | sugar and plaque | water | brushing | milk
+@W 6
+C: Personal hygiene keeps the body clean and prevents disease: bathing, hand washing, clean clothes, nails, hair and teeth.
+E: Wash hands with soap for 20 seconds after the toilet.
+M: Wash hands with soap for 20 seconds.
+M: Bath daily; wear clean clothes.
+M: Keep nails short and clean.
+X: How long should we wash our hands? >> 20 seconds
+X: Name two hygiene habits. >> bathing and brushing teeth
+X: Why keep nails short? >> germs hide under long nails
+Q: Hands should be washed | after using the toilet | only on Sundays | never | once a month
+@W 7
+C: Animals are classified into groups: mammals, birds, reptiles, amphibians, fish and insects.
+E: Mammals have hair and feed young with milk (goat). Birds have feathers (hen). Reptiles have scales (snake).
+M: Mammals: hair, milk for young.
+M: Birds: feathers, lay eggs.
+M: Reptiles: scales; amphibians: live in water and on land (frog).
+X: To which group does a frog belong? >> amphibians
+X: Name a mammal. >> goat (or cow, human)
+X: What covers a bird's body? >> feathers
+Q: An animal with feathers is a | bird | mammal | reptile | fish
+@W 8
+C: Insects have 6 legs and 3 body parts (head, thorax, abdomen). Many have wings and antennae.
+E: Bees, ants, mosquitoes, butterflies and grasshoppers are insects. A spider (8 legs) is not.
+M: Insects: 6 legs, 3 body parts.
+M: Body parts: head, thorax, abdomen.
+M: Spiders have 8 legs – not insects.
+X: How many legs does an insect have? >> 6
+X: Name the three body parts. >> head, thorax, abdomen
+X: Is a spider an insect? >> No
+Q: Which is an insect? | butterfly | spider | snail | earthworm
+@W 9
+C: Green plants make their own food in their leaves using sunlight, water, carbon dioxide and chlorophyll (photosynthesis).
+E: A plant in a dark cupboard turns yellow because it cannot make food.
+M: Leaves are the food factories of plants.
+M: Needs: sunlight, water, carbon dioxide, chlorophyll.
+M: Plants give out oxygen.
+X: Where do plants make food? >> in the leaves
+X: What green substance helps? >> chlorophyll
+X: What gas do plants give out? >> oxygen
+Q: Plants make food using | sunlight | darkness | salt | sand
+@W 10
+C: Seeds are spread (dispersed) away from the parent plant by wind, water, animals and explosion.
+E: Wind: kapok seeds. Animals: mango, guava. Water: coconut. Explosion: groundnut-like pods, beans.
+M: Wind: light seeds with hairs or wings.
+M: Animals: eat fruits or carry hooked seeds.
+M: Water: coconut; explosion: bean pods.
+X: How is a coconut dispersed? >> by water
+X: How are mango seeds dispersed? >> by animals
+X: Why are seeds dispersed? >> to avoid overcrowding
+Q: Light seeds with hairs are dispersed by | wind | water | explosion | people only
+@W 11
+C: A food chain shows who eats whom. It starts with a green plant (producer).
+E: Grass → goat → lion. Leaves → caterpillar → bird → hawk.
+M: Food chains start with green plants (producers).
+M: Animals are consumers.
+M: Arrows mean "is eaten by".
+X: In grass → goat → lion, what is the producer? >> grass
+X: What does the arrow mean? >> is eaten by
+X: Make a chain with maize, rat, snake. >> maize → rat → snake
+Q: A food chain always starts with a | green plant | lion | snake | hawk
+@W 13
+C: Good soil and good farming practices give good crops. Loam is best; manure and crop rotation keep soil fertile.
+E: A farmer plants maize one year and beans the next year (crop rotation).
+M: Loam soil is best for crops.
+M: Manure and compost add nutrients.
+M: Crop rotation keeps soil fertile.
+X: What is crop rotation? >> changing crops on the same land each season
+X: How do we add nutrients to soil? >> manure (compost)
+X: Which soil is best for crops? >> loam
+Q: Changing crops each season on the same land is | crop rotation | erosion | weeding | harvesting
+@W 14
+C: Pests damage crops (weevils, locusts, rats, birds). Diseases are caused by germs (blight, rot).
+E: Weevils attack stored maize; cocoa black pod disease rots pods.
+M: Pests: weevils, locusts, rats, birds.
+M: Diseases: blight, rot, black pod.
+M: Control: clean farms, resistant seeds, safe storage.
+X: Name a storage pest. >> weevil
+X: Name a crop disease. >> black pod (or blight)
+X: Name a way to control pests. >> clean farms (or safe storage)
+Q: Weevils attack | stored grains | cows | water | iron
+@W 15
+C: Simple machines make work easier: lever, pulley, wheel and axle, inclined plane, wedge, screw.
+E: A pulley lifts water from a well. A ramp helps push loads into a truck.
+M: Lever: crowbar, see-saw.
+M: Pulley: lifts loads up.
+M: Inclined plane: ramp; wedge: axe.
+X: Which machine lifts water from a well? >> pulley
+X: What simple machine is a ramp? >> inclined plane
+X: Name a wedge. >> axe (or knife)
+Q: A ramp is an | inclined plane | lever | pulley | screw
+@W 16
+C: We can make simple machines from local materials: a pulley from a cotton reel, a lever from a ruler and pencil.
+E: Ruler on a pencil (fulcrum), push one end down to lift a book on the other.
+M: Use local materials.
+M: Test your machine.
+M: Moving the fulcrum changes the effort needed.
+X: What is the pencil in the ruler lever? >> the fulcrum
+X: What could make a pulley wheel? >> a cotton reel
+X: Why test the machine? >> to see if it works
+Q: In a lever, the point it turns on is the | fulcrum | load | effort | rope
+@W 17
+C: Materials are chosen for their properties: wood (strong, easy to cut), metal (strong, conducts heat), glass (transparent), plastic (waterproof, light).
+E: Pots are metal because metal conducts heat. Windows are glass because we can see through.
+M: Metal conducts heat and electricity.
+M: Glass is transparent.
+M: Plastic is light and waterproof.
+X: Why are pots made of metal? >> metal conducts heat
+X: Why are windows made of glass? >> it is transparent
+X: Name a waterproof material. >> plastic
+Q: Cooking pots are made of metal because metal | conducts heat | is transparent | is soft | is light
+@W 18
+C: Recycling turns waste into new products. We reduce, reuse and recycle to protect the environment.
+E: Plastic bottles are recycled into new products; paper into new paper.
+M: Reduce: use less.
+M: Reuse: use again.
+M: Recycle: make new things from waste.
+X: What are the three Rs? >> reduce, reuse, recycle
+X: Give an example of reuse. >> using a bottle to store water
+X: What can paper be recycled into? >> new paper
+Q: Making new paper from old paper is | recycling | burning | reducing | wasting
+@W 19
+C: Forces make things start moving, stop, speed up, slow down or change direction. Gravity pulls things down.
+E: A mango falls from a tree because of gravity.
+M: Forces: pushes and pulls.
+M: Gravity pulls objects towards the earth.
+M: Forces change speed and direction.
+X: Why do mangoes fall down? >> gravity
+X: Name two effects of forces. >> start and stop movement
+X: Is gravity a push or pull? >> a pull
+Q: The force that pulls things down is | gravity | friction | magnetism | wind
+@W 20
+C: Friction is a force that acts when surfaces rub. It slows motion and produces heat. It can be useful or a nuisance.
+E: Useful: brakes, shoe grip. Nuisance: wears out tyres. Oil reduces friction.
+M: Friction slows moving objects.
+M: Useful: walking, brakes.
+M: Reduce friction with oil or grease.
+X: Name one use of friction. >> brakes (or walking)
+X: How do we reduce friction? >> use oil or grease
+X: What does friction produce? >> heat
+Q: Oil on a bicycle chain | reduces friction | increases friction | stops the bike | adds weight
+@W 21
+C: Communicable diseases spread from person to person: malaria (mosquito), cholera (dirty water), tuberculosis (air), measles (air), HIV (blood and body fluids).
+E: Coughing without covering the mouth spreads TB and colds.
+M: Malaria – mosquitoes.
+M: Cholera, typhoid – dirty water/food.
+M: TB, measles, colds – through the air.
+X: How does TB spread? >> through the air (coughing)
+X: How does cholera spread? >> dirty water and food
+X: Name a disease spread by mosquitoes. >> malaria
+Q: Tuberculosis spreads mainly through | the air | mosquitoes | food only | sunlight
+@W 22
+C: We prevent diseases by hygiene, clean water, nets, and vaccination. Vaccines train the body to fight germs.
+E: Children are vaccinated against polio, measles, tuberculosis (BCG) and others.
+M: Vaccination protects against disease.
+M: Sleep under treated nets.
+M: Drink clean water; wash hands.
+X: What does a vaccine do? >> trains the body to fight germs
+X: Name a disease prevented by vaccination. >> polio (or measles)
+X: How do we prevent malaria? >> treated mosquito nets
+Q: BCG vaccine protects against | tuberculosis | malaria | cholera | toothache
+@W 23
+C: Nutrition: we need carbohydrates, proteins, fats, vitamins, minerals and water. Lack of good food causes deficiency diseases.
+E: Kwashiorkor is caused by lack of protein. Rickets by lack of vitamin D/calcium.
+M: Kwashiorkor – lack of protein.
+M: Night blindness – lack of vitamin A.
+M: Scurvy – lack of vitamin C.
+X: Which disease is caused by lack of protein? >> kwashiorkor
+X: Lack of vitamin C causes? >> scurvy
+X: Name a food rich in vitamin A. >> carrots (or palm oil, mango)
+Q: Kwashiorkor is caused by lack of | protein | water | sugar | salt
+@W 25
+C: Clean water is safe to drink. We make water safe by boiling, filtering, or adding water-treatment tablets or chlorine.
+E: Boil water for at least one minute (rolling boil), cool and store covered.
+M: Boil, filter or treat water.
+M: Store water in clean, covered containers.
+M: Protect water sources from dirt.
+X: Name three ways to make water safe. >> boiling, filtering, treating
+X: How should we store water? >> in clean, covered containers
+X: Why protect water sources? >> to prevent disease
+Q: The safest way to make water safe at home is | boiling | adding sugar | leaving it open | adding salt
+@W 26
+C: Energy makes things work. Forms: heat, light, sound, electrical, movement (kinetic), chemical (in food and fuel).
+E: Food gives chemical energy; a torch changes chemical energy in batteries to light.
+M: Forms: heat, light, sound, electrical, kinetic, chemical.
+M: Energy changes from one form to another.
+M: The sun is our main source of energy.
+X: What form of energy is in food? >> chemical energy
+X: What does a torch change chemical energy into? >> light
+X: What is our main source of energy? >> the sun
+Q: A moving car has | kinetic energy | no energy | only sound | only light
+@W 27
+C: Light travels in straight lines. Opaque objects block light and form shadows; transparent objects let light through.
+E: Wood is opaque; clear glass is transparent; tracing paper is translucent.
+M: Transparent: let all light through (glass).
+M: Translucent: let some light through.
+M: Opaque: block light (wood) – shadows form.
+X: Is wood transparent or opaque? >> opaque
+X: Name a transparent material. >> glass
+X: Why do shadows form? >> opaque objects block light
+Q: Clear glass is | transparent | opaque | translucent | dark
+@W 28
+C: Sound is made by vibrations and travels through solids, liquids and gases. It cannot travel in a vacuum.
+E: Put your ear on the desk and tap: you hear sound through the wood.
+M: Sound comes from vibrations.
+M: Sound travels through solids, liquids and air.
+M: Sound cannot travel in a vacuum.
+X: Can sound travel through water? >> Yes
+X: Can sound travel in space (vacuum)? >> No
+X: What makes sound? >> vibrations
+Q: Sound cannot travel through | a vacuum | water | wood | air
+@W 29
+C: A simple circuit needs a source (battery), wires, a bulb and a switch. Current flows only in a complete (closed) circuit.
+E: Connect a battery, wire, bulb and switch in a loop: switch on → bulb lights.
+M: Circuit parts: battery, wires, bulb, switch.
+M: Closed circuit → current flows.
+M: Open circuit → no current.
+X: What provides energy in a circuit? >> the battery
+X: What does a switch do? >> opens or closes the circuit
+X: Why does a bulb not light in an open circuit? >> current cannot flow
+Q: A bulb lights only when the circuit is | closed | open | broken | wet
+@W 30
+C: Electricity can kill. Follow safety rules: no wet hands, no overloaded sockets, never touch fallen wires.
+E: If someone is shocked, switch off the power first, do not touch them with bare hands.
+M: Never touch electricity with wet hands.
+M: Never touch fallen wires.
+M: Switch off power before helping a shocked person.
+X: What must you do first if someone is shocked? >> switch off the power
+X: Should you touch fallen wires? >> No
+X: Why not overload sockets? >> it can cause fire
+Q: To help a person getting an electric shock, first | switch off the power | pull them with bare hands | pour water | shout only
+@W 31
+C: An investigation: question → prediction → fair test → observation → conclusion.
+E: Does salt dissolve faster in hot or cold water? Use the same amount of salt and water; change only the temperature.
+M: Change only one variable.
+M: Keep everything else the same.
+M: Repeat to check results.
+X: In the salt test, what do we change? >> the water temperature
+X: What must stay the same? >> amount of salt and water
+X: Why repeat a test? >> to check results
+Q: In a fair test you change | one thing | everything | nothing | two things
+@W 32
+C: Data from investigations are recorded in tables and shown as bar graphs or pictures.
+E: Table: Day 1 – 2 cm; Day 2 – 3 cm; Day 3 – 5 cm (bean plant height).
+M: Record data in a table.
+M: Use units (cm, °C, minutes).
+M: Show data in a graph.
+X: Why use units? >> so measurements are clear
+X: Name a way to show data. >> bar graph (or table)
+X: Day 1 2 cm, Day 3 5 cm. Growth? >> 3 cm
+Q: Results are best recorded in a | table | song | story | prayer
+@W 33
+C: At a science fair we display and explain an investigation with a poster or model.
+E: Poster: Question, What we did, What we found, What we learnt.
+M: Show question, method, results, conclusion.
+M: Use clear drawings or models.
+M: Answer visitors' questions.
+X: Name the four parts of a science poster. >> question, method, results, conclusion
+X: What can help explain? >> models or drawings
+X: How should you answer visitors? >> clearly and politely
+Q: A science fair poster shows the | results of an investigation | price list | football scores | menu
+@W 34
+C: Practice questions revise the body, plants, animals, materials, forces, health, energy, light, sound and electricity.
+E: Q: How many legs does an insect have? A: 6.
+M: Read each question carefully.
+M: Use science vocabulary.
+M: Check your answers.
+X: Which organ absorbs digested food? >> small intestine
+X: What does a vaccine do? >> protects against disease
+X: Name a transparent material. >> glass
+Q: Plants make food in their | leaves | roots | flowers | seeds
+@W 35
+C: This year we studied the skeleton, digestion, breathing, animal groups, photosynthesis, food chains, machines, diseases, energy, light, sound and circuits.
+E: Grass → goat → lion. Battery + wire + bulb + switch = circuit.
+M: Insects: 6 legs, 3 body parts.
+M: Photosynthesis: sunlight, water, CO₂, chlorophyll.
+M: Closed circuit = current flows.
+X: Name the producer in grass → cow → man. >> grass
+X: How many bones in an adult? >> 206
+X: How does TB spread? >> through the air
+Q: Which is a mammal? | goat | frog | snake | hen
