@@ -1,5 +1,5 @@
 <?php
-// Copied to config.php by the deploy workflow, with values from GitHub secrets.
+// admin.php writes config.php on first setup (or the optional deploy workflow does).
 // Never commit a real config.php.
 return [
     'db_host' => 'localhost',

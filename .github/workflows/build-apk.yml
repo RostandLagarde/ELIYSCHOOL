@@ -41,6 +41,9 @@ jobs:
           mkdir -p out
           cp app/build/outputs/apk/release/*.apk out/ELIYSCHOOL-${{ github.run_number }}.apk
 
+      - name: Package server for cPanel
+        run: tools/make_server_package.sh build/curriculum.json out/ELIYSCHOOL-${{ github.run_number }}.apk out/ELIYSCHOOL-server-${{ github.run_number }}.zip
+
       - uses: actions/upload-artifact@v4
         with:
           name: ELIYSCHOOL-apk
@@ -51,7 +54,9 @@ jobs:
         with:
           tag_name: build-${{ github.run_number }}
           name: ELIYSCHOOL build ${{ github.run_number }}
-          files: out/*.apk
+          files: |
+            out/*.apk
+            out/*.zip
 
       - name: Deploy website, API and curriculum to cPanel
         env:
