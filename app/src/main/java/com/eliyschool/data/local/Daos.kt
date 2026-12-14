@@ -35,6 +35,24 @@ interface CurriculumDao {
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertLessons(lessons: List<LessonEntity>)
 
+    @Query("SELECT * FROM lessons WHERE id = :lessonId LIMIT 1")
+    suspend fun getLessonOnce(lessonId: String): LessonEntity?
+
+    @Query("SELECT * FROM lessons WHERE subjectId = :subjectId")
+    suspend fun getLessonsForSubjectOnce(subjectId: String): List<LessonEntity>
+
+    @Query("SELECT * FROM lessons")
+    suspend fun getAllLessonsOnce(): List<LessonEntity>
+
+    @Query("DELETE FROM lessons WHERE id IN (:ids)")
+    suspend fun deleteLessons(ids: List<String>)
+
+    @Query("SELECT id FROM subjects")
+    suspend fun getSubjectIds(): List<String>
+
+    @Query("DELETE FROM subjects WHERE id IN (:ids)")
+    suspend fun deleteSubjects(ids: List<String>)
+
     @Query("SELECT * FROM quiz_questions WHERE subjectId = :subjectId")
     fun getQuestionsForSubject(subjectId: String): Flow<List<QuizQuestionEntity>>
 

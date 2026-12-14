@@ -196,7 +196,9 @@ def shuffle(opts, correct, key):
     return [opts[i] for i in order], order.index(correct)
 
 def main():
+    # build_content.py <content dir> <full json for the server> [<index json for the app>]
     src, out = sys.argv[1], sys.argv[2]
+    out_index = sys.argv[3] if len(sys.argv) > 3 else None
     S, L, Q, plevels = build_primary(src)
     for f in sorted(glob.glob(os.path.join(src, "*.txt"))):
         s, l, q = parse(f)
@@ -219,6 +221,17 @@ def main():
                     yearLabel=x["year"], questionText=x["t"], options="|||".join(x["o"]), correctIndex=x["a"],
                     stepByStepSolution="\n".join(x["s"]), examinerTip=x["tip"], difficulty=x["diff"]) for x in Q],
     }
+    for l in data["lessons"]:
+        opts = [o for o in l["practiceOptions"].split("|||") if o.strip()]
+        if len(opts) < 2 or not 0 <= l["practiceCorrectIndex"] < len(opts): sys.exit(f"bad practice question in {l['id']}")
+        l["hash"] = hashlib.sha1(json.dumps(l, ensure_ascii=False, sort_keys=True).encode("utf-8")).hexdigest()
+    for q in data["questions"]:
+        opts = [o for o in q["options"].split("|||") if o.strip()]
+        if len(opts) < 2 or not 0 <= q["correctIndex"] < len(opts): sys.exit(f"bad answer index in {q['id']}")
+    if out_index:
+        index = {"subjects": data["subjects"],
+                 "lessons": [{k: l[k] for k in ("id", "subjectId", "orderIndex", "title", "durationMinutes", "hash")} for l in data["lessons"]]}
+        with open(out_index, "w", encoding="utf-8") as fh: json.dump(index, fh, ensure_ascii=False, separators=(",", ":"))
     no_l = [s["id"] for s in S if not any(l["subjectId"] == s["id"] for l in L)]
     no_q = [s["id"] for s in S if not any(q["subjectId"] == s["id"] for q in Q)]
     with open(out, "w", encoding="utf-8") as fh: json.dump(data, fh, ensure_ascii=False, separators=(",", ":"))

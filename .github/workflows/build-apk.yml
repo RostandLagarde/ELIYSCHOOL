@@ -26,7 +26,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
 
       - name: Compile curriculum content
-        run: python3 tools/build_content.py content app/src/main/assets/curriculum.json
+        run: python3 tools/build_content.py content build/curriculum.json app/src/main/assets/curriculum_index.json
 
       - name: Unit tests
         run: |
@@ -69,7 +69,7 @@ jobs:
             exit 0
           fi
           sudo apt-get install -y -qq lftp > /dev/null
-          cp app/src/main/assets/curriculum.json server/public/data/curriculum.json
+          cp build/curriculum.json server/public/data/curriculum.json
           cp out/*.apk server/public/downloads/ELIYSCHOOL.apk
           python3 tools/write_server_config.py server/public/lib/config.sample.php server/public/lib/config.php
           # FTP over TLS with certificate checking. If the check fails, set FTP_SERVER to the host name on cPanel's certificate.

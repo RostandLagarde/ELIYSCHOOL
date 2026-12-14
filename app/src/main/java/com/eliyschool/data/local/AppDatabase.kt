@@ -15,7 +15,7 @@ import androidx.room.RoomDatabase
         EarnedBadgeEntity::class,
         StudyGroupMessageEntity::class
     ],
-    version = 3,
+    version = 4,
     exportSchema = false
 )
 abstract class AppDatabase : RoomDatabase() {

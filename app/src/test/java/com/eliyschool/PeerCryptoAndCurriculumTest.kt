@@ -61,32 +61,42 @@ class PeerCryptoAndCurriculumTest {
     }
 
     @Test
-    fun `bundled curriculum covers all 13 class levels with lessons and questions`() {
+    fun `bundled curriculum index covers all 13 class levels with lesson titles`() {
         val context = ApplicationProvider.getApplicationContext<Context>()
         val json = context.assets.open(CurriculumSeeder.ASSET_NAME).bufferedReader().use { it.readText() }
-        val bundle = CurriculumSeeder.parse(json)
+        val index = CurriculumSeeder.parse(json)
 
-        val coveredLevels = bundle.subjects.map { it.classLevel }.toSet()
+        val coveredLevels = index.subjects.map { it.classLevel }.toSet()
         for (level in ClassLevel.entries) {
             assertTrue("Missing subjects for ${level.displayName}", level.name in coveredLevels)
         }
-        for (subject in bundle.subjects) {
-            assertTrue("No lessons for ${subject.id}", bundle.lessons.any { it.subjectId == subject.id })
-            assertTrue("No questions for ${subject.id}", bundle.questions.any { it.subjectId == subject.id })
+        for (subject in index.subjects) {
+            assertTrue("No lessons for ${subject.id}", index.lessons.any { it.subjectId == subject.id })
         }
-        for (lesson in bundle.lessons) {
-            assertTrue("Bad practice answer in ${lesson.id}", lesson.practiceCorrectIndex in lesson.optionsList().indices)
+        // The index only carries titles: lesson text is downloaded from the server when opened.
+        for (lesson in index.lessons) {
+            assertTrue("No server hash for ${lesson.id}", lesson.contentHash.length == 40)
+            assertFalse("Index lesson ${lesson.id} should not be marked downloaded", lesson.downloaded)
+            assertFalse("Index lesson ${lesson.id} should not carry text", lesson.hasContent())
         }
-        for (q in bundle.questions) {
-            assertTrue("Bad answer index in ${q.id}", q.correctIndex in q.optionsList().indices)
-        }
-        assertNotNull(bundle.subjects.find { it.classLevel == ClassLevel.UPPER_SIXTH.name })
-        // Primary lessons from the MINEDUB scheme carry points to memorise and an exercise with answers.
-        val class1 = bundle.subjects.filter { it.classLevel == ClassLevel.CLASS_1.name }.map { it.id }.toSet()
+        assertNotNull(index.subjects.find { it.classLevel == ClassLevel.UPPER_SIXTH.name })
+        val class1 = index.subjects.filter { it.classLevel == ClassLevel.CLASS_1.name }
         assertEquals(10, class1.size)
-        bundle.lessons.filter { it.subjectId in class1 }.forEach { lesson ->
-            assertTrue("No memorise points in ${lesson.id}", lesson.memoriseList().isNotEmpty())
-            assertTrue("No exercise in ${lesson.id}", lesson.exerciseList().all { it.second.isNotBlank() } && lesson.exerciseList().isNotEmpty())
-        }
+    }
+
+    @Test
+    fun `a downloaded lesson from the server parses with its exercise`() {
+        val json = org.json.JSONObject(
+            """{"id":"c1_eng_w01","subjectId":"c1_eng","orderIndex":1,"title":"Greetings","durationMinutes":45,
+            "objectives":"I can greet.","conceptBody":"We greet people.","workedExample":"Good morning.",
+            "keyTakeaways":"Week 1","mustMemorise":"Say please.","exercise":"What do you say?|||Good morning.",
+            "practicePrompt":"In the evening we say","practiceOptions":"Good evening|||Good morning",
+            "practiceCorrectIndex":0,"practiceExplanation":"","xpReward":35,"hash":"0123456789012345678901234567890123456789"}"""
+        )
+        val lesson = CurriculumSeeder.parseLesson(json)
+        assertTrue(lesson.downloaded)
+        assertTrue(lesson.hasContent())
+        assertEquals(listOf("What do you say?" to "Good morning."), lesson.exerciseList())
+        assertEquals("0123456789012345678901234567890123456789", lesson.contentHash)
     }
 }

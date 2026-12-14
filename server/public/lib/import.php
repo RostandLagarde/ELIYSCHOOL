@@ -55,7 +55,7 @@ function run_import(): array {
     $changed = 0;
     foreach ($data['lessons'] as $l) {
         $body = json_encode($l, JSON_UNESCAPED_UNICODE);
-        $hash = sha1($body);
+        $hash = isset($l['hash']) && is_string($l['hash']) && $l['hash'] !== '' ? substr($l['hash'], 0, 40) : sha1($body);
         $summary = json_encode([
             'id' => $l['id'], 'subjectId' => $l['subjectId'], 'orderIndex' => $l['orderIndex'],
             'title' => $l['title'], 'durationMinutes' => $l['durationMinutes'] ?? 40,

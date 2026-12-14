@@ -10,11 +10,16 @@ import com.eliyschool.data.local.QuizQuestionEntity
 import com.eliyschool.data.local.StudyGroupMessageEntity
 import com.eliyschool.data.local.SubjectEntity
 import com.eliyschool.data.preferences.UserPreferencesRepository
+import com.eliyschool.data.remote.ApiClient
+import com.eliyschool.data.seed.CurriculumSeeder
+import com.eliyschool.data.seed.CurriculumSeeder.map
+import androidx.room.withTransaction
 import kotlinx.coroutines.flow.Flow
 
 class CurriculumRepository(
     private val db: AppDatabase,
-    private val prefsRepo: UserPreferencesRepository
+    private val prefsRepo: UserPreferencesRepository,
+    private val api: ApiClient = ApiClient()
 ) {
     private val curriculumDao = db.curriculumDao()
     private val progressDao = db.progressDao()
@@ -47,6 +52,60 @@ class CurriculumRepository(
 
     suspend fun getQuestionsForSubjectOnce(subjectId: String): List<QuizQuestionEntity> =
         curriculumDao.getQuestionsForSubjectOnce(subjectId)
+
+    // ------------------------------------------------------------ online curriculum
+
+    /** Refreshes the list of levels and subjects from the server. Returns false when offline. */
+    suspend fun refreshCatalog(): Boolean = runCatching {
+        val res = api.get("catalog")
+        val subjects = res.getJSONArray("subjects").map(CurriculumSeeder::parseSubject)
+        if (subjects.isNotEmpty()) {
+            db.curriculumDao().insertSubjects(subjects)
+        }
+        true
+    }.getOrDefault(false)
+
+    /** Refreshes the lesson titles of one subject. Returns false when offline. */
+    suspend fun refreshSubject(subjectId: String): Boolean = runCatching {
+        val res = api.get("subjects/" + java.net.URLEncoder.encode(subjectId, "UTF-8"))
+        val headers = res.getJSONArray("lessons").map(CurriculumSeeder::parseLesson).map { it.copy(downloaded = false) }
+        CurriculumSeeder.applyIndex(db, emptyList(), headers, removeMissing = true, onlySubjectId = subjectId)
+        true
+    }.getOrDefault(false)
+
+    /**
+     * Makes sure the lesson's latest content is on the phone, downloading it if needed.
+     * Returns true when the lesson can be read (latest or an older copy).
+     */
+    suspend fun ensureLessonDownloaded(lessonId: String): Boolean {
+        val dao = db.curriculumDao()
+        val local = dao.getLessonOnce(lessonId)
+        if (local != null && local.downloaded && local.hasContent()) return true
+        val ok = runCatching {
+            val res = api.get("lessons/" + java.net.URLEncoder.encode(lessonId, "UTF-8"))
+            val lesson = CurriculumSeeder.parseLesson(res.getJSONObject("lesson")).copy(downloaded = true)
+            val questions = res.optJSONArray("questions")?.map(CurriculumSeeder::parseQuestion) ?: emptyList()
+            db.withTransaction {
+                dao.insertLessons(listOf(lesson))
+                if (questions.isNotEmpty()) dao.insertQuestions(questions)
+            }
+            true
+        }.getOrDefault(false)
+        return ok || (local?.hasContent() == true)
+    }
+
+    /** Downloads every lesson and question of a subject for offline study. */
+    suspend fun downloadSubject(subjectId: String): Boolean = runCatching {
+        val dao = db.curriculumDao()
+        val res = api.get("subjects/" + java.net.URLEncoder.encode(subjectId, "UTF-8") + "/bundle")
+        val lessons = res.getJSONArray("lessons").map(CurriculumSeeder::parseLesson).map { it.copy(downloaded = true) }
+        val questions = res.optJSONArray("questions")?.map(CurriculumSeeder::parseQuestion) ?: emptyList()
+        db.withTransaction {
+            dao.insertLessons(lessons)
+            if (questions.isNotEmpty()) dao.insertQuestions(questions)
+        }
+        true
+    }.getOrDefault(false)
 
     fun getAllLessonProgress(): Flow<List<LessonProgressEntity>> = progressDao.getAllLessonProgress()
 

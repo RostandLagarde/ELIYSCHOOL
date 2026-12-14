@@ -25,6 +25,8 @@ import androidx.compose.material.icons.automirrored.rounded.ArrowBack
 import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.ExpandLess
 import androidx.compose.material.icons.rounded.ExpandMore
+import androidx.compose.material.icons.rounded.CloudDone
+import androidx.compose.material.icons.rounded.CloudDownload
 import androidx.compose.material.icons.rounded.Lightbulb
 import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.Quiz
@@ -32,6 +34,7 @@ import androidx.compose.material.icons.rounded.Schedule
 import androidx.compose.material.icons.rounded.Timer
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -65,6 +68,7 @@ import com.eliyschool.data.local.SubjectEntity
 import com.eliyschool.ui.components.VibrantCard
 import com.eliyschool.ui.components.subjectIconFor
 import com.eliyschool.ui.theme.LocalKamerColors
+import com.eliyschool.ui.viewmodel.DownloadStatus
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -76,7 +80,9 @@ fun SubjectDetailScreen(
     onBack: () -> Unit,
     onOpenLesson: (LessonEntity) -> Unit,
     onStartSubjectQuiz: () -> Unit,
-    onStartTimedMock: () -> Unit
+    onStartTimedMock: () -> Unit,
+    downloadStatus: DownloadStatus? = null,
+    onDownloadAll: () -> Unit = {}
 ) {
     val accent = Color(subject.colorHex)
     val extra = LocalKamerColors.current
@@ -211,10 +217,51 @@ fun SubjectDetailScreen(
                     }
                 }
 
+                // Offline download status for this subject
+                item {
+                    val offline = lessons.count { it.downloaded }
+                    VibrantCard(modifier = Modifier.fillMaxWidth()) {
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(12.dp)
+                        ) {
+                            Icon(
+                                if (offline == lessons.size && lessons.isNotEmpty()) Icons.Rounded.CloudDone else Icons.Rounded.CloudDownload,
+                                contentDescription = null,
+                                tint = accent
+                            )
+                            Column(modifier = Modifier.weight(1f)) {
+                                Text(
+                                    text = "$offline of ${lessons.size} lessons saved on this phone",
+                                    style = MaterialTheme.typography.titleSmall,
+                                    color = MaterialTheme.colorScheme.onSurface
+                                )
+                                Text(
+                                    text = when (downloadStatus) {
+                                        DownloadStatus.LOADING -> "Downloading…"
+                                        DownloadStatus.FAILED -> "Download failed. Check your internet connection."
+                                        else -> "Lessons download when you open them. Save them all to study offline."
+                                    },
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                                )
+                            }
+                            if (downloadStatus == DownloadStatus.LOADING) {
+                                CircularProgressIndicator(modifier = Modifier.size(24.dp), strokeWidth = 2.dp)
+                            } else if (offline < lessons.size) {
+                                TextButton(
+                                    onClick = onDownloadAll,
+                                    modifier = Modifier.testTag("download_subject_button")
+                                ) { Text("Save all") }
+                            }
+                        }
+                    }
+                }
+
                 // Lessons List Header
                 item {
                     Text(
-                        text = "Interactive Offline Lessons (${lessons.size})",
+                        text = "Lessons (${lessons.size})",
                         style = MaterialTheme.typography.headlineSmall,
                         color = MaterialTheme.colorScheme.onBackground
                     )

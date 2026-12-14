@@ -58,8 +58,14 @@ data class LessonEntity(
     val practiceOptions: String,
     val practiceCorrectIndex: Int,
     val practiceExplanation: String,
-    val xpReward: Int = 35
+    val xpReward: Int = 35,
+    /** Server version of this lesson's content (sha1). */
+    val contentHash: String = "",
+    /** True when the full lesson for [contentHash] is stored on the phone. */
+    val downloaded: Boolean = false
 ) {
+    /** The lesson text is on the phone (possibly an older version) and can be read offline. */
+    fun hasContent(): Boolean = conceptBody.isNotBlank()
     fun optionsList(): List<String> = practiceOptions.split("|||").filter { it.isNotBlank() }
     fun objectivesList(): List<String> = objectives.split("\n").filter { it.isNotBlank() }
     fun takeawaysList(): List<String> = keyTakeaways.split("\n").filter { it.isNotBlank() }

@@ -50,6 +50,8 @@ data class ActiveQuizState(
         }
 }
 
+enum class DownloadStatus { LOADING, FAILED, DONE }
+
 class KamerViewModel(
     private val container: AppContainer
 ) : ViewModel() {
@@ -96,6 +98,14 @@ class KamerViewModel(
 
     val p2pState: StateFlow<P2pUiState> = p2pManager.state
 
+    private val _lessonDownloads = MutableStateFlow<Map<String, DownloadStatus>>(emptyMap())
+    /** Download state of lessons being fetched from the server, by lesson id. */
+    val lessonDownloads: StateFlow<Map<String, DownloadStatus>> = _lessonDownloads.asStateFlow()
+
+    private val _subjectDownloads = MutableStateFlow<Map<String, DownloadStatus>>(emptyMap())
+    /** State of "download whole subject" requests, by subject id. */
+    val subjectDownloads: StateFlow<Map<String, DownloadStatus>> = _subjectDownloads.asStateFlow()
+
     private val _activeQuiz = MutableStateFlow<ActiveQuizState?>(null)
     val activeQuiz: StateFlow<ActiveQuizState?> = _activeQuiz.asStateFlow()
     private var timerJob: Job? = null
@@ -105,6 +115,32 @@ class KamerViewModel(
             container.initializeOfflineData()
             p2pManager.refreshLocalNetworkInfo()
             _isReady.value = true
+            repo.refreshCatalog()
+        }
+    }
+
+    /** Called when a lesson is opened: downloads it if it is not on the phone yet. */
+    fun openLesson(lessonId: String) {
+        if (_lessonDownloads.value[lessonId] == DownloadStatus.LOADING) return
+        _lessonDownloads.update { it + (lessonId to DownloadStatus.LOADING) }
+        viewModelScope.launch {
+            val ok = repo.ensureLessonDownloaded(lessonId)
+            _lessonDownloads.update { it + (lessonId to if (ok) DownloadStatus.DONE else DownloadStatus.FAILED) }
+        }
+    }
+
+    /** Called when a subject is opened: refreshes its lesson list from the server when online. */
+    fun refreshSubject(subjectId: String) {
+        viewModelScope.launch { repo.refreshSubject(subjectId) }
+    }
+
+    /** Downloads every lesson of a subject so it can be studied offline. */
+    fun downloadSubject(subjectId: String) {
+        if (_subjectDownloads.value[subjectId] == DownloadStatus.LOADING) return
+        _subjectDownloads.update { it + (subjectId to DownloadStatus.LOADING) }
+        viewModelScope.launch {
+            val ok = repo.downloadSubject(subjectId)
+            _subjectDownloads.update { it + (subjectId to if (ok) DownloadStatus.DONE else DownloadStatus.FAILED) }
         }
     }
 

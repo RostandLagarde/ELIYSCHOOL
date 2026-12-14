@@ -47,6 +47,7 @@ import androidx.navigation.navArgument
 import com.eliyschool.data.local.ClassLevel
 import com.eliyschool.ui.screens.ExamPrepHubScreen
 import com.eliyschool.ui.screens.LearnHomeScreen
+import com.eliyschool.ui.screens.LessonDownloadScreen
 import com.eliyschool.ui.screens.LessonReaderScreen
 import com.eliyschool.ui.screens.OnboardingScreen
 import com.eliyschool.ui.screens.ProgressProfileScreen
@@ -54,6 +55,7 @@ import com.eliyschool.ui.screens.QuizAndMockScreen
 import com.eliyschool.ui.screens.StudyGroupScreen
 import com.eliyschool.ui.screens.SubjectDetailScreen
 import com.eliyschool.ui.theme.EliySchoolTheme
+import com.eliyschool.ui.viewmodel.DownloadStatus
 import com.eliyschool.ui.viewmodel.KamerViewModel
 
 object Routes {
@@ -314,6 +316,8 @@ fun KamerApp(
                             arguments = listOf(navArgument("subjectId") { type = NavType.StringType })
                         ) { entry ->
                             val subjectId = Uri.decode(entry.arguments?.getString("subjectId") ?: "")
+                            LaunchedEffect(subjectId) { viewModel.refreshSubject(subjectId) }
+                            val subjectDownloads by viewModel.subjectDownloads.collectAsStateWithLifecycle()
                             val subject by viewModel.getSubjectFlow(subjectId).collectAsStateWithLifecycle(initialValue = null)
                             val lessons by viewModel.getLessonsForSubject(subjectId).collectAsStateWithLifecycle(initialValue = emptyList())
                             val questions by viewModel.getQuestionsForSubject(subjectId).collectAsStateWithLifecycle(initialValue = emptyList())
@@ -348,7 +352,9 @@ fun KamerApp(
                                             durationMinutes = 10
                                         )
                                         navController.navigate(Routes.QUIZ_RUNNER)
-                                    }
+                                    },
+                                    downloadStatus = subjectDownloads[subj.id],
+                                    onDownloadAll = { viewModel.downloadSubject(subj.id) }
                                 )
                             }
                         }
@@ -359,9 +365,18 @@ fun KamerApp(
                         ) { entry ->
                             val lessonId = Uri.decode(entry.arguments?.getString("lessonId") ?: "")
                             val lesson by viewModel.getLessonFlow(lessonId).collectAsStateWithLifecycle(initialValue = null)
+                            val lessonDownloads by viewModel.lessonDownloads.collectAsStateWithLifecycle()
+                            LaunchedEffect(lessonId) { viewModel.openLesson(lessonId) }
 
                             val l = lesson
-                            if (l != null) {
+                            if (l == null || !l.hasContent()) {
+                                LessonDownloadScreen(
+                                    title = l?.title ?: "Lesson",
+                                    failed = lessonDownloads[lessonId] == DownloadStatus.FAILED,
+                                    onRetry = { viewModel.openLesson(lessonId) },
+                                    onBack = { navController.popBackStack() }
+                                )
+                            } else {
                                 LessonReaderScreen(
                                     lesson = l,
                                     isAlreadyCompleted = progressMap[l.id]?.completed == true,
