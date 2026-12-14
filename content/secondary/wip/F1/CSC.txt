@@ -1,0 +1,331 @@
+# Form 1 Computer Science
+@W 1
+C: A computer is an electronic machine that accepts data (input), processes it, stores it and gives out information (output). Data are raw facts; information is processed, meaningful data.
+E: Students' marks typed into a computer (data) become a class ranking list (information).
+M: Computer: input → process → output, with storage.
+M: Data = raw facts; information = processed data.
+M: Computers are fast, accurate and store a lot.
+X: Define a computer. >> An electronic machine that accepts, processes, stores and outputs data
+X: Distinguish data and information. >> Data are raw facts; information is processed meaningful data
+X: Give two advantages of computers. >> Speed and accuracy (storage, reliability)
+Q: Processed, meaningful data is called | information | input | hardware | a virus
+@W 2
+C: Computers developed through generations: 1st vacuum tubes, 2nd transistors, 3rd integrated circuits, 4th microprocessors, 5th artificial intelligence. Each generation became smaller, faster, cheaper and more reliable.
+E: ENIAC (1946) used vacuum tubes and filled a room; today a smartphone with a microprocessor is far more powerful.
+M: 1st: vacuum tubes; 2nd: transistors.
+M: 3rd: integrated circuits; 4th: microprocessors.
+M: 5th generation: artificial intelligence.
+X: Which generation used transistors? >> Second generation
+X: What component defines the fourth generation? >> The microprocessor
+X: Give one problem of first-generation computers. >> Very large / overheated / used much power
+Q: Fourth-generation computers use | microprocessors | vacuum tubes | gears | punched holes only
+@W 3
+C: Computers are classified by size and use: supercomputers, mainframes, minicomputers (servers) and microcomputers (desktops, laptops, tablets, smartphones). They can also be analogue, digital or hybrid.
+E: A bank uses a server for accounts; a student uses a laptop for assignments.
+M: By size: super, mainframe, mini, micro.
+M: Microcomputers: desktop, laptop, tablet, phone.
+M: Digital computers work with numbers (0 and 1).
+X: Give two types of microcomputers. >> Desktop and laptop (tablet, smartphone)
+X: What is a server used for? >> Providing services and data to other computers on a network
+X: Which type of computer is the most powerful? >> Supercomputer
+Q: A laptop is a | microcomputer | mainframe | supercomputer | analogue computer
+@W 4
+C: Hardware is the physical parts of a computer. Input devices (keyboard, mouse, scanner, microphone), output devices (monitor, printer, speaker), the CPU (processes instructions) and storage devices.
+E: Typing a letter (keyboard), seeing it on screen (monitor), printing it (printer).
+M: Hardware = parts you can touch.
+M: Input: keyboard, mouse; output: monitor, printer.
+M: CPU = brain of the computer.
+X: Give two input devices. >> Keyboard and mouse (scanner, microphone)
+X: Give two output devices. >> Monitor and printer (speaker)
+X: What does CPU stand for? >> Central Processing Unit
+Q: A printer is an | output device | input device | operating system | storage program
+@W 5
+C: Software is the set of programs that tell hardware what to do. System software (operating systems like Windows, Linux, Android) controls the computer; application software (word processors, browsers, games) does user tasks.
+E: Windows is system software; Microsoft Word is application software.
+M: Software = programs (cannot be touched).
+M: System software runs the computer.
+M: Application software does user tasks.
+X: Give two examples of operating systems. >> Windows and Linux (Android, macOS)
+X: Is a web browser system or application software? >> Application software
+X: Define software. >> Programs that instruct the computer
+Q: Android is an example of | an operating system | hardware | an input device | a printer
+@W 6
+C: Care and safety: sit upright with the screen at eye level, take breaks, use a stabiliser or UPS against power surges, keep food and water away, clean with a dry cloth, and use an antivirus.
+E: A power cut in the middle of work can damage files; a UPS gives time to save and shut down.
+M: Good posture and regular breaks.
+M: Use a UPS/stabiliser for power problems.
+M: Use antivirus; no food or drinks near computers.
+X: What does a UPS do? >> Supplies power for a short time during a cut
+X: Give two rules for computer lab safety. >> No food/drinks; don't touch cables with wet hands
+X: What is a computer virus? >> A harmful program that damages data or spreads
+Q: To protect a computer from voltage changes use a | stabiliser | scanner | speaker | mouse
+@W 7
+C: Booting is starting the computer and loading the operating system. Cold boot = switching on from off; warm boot = restarting. You log in with a user name and password. Always shut down properly through the Start menu.
+E: Pressing the power button is a cold boot; clicking Restart is a warm boot.
+M: Booting loads the operating system.
+M: Cold boot from off; warm boot = restart.
+M: Shut down properly to avoid damage.
+X: Define booting. >> Starting the computer and loading the operating system
+X: What is a warm boot? >> Restarting a computer that is already on
+X: Why should you not switch off at the socket? >> It can damage files and the system
+Q: Restarting a running computer is a | warm boot | cold boot | log out | format
+@W 8
+C: The desktop is the first screen after login. It shows icons (small pictures for programs/files), the taskbar, the Start button and windows. Windows can be minimised, maximised, restored and closed.
+E: Double-clicking the "This PC" icon opens a window showing drives.
+M: Icons represent programs and files.
+M: Taskbar shows open programs and the Start button.
+M: Minimise, maximise, close a window.
+X: What is an icon? >> A small picture representing a program or file
+X: Which button makes a window fill the screen? >> Maximise
+X: Where is the Start button? >> On the taskbar
+Q: A small picture on the desktop is a(n) | icon | window | folder only | cursor
+@W 9
+C: Mouse actions: click (select), double-click (open), right-click (menu), drag (move). Keyboard: alphabet, number, function and arrow keys; Enter, Shift, Backspace, Delete, Space bar. Home row keys: ASDF JKL;.
+E: Dragging a file to the Recycle Bin deletes it; Shift + a letter gives a capital.
+M: Double-click opens; right-click shows a menu.
+M: Home row: ASDF JKL;.
+M: Backspace deletes to the left; Delete to the right.
+X: What does a right-click do? >> Opens a shortcut (context) menu
+X: Name the home row keys for the left hand. >> A S D F
+X: Which key gives capital letters? >> Shift (or Caps Lock)
+Q: To open a file you usually | double-click it | right-click it | drag it | press Delete
+@W 10
+C: A file is a named collection of data (a document, picture, song). A folder stores files and other folders. A path shows a file's location, e.g. C:\Documents\Form1\notes.docx. Files have extensions (.docx, .jpg).
+E: Creating a folder "Form 1 Physics" to keep all physics notes organised.
+M: File = data saved with a name.
+M: Folder = container for files.
+M: Path shows where a file is stored.
+X: Distinguish a file and a folder. >> A file holds data; a folder holds files
+X: What is the extension of a Word document? >> .docx
+X: Give the steps to create a folder. >> Right-click → New → Folder → type name → Enter
+Q: A container for files is a | folder | byte | icon | menu
+@W 11
+C: Storage devices keep data: hard disk, solid state drive, flash drive, memory card, CD/DVD, cloud. Storage is measured in bytes: 1 KB = 1024 bytes, 1 MB = 1024 KB, 1 GB = 1024 MB.
+E: Copying class notes onto a 16 GB flash drive to work at home.
+M: Primary storage RAM is temporary; disks are permanent.
+M: 1 GB = 1024 MB.
+M: Save often; keep a backup.
+X: Give two storage devices. >> Flash drive and hard disk (memory card, DVD)
+X: How many MB are in 2 GB? >> 2048 MB
+X: Why keep a backup? >> In case the original is lost or damaged
+Q: A flash drive is a | storage device | output device | program | virus
+@W 13
+C: A word processor (e.g. Microsoft Word, LibreOffice Writer) is used to type, edit, save and print documents. Basic tasks: create new, open, type, save (Ctrl+S), save as, close.
+E: Typing a letter to the principal and saving it as "Letter.docx".
+M: Word processor = program for documents.
+M: Ctrl+S saves; Ctrl+O opens.
+M: "Save As" gives a new name or place.
+X: Name two word processors. >> Microsoft Word and LibreOffice Writer
+X: What shortcut saves a document? >> Ctrl + S
+X: Difference between Save and Save As? >> Save As lets you choose a new name or location
+Q: Microsoft Word is a | word processor | spreadsheet | browser | operating system
+@W 14
+C: Formatting changes how text looks: font type, size and colour, bold (Ctrl+B), italic (Ctrl+I), underline (Ctrl+U), alignment (left, centre, right, justify), line spacing and bullets.
+E: A title in bold, size 16, centred stands out on a notice.
+M: Ctrl+B bold, Ctrl+I italic, Ctrl+U underline.
+M: Alignment: left, centre, right, justify.
+M: Select text before formatting.
+X: Which shortcut makes text bold? >> Ctrl + B
+X: Name four types of alignment. >> Left, centre, right, justify
+X: What must you do before formatting text? >> Select (highlight) it
+Q: Ctrl + I makes text | italic | bold | underlined | bigger
+@W 15
+C: The Insert menu adds objects: tables (rows and columns), pictures, shapes, symbols, page numbers and hyperlinks.
+E: Inserting a 3-column table for a class timetable with Day, Subject and Teacher.
+M: Insert tab adds tables, pictures, shapes.
+M: Tables have rows and columns.
+M: Pictures can be resized and wrapped.
+X: Where do you find the command to add a table? >> Insert tab/menu → Table
+X: A table has 4 rows and 3 columns. How many cells? >> 12
+X: Name two objects you can insert. >> Picture and table (shape, symbol)
+Q: Horizontal lines of cells in a table are | rows | columns | margins | fonts
+@W 16
+C: Page layout sets margins, orientation (portrait or landscape), paper size (A4), columns, headers (top of page) and footers (bottom, often with page numbers).
+E: A wide timetable fits better in landscape orientation.
+M: Portrait = tall; landscape = wide.
+M: Margins are blank spaces round the page.
+M: Header at top, footer at bottom.
+X: Which orientation suits a wide table? >> Landscape
+X: Where are page numbers usually put? >> In the footer (or header)
+X: What is the standard paper size? >> A4
+Q: A page wider than it is tall is in | landscape | portrait | margin | footer
+@W 17
+C: Before printing, use Print Preview to check the layout. Choose the printer, number of copies, pages to print (all, current, range) and paper size. Ctrl+P opens the print dialog.
+E: Printing pages 2–4 only by typing "2-4" in the page range.
+M: Use Print Preview first.
+M: Ctrl+P opens the print dialog.
+M: Choose copies and page range.
+X: Why use Print Preview? >> To check the document before printing and save paper
+X: What shortcut prints? >> Ctrl + P
+X: How do you print 30 copies? >> Set number of copies to 30 in the print dialog
+Q: To see a document as it will print use | Print Preview | Save As | Undo | Copy
+@W 18
+C: A school notice project combines skills: a clear title, date, body text, formatting, a picture or border, and a signature. Plan the layout, type, format, preview and print.
+E: A notice for Sports Day: bold centred title, date, venue, activities in bullets, a sports picture.
+M: Notice: title, date, message, signature.
+M: Use formatting to highlight key information.
+M: Preview before printing.
+X: List four parts of a notice. >> Title, date, body, signature
+X: How can you make the title stand out? >> Bold, bigger font, centred
+X: Why add a picture? >> To attract attention
+Q: The first thing a reader should see on a notice is the | title | footer | margin | page number
+@W 19
+C: The Internet is a worldwide network of connected computers. A network links devices to share data. Services include the World Wide Web, email, chat and online learning. An Internet Service Provider (ISP) gives access, e.g. MTN, Orange, Camtel.
+E: A student downloads lessons on a phone using mobile data from an ISP.
+M: Internet = global network of networks.
+M: ISP provides internet access.
+M: WWW is a collection of websites.
+X: Define the internet. >> A worldwide network of connected computers
+X: Name two ISPs in Cameroon. >> MTN and Orange (Camtel, Nexttel)
+X: Give two uses of the internet. >> Research and email (learning, communication)
+Q: A company that provides internet access is an | ISP | URL | CPU | USB
+@W 20
+C: A web browser displays web pages (Chrome, Firefox, Edge). A URL is a web address, e.g. https://www.example.com. Links (hyperlinks) take you to other pages. Use Back, Forward, Refresh and bookmarks.
+E: Typing a URL in the address bar opens a website; clicking a link opens a new page.
+M: Browser shows web pages.
+M: URL = web address.
+M: Hyperlink jumps to another page.
+X: Name two web browsers. >> Chrome and Firefox (Edge, Opera)
+X: What is a URL? >> The address of a web page
+X: What does "https" show? >> A secure connection
+Q: Chrome is a | web browser | search engine only | virus | spreadsheet
+@W 21
+C: A search engine (Google, Bing) finds web pages using keywords. Use specific keywords, quotation marks for exact phrases, and check that results come from reliable sources.
+E: Searching "Mount Cameroon eruption 2000" gives better results than "mountain".
+M: Search engine finds pages by keyword.
+M: Use specific keywords.
+M: Check the source is reliable.
+X: Name a search engine. >> Google (Bing, Yahoo)
+X: What is a keyword? >> An important word used to search
+X: Why check sources? >> Some websites give false information
+Q: Google is mainly a | search engine | browser | printer | email address
+@W 22
+C: Email sends messages electronically. An address has a user name, @ and a domain (name@gmail.com). Parts: To, Cc, Subject, body, attachment. Folders: inbox, sent, drafts, spam.
+E: Sending homework to a teacher as an attachment with the subject "Form 1 ICT assignment".
+M: Email address: user@domain.
+M: Attachment = file sent with an email.
+M: Inbox holds received messages.
+X: Name the parts of an email address. >> User name, @, domain
+X: What is an attachment? >> A file sent with an email
+X: Which folder stores received mail? >> Inbox
+Q: The symbol in every email address is | @ | # | & | %
+@W 23
+C: Online safety: use strong passwords and keep them secret, don't share personal details, beware of scams and fake messages, don't meet strangers met online, report cyberbullying.
+E: A message saying "You won 1,000,000 FCFA, send your PIN" is a scam.
+M: Keep passwords and PINs secret.
+M: Don't share personal information online.
+M: Report scams and bullying to an adult.
+X: Give two features of a strong password. >> Long and mixes letters, numbers and symbols
+X: What is a scam? >> A trick to steal money or information
+X: What should you do if bullied online? >> Tell a trusted adult and report/block
+Q: A good password is | long with letters, numbers and symbols | your name | 1234 | your birthday
+@W 25
+C: An algorithm is a finite set of clear, ordered steps to solve a problem. Steps run in sequence. Algorithms can be written in plain language, pseudocode or flowcharts.
+E: Algorithm to make tea: boil water, put tea bag in cup, pour water, add sugar, stir.
+M: Algorithm = ordered steps to solve a problem.
+M: Steps must be clear and finite.
+M: Sequence = steps in order.
+X: Define an algorithm. >> A set of ordered steps to solve a problem
+X: Write an algorithm to find the sum of two numbers. >> Start, input A and B, Sum = A + B, output Sum, stop
+X: Give one property of a good algorithm. >> Clear / finite / ordered
+Q: An algorithm is a | set of ordered steps | type of virus | computer part | web page
+@W 26
+C: A flowchart shows an algorithm with symbols: oval (start/stop), parallelogram (input/output), rectangle (process), diamond (decision), arrows (flow).
+E: A diamond asks "Is mark ≥ 50?" with Yes → "Pass" and No → "Fail".
+M: Oval = start/stop.
+M: Parallelogram = input/output; rectangle = process.
+M: Diamond = decision.
+X: Which symbol is used for a decision? >> Diamond
+X: Which symbol shows input/output? >> Parallelogram
+X: What shape starts a flowchart? >> Oval (terminal)
+Q: In a flowchart a rectangle shows a | process | decision | start | input
+@W 27
+C: Block programming (e.g. Scratch) builds programs by snapping blocks together. A sprite is a character; the stage is its background. Blocks: events (when flag clicked), motion, looks, sound.
+E: "When green flag clicked → move 10 steps → say Hello" makes a sprite move and greet.
+M: Scratch uses drag-and-drop blocks.
+M: Sprite = character; stage = background.
+M: Programs start with an event block.
+X: What is a sprite? >> A character or object in Scratch
+X: Which block usually starts a Scratch program? >> When green flag clicked
+X: Give one advantage of block programming. >> Easy, no typing errors
+Q: In Scratch, a character is called a | sprite | stage | loop | variable
+@W 28
+C: A loop repeats instructions. "Repeat 10" runs a fixed number of times; "forever" runs until stopped. Loops make programs shorter. Each repetition is an iteration.
+E: Repeat 4: move 100, turn 90° draws a square.
+M: Loop = repeated instructions.
+M: Repeat n or forever.
+M: Each repetition is an iteration.
+X: What does a loop do? >> Repeats instructions
+X: How many times must "move 100, turn 90" repeat to draw a square? >> 4
+X: Turn angle to draw a triangle with repeat 3? >> 120°
+Q: Each repetition of a loop is an | iteration | algorithm | sprite | error
+@W 29
+C: A condition is a test that is true or false. "If … then … else" chooses which instructions to run. Conditions use comparisons: =, <, >.
+E: If score > 10 then say "You win!" else say "Try again".
+M: Condition = true or false test.
+M: If–then–else chooses a path.
+M: Comparisons: =, <, >.
+X: What is a condition? >> A test that is either true or false
+X: Write an if-statement for passing at 10/20. >> If mark ≥ 10 then "Pass" else "Fail"
+X: Is "7 > 9" true or false? >> False
+Q: "If … then … else" is used to | make decisions | repeat forever | draw images | save files
+@W 30
+C: A mini project combines sequence, loops and conditions to make an animation or game. Plan, build, test and debug (find and fix errors).
+E: A Scratch game where a cat catches falling apples uses forever loops and if-touching conditions.
+M: Plan → build → test → debug.
+M: Debugging = finding and fixing errors.
+M: Use loops and conditions together.
+X: Define debugging. >> Finding and fixing errors in a program
+X: Name the three programming structures. >> Sequence, selection (condition), loop
+X: Why test a program? >> To check it works and find errors
+Q: Finding and fixing errors is | debugging | booting | formatting | browsing
+@W 31
+C: Theory review: computer definition and generations, hardware (input, output, processing, storage), software (system and application), internet, email and safety, algorithms and flowcharts.
+E: A question: "Classify keyboard, monitor, Windows and Word as input, output, system or application."
+M: Hardware vs software.
+M: Input, process, output, storage.
+M: Safety and algorithms.
+X: Classify Windows. >> System software
+X: Classify a scanner. >> Input device
+X: Give the flowchart symbol for a decision. >> Diamond
+Q: A monitor is | an output device | an input device | software | a storage device
+@W 32
+C: Practical review: manage files and folders, type and format a document, insert a table and picture, set page layout, print preview, use a browser, send an email, and build a simple Scratch program.
+E: Task: create folder "Exam", save a formatted letter in it, and print preview.
+M: Practise file management.
+M: Practise formatting and tables.
+M: Practise a short Scratch program.
+X: Steps to rename a file? >> Right-click → Rename → type name → Enter
+X: Steps to insert a picture? >> Insert → Pictures → choose file → Insert
+X: How do you copy a file? >> Select → Ctrl+C → go to folder → Ctrl+V
+Q: Ctrl + V is used to | paste | copy | cut | undo
+@W 33
+C: Typing speed is measured in words per minute (wpm); accuracy is the percentage of correct words. Use all fingers on the home row, look at the screen not the keys, and practise regularly.
+E: 150 words typed in 5 minutes = 30 wpm.
+M: wpm = words ÷ minutes.
+M: Fingers rest on the home row.
+M: Accuracy matters more than speed.
+X: 200 words in 10 minutes. Find wpm. >> 20 wpm
+X: Where should your eyes be when touch typing? >> On the screen/text, not the keys
+X: Which keys do your index fingers rest on? >> F and J
+Q: The keys with small bumps are | F and J | A and ; | Q and P | Z and M
+@W 34
+C: Presenting a project: introduce the aim, demonstrate the program or document, explain how it works (loops, conditions), describe problems met and how they were fixed.
+E: Showing a Scratch quiz game and explaining how the score variable increases.
+M: State the aim clearly.
+M: Demonstrate and explain the steps.
+M: Mention errors fixed.
+X: What should a project presentation start with? >> The aim of the project
+X: Why explain bugs you fixed? >> To show understanding and problem solving
+X: Give one tip for a good demo. >> Practise beforehand / speak clearly
+Q: Explaining how a program works is | demonstrating | booting | formatting | scanning
+@W 35
+C: Year review: computer basics, hardware and software, care and safety, files and storage, word processing, internet, email, online safety, algorithms, flowcharts and block programming.
+E: Self-check: rate yourself on typing, word processing and programming; pick one weakness to improve.
+M: Review definitions and examples.
+M: Practise shortcuts (Ctrl+S, C, V, P).
+M: Set a target for next year.
+X: Give the shortcut to copy. >> Ctrl + C
+X: Name the three programming structures. >> Sequence, selection, iteration
+X: Give one online safety rule. >> Never share your password
+Q: Ctrl + S is used to | save | print | paste | search

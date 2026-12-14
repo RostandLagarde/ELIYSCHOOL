@@ -1,0 +1,331 @@
+# Form 1 Physics
+@W 1
+C: Physics is the study of matter, energy and how they interact. It explains motion, heat, light, sound, electricity and magnetism, and it is the basis of engineering and technology.
+E: Phones, radios, electric fans and the Song Loulou dam all work because of physics.
+M: Physics studies matter and energy.
+M: Branches include mechanics, heat, light, sound and electricity.
+M: Physics is the foundation of technology.
+X: Define physics. >> The study of matter, energy and their interactions
+X: Name three branches of physics. >> Mechanics, heat, light (sound, electricity, magnetism)
+X: Give one use of physics at home. >> Electric lighting / cooking with gas / radio
+Q: Physics is the study of | matter and energy | living things | rocks only | language
+@W 2
+C: A physical quantity is anything that can be measured. Base quantities (length, mass, time, temperature, current) have SI units: metre (m), kilogram (kg), second (s), kelvin (K), ampere (A). Derived quantities (area, volume, speed, density) come from base quantities.
+E: Speed = distance ÷ time, so its unit is metre per second (m/s).
+M: SI units: m, kg, s, K, A.
+M: Derived quantities are built from base quantities.
+M: Prefixes: kilo = 1000, centi = 1/100, milli = 1/1000.
+X: What is the SI unit of mass? >> Kilogram (kg)
+X: Convert 2.5 km to metres. >> 2500 m
+X: Is area a base or derived quantity? >> Derived (length × length)
+Q: The SI unit of time is the | second | minute | hour | metre
+@W 3
+C: Length is measured with a metre rule (precision 1 mm), a vernier caliper (0.1 mm) or a micrometer screw gauge (0.01 mm). Read scales at eye level to avoid parallax error. Choose the instrument by the size and precision needed.
+E: The diameter of a test tube is measured with a vernier caliper; the thickness of a wire with a micrometer.
+M: Metre rule: 1 mm precision.
+M: Vernier caliper: 0.1 mm; micrometer: 0.01 mm.
+M: Look straight at the scale to avoid parallax.
+X: Which instrument measures the diameter of a thin wire? >> Micrometer screw gauge
+X: What is parallax error? >> Error from reading a scale at an angle
+X: Convert 45 mm to cm. >> 4.5 cm
+Q: The most precise of these is the | micrometer screw gauge | metre rule | tape measure | ruler
+@W 4
+C: Mass is the quantity of matter in a body, measured in kilograms with a beam or electronic balance; it does not change from place to place. Weight is the pull of gravity on a body, measured in newtons with a spring balance; it changes with gravity.
+E: A 60 kg student has the same mass on the Moon, but weighs about one-sixth as much there.
+M: Mass = amount of matter (kg), constant everywhere.
+M: Weight = force of gravity (N), varies with place.
+M: Balance measures mass; spring balance measures weight.
+X: What instrument measures weight? >> Spring balance (newton meter)
+X: Does mass change on the Moon? >> No
+X: Give the unit of weight. >> Newton (N)
+Q: Weight is measured in | newtons | kilograms | metres | seconds
+@W 5
+C: Time is measured in seconds using clocks, watches and stopwatches. A simple pendulum keeps time: its period (time for one complete swing) depends on its length, not on its mass. Time several oscillations and divide to reduce error.
+E: 20 swings take 30 s, so the period = 30 ÷ 20 = 1.5 s.
+M: SI unit of time: second.
+M: Period = time for one complete oscillation.
+M: Time many swings and divide to improve accuracy.
+X: 10 oscillations take 12 s. Find the period. >> 1.2 s
+X: What affects the period of a pendulum? >> Its length
+X: Name an instrument for timing a race. >> Stopwatch
+Q: The period of a pendulum depends on its | length | mass | colour | material
+@W 6
+C: Volume is the space an object occupies (m³ or cm³). Liquids are measured with a measuring cylinder; irregular solids by displacement. Density = mass ÷ volume (kg/m³ or g/cm³). Objects less dense than water float.
+E: A stone of mass 60 g raises the water level from 50 cm³ to 70 cm³; density = 60 ÷ 20 = 3 g/cm³.
+M: Density = mass ÷ volume.
+M: Irregular solids: use displacement.
+M: Less dense than water (1 g/cm³) floats.
+X: Find the density of 200 g occupying 50 cm³. >> 4 g/cm³
+X: How do you find the volume of a stone? >> Displacement in a measuring cylinder
+X: Why does wood float on water? >> It is less dense than water
+Q: Density equals | mass ÷ volume | volume ÷ mass | mass × volume | weight × height
+@W 7
+C: A force is a push or a pull. Forces can start or stop motion, change speed or direction, and change shape. Force is a vector (it has size and direction) and is measured in newtons (N) with a spring balance.
+E: Kicking a football starts it moving; a goalkeeper's catch stops it.
+M: Force = push or pull, unit newton (N).
+M: Forces change motion, direction or shape.
+M: Force has size and direction (vector).
+X: Give three effects of a force. >> Start motion, stop motion, change shape (or direction)
+X: What is the unit of force? >> Newton
+X: Which instrument measures force? >> Spring balance
+Q: A force can | change the shape of an object | change its mass | create matter | remove gravity
+@W 8
+C: Contact forces need touching: friction, tension, normal reaction, air resistance. Non-contact forces act at a distance: gravitational, magnetic and electrostatic forces.
+E: A magnet pulls a nail without touching it (non-contact); a rope pulling a bucket is tension (contact).
+M: Contact: friction, tension, reaction, air resistance.
+M: Non-contact: gravity, magnetic, electrostatic.
+M: Several forces can act on one object at once.
+X: Name two non-contact forces. >> Gravity and magnetic force
+X: What force acts in a stretched rope? >> Tension
+X: Is air resistance contact or non-contact? >> Contact
+Q: Which is a non-contact force? | Magnetic force | Friction | Tension | Air resistance
+@W 9
+C: Friction opposes motion between surfaces in contact. It is useful (walking, braking, writing) but also causes wear and heat. Reduce it with lubricants, ball bearings, rollers and smooth surfaces; increase it with treads and rough surfaces.
+E: Oiling a bicycle chain reduces friction; tyre treads increase grip on wet roads.
+M: Friction opposes motion.
+M: Useful: walking, brakes, grip.
+M: Reduce with oil, bearings, smooth surfaces.
+X: Give two advantages of friction. >> Walking, braking (writing, gripping)
+X: How can friction be reduced? >> Lubrication / ball bearings / polishing
+X: Why do tyres have treads? >> To increase friction and grip
+Q: Oil in an engine | reduces friction | increases friction | adds weight | stops motion
+@W 10
+C: Gravity is the force of attraction between masses. On Earth it pulls objects downwards. Weight W = mg, where g ≈ 10 N/kg on Earth (about 1.6 N/kg on the Moon).
+E: A 5 kg bag of rice weighs W = 5 × 10 = 50 N.
+M: W = m × g.
+M: g on Earth ≈ 10 N/kg.
+M: Weight acts towards the centre of the Earth.
+X: Find the weight of a 40 kg girl (g = 10 N/kg). >> 400 N
+X: An object weighs 30 N. Find its mass. >> 3 kg
+X: Why do objects fall? >> Gravity pulls them towards Earth
+Q: The weight of 2 kg on Earth (g = 10 N/kg) is | 20 N | 2 N | 12 N | 200 N
+@W 11
+C: Elasticity is the ability of a material to return to its original shape after a force is removed. Hooke's law: extension is proportional to load up to the elastic limit. Beyond that limit the material is permanently deformed.
+E: A spring stretches 2 cm for 1 N, so 3 N gives 6 cm (within the limit).
+M: Extension ∝ load (Hooke's law).
+M: Elastic limit: beyond it, permanent deformation.
+M: Springs, rubber bands and catapults are elastic.
+X: A spring stretches 3 cm with 2 N. Find extension with 6 N. >> 9 cm
+X: State Hooke's law. >> Extension is proportional to load up to the elastic limit
+X: What happens past the elastic limit? >> The material does not return to its shape
+Q: Beyond the elastic limit a spring | stays permanently stretched | always returns | gets shorter | becomes magnetic
+@W 13
+C: Energy is the ability to do work, measured in joules (J). Forms include kinetic, potential (gravitational, elastic), chemical, heat, light, sound, electrical and nuclear energy.
+E: A moving car has kinetic energy; food and firewood store chemical energy.
+M: Energy = ability to do work, unit joule.
+M: Kinetic energy = energy of motion.
+M: Potential energy = stored energy (position or shape).
+X: What is the unit of energy? >> Joule (J)
+X: What form of energy does a stretched catapult have? >> Elastic potential energy
+X: What energy is stored in food? >> Chemical energy
+Q: A moving bus has | kinetic energy | nuclear energy | only sound energy | no energy
+@W 14
+C: Energy is converted from one form to another by devices. Not all input becomes useful output; some is wasted, usually as heat.
+E: A torch: chemical (battery) → electrical → light and heat.
+M: Devices change energy from one form to another.
+M: Wasted energy is mostly heat.
+M: Write conversions with arrows.
+X: State the energy change in a radio. >> Electrical → sound (and heat)
+X: State the energy change in a generator. >> Kinetic → electrical
+X: State the energy change when burning firewood. >> Chemical → heat and light
+Q: An electric bulb changes electrical energy to | light and heat | chemical | kinetic only | sound only
+@W 15
+C: Renewable sources can be replaced: solar, wind, hydroelectric, biomass, geothermal. Non-renewable sources run out: coal, crude oil, natural gas, uranium. Fossil fuels pollute and add carbon dioxide.
+E: The sun and rivers are renewable; petrol from crude oil is non-renewable.
+M: Renewable: solar, wind, water, biomass.
+M: Non-renewable: coal, oil, gas, nuclear fuel.
+M: Fossil fuels cause pollution.
+X: Give two renewable energy sources. >> Solar and hydroelectric (wind, biomass)
+X: Why is crude oil non-renewable? >> It takes millions of years to form
+X: Give one disadvantage of fossil fuels. >> Air pollution / greenhouse gases
+Q: Which is renewable? | Solar energy | Coal | Natural gas | Crude oil
+@W 16
+C: Cameroon gets most electricity from hydroelectric dams (Song Loulou and Edea on the Sanaga, Lom Pangar, Memve'ele). Thermal plants use gas or oil (Kribi gas plant). Solar panels power homes and street lights in rural areas.
+E: Water stored behind a dam falls through turbines; kinetic energy turns generators that make electricity.
+M: Most of Cameroon's power is hydroelectric.
+M: Dam: potential → kinetic → electrical.
+M: Solar panels change light to electricity.
+X: Name two hydroelectric dams in Cameroon. >> Song Loulou and Edea (Lom Pangar, Memve'ele)
+X: What energy change happens in a solar panel? >> Light → electrical
+X: Give one advantage of solar energy in villages. >> No grid needed / free and renewable
+Q: Edea and Song Loulou produce | hydroelectricity | nuclear power | coal | wind power
+@W 17
+C: Work is done when a force moves an object in the direction of the force: work = force × distance (joules). Power is the rate of doing work: power = work ÷ time (watts, W).
+E: Lifting a 50 N bucket 2 m does 100 J of work; doing it in 4 s gives power 25 W.
+M: Work = force × distance (J).
+M: Power = work ÷ time (W).
+M: 1 kW = 1000 W.
+X: A 20 N force moves a box 5 m. Find the work done. >> 100 J
+X: 600 J of work is done in 30 s. Find the power. >> 20 W
+X: Is work done holding a bag still? >> No, there is no movement
+Q: The unit of power is the | watt | joule | newton | metre
+@W 18
+C: The principle of conservation of energy: energy cannot be created or destroyed, only changed from one form to another. Total energy stays constant. Efficiency = useful output ÷ total input × 100%.
+E: A bulb uses 100 J and gives 20 J of light: efficiency = 20 ÷ 100 × 100% = 20%.
+M: Energy is never created or destroyed.
+M: Efficiency = useful output ÷ input × 100%.
+M: No machine is 100% efficient.
+X: State the principle of conservation of energy. >> Energy cannot be created or destroyed, only converted
+X: A motor uses 500 J and outputs 400 J. Find its efficiency. >> 80%
+X: Where does the "lost" energy usually go? >> Heat to the surroundings
+Q: Energy can be | changed from one form to another | created from nothing | destroyed | used up totally
+@W 19
+C: Temperature measures how hot or cold a body is. It is measured with a thermometer in °C or kelvin (K = °C + 273). Fixed points: ice point 0 °C, steam point 100 °C. Clinical thermometers read 35–42 °C and have a constriction.
+E: Normal body temperature is about 37 °C = 310 K.
+M: K = °C + 273.
+M: Ice point 0 °C; steam point 100 °C.
+M: Clinical thermometer has a constriction.
+X: Convert 27 °C to kelvin. >> 300 K
+X: What is normal body temperature? >> About 37 °C
+X: Why does a clinical thermometer have a constriction? >> To stop mercury returning before it is read
+Q: 0 °C is equal to | 273 K | 0 K | 100 K | 373 K
+@W 20
+C: Most substances expand when heated and contract when cooled. Gases expand most, then liquids, then solids. Engineers leave gaps in railways and bridges; the bimetallic strip bends when heated and is used in thermostats.
+E: Electric cables sag on hot afternoons because they expand.
+M: Heating → expansion; cooling → contraction.
+M: Gases expand more than liquids and solids.
+M: Gaps are left in rails and bridges.
+X: Why are gaps left between rails? >> To allow for expansion when hot
+X: Name a device using a bimetallic strip. >> Thermostat (fire alarm, iron)
+X: Which expands most: solid, liquid or gas? >> Gas
+Q: A bimetallic strip bends because the metals | expand by different amounts | melt | become magnets | lose mass
+@W 21
+C: Conduction is heat transfer through a solid from particle to particle without the material moving. Metals are good conductors; wood, plastic, cloth and air are poor conductors (insulators).
+E: A metal spoon in hot tea gets hot at the handle; pot handles are made of wood or plastic.
+M: Conduction: heat through solids.
+M: Metals are good conductors.
+M: Insulators: wood, plastic, air.
+X: Why are pot handles made of plastic? >> Plastic is a poor conductor (insulator)
+X: Give two good conductors of heat. >> Copper and aluminium (iron)
+X: In which state of matter is conduction best? >> Solids
+Q: A good conductor of heat is | copper | wood | plastic | air
+@W 22
+C: Convection is heat transfer in liquids and gases by movement of the fluid. Warm fluid becomes less dense and rises; cool fluid sinks, forming convection currents. It explains sea and land breezes.
+E: In the day, land heats faster; warm air rises over land and cool air blows in from the sea (sea breeze at Limbe).
+M: Convection happens in liquids and gases.
+M: Hot fluid rises, cool fluid sinks.
+M: Sea breeze by day, land breeze by night.
+X: Why does hot air rise? >> It expands and becomes less dense
+X: When does a sea breeze blow? >> During the day
+X: Can convection happen in solids? >> No
+Q: Convection occurs in | liquids and gases | solids only | a vacuum | metals only
+@W 23
+C: Radiation is heat transfer by infrared waves; it needs no medium and can cross a vacuum. Dull black surfaces absorb and emit radiation best; shiny white surfaces reflect it. A vacuum flask reduces conduction, convection and radiation.
+E: Heat from the sun reaches the Earth through empty space by radiation.
+M: Radiation needs no medium.
+M: Black dull surfaces: best absorbers and emitters.
+M: Shiny surfaces reflect radiation.
+X: How does heat from the sun reach Earth? >> By radiation
+X: Why are houses in hot areas painted white? >> White reflects radiation and keeps them cool
+X: How does a vacuum flask reduce radiation? >> Silvered (shiny) walls
+Q: Heat crosses a vacuum by | radiation | conduction | convection | evaporation
+@W 25
+C: Luminous objects produce their own light (sun, lamp, candle). Non-luminous objects are seen because they reflect light. Light travels in straight lines (rays) at about 300 000 km/s. Materials are transparent, translucent or opaque.
+E: The moon is non-luminous: it reflects sunlight.
+M: Luminous: makes its own light.
+M: Light travels in straight lines.
+M: Transparent, translucent, opaque.
+X: Is the moon luminous? >> No, it reflects sunlight
+X: Give an example of a translucent material. >> Frosted glass / tracing paper
+X: How do we know light travels in straight lines? >> Shadows form / pinhole experiment
+Q: An opaque object | does not let light through | lets all light through | makes light | is always shiny
+@W 26
+C: A shadow forms when an opaque object blocks light. A point source gives a sharp umbra; an extended source gives an umbra (full shadow) and penumbra (partial shadow). Eclipses are shadows on a large scale.
+E: A solar eclipse happens when the moon passes between the sun and the Earth.
+M: Shadows prove light travels in straight lines.
+M: Umbra = total shadow; penumbra = partial.
+M: Solar eclipse: Moon between Sun and Earth.
+X: What is a penumbra? >> The region of partial shadow
+X: What causes a lunar eclipse? >> The Earth comes between the sun and the moon
+X: Why is a shadow formed? >> An opaque object blocks the light
+Q: In a solar eclipse, the body in the middle is the | Moon | Earth | Sun | Mars
+@W 27
+C: Reflection is the bouncing of light off a surface. Laws: the angle of incidence equals the angle of reflection; the incident ray, reflected ray and normal are in the same plane. A plane mirror image is upright, virtual, laterally inverted and as far behind as the object is in front.
+E: AMBULANCE is written in reverse on vehicles so it reads correctly in a driver's mirror.
+M: Angle of incidence = angle of reflection.
+M: Plane mirror image: virtual, upright, laterally inverted.
+M: Image distance = object distance.
+X: A ray hits a mirror at 35° to the normal. Find the angle of reflection. >> 35°
+X: Give one use of plane mirrors. >> Dressing mirror / periscope
+X: You stand 2 m from a mirror. How far is your image from you? >> 4 m
+Q: The image in a plane mirror is | laterally inverted | upside down | real | larger
+@W 28
+C: Sound is produced by vibrating objects. Pitch depends on frequency (Hz); loudness depends on amplitude. Musical instruments vibrate strings, air columns or skins.
+E: Beating a tam-tam drum makes its skin vibrate; a tighter skin gives a higher pitch.
+M: Sound comes from vibrations.
+M: Higher frequency → higher pitch.
+M: Bigger amplitude → louder sound.
+X: What produces sound? >> Vibrating objects
+X: What determines pitch? >> Frequency
+X: How can a guitar string give a higher note? >> Tighten or shorten it
+Q: Loudness depends on | amplitude | frequency only | colour | temperature
+@W 29
+C: Sound needs a medium (solid, liquid or gas) and cannot travel in a vacuum. It travels fastest in solids and slowest in gases (about 340 m/s in air). An echo is reflected sound.
+E: Lightning is seen before thunder is heard because light is much faster than sound.
+M: Sound needs a medium.
+M: Speed in air ≈ 340 m/s.
+M: Echo = reflected sound.
+X: Can sound travel in space? >> No, there is no medium
+X: Thunder is heard 3 s after lightning. How far is the storm? >> About 1020 m
+X: Where does sound travel fastest? >> In solids
+Q: Sound cannot travel through | a vacuum | water | steel | air
+@W 30
+C: The ear collects sound (outer ear), vibrates the eardrum and small bones (middle ear) and sends signals by the cochlea to the brain (inner ear). Humans hear about 20 Hz to 20 000 Hz. Noise is unwanted sound; long exposure damages hearing.
+E: Loud music from speakers at a party can damage the ears; ear plugs protect workers.
+M: Hearing range: 20 Hz – 20 kHz.
+M: Noise is unwanted sound.
+M: Protect ears from loud noise.
+X: Give the human range of hearing. >> 20 Hz to 20 000 Hz
+X: Give two sources of noise pollution. >> Traffic, loudspeakers (generators, machines)
+X: How can workers protect their ears? >> Wear ear plugs or ear muffs
+Q: Sound above 20 000 Hz is called | ultrasound | infrasound | noise | echo
+@W 31
+C: Practical skills: record readings in tables with units, repeat readings and take averages, avoid parallax, plot graphs with labelled axes, and state precautions and sources of error.
+E: Timing 20 pendulum swings three times and averaging gives a more reliable period.
+M: Record readings with units in a table.
+M: Repeat and average to reduce error.
+M: Label graph axes with quantity and unit.
+X: Why repeat readings? >> To reduce random errors and get an average
+X: Give one precaution when reading a measuring cylinder. >> Read the bottom of the meniscus at eye level
+X: What should a graph axis show? >> The quantity and its unit
+Q: Averaging repeated readings improves | reliability | mass | temperature | colour
+@W 32
+C: Calculation steps: write the formula, substitute values with units, calculate, give the answer with the correct unit. Key Form 1 formulas: density = m/V, W = mg, work = F × d, power = W/t, efficiency = output/input × 100%.
+E: A 2 kg block of volume 0.001 m³ has density 2 ÷ 0.001 = 2000 kg/m³.
+M: Formula → substitute → calculate → unit.
+M: Convert units before substituting.
+M: Know: ρ = m/V, W = mg, P = W/t.
+X: Find the weight of 7 kg (g = 10 N/kg). >> 70 N
+X: A pump does 3000 J in 60 s. Find power. >> 50 W
+X: Find the density of 500 g in 250 cm³. >> 2 g/cm³
+Q: Work done by 10 N over 3 m is | 30 J | 13 J | 3.3 J | 7 J
+@W 33
+C: Theory review: measurement and units, forces and their effects, energy forms, sources and conservation, heat transfer (conduction, convection, radiation), light and sound.
+E: A vacuum flask question tests all three heat transfer methods in one design.
+M: Learn definitions with units.
+M: Link each heat transfer to its medium.
+M: Light: straight lines; sound: needs a medium.
+X: Name the three methods of heat transfer. >> Conduction, convection, radiation
+X: Define force. >> A push or a pull
+X: What is the SI unit of temperature? >> Kelvin
+Q: Which needs a medium? | Sound | Light | Radiation | Gravity
+@W 34
+C: A physics project presents a model or investigation: state the aim, materials, method, results and conclusion, and explain the physics behind it clearly to the class.
+E: A model solar water heater made with a black-painted tin and plastic pipes shows absorption of radiation.
+M: Project parts: aim, method, results, conclusion.
+M: Explain the physics principle used.
+M: Use local, safe materials.
+X: Name the parts of a project report. >> Aim, materials, method, results, conclusion
+X: Suggest a simple Form 1 physics project. >> Pinhole camera / solar heater / string telephone
+X: Why paint a solar heater black? >> Black absorbs radiation best
+Q: A pinhole camera shows that light | travels in straight lines | bends around corners | is a sound | needs air
+@W 35
+C: Year review: physical quantities and measurement; forces, friction, gravity and elasticity; energy forms, sources (Cameroon's dams), work, power and conservation; temperature, expansion and heat transfer; light, shadows, reflection and sound.
+E: Explaining a dam: water's potential energy → kinetic → electrical, with some loss as heat and sound.
+M: Revise formulas with units.
+M: Revise energy conversions.
+M: Revise heat, light and sound key facts.
+X: Give the formula for density. >> Density = mass ÷ volume
+X: State the energy change in a hydroelectric dam. >> Potential → kinetic → electrical
+X: What is an echo? >> Reflected sound
+Q: The unit of work is the | joule | watt | newton | kelvin
