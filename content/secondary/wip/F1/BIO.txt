@@ -1,0 +1,331 @@
+# Form 1 Biology
+@W 1
+C: Biology is the study of living things (organisms): their structure, functions, growth, origin and relationships with their environment. Branches include botany (plants), zoology (animals) and microbiology (microorganisms).
+E: A biologist studies how malaria parasites live in mosquitoes and humans to find ways to stop the disease.
+M: Bio = life; logy = study.
+M: Botany studies plants; zoology studies animals.
+M: Biology helps in medicine, agriculture and conservation.
+X: Define biology. >> The study of living things
+X: Name two branches of biology. >> Botany, zoology (microbiology, ecology)
+X: Give one use of biology in daily life. >> Medicine / farming / food hygiene
+Q: The study of plants is called | botany | zoology | geology | astronomy
+@W 2
+C: All living things show seven characteristics, remembered as MRS GREN: Movement, Respiration, Sensitivity, Growth, Reproduction, Excretion, Nutrition.
+E: A goat moves, breathes, reacts to noise, grows, produces kids, passes urine and faeces, and eats grass.
+M: MRS GREN lists the seven characteristics of life.
+M: Respiration releases energy from food.
+M: Excretion removes waste made by the body.
+X: What does the "S" in MRS GREN stand for? >> Sensitivity
+X: Give one way plants show movement. >> Leaves turn towards light / flowers open and close
+X: What is the difference between respiration and breathing? >> Respiration releases energy from food in cells; breathing moves air in and out
+Q: Removal of waste products of metabolism is | excretion | nutrition | movement | growth
+@W 3
+C: The biology laboratory has apparatus (beakers, test tubes, Petri dishes, scalpels, hand lens) and hazards. Safety rules prevent accidents.
+E: Hazard symbols: flame (flammable), skull (toxic), corroded hand (corrosive).
+M: Never eat or drink in the laboratory.
+M: Wear a lab coat and follow instructions.
+M: Report all accidents to the teacher immediately.
+X: Give three laboratory safety rules. >> No eating, wear a lab coat, report accidents
+X: What does a hazard symbol with a skull mean? >> Toxic (poisonous)
+X: Name two pieces of biology apparatus. >> Hand lens, Petri dish (scalpel, beaker)
+Q: In the laboratory you should | report accidents at once | eat your lunch | run | taste chemicals
+@W 4
+C: A light microscope magnifies small objects. Parts: eyepiece, objective lenses, stage, mirror/light, coarse and fine focus knobs. Magnification = eyepiece × objective.
+E: Eyepiece ×10 and objective ×40 give total magnification ×400.
+M: Total magnification = eyepiece × objective.
+M: Start focusing with the low-power objective.
+M: Carry the microscope with two hands.
+X: Eyepiece ×10, objective ×10. Total magnification? >> ×100
+X: Which knob is used for fine focusing? >> Fine adjustment knob
+X: Where is the specimen placed? >> On a slide on the stage
+Q: Eyepiece ×5 and objective ×40 give | ×200 | ×45 | ×35 | ×8
+@W 5
+C: The scientific method: observe, ask a question, form a hypothesis, test with an experiment (with a control), record results, draw a conclusion.
+E: Hypothesis: "Seeds need water to germinate." Experiment: seeds with water vs. dry seeds (control).
+M: A hypothesis is a testable prediction.
+M: A control is used for comparison.
+M: Change only one variable at a time.
+X: What is a hypothesis? >> A testable explanation or prediction
+X: Why is a control used? >> For comparison, to show the variable caused the result
+X: Write a hypothesis about plants and light. >> Plants need light to grow well (any testable)
+Q: The part of an experiment kept for comparison is the | control | hypothesis | conclusion | result
+@W 6
+C: Classification groups organisms by similar features. Levels: kingdom, phylum, class, order, family, genus, species. The five kingdoms: Monera (bacteria), Protoctista, Fungi, Plantae, Animalia.
+E: Humans: kingdom Animalia, genus Homo, species sapiens (Homo sapiens).
+M: King Philip Came Over For Good Soup (kingdom → species).
+M: Scientific names: Genus species (binomial).
+M: Organisms in the same species can breed fertile offspring.
+X: Name the five kingdoms. >> Monera, Protoctista, Fungi, Plantae, Animalia
+X: Write the scientific name of humans. >> Homo sapiens
+X: To which kingdom do mushrooms belong? >> Fungi
+Q: The smallest group in classification is | species | kingdom | genus | family
+@W 7
+C: The cell is the basic unit of structure and function of living things. Some organisms are unicellular (Amoeba), others multicellular (humans).
+E: Amoeba is a single cell that does all life processes; the human body has trillions of cells.
+M: All living things are made of cells.
+M: Cells come from existing cells.
+M: Unicellular = one cell; multicellular = many cells.
+X: What is a cell? >> The basic unit of life
+X: Give one unicellular organism. >> Amoeba / Paramecium / bacteria
+X: Are humans unicellular or multicellular? >> Multicellular
+Q: The basic unit of life is the | cell | organ | tissue | system
+@W 8
+C: Plant cells have a cell wall, large vacuole and chloroplasts; animal cells do not. Both have a nucleus, cytoplasm and cell membrane.
+E: Onion cell: rectangular with a cell wall; cheek cell: irregular, no cell wall.
+M: Only plant cells have a cellulose cell wall.
+M: Chloroplasts contain chlorophyll for photosynthesis.
+M: Plant cells have a large permanent vacuole.
+X: Give two differences between plant and animal cells. >> Plant cells have a cell wall and chloroplasts; animal cells do not
+X: Name three structures found in both. >> Nucleus, cytoplasm, cell membrane
+X: What is the cell wall made of? >> Cellulose
+Q: Chloroplasts are found in | plant cells | animal cells only | red blood cells | nerve cells
+@W 9
+C: Organelles: nucleus (controls the cell, contains DNA), cytoplasm (site of reactions), cell membrane (controls entry and exit), mitochondria (respiration), ribosomes (make proteins).
+E: The nucleus is like the headteacher's office; the membrane is like the school gate.
+M: The nucleus controls cell activities.
+M: Mitochondria release energy by respiration.
+M: The cell membrane is partially permeable.
+X: State the function of the cell membrane. >> Controls what enters and leaves the cell
+X: Where does aerobic respiration take place? >> In the mitochondria
+X: What does the nucleus contain? >> Genetic material (DNA/chromosomes)
+Q: The organelle that controls the cell is the | nucleus | vacuole | cell wall | ribosome
+@W 10
+C: Specialised cells have shapes adapted to their functions: red blood cells (no nucleus, biconcave – carry oxygen), root hair cells (long extension – absorb water), nerve cells (long – carry impulses), sperm (tail – swim).
+E: A root hair cell's long projection increases surface area for absorbing water and minerals.
+M: Structure is related to function.
+M: Red blood cells contain haemoglobin.
+M: Root hair cells increase surface area.
+X: How is a red blood cell adapted? >> Biconcave shape, no nucleus, contains haemoglobin
+X: What is the function of a nerve cell? >> To carry nerve impulses
+X: Why does a sperm cell have a tail? >> To swim to the egg
+Q: Root hair cells are adapted for | absorbing water | carrying oxygen | photosynthesis only | carrying impulses
+@W 11
+C: Levels of organisation: cell → tissue (similar cells) → organ (different tissues working together) → organ system → organism.
+E: Muscle cells → muscle tissue → heart (organ) → circulatory system → human.
+M: A tissue is a group of similar cells.
+M: An organ is made of several tissues.
+M: Organ systems work together in an organism.
+X: Arrange: organ, cell, organism, tissue, system. >> Cell, tissue, organ, system, organism
+X: Give one example of an organ in a plant. >> Leaf (root, stem, flower)
+X: Name one human organ system. >> Digestive / circulatory / respiratory / nervous
+Q: A group of similar cells performing the same function is a | tissue | organ | system | organism
+@W 13
+C: A flowering plant has a root system (anchors, absorbs water and minerals) and a shoot system: stem (support, transport), leaves (photosynthesis), flowers (reproduction).
+E: Maize has fibrous roots; mango has a tap root system.
+M: Roots anchor and absorb.
+M: Stems support and transport.
+M: Leaves make food.
+X: Give two functions of roots. >> Anchor the plant, absorb water and minerals
+X: What is the function of flowers? >> Reproduction
+X: Name the two types of root systems. >> Tap root and fibrous root
+Q: The main function of leaves is | photosynthesis | anchorage | reproduction only | storing water only
+@W 14
+C: Photosynthesis: green plants use light energy, absorbed by chlorophyll, to make glucose from carbon dioxide and water, releasing oxygen. Carbon dioxide + water → glucose + oxygen.
+E: Test for starch: boil a leaf, decolourise in alcohol, add iodine – blue-black colour shows starch.
+M: Needs light, chlorophyll, CO₂ and water.
+M: Produces glucose and oxygen.
+M: Iodine turns blue-black with starch.
+X: Write the word equation for photosynthesis. >> Carbon dioxide + water → glucose + oxygen (light, chlorophyll)
+X: Which gas is released in photosynthesis? >> Oxygen
+X: What colour does iodine turn with starch? >> Blue-black
+Q: The green pigment that absorbs light is | chlorophyll | haemoglobin | starch | glucose
+@W 15
+C: Water enters root hairs, moves up the xylem to the leaves and evaporates through stomata (transpiration). Phloem carries food from leaves.
+E: A celery stalk in red ink shows red xylem vessels.
+M: Xylem carries water and minerals upwards.
+M: Phloem carries food (sugars).
+M: Transpiration is loss of water vapour from leaves.
+X: What is transpiration? >> Loss of water vapour from leaves through stomata
+X: Which tissue carries water? >> Xylem
+X: Give one factor that increases transpiration. >> Heat / wind / low humidity / bright light
+Q: Water moves up the plant through the | xylem | phloem | stomata only | flower
+@W 16
+C: A flower's male part is the stamen (anther + filament) and female part the carpel (stigma, style, ovary). Pollination is the transfer of pollen from anther to stigma, by insects or wind.
+E: Insect-pollinated flowers are colourful and scented; wind-pollinated flowers (maize) have feathery stigmas.
+M: Stamen = male; carpel = female.
+M: Pollination: anther → stigma.
+M: Insects and wind are pollinating agents.
+X: Name the parts of the stamen. >> Anther and filament
+X: Give two features of insect-pollinated flowers. >> Bright petals, scent (nectar)
+X: Define pollination. >> Transfer of pollen from anther to stigma
+Q: The female part of a flower is the | carpel | stamen | petal | sepal
+@W 17
+C: Germination is the start of growth of a seed into a seedling. Conditions needed: water, oxygen and a suitable temperature (light is not needed).
+E: Beans in wet cotton wool germinate; beans in dry cotton or boiled (no oxygen) water do not.
+M: Germination needs water, oxygen and warmth.
+M: The seed's food store feeds the young plant.
+M: Epigeal: cotyledons above ground (bean); hypogeal: below (maize).
+X: Name three conditions for germination. >> Water, oxygen, suitable temperature
+X: Why does a seed need water to germinate? >> To activate enzymes and soften the seed coat
+X: Is light needed for germination? >> No
+Q: Which is NOT needed for germination? | light | water | oxygen | warmth
+@W 18
+C: Major crops in Cameroon: cash crops (cocoa, coffee, cotton, banana, rubber, palm oil) and food crops (maize, cassava, plantain, yams, beans, rice).
+E: Cocoa grows in the Centre, South and South West; cotton in the North.
+M: Cash crops are grown mainly for sale/export.
+M: Food crops feed families.
+M: Crops need suitable climate and soil.
+X: Name two cash crops of Cameroon. >> Cocoa, coffee (cotton, banana, rubber)
+X: Name two food crops. >> Maize, cassava (plantain, yams, beans)
+X: Where is cotton mainly grown? >> In the North (North and Far North regions)
+Q: A crop grown mainly for export is a | cash crop | food crop | weed | fodder only
+@W 19
+C: Vertebrates have a backbone. Five classes: fish (gills, scales), amphibians (moist skin, live in water and land), reptiles (dry scales, lay eggs on land), birds (feathers, beaks), mammals (hair, mammary glands).
+E: Tilapia (fish), frog (amphibian), python (reptile), eagle (bird), goat (mammal).
+M: Vertebrates have a backbone.
+M: Mammals have hair and feed young on milk.
+M: Fish and amphibians are cold-blooded; birds and mammals are warm-blooded.
+X: Name the five classes of vertebrates. >> Fish, amphibians, reptiles, birds, mammals
+X: Give two features of mammals. >> Hair, mammary glands (external ears)
+X: To which class does a crocodile belong? >> Reptiles
+Q: Animals with feathers are | birds | mammals | reptiles | fish
+@W 20
+C: Invertebrates have no backbone: worms, molluscs (snails), arthropods (insects, spiders, crabs, millipedes). Arthropods have jointed legs and an exoskeleton.
+E: Insects have 3 body parts and 6 legs; spiders have 2 body parts and 8 legs.
+M: Invertebrates have no backbone.
+M: Insects: 3 body parts, 6 legs, often wings.
+M: Arthropods have an exoskeleton and jointed legs.
+X: How many legs does an insect have? >> Six
+X: Name the three body parts of an insect. >> Head, thorax, abdomen
+X: Give one difference between insects and spiders. >> Insects have 6 legs, spiders 8 (insects 3 body parts, spiders 2)
+Q: Animals with no backbone are | invertebrates | vertebrates | mammals | reptiles
+@W 21
+C: A dichotomous key identifies organisms by answering a series of questions with two choices each.
+E: 1. Has wings? Yes → go to 2; No → spider. 2. Has two pairs of wings? Yes → butterfly; No → housefly.
+M: Each step has two choices.
+M: Use observable features.
+M: Follow the key until you reach a name.
+X: What does "dichotomous" mean? >> Dividing into two
+X: Why must keys use observable features? >> So anyone can use them to identify organisms
+X: Write a first question to separate a fish from a bird. >> Does it have feathers? (any valid)
+Q: Each step of a dichotomous key offers | two choices | five choices | no choice | one choice
+@W 22
+C: Adaptation is a feature that helps an organism survive in its habitat. Structural, behavioural and physiological adaptations exist.
+E: Camels store fat in humps; frogs have webbed feet; cacti have spines instead of leaves to reduce water loss.
+M: Adaptations help organisms survive.
+M: Habitat is where an organism lives.
+M: Adaptations suit a particular environment.
+X: Give an adaptation of a fish for life in water. >> Gills / fins / streamlined body
+X: Why do cacti have spines? >> To reduce water loss (and protect)
+X: Define habitat. >> The place where an organism lives
+Q: Webbed feet in ducks are an adaptation for | swimming | flying | digging | climbing
+@W 23
+C: Cameroon has rich wildlife: gorillas, chimpanzees, elephants, lions, giraffes, drills and many birds. National parks (Waza, Korup, Dja, Lobéké, Bénoué) protect them from poaching and habitat loss.
+E: Korup National Park protects one of Africa's oldest rainforests; Waza protects savannah animals.
+M: National parks protect wildlife.
+M: Poaching and deforestation threaten wildlife.
+M: Conservation keeps species for the future.
+X: Name two national parks in Cameroon. >> Waza, Korup (Dja, Lobéké, Bénoué)
+X: Give two threats to wildlife. >> Poaching, deforestation
+X: What is conservation? >> Protection of nature and wildlife
+Q: Killing protected animals illegally is | poaching | farming | conservation | migration
+@W 25
+C: Food contains nutrients: carbohydrates (energy), proteins (growth and repair), fats (energy, insulation), vitamins and minerals (health), water and fibre (roughage).
+E: Rice and cassava (carbohydrates); beans and fish (proteins); palm oil (fat); fruits (vitamins).
+M: Carbohydrates and fats give energy.
+M: Proteins build and repair tissues.
+M: Vitamins and minerals protect against disease.
+X: Name the nutrient needed for growth. >> Protein
+X: Give a food rich in carbohydrate. >> Rice / cassava / maize / yam
+X: Why do we need fibre? >> To prevent constipation
+Q: Fish and beans are rich in | protein | carbohydrate | fat only | water only
+@W 26
+C: A balanced diet contains all nutrients in the right amounts. Lack of nutrients causes deficiency diseases; malnutrition is poor nutrition (too little or too much).
+E: Kwashiorkor (lack of protein), scurvy (vitamin C), rickets (vitamin D/calcium), anaemia (iron), goitre (iodine).
+M: A balanced diet has all seven food components.
+M: Each deficiency disease has a cause.
+M: Obesity is also malnutrition.
+X: Which disease is caused by lack of vitamin C? >> Scurvy
+X: Which mineral prevents anaemia? >> Iron
+X: Plan a balanced lunch. >> Rice, fish, vegetables, fruit, water (any balanced)
+Q: Kwashiorkor is caused by lack of | protein | vitamin C | iodine | iron
+@W 27
+C: Personal hygiene keeps the body clean and prevents infections: bathing, brushing teeth, washing hands, clean clothes, trimmed nails.
+E: Washing hands with soap after using the toilet prevents diarrhoea and cholera.
+M: Wash hands with soap before eating and after the toilet.
+M: Brush teeth at least twice a day.
+M: Germs cause infections.
+X: Give three personal hygiene practices. >> Bathing, brushing teeth, washing hands
+X: Name a disease prevented by handwashing. >> Cholera / diarrhoea / typhoid
+X: What are germs? >> Microorganisms that cause disease
+Q: Washing hands with soap helps prevent | infection | growth | sleep | hunger
+@W 28
+C: Common diseases: malaria (Plasmodium, spread by Anopheles mosquito), cholera (bacteria in dirty water), typhoid, tuberculosis, HIV/AIDS. A vector carries a pathogen; a parasite lives on or in a host.
+E: Prevent malaria: treated nets, removing stagnant water, indoor spraying.
+M: Malaria is caused by Plasmodium, spread by female Anopheles.
+M: Cholera spreads through contaminated water and food.
+M: Prevention is better than cure.
+X: What causes malaria? >> Plasmodium (a parasite)
+X: Define a vector. >> An organism that carries a disease-causing organism
+X: Give two ways to prevent malaria. >> Treated nets, removing stagnant water (spraying)
+Q: The vector of malaria is the | female Anopheles mosquito | housefly | tsetse fly | rat
+@W 29
+C: Drug abuse is using drugs wrongly or without medical advice: tobacco, alcohol, cannabis, tramadol, solvents. Effects: addiction, brain and lung damage, crime and school failure.
+E: Tramadol abuse among young people causes addiction and mental problems.
+M: Take medicine only as prescribed.
+M: Drug abuse leads to addiction.
+M: Say no and seek help from a trusted adult.
+X: Define drug abuse. >> Wrong use of drugs or use without medical advice
+X: Give two effects of smoking. >> Lung cancer, bronchitis (heart disease)
+X: Give one way to avoid drug abuse. >> Say no / choose good friends / talk to a trusted adult
+Q: Dependence on a drug is called | addiction | nutrition | hygiene | immunity
+@W 30
+C: Environmental sanitation keeps surroundings clean: proper waste disposal, clean toilets, clearing bushes and gutters, removing stagnant water.
+E: Monthly clean-up campaigns reduce mosquitoes, flies and rats.
+M: Dispose of waste properly.
+M: Remove stagnant water to stop mosquito breeding.
+M: Use clean toilets.
+X: Give three methods of waste disposal. >> Composting, burying, recycling (incineration)
+X: Why should gutters be cleared? >> To prevent flooding and mosquito breeding
+X: Name a disease linked to poor sanitation. >> Cholera / typhoid / malaria
+Q: Stagnant water encourages breeding of | mosquitoes | goats | fish only | birds
+@W 31
+C: Practical skills: observe carefully, handle apparatus safely, record results in tables, and draw conclusions from data.
+E: Food test results table: food, test, colour change, conclusion.
+M: Record observations accurately.
+M: Use tables with headings and units.
+M: Conclusions must match results.
+X: Name the reagent used to test for starch. >> Iodine solution
+X: Why use a table for results? >> To organise data clearly
+X: What is an observation? >> What you notice with your senses during an experiment
+Q: The reagent for starch is | iodine | Benedict's solution | water | salt
+@W 32
+C: Biological drawings: use a sharp pencil, clear continuous lines, no shading, label lines with a ruler, title and magnification.
+E: Magnification of drawing = drawing size ÷ actual size; 6 cm ÷ 2 cm = ×3.
+M: Use a sharp pencil; no shading.
+M: Label lines must not cross.
+M: State the magnification.
+X: A drawing is 9 cm long and the object is 3 cm. Magnification? >> ×3
+X: Give two rules for biological drawings. >> Sharp pencil, no shading (ruled labels, title)
+X: Why should label lines not cross? >> To avoid confusion
+Q: Biological drawings should be | clear without shading | coloured and shaded | in ink sketches | without labels
+@W 33
+C: Theory review: life characteristics, cells, plants, animals, nutrition, health and environment.
+E: Questions: "State two differences between plant and animal cells." "Name the vector of malaria."
+M: Learn key definitions.
+M: Answer exactly what is asked.
+M: Use correct biological terms.
+X: State MRS GREN in full. >> Movement, Respiration, Sensitivity, Growth, Reproduction, Excretion, Nutrition
+X: Name the green pigment in plants. >> Chlorophyll
+X: Give the function of the nucleus. >> Controls cell activities
+Q: MRS GREN describes | characteristics of living things | food groups | planets | cell parts
+@W 34
+C: A project presents an investigation: aim, method, results (tables, graphs), conclusion and evaluation.
+E: Project: "Effect of light on bean seedlings" with photos and a growth graph.
+M: State the aim clearly.
+M: Present data in tables and graphs.
+M: Evaluate your method.
+X: Name the parts of a project report. >> Aim, method, results, conclusion, evaluation
+X: Why use graphs? >> To show patterns clearly
+X: Suggest a simple biology project. >> Effect of water on germination (any)
+Q: The purpose of a project is stated in the | aim | conclusion | references | title page only
+@W 35
+C: Year review: strengths, weaknesses and targets in biology for Form 2.
+E: "Strength: classification. Weakness: drawing. Target: practise one drawing a week."
+M: Revise regularly.
+M: Practise drawings and definitions.
+M: Set clear targets.
+X: Name the vector of malaria. >> Female Anopheles mosquito
+X: State the conditions for germination. >> Water, oxygen, warmth
+X: Name the five kingdoms. >> Monera, Protoctista, Fungi, Plantae, Animalia
+Q: The organelle for respiration is the | mitochondrion | nucleus | vacuole | cell wall

@@ -1,0 +1,331 @@
+# Form 1 Chemistry
+@W 1
+C: Chemistry is the study of substances: their composition, properties and the changes they undergo. Chemistry is used in medicine, agriculture, food, cosmetics and industry.
+E: Making soap from palm oil and caustic soda, brewing beer and producing cement are chemical processes.
+M: Chemistry studies matter and its changes.
+M: Chemists work in industry, health and agriculture.
+M: Chemicals can be useful and harmful.
+X: Define chemistry. >> The study of substances, their properties and changes
+X: Give two uses of chemistry. >> Medicines, fertilisers (soap, cement, food)
+X: Give one harmful effect of chemicals. >> Pollution / poisoning
+Q: Chemistry is the study of | substances and their changes | stars | living things only | rocks only
+@W 2
+C: Laboratory safety: wear goggles and lab coats, tie back hair, never taste chemicals, handle heat carefully, know hazard symbols (flammable, corrosive, toxic, oxidising, harmful/irritant).
+E: Concentrated sulphuric acid carries the corrosive symbol; ethanol carries the flammable symbol.
+M: Never taste or smell chemicals directly.
+M: Wear goggles when heating or using acids.
+M: Report spills and accidents immediately.
+X: What does a corrosive symbol mean? >> The substance can destroy skin and materials
+X: Give three lab safety rules. >> Wear goggles, no eating, report accidents
+X: Name a flammable substance. >> Ethanol / petrol / kerosene
+Q: A substance that catches fire easily is | flammable | corrosive | toxic | inert
+@W 3
+C: Common apparatus: beaker, conical flask, test tube, boiling tube, measuring cylinder, burette, pipette, funnel, Bunsen burner, tripod, gauze, evaporating dish, spatula.
+E: Heat a liquid in a beaker on a tripod and gauze over a Bunsen burner.
+M: Test tubes are for small reactions; boiling tubes for heating.
+M: Burettes and pipettes measure volumes accurately.
+M: Tripod and gauze support containers over a flame.
+X: Name the apparatus used to measure 25.0 cm³ of liquid accurately. >> Pipette
+X: What is a spatula used for? >> Transferring small amounts of solids
+X: Name two apparatus for heating. >> Bunsen burner, tripod and gauze (crucible)
+Q: Accurate volumes of liquid are added drop by drop from a | burette | beaker | funnel | crucible
+@W 4
+C: Measurement: mass (balance, grams/kg), volume (measuring cylinder, cm³), temperature (thermometer, °C), time (stopwatch, s). Read the measuring cylinder at the bottom of the meniscus at eye level.
+E: A measuring cylinder reads 45 cm³ at the bottom of the curved meniscus.
+M: Read meniscus at eye level.
+M: 1 cm³ = 1 ml; 1,000 cm³ = 1 dm³ = 1 litre.
+M: Zero the balance before weighing.
+X: Which instrument measures mass? >> Balance
+X: Convert 2.5 dm³ to cm³. >> 2,500 cm³
+X: Why read at eye level? >> To avoid parallax error
+Q: 1 dm³ equals | 1,000 cm³ | 100 cm³ | 10 cm³ | 1 cm³
+@W 5
+C: The Bunsen burner burns gas. With the air hole closed, it gives a yellow, luminous, sooty, cooler flame. With the air hole open, it gives a blue, non-luminous, hotter flame used for heating.
+E: Light the burner with the air hole closed, then open it for heating.
+M: Air hole open → blue, hot flame.
+M: Air hole closed → yellow, luminous safety flame.
+M: Light the match before turning on the gas.
+X: Which flame is used for heating? >> Blue (non-luminous) flame
+X: Why is the yellow flame called the safety flame? >> It is easy to see
+X: What does the air hole control? >> The amount of air mixed with gas
+Q: The hottest Bunsen flame is | blue with air hole open | yellow | orange | white with air hole closed
+@W 6
+C: The scientific method in chemistry: variables are things that can change. In a fair test, change one independent variable, measure the dependent variable, keep control variables the same.
+E: Investigating how temperature affects dissolving: change temperature, measure dissolving time, keep amount of sugar and water constant.
+M: Independent variable: what you change.
+M: Dependent variable: what you measure.
+M: Control variables are kept constant.
+X: In "Does stirring affect dissolving rate?", what is the independent variable? >> Stirring
+X: What is a fair test? >> A test where only one variable is changed
+X: Why repeat experiments? >> To check reliability of results
+Q: The variable you measure is the | dependent variable | independent variable | control | constant
+@W 7
+C: Matter exists as solid, liquid or gas. Solids have fixed shape and volume; liquids have fixed volume but take the container's shape; gases have neither and can be compressed.
+E: Ice (solid), water (liquid), steam (gas) are the same substance in different states.
+M: Solids: fixed shape and volume.
+M: Liquids: fixed volume, no fixed shape.
+M: Gases: no fixed shape or volume, compressible.
+X: Name the three states of matter. >> Solid, liquid, gas
+X: Which state can be compressed easily? >> Gas
+X: Give one property of liquids. >> Fixed volume / flows / takes the container's shape
+Q: A substance with fixed volume but no fixed shape is a | liquid | solid | gas | crystal
+@W 8
+C: Particle theory: all matter is made of tiny moving particles. In solids they vibrate in fixed positions; in liquids they move past each other; in gases they move fast and randomly far apart.
+E: Heating gives particles more energy so they move faster.
+M: Solid particles are close and vibrate.
+M: Liquid particles are close but move around.
+M: Gas particles are far apart and move fast.
+X: Describe particle arrangement in a solid. >> Closely packed in a regular pattern, vibrating
+X: Why can gases be compressed? >> Their particles are far apart
+X: What happens to particles when heated? >> They gain energy and move faster
+Q: Particles move fastest in a | gas | solid | liquid | crystal
+@W 9
+C: Changes of state: melting (solid → liquid), freezing, evaporation/boiling (liquid → gas), condensation, sublimation (solid → gas directly). Pure substances have fixed melting and boiling points.
+E: Pure water melts at 0 °C and boils at 100 °C; iodine and dry ice sublime.
+M: Melting point and boiling point identify pure substances.
+M: Impurities lower the melting point and raise the boiling point.
+M: Sublimation: solid ↔ gas directly.
+X: What is condensation? >> Change from gas to liquid
+X: Name a substance that sublimes. >> Iodine / ammonium chloride / dry ice
+X: How do impurities affect boiling point? >> They raise it
+Q: Pure water boils at | 100 °C | 0 °C | 50 °C | 37 °C
+@W 10
+C: Diffusion is the spreading of particles from high to low concentration until evenly mixed. It is faster in gases and at higher temperatures.
+E: The smell of fried fish spreads across a room; a drop of ink colours water.
+M: Diffusion: high → low concentration.
+M: Faster in gases than liquids.
+M: Faster at higher temperatures.
+X: Define diffusion. >> Movement of particles from high to low concentration
+X: Give one example of diffusion. >> Smell of perfume spreading / ink in water
+X: Why is diffusion faster in hot water? >> Particles move faster
+Q: Diffusion happens fastest in | gases | solids | ice | metals
+@W 11
+C: Physical changes are usually reversible and form no new substance (melting, dissolving). Chemical changes form new substances and are usually irreversible (burning, rusting, cooking).
+E: Melting wax is physical; burning wax is chemical.
+M: Physical change: no new substance.
+M: Chemical change: new substance formed.
+M: Signs of chemical change: gas, colour change, heat, light.
+X: Is rusting physical or chemical? >> Chemical
+X: Is dissolving sugar physical or chemical? >> Physical
+X: Give two signs of a chemical change. >> Gas produced, colour change (heat/light given out)
+Q: Burning paper is a | chemical change | physical change | change of state | diffusion
+@W 13
+C: An element is a substance made of only one type of atom and cannot be broken down chemically. Each has a symbol: H (hydrogen), O (oxygen), C (carbon), Na (sodium), Fe (iron), Cu (copper).
+E: Gold (Au) and oxygen (O) are elements; water is not an element.
+M: Elements cannot be split into simpler substances.
+M: Symbols start with a capital letter.
+M: Some symbols come from Latin: Na (natrium), Fe (ferrum).
+X: Give the symbol of iron. >> Fe
+X: Name the element with symbol K. >> Potassium
+X: Give two examples of elements. >> Oxygen, carbon (iron, copper)
+Q: The symbol of sodium is | Na | So | S | Sd
+@W 14
+C: A compound is two or more elements chemically combined in fixed proportions. It has different properties from its elements and a chemical formula.
+E: Water (H₂O) is made of hydrogen and oxygen; sodium chloride (NaCl) from sodium and chlorine.
+M: Compounds have fixed composition.
+M: A formula shows the elements and their ratio.
+M: Compounds can be split only by chemical means.
+X: Name the elements in water. >> Hydrogen and oxygen
+X: What does CO₂ show? >> One carbon atom and two oxygen atoms
+X: Give one example of a compound. >> Water / salt / carbon dioxide
+Q: H₂O is | a compound | an element | a mixture | a metal
+@W 15
+C: A mixture contains substances not chemically combined, in any proportion. Its parts keep their properties and can be separated physically.
+E: Air, salt water, sand and iron filings, and palm wine are mixtures.
+M: Mixtures have variable composition.
+M: Components keep their properties.
+M: Mixtures are separated by physical methods.
+X: Give two differences between a mixture and a compound. >> Mixture: variable proportions, separable physically; compound: fixed, chemically combined
+X: Give one example of a mixture. >> Air / salt water / soil
+X: How can iron filings be removed from sand? >> Using a magnet
+Q: Air is a | mixture | compound | element | pure substance
+@W 16
+C: Metals are shiny (lustre), good conductors, malleable, ductile and usually high melting. Non-metals are dull, poor conductors (except graphite) and brittle when solid.
+E: Copper is used in wires; aluminium in pots; sulphur is a yellow brittle non-metal.
+M: Metals conduct heat and electricity.
+M: Malleable means can be hammered into shapes.
+M: Graphite is a non-metal that conducts.
+X: Give three properties of metals. >> Shiny, conduct electricity, malleable
+X: Why is copper used in electric wires? >> It is a good conductor and ductile
+X: Name two non-metals. >> Sulphur, oxygen (carbon, nitrogen)
+Q: A property of metals is | good electrical conductivity | brittleness | dullness | low density always
+@W 17
+C: Air is a mixture of nitrogen (78%), oxygen (21%), argon (about 0.9%), carbon dioxide (about 0.04%) and water vapour.
+E: Burning a candle under a jar uses oxygen; the flame goes out when oxygen is used up.
+M: Nitrogen is about 78% of air.
+M: Oxygen (21%) supports burning and respiration.
+M: Carbon dioxide turns limewater milky.
+X: What percentage of air is oxygen? >> About 21%
+X: Which gas turns limewater milky? >> Carbon dioxide
+X: Why is air a mixture? >> Its gases are not chemically combined and proportions vary
+Q: The most abundant gas in air is | nitrogen | oxygen | carbon dioxide | argon
+@W 18
+C: Water is a compound and an excellent solvent. Pure water boils at 100 °C. Potable water is safe to drink; treatment includes filtration, chlorination and boiling.
+E: Test for water: turns anhydrous copper(II) sulphate from white to blue.
+M: Water is the universal solvent.
+M: Anhydrous CuSO₄ turns white → blue with water.
+M: Boil or treat water before drinking.
+X: What is potable water? >> Water that is safe to drink
+X: Give a chemical test for water. >> Turns anhydrous copper(II) sulphate from white to blue
+X: Name two methods of water treatment. >> Filtration, chlorination (boiling)
+Q: Anhydrous copper(II) sulphate turns blue with | water | oxygen | salt | sugar
+@W 19
+C: Filtration separates an insoluble solid from a liquid using filter paper. The solid left is the residue; the liquid passing through is the filtrate.
+E: Muddy water through filter paper: mud = residue, clearer water = filtrate.
+M: Filtration separates insoluble solids.
+M: Residue stays on the filter paper.
+M: Filtrate passes through.
+X: Separate sand from water. Which method? >> Filtration
+X: What is the filtrate? >> The liquid that passes through the filter
+X: Can filtration remove dissolved salt? >> No
+Q: The solid left on filter paper is the | residue | filtrate | solvent | solute
+@W 20
+C: Evaporation removes the solvent to leave a dissolved solid. Crystallisation: heat the solution to saturation, then cool slowly to form pure crystals.
+E: Salt is obtained from sea water by evaporation; copper sulphate crystals form when a hot saturated solution cools.
+M: Evaporation recovers dissolved solids.
+M: Crystallisation gives pure crystals.
+M: Slow cooling gives bigger crystals.
+X: How is salt obtained from salt water? >> Evaporation
+X: What is a saturated solution? >> One that cannot dissolve more solute at that temperature
+X: Why is crystallisation better than evaporating to dryness for copper sulphate? >> It gives pure crystals without decomposing them
+Q: Salt is obtained from sea water by | evaporation | filtration | magnetism | chromatography
+@W 21
+C: Distillation separates a liquid from a solution (or liquids with different boiling points) by boiling and condensing the vapour in a condenser. The collected liquid is the distillate.
+E: Pure water is distilled from salt water; the salt stays in the flask.
+M: Distillation = boiling + condensation.
+M: Water enters the condenser at the bottom.
+M: Fractional distillation separates liquids with close boiling points.
+X: What is the distillate? >> The liquid collected after condensation
+X: Why does cold water enter the condenser at the bottom? >> To keep it full of water for efficient cooling
+X: Name a mixture separated by fractional distillation. >> Crude oil / ethanol and water / liquid air
+Q: In distillation, vapour turns back to liquid in the | condenser | flask | thermometer | funnel
+@W 22
+C: Chromatography separates coloured substances (dyes) in a mixture. Spots move up paper with a solvent at different speeds. The pattern is a chromatogram.
+E: Black ink separates into blue, red and yellow spots on filter paper.
+M: Draw the start line in pencil.
+M: Keep the spot above the solvent level.
+M: A pure substance gives one spot.
+X: Why is the start line drawn in pencil? >> Pencil does not dissolve in the solvent
+X: How many spots does a pure substance give? >> One
+X: What is a chromatogram? >> The pattern of separated spots on the paper
+Q: Chromatography separates | dyes in ink | sand and water | iron and sulphur | salt and sand
+@W 23
+C: Local separation methods: winnowing (wind separates chaff from grain), sieving (by particle size), decanting (pouring off liquid), handpicking, magnetism and sedimentation.
+E: Women winnow rice to remove chaff; garri is sieved; palm oil is decanted.
+M: Winnowing uses wind.
+M: Sieving separates by size.
+M: Decanting pours a liquid off a settled solid.
+X: How is chaff removed from rice? >> Winnowing
+X: Which method separates garri of different sizes? >> Sieving
+X: What is decanting? >> Pouring off liquid from a settled solid
+Q: Separating chaff from grain with wind is | winnowing | decanting | distillation | chromatography
+@W 25
+C: A solution is formed when a solute dissolves in a solvent. Water is the most common solvent. A dilute solution has little solute; a concentrated one has much.
+E: Sugar (solute) + water (solvent) = sugar solution.
+M: Solute + solvent = solution.
+M: Soluble substances dissolve; insoluble ones do not.
+M: Concentration = amount of solute per volume.
+X: Identify the solute in salt water. >> Salt
+X: Name a solvent other than water. >> Ethanol / kerosene / acetone
+X: Is sand soluble in water? >> No
+Q: In sugar solution, water is the | solvent | solute | residue | precipitate
+@W 26
+C: Solubility is the maximum mass of solute that dissolves in 100 g of solvent at a given temperature. Dissolving rate increases with temperature, stirring and smaller particles.
+E: More sugar dissolves in hot tea than in cold water.
+M: Solubility of most solids increases with temperature.
+M: Stirring and crushing speed up dissolving.
+M: Gases are less soluble in hot water.
+X: Give three ways to make sugar dissolve faster. >> Heat, stir, crush into small pieces
+X: Why do fizzy drinks go flat when warm? >> Gases are less soluble at higher temperature
+X: Define solubility. >> Maximum mass of solute dissolving in 100 g of solvent at a given temperature
+Q: Stirring a solution | speeds up dissolving | stops dissolving | makes it insoluble | freezes it
+@W 27
+C: Acids taste sour and turn blue litmus red (pH < 7). Bases/alkalis feel soapy and turn red litmus blue (pH > 7). Neutral substances have pH 7. Indicators show acidity.
+E: Lemon juice and vinegar are acidic; soap and ash solution are alkaline; pure water is neutral.
+M: Acids turn blue litmus red.
+M: Alkalis turn red litmus blue.
+M: pH 7 is neutral.
+X: What colour does an acid turn blue litmus? >> Red
+X: Give two household acids. >> Vinegar, lemon juice
+X: What is the pH of pure water? >> 7
+Q: A solution with pH 12 is | alkaline | acidic | neutral | a salt
+@W 28
+C: Household chemicals: soap, detergents, bleach, toothpaste, kerosene, insecticides. Read labels, store safely away from children and food, never mix bleach with other cleaners.
+E: Bleach mixed with acidic cleaners releases toxic chlorine gas.
+M: Read and follow labels.
+M: Store chemicals in labelled containers.
+M: Never store chemicals in drink bottles.
+X: Why should kerosene not be stored in a drink bottle? >> Someone may drink it by mistake
+X: Give one use of bleach. >> Removing stains / disinfecting
+X: Why should bleach not be mixed with other cleaners? >> It can release toxic gases
+Q: Household chemicals should be stored | in labelled containers away from children | in drink bottles | in the kitchen pot | anywhere
+@W 29
+C: Pollution is harmful substances in the environment: air (smoke, exhaust fumes, burning plastic), water (sewage, oil, pesticides), land (plastics, waste).
+E: Burning tyres releases toxic smoke; plastic waste blocks gutters in towns.
+M: Pollutants harm health and the environment.
+M: Do not burn plastics or tyres.
+M: Reduce, reuse, recycle.
+X: Give two air pollutants. >> Smoke, carbon monoxide (sulphur dioxide)
+X: Give one cause of water pollution. >> Sewage / oil spills / pesticides
+X: Give one way to reduce plastic pollution. >> Reuse bags / recycle / avoid single-use plastics
+Q: Burning plastics causes | air pollution | cleaner air | more oxygen | nothing
+@W 30
+C: Chemical industries in Cameroon: breweries (Brasseries du Cameroun), soap and oil (palm oil processing), cement (CIMENCAM), aluminium (ALUCAM, Edéa), petroleum refining (SONARA, Limbe), sugar.
+E: ALUCAM in Edéa produces aluminium using electricity from the Edéa dam.
+M: Industries use chemistry to make products.
+M: Industries create jobs.
+M: Industries must control pollution.
+X: Name two chemical industries in Cameroon. >> Brewery, cement factory (soap, aluminium, refinery)
+X: Where is the aluminium plant? >> Edéa
+X: Give one advantage and one disadvantage of industries. >> Jobs; pollution
+Q: ALUCAM produces | aluminium | cement | beer | sugar
+@W 31
+C: Practical review: correct use of apparatus, safety, accurate measurement and separation techniques.
+E: Practical: separate a mixture of salt and sand by dissolving, filtering and evaporating.
+M: Plan the method before starting.
+M: Record results accurately.
+M: Follow safety rules.
+X: Describe how to separate salt and sand. >> Add water, stir, filter (sand stays), evaporate filtrate to get salt
+X: Which apparatus holds filter paper? >> Funnel
+X: Why must you wear goggles when heating? >> To protect the eyes from splashes
+Q: To separate salt and sand you first | add water and stir | heat strongly | use a magnet | freeze it
+@W 32
+C: Theory review: matter, particle theory, elements, compounds, mixtures, separation, solutions and acids/bases.
+E: Typical question: "State two differences between elements and compounds."
+M: Learn definitions exactly.
+M: Use correct symbols.
+M: Explain using particle theory.
+X: Define an element. >> A substance made of only one type of atom
+X: Give the symbols for copper and calcium. >> Cu, Ca
+X: Explain why gases diffuse quickly. >> Their particles move fast and are far apart
+Q: The symbol of copper is | Cu | Co | C | Cp
+@W 33
+C: An investigation project: choose a question, plan a fair test, collect data, analyse and present findings.
+E: "Which local plant gives the best indicator?" – test hibiscus, red cabbage, beetroot extracts.
+M: Ask a testable question.
+M: Control variables.
+M: Present results clearly.
+X: Suggest a chemistry investigation. >> Effect of temperature on dissolving (any)
+X: Name a natural indicator. >> Hibiscus / red cabbage
+X: Why present data in tables? >> For clarity and comparison
+Q: A natural acid–base indicator can be made from | hibiscus flowers | sand | salt | iron
+@W 34
+C: Safety quiz: recognise hazards and correct actions in the laboratory and at home.
+E: Acid spill on skin: wash with plenty of water and tell the teacher.
+M: Wash acid splashes with lots of water.
+M: Never point a heated test tube at anyone.
+M: Turn off the gas when not in use.
+X: What should you do if acid splashes on your hand? >> Wash with plenty of water and report it
+X: Why should a heated test tube not point at people? >> Contents may spurt out
+X: What does a toxic symbol warn? >> The substance is poisonous
+Q: If acid spills on your skin you should | wash with plenty of water | rub it in | ignore it | wipe with paper only
+@W 35
+C: Year review: strengths, weaknesses and targets in chemistry for Form 2.
+E: "Strength: separation techniques. Weakness: symbols. Target: learn 5 symbols weekly."
+M: Learn symbols of common elements.
+M: Revise separation methods.
+M: Practise explaining with particles.
+X: Name the method used to separate dyes. >> Chromatography
+X: What is the pH of a neutral solution? >> 7
+X: State one difference between metals and non-metals. >> Metals conduct electricity; most non-metals do not
+Q: Pure water from salt water is obtained by | distillation | filtration | chromatography | sieving
