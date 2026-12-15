@@ -1,0 +1,331 @@
+# Form 5 English Language
+@W 1
+C: Narrative passages tell a story. Questions test understanding of events, characters' feelings and motives, and inferences from actions and dialogue. Track the sequence of events, note how characters change, and support inferences with evidence from the passage.
+E: "She hesitated at the door, clutching the letter." Inference: she was anxious about its contents.
+M: Follow the sequence of events.
+M: Infer feelings from actions.
+M: Support with evidence.
+X: Infer: "He kept glancing at the clock." >> He was impatient or anxious
+X: What is a motive? >> The reason a character acts
+X: Why quote evidence for an inference? >> To prove the inference comes from the text
+Q: An inference is | a conclusion from clues | a quotation | a summary | a title
+@W 2
+C: Expository passages explain or argue (essays, articles, reports). Identify the main idea of each paragraph (topic sentence), supporting points and examples, and the writer's overall argument or purpose. Distinguish facts from opinions.
+E: Topic sentence: "Urban migration creates both opportunities and problems." Supporting points follow.
+M: Topic sentence = main idea.
+M: Supporting points and examples.
+M: Fact vs opinion.
+X: Where is the main idea of a paragraph often found? >> In the topic sentence (often the first)
+X: Is "This is the worst policy ever" a fact or opinion? >> Opinion
+X: What is the purpose of expository writing? >> To explain or inform
+Q: The sentence stating a paragraph's main idea is the | topic sentence | conclusion | example | title
+@W 3
+C: Literary passages (from novels, stories or poems) require you to comment on effects: imagery, figurative language, tone, mood, word choice and sound. Explain what a device means in context and how it affects the reader.
+E: "The sun hammered the dusty road" – metaphor suggests oppressive, violent heat.
+M: Identify the device.
+M: Explain meaning in context.
+M: State the effect on the reader.
+X: Explain the effect of "the wind howled". >> Personification suggests a wild, frightening storm
+X: What is mood? >> The atmosphere or feeling created for the reader
+X: Distinguish tone and mood. >> Tone: writer's attitude; mood: reader's feeling/atmosphere
+Q: "The sun hammered the road" uses | metaphor | simile | rhyme | onomatopoeia
+@W 4
+C: The writer's craft: how structure (order, paragraphing, contrast, flashback), style (sentence length, formal/informal register, repetition, rhetorical questions) and technique (dialogue, description, humour, irony) shape meaning. Answer "how does the writer…?" by naming the technique, quoting and explaining the effect.
+E: Short sentences – "He ran. He fell. Silence." – create tension and speed.
+M: Structure, style, technique.
+M: Name – quote – effect.
+M: Short sentences create tension.
+X: Give one effect of short sentences. >> Tension / suspense / emphasis
+X: What is a rhetorical question used for? >> To engage the reader / make a point
+X: How does contrast help a writer? >> Highlights differences / emphasises ideas
+Q: Repeating a word for emphasis is | repetition | irony | alliteration | ellipsis
+@W 5
+C: Critical reading evaluates a text: identify the writer's claims, assess evidence (statistics, examples, expert opinion), detect bias and emotive language, and judge how convincing the argument is.
+E: "Everyone knows mobile phones ruin children" – sweeping claim without evidence.
+M: Identify claims.
+M: Assess evidence and bias.
+M: Judge how convincing.
+X: What is a sweeping generalisation? >> A broad claim about everyone without evidence
+X: Give one type of supporting evidence. >> Statistics / expert opinion / example
+X: What is emotive language? >> Words chosen to stir feelings
+Q: Language designed to arouse strong feelings is | emotive | neutral | technical | formal
+@W 6
+C: Timed comprehension: skim the passage (3 minutes), read all questions, scan for answers, write concise answers in your own words where required, and check. Allocate time by marks. Never leave a question blank.
+E: A 1-mark question needs one precise point; a 4-mark question needs four points or two developed.
+M: Skim, read questions, scan.
+M: Time by marks.
+M: Answer every question.
+X: How should you treat a 3-mark question? >> Give three distinct points
+X: What does "in your own words" mean? >> Paraphrase; do not copy
+X: What should you do if stuck? >> Move on and return later
+Q: Reading quickly for the general idea is | skimming | scanning | proofreading | summarising
+@W 7
+C: Summary from two passages requires synthesis: select relevant points from both, avoid repeating the same point twice, group related ideas, write one fluent paragraph in your own words within the word limit.
+E: Passage A gives three causes of flooding; Passage B gives two more and repeats one – total five points.
+M: Select from both passages.
+M: Avoid duplicate points.
+M: Combine into one fluent paragraph.
+X: What is synthesis? >> Combining information from different sources
+X: What should you do if both passages give the same point? >> Include it once
+X: Why group related points? >> For fluency and concision
+Q: Combining information from two passages is | synthesis | translation | dictation | scanning
+@W 8
+C: A report is a formal, factual piece for a specific audience (principal, council). Structure: title, introduction (purpose), findings in clear paragraphs or headings, recommendations, conclusion, name/date. Use formal register and the past tense for findings.
+E: Title: "Report on the State of the School Library"; recommendations: more books, longer opening hours.
+M: Title, purpose, findings, recommendations.
+M: Formal and factual.
+M: Headings help clarity.
+X: Name four parts of a report. >> Title, introduction, findings, recommendations
+X: What register suits a report? >> Formal
+X: Write a suitable title for a report on sanitation. >> Report on Sanitation in Our School
+Q: A report usually ends with | recommendations | a story | a poem | a greeting
+@W 9
+C: A speech persuades or informs a live audience. Features: address the audience ("Principal, teachers, fellow students…"), hook, clear points, rhetorical devices (questions, repetition, rule of three, direct address "you/we"), strong ending with a call to action, and thanks.
+E: "We can, we must, and we will keep our school clean!" (rule of three).
+M: Address the audience.
+M: Rhetorical devices.
+M: End with a call to action.
+X: How should a speech begin? >> By addressing the audience and hooking them
+X: What is the rule of three? >> Listing three items for impact
+X: What is a call to action? >> Urging the audience to do something
+Q: Saying "we" in a speech creates | unity with the audience | confusion | distance | humour only
+@W 10
+C: An article (for a school magazine or newspaper) has a catchy headline, maybe a subheading, an engaging introduction, well-developed paragraphs, and a conclusion. Register depends on readers (semi-formal for a school magazine). Include the writer's name.
+E: Headline: "Plastic Problem: Can Our School Go Green?"
+M: Catchy headline.
+M: Engaging introduction.
+M: Register suits readers.
+X: Give one feature of a good headline. >> Short and catchy
+X: What register suits a school magazine article? >> Semi-formal
+X: What should the introduction do? >> Grab interest and introduce the topic
+Q: An article's title is called the | headline | salutation | signature | footnote
+@W 11
+C: Summary under time: allow about 25–30 minutes. Read the question, underline relevant points, list them, rewrite in your own words, link fluently and count words. Accuracy of points earns most marks; language earns the rest.
+E: 8 points in 80 words: about 10 words per point.
+M: Points first, then language.
+M: Respect the word limit.
+M: Own words, linked.
+X: Roughly how many words per point in 8 points/80 words? >> About 10
+X: What earns most summary marks? >> Correct relevant points
+X: Give one way to save words. >> Combine points / remove examples
+Q: In summary, examples should usually be | left out | expanded | copied | listed first
+@W 13
+C: Openings and endings: openings should hook – start with action, dialogue, a question, a striking statement or vivid description. Endings should satisfy – resolution, twist, reflection or a memorable final line linking back to the beginning.
+E: Opening: "Nobody believed me when I said the river was rising." Ending links back: "This time they believed me."
+M: Hook the reader.
+M: Satisfying ending.
+M: Circular structure links start and end.
+X: Give three ways to open a story. >> Action, dialogue, question
+X: What is a circular ending? >> One that links back to the opening
+X: Why avoid "It was all a dream"? >> It is clichéd and unsatisfying
+Q: A story that ends where it began uses | circular structure | flashback | dialogue | a list
+@W 14
+C: Developing ideas: each paragraph needs a main idea expanded with explanation, examples, details, reasons and consequences. Show rather than tell: instead of "She was sad", describe her actions and appearance.
+E: Tell: "He was nervous." Show: "His hands trembled as he wiped sweat from his forehead."
+M: Main idea + explanation + example.
+M: Show, don't tell.
+M: Add specific details.
+X: Rewrite to show: "The child was happy." >> The child clapped and laughed, eyes shining
+X: What should follow a point in argument? >> Explanation and example
+X: Why are specific details better than general ones? >> They make writing vivid and convincing
+Q: "Show, don't tell" means | use actions and details | state feelings directly | avoid description | write less
+@W 15
+C: Vocabulary for effect: choose precise nouns and strong verbs (strode, whispered), vivid adjectives, appropriate register (formal vs informal), and avoid clichés and repetition. Use figurative language sparingly for impact.
+E: Weak: "He went quickly." Strong: "He dashed."
+M: Precise nouns and strong verbs.
+M: Appropriate register.
+M: Avoid clichés.
+X: Replace "said loudly" with one verb. >> shouted
+X: Replace "very big" with one word. >> enormous / huge
+X: What is a cliché? >> An overused expression
+Q: "As cold as ice" is | a cliché | an original image | technical language | slang
+@W 16
+C: Accuracy: correct grammar (agreement, tenses), spelling (commonly confused words: their/there/they're, affect/effect, lose/loose), punctuation (full stops, commas, apostrophes, speech marks) and paragraphing. Proofread systematically at the end.
+E: Its/it's: "It's raining" (it is); "The dog wagged its tail" (possessive).
+M: Agreement and tense.
+M: Confusable words.
+M: Proofread at the end.
+X: Correct: "Their going to the market." >> They're going to the market
+X: Correct: "The students books are here." >> The students' books are here
+X: Choose: The medicine had no (affect/effect). >> effect
+Q: "It's" means | it is | belonging to it | its own | it was only
+@W 17
+C: Timed narrative or descriptive composition: choose quickly, plan for 5 minutes (outline paragraphs, climax or descriptive focus), write about 450 words in 45 minutes, and save 5 minutes to proofread.
+E: Narrative plan: hook – build-up – climax – resolution – reflection.
+M: Plan 5 minutes.
+M: About 450 words.
+M: Proofread 5 minutes.
+X: How long should you plan? >> About 5 minutes
+X: Give a structure for a narrative. >> Hook, build-up, climax, resolution
+X: What should a descriptive composition focus on? >> Sensory details and atmosphere
+Q: Leaving time to proofread helps | correct errors | write less | avoid planning | change topic
+@W 18
+C: Timed argumentative composition: decide your position, list 3–4 arguments with evidence, consider one counter-argument and rebut it, and write a clear introduction and conclusion within time.
+E: "Should secondary school be free?" – Yes: equal opportunity, national development, reduced child labour; counter: cost – rebut with long-term benefits.
+M: Clear position.
+M: 3–4 arguments + evidence.
+M: Rebut a counter-argument.
+X: Why include a counter-argument? >> Shows balance and strengthens your case when rebutted
+X: Where should your position be stated? >> In the introduction (and conclusion)
+X: Give one formal connective for adding a point. >> Furthermore
+Q: Answering an opposing view is called | rebuttal | narration | description | summary
+@W 19
+C: Lexis and structure drills: practise multiple-choice items on vocabulary, grammar, prepositions, tenses, concord, question tags and word forms. Learn rules behind errors.
+E: "He is good ___ Mathematics." → at.
+M: Learn prepositions with adjectives/verbs.
+M: Concord rules.
+M: Question tags: opposite polarity.
+X: Complete: "She is interested ___ music." >> in
+X: Add a question tag: "You are coming, ___?" >> aren't you
+X: Complete: "Neither the teacher nor the students ___ here." >> are
+Q: "He doesn't like rice, ___?" | does he | doesn't he | is he | did he
+@W 20
+C: Phrasal verbs and idioms: phrasal verbs combine a verb and particle with a new meaning (give up = stop, look after = care for, put off = postpone, turn down = reject). Idioms have figurative meanings (a piece of cake = easy; to beat about the bush = avoid the point).
+E: "The meeting was put off until Friday."
+M: Phrasal verb = verb + particle, new meaning.
+M: Idioms are figurative.
+M: Learn in context.
+X: What does "turn down" mean in "turn down an offer"? >> Reject
+X: What does "a piece of cake" mean? >> Very easy
+X: What does "look after" mean? >> Take care of
+Q: "To call it a day" means | to stop working | to name a day | to start | to phone
+@W 21
+C: Sound and stress questions: identify vowel and consonant sounds, rhymes, and stressed syllables. Stress can change word class: REcord (noun) vs reCORD (verb); PREsent vs preSENT; OBject vs obJECT.
+E: "I will reCORD the RE-cord."
+M: Noun: stress first syllable (REcord).
+M: Verb: stress second (reCORD).
+M: Judge sound, not spelling.
+X: Mark stress in "export" as a verb. >> exPORT
+X: Mark stress in "conduct" as a noun. >> CONduct
+X: Which word has the same vowel as "seat": sit, sheep, set? >> sheep
+Q: In "PERmit" (noun) the stress is on the | first syllable | second syllable | last letter | none
+@W 22
+C: Sentence completion: choose or supply the word or phrase that best completes a sentence grammatically and in meaning. Check collocations, tense, agreement and logic.
+E: "Had I known, I ___ come." → would have.
+M: Read the whole sentence.
+M: Check grammar and meaning.
+M: Collocations matter.
+X: Complete: "If I were you, I ___ apologise." >> would
+X: Complete: "She has lived here ___ 2015." >> since
+X: Complete: "The more you practise, ___ you become." >> the better
+Q: "I look forward to ___ you." | seeing | see | saw | have seen
+@W 23
+C: Error clinic: analyse your own frequent mistakes from compositions and tests, group them (grammar, spelling, punctuation, register), study the rule and practise. Set personal targets for the GCE.
+E: Personal target: no comma splices – use full stops or conjunctions.
+M: Identify your frequent errors.
+M: Learn the rule.
+M: Practise and monitor.
+X: Correct the comma splice: "It rained, we stayed home." >> It rained, so we stayed home.
+X: Correct: "Each of the girls have a pen." >> Each of the girls has a pen
+X: Correct: "I am having two brothers." >> I have two brothers
+Q: "It was late, we left." contains a | comma splice | perfect sentence | question | fragment of speech
+@W 25
+C: Revision – GCE grammar and usage: concord, tenses, conditionals, reported speech, passive voice, relative clauses, question tags, prepositions, word forms. Work through past questions, check the mark scheme and read examiners' reports for common errors.
+E: Examiners often report errors with "each/every" agreement and misuse of tenses.
+M: Past questions + mark scheme.
+M: Examiners' reports show common errors.
+M: Review weak rules.
+X: Change to reported speech: She said, "I am tired." >> She said that she was tired
+X: Change to passive: They will build a bridge. >> A bridge will be built
+X: Complete: "If he had come, he ___ (see) us." >> would have seen
+Q: "The news ___ good." | is | are | were | have been
+@W 26
+C: Revision – reading comprehension: practise literal, inferential, vocabulary and figurative questions on past passages. Compare answers with the mark scheme; note how marks are awarded for precise, own-word answers.
+E: Mark scheme accepts paraphrases that capture the exact meaning.
+M: Practise each question type.
+M: Use mark schemes.
+M: Precision and own words.
+X: Give a word to replace "inevitable". >> unavoidable
+X: Explain "a sea of faces". >> Metaphor: a very large crowd
+X: What does a 2-mark inference question need? >> The inference plus evidence/explanation
+Q: "Unavoidable" means | inevitable | possible | unlikely | rare
+@W 27
+C: Revision – summary writing: practise past summary questions, especially two-passage questions; check points against the mark scheme; keep within the word limit; examiners penalise lifting and irrelevant material.
+E: Examiners' reports note candidates copying whole sentences lose language marks.
+M: Points against mark scheme.
+M: Avoid lifting.
+M: Word limit.
+X: Why is lifting penalised? >> It does not show understanding or own expression
+X: What should you check after writing a summary? >> Word count and relevance
+X: Name one common summary error. >> Including examples / exceeding limit
+Q: Copying whole sentences in a summary is | lifting | paraphrasing | synthesis | proofreading
+@W 28
+C: Revision – composition: practise each type (narrative, descriptive, argumentative, letter, report, speech, article) with timed writing; review against content, organisation and expression criteria; study high-scoring model answers.
+E: Model answers show strong openings, varied sentences and clear paragraphing.
+M: Practise all types.
+M: Use the marking criteria.
+M: Learn from models.
+X: Name the three composition marking areas. >> Content, organisation, expression
+X: Give one feature of a high-scoring composition. >> Varied sentences / clear paragraphs / relevant content
+X: How should a formal letter to "Dear Sir" end? >> Yours faithfully
+Q: Organisation marks reward | paragraphing and linking | spelling only | handwriting | length only
+@W 29
+C: Revision – oral and listening: practise sounds, stress and intonation questions, and listening for gist and detail. Read aloud daily, listen to English news, and practise answering questions from recordings.
+E: Listen to a news bulletin and note three main stories and one detail each.
+M: Read aloud daily.
+M: Listen to English news.
+M: Gist and detail.
+X: Mark stress in "photographer". >> phoTOGrapher
+X: Which word rhymes with "bough": cough, cow, though? >> cow
+X: Give one way to improve listening. >> Listen to English radio/news regularly
+Q: The stressed syllable in "photograph" is | PHO | TO | GRAPH | none
+@W 30
+C: Revision of this year's Terms 1–2 units: reading passages, summary from two passages, directed writing (report, speech, article), compositions, lexis and structure, sounds. Make a checklist and revise weakest areas first.
+E: Checklist: report format ✓, speech devices ✓, two-passage summary ✗ – revise.
+M: Checklist of units.
+M: Weakest areas first.
+M: Mixed practice.
+X: Name three directed writing formats studied. >> Report, speech, article
+X: What is synthesis in summary? >> Combining points from two passages
+X: Give one rhetorical device for speeches. >> Rhetorical question / repetition / rule of three
+Q: A report is written mainly for | a specific audience and purpose | entertainment only | a friend | a diary
+@W 31
+C: Past Paper 1 (objective questions): sit a full paper under timed conditions; mark it; analyse wrong answers by category (lexis, structure, sounds); revise those rules. Technique: answer every item, eliminate options, watch negatives.
+E: Score 38/50 – most errors in prepositions and stress → target those.
+M: Timed full paper.
+M: Analyse errors by category.
+M: Answer every item.
+X: What should you do after marking a past paper? >> Analyse errors and revise those areas
+X: Choose the correct form: "He has been ___ for two hours." (wait) >> waiting
+X: Which is correct: "between you and me" or "between you and I"? >> between you and me
+Q: In objective papers you should | answer every item | leave hard ones blank | choose two options | skip the last section
+@W 32
+C: Past Paper 2 (comprehension and summary): sit the paper in time, then compare with the mark scheme. Focus on own-word answers, precise inferences and summary points.
+E: Timing plan: comprehension 45 min, summary 35 min, checking 10 min (adjust to the paper).
+M: Timed practice.
+M: Compare with mark scheme.
+M: Own words and precision.
+X: Why compare with the mark scheme? >> To see exactly what earns marks
+X: Give one cause of lost marks in comprehension. >> Copying / vague answers
+X: Give one cause of lost marks in summary. >> Missing points / exceeding word limit
+Q: Mark schemes show | what earns marks | the answers only for teachers | nothing useful | handwriting rules
+@W 33
+C: Mock examination: sit all English papers under exam conditions – correct timing, no notes, quiet room. Treat it as the real GCE to test stamina, time management and knowledge.
+E: Use the official timetable order and durations.
+M: Real exam conditions.
+M: Practise time management.
+M: Build stamina.
+X: Why sit a mock under exam conditions? >> To practise timing and reduce anxiety
+X: What should you bring to an exam? >> Pens, pencil, ruler, ID/candidate number
+X: Give one way to manage exam stress. >> Prepare early / sleep well / breathe calmly
+Q: A mock exam is | a practice exam | the final GCE | a holiday | a quiz game
+@W 34
+C: Mock feedback and re-teaching: study your marked scripts, list strengths and weaknesses, revisit the topics where you lost most marks, and redo those questions. Ask teachers for clarification.
+E: Lost marks in composition organisation → practise paragraph plans.
+M: Study marked scripts.
+M: Re-learn weak topics.
+M: Redo failed questions.
+X: What should you do with your mock results? >> Identify and fix weaknesses
+X: Why redo questions you got wrong? >> To confirm you now understand
+X: Give one source of help after the mock. >> Teachers / study groups
+Q: Mock feedback should be used to | target weak areas | ignore mistakes | stop revising | celebrate only
+@W 35
+C: Final revision and exam technique: follow a revision timetable; review notes, error log and model answers; sleep well; on exam day read instructions, plan time, answer the required number of questions, and check work.
+E: Night before: light revision of your error log, prepare materials, sleep early.
+M: Read instructions carefully.
+M: Plan time per question.
+M: Check work at the end.
+X: Give two exam-day tips. >> Read instructions and manage time
+X: What should you revise the night before? >> Light review of key notes/error log
+X: Why check your work? >> To correct careless errors
+Q: The first thing to do in an exam is | read the instructions | start writing immediately | leave early | sleep
