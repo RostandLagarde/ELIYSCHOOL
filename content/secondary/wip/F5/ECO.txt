@@ -1,0 +1,331 @@
+# Form 5 Economics
+@W 1
+C: International trade is based on specialisation. Absolute advantage: a country produces a good with fewer resources than another. Comparative advantage (Ricardo): a country should specialise in the good with the lower opportunity cost, and trade will benefit both countries even if one is better at everything. Trade allows variety, larger markets and economies of scale.
+E: Cameroon has a comparative advantage in cocoa; it exports cocoa and imports machinery.
+M: Specialise where opportunity cost is lowest.
+M: Comparative advantage benefits both sides.
+M: Trade widens markets.
+X: Who developed the theory of comparative advantage? >> David Ricardo
+X: Give one benefit of international trade. >> Variety of goods or larger markets
+X: What is opportunity cost? >> The next best alternative given up
+Q: Trade based on lower opportunity cost follows | comparative advantage | absolute poverty | inflation | protection
+@W 2
+C: The terms of trade compare export prices with import prices: index = (index of export prices ÷ index of import prices) × 100. A rise above 100 is favourable (each unit of exports buys more imports); a fall is unfavourable. Developing countries often face worsening terms of trade because primary product prices fall relative to manufactured goods.
+E: Export price index 120, import price index 100: terms of trade = 120 (favourable).
+M: ToT = export price index ÷ import price index × 100.
+M: Above 100: favourable.
+M: Primary producers often see falling ToT.
+X: Export index 90, import index 100. ToT? >> 90
+X: Is a ToT of 90 favourable? >> No, unfavourable
+X: Why are Cameroon's ToT unstable? >> It depends on primary product prices
+Q: Terms of trade compare | export and import prices | GDP and population | wages and prices | taxes and spending
+@W 3
+C: The balance of payments records a country's transactions with the rest of the world. The current account includes trade in goods (visible balance), services (invisibles), income and transfers. The capital and financial accounts record investment and loans. A deficit on the current account can be corrected by reducing imports, promoting exports, devaluation or borrowing.
+E: Visible exports 500 bn, visible imports 650 bn: visible trade balance = −150 bn (deficit).
+M: Visible trade = goods; invisible = services.
+M: Current account deficit: imports exceed exports.
+M: Correct by boosting exports.
+X: Exports 400, imports 300. Balance? >> +100 (surplus)
+X: Is tourism visible or invisible? >> Invisible
+X: Give one way to correct a deficit. >> Promote exports or restrict imports
+Q: Trade in services is called | invisible trade | visible trade | barter | dumping
+@W 4
+C: Protectionism restricts imports to protect local industries. Tools: tariffs (taxes on imports), quotas (limits on quantity), subsidies to local producers, embargoes (bans), exchange controls and administrative barriers. Reasons: protect infant industries and jobs, prevent dumping, raise revenue, improve the balance of payments. Disadvantages: higher prices, less choice, inefficiency and retaliation.
+E: A tariff on imported rice raises its price, helping local rice growers in Ndop.
+M: Tariff = tax on imports.
+M: Quota = quantity limit.
+M: Protection can cause retaliation.
+X: What is dumping? >> Selling goods abroad below cost
+X: What is an infant industry? >> A new industry not yet able to compete
+X: Give one disadvantage of protection. >> Higher prices for consumers
+Q: A limit on the quantity of imports is a | quota | tariff | subsidy | loan
+@W 5
+C: An exchange rate is the price of one currency in terms of another. Floating rates are set by demand and supply; fixed rates are set by authorities. The CFA franc (XAF) is pegged to the euro at 655.957 FCFA per euro. Devaluation makes exports cheaper and imports dearer, which can improve the trade balance if demand is elastic. The CFA franc was devalued by 50% in January 1994.
+E: 100 euros = 65 595.7 FCFA at the fixed rate.
+M: CFA franc pegged: 1 € = 655.957 FCFA.
+M: Devaluation: exports cheaper, imports dearer.
+M: The CFA was devalued in 1994.
+X: Convert 10 euros to FCFA. >> 6559.57 FCFA
+X: What does devaluation do to import prices? >> Raises them
+X: Year of the CFA devaluation. >> 1994
+Q: The CFA franc is pegged to the | euro | dollar | naira | pound
+@W 6
+C: Regional integration links countries economically. Stages: free trade area (no internal tariffs), customs union (plus a common external tariff), common market (free movement of factors), economic union (common policies, currency). Cameroon belongs to CEMAC (with BEAC as central bank and the CFA franc), ECCAS and the African Continental Free Trade Area. Benefits: larger markets, specialisation; problems: unequal gains, poor transport.
+E: CEMAC members: Cameroon, Chad, CAR, Congo, Gabon and Equatorial Guinea.
+M: Free trade area → customs union → common market → economic union.
+M: CEMAC has six members.
+M: BEAC is the CEMAC central bank.
+X: What does a customs union add to a free trade area? >> A common external tariff
+X: Name two CEMAC members. >> Cameroon and Gabon (also Chad, CAR, Congo, Equatorial Guinea)
+X: Give one benefit of integration. >> Larger market
+Q: CEMAC's common currency is the | CFA franc | naira | cedi | euro
+@W 7
+C: Developing economies typically have low income per head, a large agricultural sector, dependence on primary exports, high population growth, low literacy, poor infrastructure, high unemployment and underemployment, a large informal sector and income inequality.
+E: Many Cameroonians work in the informal sector as traders, bike riders (okada) and artisans.
+M: Low income per head.
+M: Dependence on primary exports.
+M: Large informal sector.
+X: What is the informal sector? >> Unregistered small economic activities
+X: Give one characteristic of a developing economy. >> Low income per head or high population growth
+X: What is underemployment? >> Working less or below one's skills
+Q: Developing countries often depend on exports of | primary products | aircraft | computers | software
+@W 8
+C: Obstacles to development: shortage of capital, low savings (vicious circle of poverty), poor infrastructure, lack of skilled labour, political instability, corruption, debt burden, rapid population growth, dependence on few exports, and unfavourable terms of trade.
+E: Vicious circle: low income → low savings → low investment → low productivity → low income.
+M: Vicious circle of poverty.
+M: Corruption wastes resources.
+M: Debt diverts funds.
+X: Describe the vicious circle of poverty. >> Low income → low savings → low investment → low income
+X: Give one obstacle to development. >> Corruption or poor infrastructure
+X: How does poor infrastructure hinder development? >> It raises costs and limits trade
+Q: Low savings lead to | low investment | high growth | inflation always | more exports
+@W 9
+C: Development planning sets targets for growth and allocates resources. Plans may be short, medium or long term; Cameroon used five-year plans and now the National Development Strategy (SND30, 2020–2030). Steps: survey resources, set objectives, choose projects, finance and implement, monitor. Problems: poor data, lack of funds, corruption and weak implementation.
+E: SND30 aims at structural transformation and industrialisation by 2030.
+M: Plans set targets and allocate resources.
+M: SND30 runs 2020–2030.
+M: Plans fail without implementation.
+X: Name Cameroon's current development strategy. >> SND30 (National Development Strategy 2020–2030)
+X: Give one problem of planning. >> Lack of funds or poor data
+X: What is the first step of planning? >> Surveying available resources
+Q: SND30 covers the period | 2020–2030 | 2010–2020 | 1990–2000 | 2030–2040
+@W 10
+C: Foreign aid includes grants, soft loans, technical assistance and food aid; it can be bilateral (one country) or multilateral (World Bank, IMF, AfDB). Benefits: finance, skills, emergency relief. Problems: tied aid, dependency, misuse and debt. External debt must be serviced (interest and repayment); heavy debt reduces spending on health and education. Debt relief (HIPC) helped Cameroon in 2006.
+E: Cameroon reached the HIPC completion point in 2006 and received debt relief.
+M: Bilateral vs multilateral aid.
+M: Tied aid must be spent in the donor country.
+M: Debt servicing reduces social spending.
+X: What is tied aid? >> Aid that must be spent on the donor's goods
+X: Name a multilateral lender. >> World Bank or IMF
+X: What is debt servicing? >> Paying interest and repaying loans
+Q: Aid given by one country directly to another is | bilateral | multilateral | tied always | a tariff
+@W 11
+C: Agriculture provides food, employment, raw materials for industry, exports and foreign exchange, and a market for manufactured goods. Problems: traditional methods, poor roads, price fluctuations, land tenure, pests and limited credit. Improvement: mechanisation, improved seeds, extension services, cooperatives, credit and better storage and marketing.
+E: Agriculture employs a large share of Cameroon's workforce.
+M: Agriculture feeds and employs people.
+M: Earns foreign exchange.
+M: Needs credit and modern inputs.
+X: Give two roles of agriculture. >> Food and employment (also exports, raw materials)
+X: Give one problem of agriculture in Cameroon. >> Poor roads or price fluctuations
+X: How do cooperatives help farmers? >> Bulk buying, selling and access to credit
+Q: Agriculture earns foreign exchange through | exports | imports | taxes only | loans
+@W 13
+C: A central bank issues currency, is banker to the government and to commercial banks, manages foreign reserves, acts as lender of last resort and controls the money supply. For CEMAC countries, the Bank of Central African States (BEAC), headquartered in Yaoundé, performs these roles; COBAC supervises banks.
+E: BEAC sets the key interest rate for all six CEMAC countries.
+M: Central bank issues currency.
+M: Lender of last resort.
+M: BEAC is headquartered in Yaoundé.
+X: Name the central bank for Cameroon. >> BEAC
+X: Body that supervises banks in CEMAC. >> COBAC
+X: Give one function of a central bank. >> Issue currency or control money supply
+Q: The headquarters of BEAC is in | Yaoundé | Douala | Libreville | Paris
+@W 14
+C: Commercial banks create credit because only part of deposits is kept as reserves. Credit multiplier = 1 ÷ reserve ratio. Total deposits created = initial deposit × multiplier. Credit creation is limited by the reserve ratio, the demand for loans, the availability of security and central bank policy.
+E: Reserve ratio 10%: multiplier = 10; a 1 000 000 FCFA deposit can support 10 000 000 FCFA of deposits.
+M: Multiplier = 1 ÷ reserve ratio.
+M: Higher reserve ratio → less credit.
+M: Credit needs willing borrowers.
+X: Reserve ratio 20%. Multiplier? >> 5
+X: Deposit 100 000 FCFA, multiplier 5. Total deposits? >> 500 000 FCFA
+X: Give one limit to credit creation. >> High reserve ratio or low demand for loans
+Q: If the reserve ratio is 25%, the credit multiplier is | 4 | 25 | 2 | 0.25
+@W 15
+C: Monetary policy controls the money supply and interest rates to manage inflation and growth. Tools: the central bank's interest rate (bank rate), open market operations (buying or selling securities), reserve requirements, and selective credit controls. Tight policy reduces inflation; loose policy encourages growth.
+E: To reduce inflation, BEAC raises its interest rate, making borrowing more expensive.
+M: Raise interest rates to fight inflation.
+M: Open market operations change bank reserves.
+M: Higher reserve ratio reduces lending.
+X: Which policy fights inflation: raise or lower interest rates? >> Raise
+X: What are open market operations? >> Buying or selling government securities
+X: Effect of a lower reserve requirement? >> Banks can lend more
+Q: Selling government securities by the central bank | reduces the money supply | increases the money supply | has no effect | prints money
+@W 16
+C: Capital markets provide long-term finance through shares and bonds. The money market deals with short-term funds. Stock exchanges let investors buy and sell securities; the BVMAC (Central African stock exchange, merged in 2019 with the Douala Stock Exchange) serves CEMAC. Shares give ownership and dividends; bonds are loans paying interest.
+E: A company issues shares to raise money for a new factory.
+M: Capital market: long-term finance.
+M: Shares give ownership; bonds are loans.
+M: BVMAC serves CEMAC.
+X: What is a dividend? >> Share of profit paid to shareholders
+X: What is a bond? >> A loan paying fixed interest
+X: Market for short-term funds. >> Money market
+Q: A share gives its owner | part ownership of a company | a fixed loan | a tax | a licence
+@W 17
+C: Insurance spreads risk: many people pay premiums into a pool from which the few who suffer losses are compensated. Principles: utmost good faith, insurable interest, indemnity, contribution, subrogation and proximate cause. Types: life assurance, motor, fire, marine and health insurance. Motor third-party insurance is compulsory in Cameroon.
+E: A taxi owner pays a yearly premium; if the taxi is damaged, the insurer pays for repairs.
+M: Premiums pool risk.
+M: Indemnity restores, not profits.
+M: Third-party motor insurance is compulsory.
+X: What is a premium? >> Payment for insurance cover
+X: Explain indemnity. >> Compensation to restore the insured to their previous position
+X: Name one type of insurance. >> Life, motor, fire or health
+Q: The principle that you must disclose all facts is | utmost good faith | subrogation | contribution | indemnity
+@W 18
+C: Fiscal policy uses government spending and taxation; monetary policy uses interest rates and money supply. Fiscal policy can target sectors directly but takes time to approve; monetary policy acts faster but has indirect effects. In CEMAC, monetary policy is set by BEAC for all members, so each government relies mainly on fiscal policy.
+E: To reduce unemployment, the government can raise spending on roads (fiscal) while BEAC lowers interest rates (monetary).
+M: Fiscal = spending and taxes.
+M: Monetary = interest and money supply.
+M: Cameroon controls fiscal policy; BEAC controls monetary policy.
+X: Which policy uses taxes? >> Fiscal policy
+X: Who controls monetary policy for Cameroon? >> BEAC
+X: Give one advantage of fiscal policy. >> It can target specific sectors
+Q: Raising income tax is an example of | fiscal policy | monetary policy | trade policy | exchange policy
+@W 19
+C: Diagrams must be large, drawn with a ruler, with labelled axes, curves and equilibrium points, and a title. Key diagrams: demand and supply shifts, elasticity, price controls, cost curves, market structures and production possibility curves. Refer to the diagram in your writing.
+E: Increase in demand: D shifts right to D1, price rises from P to P1 and quantity from Q to Q1.
+M: Label axes and curves.
+M: Show old and new equilibrium.
+M: Refer to the diagram in the text.
+X: Label for the vertical axis of a demand diagram. >> Price
+X: Effect of an increase in supply on price. >> Price falls
+X: What does a PPC show? >> Maximum combinations of two goods with given resources
+Q: On a demand–supply diagram, equilibrium is where | demand equals supply | price is highest | supply is zero | demand is zero
+@W 20
+C: Data response questions give tables, graphs or passages. Read titles, units and dates; describe trends with figures (rose from … to …); calculate changes and percentages; explain using economic theory; and evaluate using the data. Do not copy the data without comment.
+E: "Inflation rose from 2% in 2021 to 6% in 2023, a rise of 4 percentage points."
+M: Quote figures with units.
+M: Describe trends then explain.
+M: Use theory.
+X: Price rose from 200 to 250. % change? >> 25%
+X: Output fell from 80 to 60. % change? >> −25%
+X: What should you check first in a table? >> Title, units and dates
+Q: A percentage change is | change ÷ original × 100 | original ÷ change | new − old only | new × old
+@W 21
+C: Calculation questions include elasticity (% change in quantity ÷ % change in price), averages, costs (TC = FC + VC, AC = TC ÷ Q, MC = change in TC), revenue (TR = P × Q), profit, national income, multiplier and index numbers. Show formula, working and units.
+E: Price up 10%, quantity down 20%: PED = −2 (elastic).
+M: PED = %ΔQ ÷ %ΔP.
+M: TR = P × Q.
+M: AC = TC ÷ Q.
+X: P = 500 FCFA, Q = 40. TR? >> 20 000 FCFA
+X: TC = 6000, Q = 30. AC? >> 200
+X: %ΔQ = 5, %ΔP = 10. PED (magnitude)? >> 0.5 (inelastic)
+Q: When PED is greater than 1, demand is | elastic | inelastic | unit elastic | zero
+@W 22
+C: Essay planning: identify the command word, define key terms in the introduction, organise points in paragraphs (point, explanation, example), include diagrams where relevant, and finish with a conclusion or evaluation.
+E: "Discuss the effects of inflation" → define inflation; effects on savers, borrowers, exports, fixed incomes; conclude.
+M: Define key terms.
+M: Point, explanation, example.
+M: Evaluate in the conclusion.
+X: What does "discuss" require? >> Arguments for and against with a conclusion
+X: What should the introduction include? >> Definitions of key terms
+X: When should you draw a diagram? >> When it helps explain the point
+Q: A good economics paragraph has | point, explanation and example | only a heading | a list of words | no theory
+@W 23
+C: The timed essay practises writing a full economics essay in about 35–40 minutes. Plan for five minutes, write clearly with definitions, explanations, diagrams and examples, and leave time to check.
+E: Plan: 5 min; write: 30 min; check: 5 min.
+M: Plan, write, check.
+M: Include definitions and diagrams.
+M: Use Cameroonian examples.
+X: Minutes for planning in a 40-minute essay. >> About 5
+X: Why use local examples? >> They show application of theory
+X: Define inflation. >> A persistent rise in the general price level
+Q: In a timed essay you should | plan, write and check | write without planning | skip definitions | stop before concluding
+@W 25
+C: Elasticity and markets revision: demand and supply, determinants and shifts, equilibrium, price elasticity of demand and supply, income and cross elasticity, price controls (maximum and minimum prices), and market structures (perfect competition, monopoly, oligopoly).
+E: A maximum price below equilibrium causes shortages and black markets.
+M: PED = %ΔQd ÷ %ΔP.
+M: Maximum price below equilibrium → shortage.
+M: Monopoly: single seller.
+X: Effect of a minimum price above equilibrium. >> Surplus
+X: Cross elasticity of substitutes is? >> Positive
+X: Market with a single seller. >> Monopoly
+Q: A good with negative income elasticity is | an inferior good | a normal good | a luxury | a substitute
+@W 26
+C: Costs and revenue revision: fixed and variable costs, total, average and marginal cost, short and long run, economies and diseconomies of scale, total, average and marginal revenue, profit maximisation where MC = MR, and break-even.
+E: Profit is maximised where marginal cost equals marginal revenue.
+M: TC = FC + VC.
+M: Profit max: MC = MR.
+M: Economies of scale lower average cost.
+X: FC = 2000, VC = 3000. TC? >> 5000
+X: TR = 9000, TC = 7000. Profit? >> 2000
+X: Give one internal economy of scale. >> Bulk buying or specialisation
+Q: Profit is maximised where | MC = MR | AC = AR always | TC = 0 | TR is lowest
+@W 27
+C: National income revision: GDP, GNP and national income, the three methods (output, income, expenditure), circular flow, per capita income, problems of measurement, and uses of national income statistics, including comparing living standards.
+E: GNP = GDP + net income from abroad.
+M: Three methods give the same total.
+M: Per capita income = national income ÷ population.
+M: GNP = GDP + net factor income from abroad.
+X: GDP 10 000 bn, population 25 m. Per capita? >> 400 000
+X: Name one method of measuring national income. >> Output, income or expenditure
+X: Give one difficulty in measuring national income. >> Large informal sector or double counting
+Q: GDP measures | the value of output produced in a country | population | exports only | taxes only
+@W 28
+C: Public finance revision: sources of government revenue (taxes, fees, loans, grants), direct and indirect taxes, canons of taxation (equity, certainty, convenience, economy), progressive, proportional and regressive taxes, public expenditure and the budget (surplus, deficit, balanced).
+E: VAT in Cameroon is an indirect tax charged on goods and services.
+M: Direct taxes on income; indirect on spending.
+M: Canons of taxation.
+M: Budget deficit: spending exceeds revenue.
+X: Is VAT direct or indirect? >> Indirect
+X: Tax where rate rises with income. >> Progressive
+X: Spending 5000 bn, revenue 4500 bn. Budget balance? >> Deficit of 500 bn
+Q: Income tax is a | direct tax | indirect tax | tariff | subsidy
+@W 29
+C: Inflation and unemployment revision: types of inflation (demand-pull, cost-push), measurement by the consumer price index, effects and control; types of unemployment (frictional, structural, cyclical, seasonal, disguised), causes, effects and solutions.
+E: Seasonal unemployment affects farm workers between harvests.
+M: Demand-pull vs cost-push inflation.
+M: CPI measures inflation.
+M: Types of unemployment.
+X: Index rises from 100 to 106. Inflation rate? >> 6%
+X: Unemployment due to changes in industry structure. >> Structural
+X: Who gains from inflation? >> Borrowers
+Q: Inflation caused by rising production costs is | cost-push | demand-pull | deflation | seasonal
+@W 30
+C: Revision of this year's Terms 1–2 units: trade, terms of trade, balance of payments, protection, exchange rates, integration, development, aid and debt, agriculture, central banking, credit creation, monetary policy, capital markets, insurance and fiscal versus monetary policy. Make summary notes and practise past questions.
+E: Summary: multiplier = 1 ÷ reserve ratio; ToT = Px index ÷ Pm index × 100.
+M: Summary notes per unit.
+M: Practise calculations.
+M: Use past questions.
+X: Reserve ratio 10%. Multiplier? >> 10
+X: Export index 110, import index 100. ToT? >> 110
+X: Name a principle of insurance. >> Utmost good faith or indemnity
+Q: A favourable terms of trade index is | above 100 | below 100 | exactly 0 | negative
+@W 31
+C: Paper 1 is objective questions. Read options carefully, use definitions and quick calculations, eliminate wrong answers, and answer every question.
+E: "Which is NOT a function of money?" Eliminate medium of exchange, store of value and unit of account.
+M: Watch for NOT and EXCEPT.
+M: Use definitions.
+M: Answer every question.
+X: Name the four functions of money. >> Medium of exchange, unit of account, store of value, standard of deferred payment
+X: Factor of production that earns rent. >> Land
+X: Reward to entrepreneurs. >> Profit
+Q: The reward for labour is | wages | rent | interest | profit
+@W 32
+C: Paper 2 has data response and essay questions. Use definitions, diagrams, figures from data and Cameroonian examples. Match points to marks and evaluate where asked.
+E: "Explain two causes of unemployment in Cameroon (4 marks)": two causes, each explained.
+M: Match points to marks.
+M: Use diagrams and data.
+M: Evaluate when asked.
+X: How many developed points for a 4-mark "explain two"? >> Two, each explained
+X: What makes an answer applied? >> Using real examples
+X: Define a budget deficit. >> When spending exceeds revenue
+Q: For a 6-mark explanation you usually need | three developed points | one word | a diagram only | no examples
+@W 33
+C: The mock examination is done under exam conditions. Plan time, answer the required number of questions, and check calculations and diagrams.
+E: 2 hours for 4 essays: about 27 minutes each and 12 minutes to check.
+M: Timed conditions.
+M: Plan time.
+M: Check diagrams and calculations.
+X: 2 hours for 3 essays and 15 minutes check. Minutes per essay? >> 35
+X: Why sit a mock? >> To find weak topics and practise timing
+X: Define GDP. >> The value of goods and services produced in a country in a year
+Q: A mock exam is best done | under exam conditions | with notes | in groups | without timing
+@W 34
+C: After the mock, classify mistakes: missing definitions, unlabelled diagrams, wrong calculations, no evaluation. Rewrite weak answers and keep an error log.
+E: Error: drew demand curve sloping upwards. Correction: demand slopes downwards.
+M: Classify mistakes.
+M: Rewrite weak answers.
+M: Keep an error log.
+X: Correct: "A tariff is a limit on quantity." >> A tariff is a tax on imports
+X: Correct: "Devaluation makes exports dearer." >> Devaluation makes exports cheaper
+X: Correct: "Indirect taxes are taxes on income." >> Indirect taxes are on spending
+Q: An error log helps you | avoid repeating mistakes | memorise wrong answers | skip revision | finish early
+@W 35
+C: Final revision: definitions, formulas, key diagrams and Cameroonian examples. Rest well, bring a ruler and calculator, read carefully, plan, and check.
+E: Formula list: PED, TR = P × Q, multiplier, ToT, % change.
+M: Learn definitions and formulas.
+M: Practise diagrams.
+M: Use local examples.
+X: Define opportunity cost. >> The next best alternative forgone
+X: Define a market. >> Any arrangement where buyers and sellers meet
+X: Formula for total revenue. >> Price × quantity
+Q: Scarcity means | resources are limited relative to wants | goods are free | wants are limited | money is unlimited
