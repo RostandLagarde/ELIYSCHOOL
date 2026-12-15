@@ -1,0 +1,331 @@
+# Form 2 Geography
+@W 1
+C: A topographic map shows natural and man-made features of an area in detail using conventional signs, contours for relief and a grid for location. Cameroon topographic maps are usually 1:50 000 or 1:200 000.
+E: A 1:50 000 map of Buea shows contours of Mount Cameroon, roads, rivers and settlements.
+M: Shows relief, drainage, settlement, communication.
+M: Relief shown by contours.
+M: Uses a grid for locating places.
+X: Define a topographic map. >> A detailed map showing natural and man-made features
+X: How is relief shown on a topographic map? >> By contours (and spot heights)
+X: Name four types of features on a topographic map. >> Relief, drainage, settlement, roads
+Q: Contours on a map show | relief | rainfall | population | vegetation only
+@W 2
+C: Grid references locate places. Eastings are vertical lines numbered left to right; northings are horizontal lines numbered upwards. Give eastings first ("along the corridor, up the stairs"). Four-figure references give a square; six-figure give a point.
+E: A church at easting 34.6 and northing 72.3 has six-figure reference 346723.
+M: Eastings first, then northings.
+M: 4-figure = square; 6-figure = point.
+M: Read tenths for six figures.
+X: Which is read first: eastings or northings? >> Eastings
+X: Write a 4-figure reference for easting 12, northing 45. >> 1245
+X: What does a six-figure reference locate? >> An exact point
+Q: The vertical grid lines are | eastings | northings | contours | bearings
+@W 3
+C: Contours join places of equal height. Close contours = steep slope; wide apart = gentle slope. Spot heights and trigonometrical stations give exact heights. Patterns show hills, valleys (V pointing upstream), spurs and plateaux.
+E: Contours forming V-shapes pointing uphill along a river show a valley.
+M: Contour = line of equal height.
+M: Close = steep; wide = gentle.
+M: V pointing upstream = valley.
+X: What does closely spaced contours show? >> A steep slope
+X: What is a spot height? >> A point with its exact height marked
+X: Calculate gradient: rise 100 m over 2 km. >> 1 : 20
+Q: Contours far apart show a | gentle slope | steep slope | cliff | river
+@W 4
+C: A cross-section (profile) shows the shape of land along a line. Steps: place paper along the line, mark contour heights, choose a vertical scale, plot heights, join with a smooth line, label features.
+E: A section from a river to a hilltop shows a valley rising to a peak.
+M: Mark contours on paper strip.
+M: Choose a vertical scale.
+M: Join points smoothly and label.
+X: What is a cross-section? >> A side view of the land along a line
+X: Why use a vertical scale? >> To show height differences clearly
+X: What is vertical exaggeration? >> How many times the vertical scale is enlarged compared to the horizontal
+Q: A side view of relief along a line is a | cross-section | sketch map | grid | key
+@W 5
+C: A bearing is measured clockwise from north in degrees (000°–360°), using a protractor or compass. Back bearing = bearing ± 180°.
+E: From the school to the market is 060°; the back bearing is 240°.
+M: Measured clockwise from north.
+M: Three figures (045°).
+M: Back bearing = ± 180°.
+X: Find the back bearing of 070°. >> 250°
+X: What bearing is due west? >> 270°
+X: Find the back bearing of 300°. >> 120°
+Q: The back bearing of 135° is | 315° | 045° | 225° | 180°
+@W 6
+C: Map interpretation describes relief, drainage (river patterns: dendritic, radial, trellis), settlement patterns (nucleated, linear, dispersed) and human activities (farming, roads, markets) from evidence on the map.
+E: Rivers flowing outwards from Mount Cameroon form a radial drainage pattern.
+M: Describe relief, drainage, settlement.
+M: Drainage patterns: dendritic, radial, trellis.
+M: Use map evidence.
+X: Name the drainage pattern from a volcanic cone. >> Radial
+X: What is a dendritic pattern? >> A tree-like river pattern
+X: Give map evidence of trade. >> Markets / roads / railway
+Q: A tree-like drainage pattern is | dendritic | radial | trellis | linear
+@W 7
+C: The Earth's crust is broken into plates that move slowly. Compression forms folds (fold mountains like the Atlas); tension forms faults and rift valleys (East African Rift). Plate movements cause earthquakes and volcanoes.
+E: The Cameroon Volcanic Line runs from Mount Cameroon through Bamenda highlands.
+M: Plates move slowly.
+M: Compression → folds.
+M: Tension → faults, rift valleys.
+X: Name a landform caused by faulting. >> Rift valley
+X: Name a fold mountain range. >> Atlas Mountains (Andes, Himalayas)
+X: What causes plate movement? >> Convection currents in the mantle
+Q: A rift valley is formed by | faulting | folding | erosion | deposition
+@W 8
+C: A volcano is an opening where magma (molten rock) reaches the surface as lava, ash and gases. Parts: magma chamber, vent, crater, cone. Types: active, dormant, extinct. Effects: fertile soils, tourism, but destruction and gas disasters (Lake Nyos 1986).
+E: Lake Nyos released carbon dioxide in 1986, killing about 1 700 people.
+M: Magma underground; lava on the surface.
+M: Active, dormant, extinct.
+M: Volcanic soils are fertile.
+X: Distinguish magma and lava. >> Magma is underground; lava reaches the surface
+X: Name an active volcano in Cameroon. >> Mount Cameroon
+X: Give one advantage of volcanoes. >> Fertile soils / tourism / geothermal energy
+Q: The Lake Nyos disaster (1986) was caused by | carbon dioxide | lava | a tsunami | flooding
+@W 9
+C: An earthquake is a sudden shaking of the ground from plate movement. The focus is where it starts underground; the epicentre is directly above on the surface. Magnitude is measured on the Richter scale by a seismograph.
+E: Strong earthquakes destroy buildings; tremors are felt near Mount Cameroon during eruptions.
+M: Focus underground; epicentre on surface.
+M: Measured by seismograph (Richter scale).
+M: Causes damage and loss of life.
+X: Define epicentre. >> The point on the surface directly above the focus
+X: Which instrument records earthquakes? >> Seismograph
+X: Give two effects of earthquakes. >> Building collapse and deaths (fires, landslides)
+Q: Earthquake strength is measured on the | Richter scale | Celsius scale | Beaufort scale | map scale
+@W 10
+C: Rivers erode (hydraulic action, abrasion, attrition, solution), transport (traction, saltation, suspension, solution) and deposit when they slow down. Upper course: V-valleys, waterfalls; middle: meanders; lower: floodplains, deltas.
+E: The Wouri forms an estuary at Douala; the Menchum Falls are in the upper course.
+M: Erosion, transport, deposition.
+M: Upper: V-valley, waterfall.
+M: Lower: floodplain, delta.
+X: Name two processes of river erosion. >> Hydraulic action and abrasion
+X: Where are waterfalls found? >> Upper course
+X: Why does a river deposit? >> It loses speed/energy
+Q: A meander is found mainly in the | middle and lower course | upper course only | source | watershed
+@W 11
+C: Coastal features: erosion forms cliffs, caves, arches, stacks; deposition forms beaches, spits, sandbars. An estuary is a wide river mouth with tides. Cameroon's coast has beaches (Kribi, Limbe), estuaries (Wouri) and mangroves.
+E: Black sand beaches at Limbe come from volcanic rocks.
+M: Erosion: cliffs, caves, arches.
+M: Deposition: beaches, spits.
+M: Estuary: tidal river mouth.
+X: Name two features of coastal erosion. >> Cliff and cave (arch, stack)
+X: Define an estuary. >> The wide, tidal mouth of a river
+X: Why are Limbe's beaches black? >> Sand from volcanic rocks
+Q: A wide tidal river mouth is a(n) | estuary | delta | waterfall | spit
+@W 13
+C: Factors affecting climate: latitude (temperature falls away from the equator), altitude (temperature falls about 6 °C per 1 000 m), distance from the sea (coasts are milder and wetter), ocean currents, winds and relief.
+E: Buea (high) is cooler than Douala (sea level) though they are close.
+M: Latitude: colder towards poles.
+M: Altitude: −6 °C per 1 000 m.
+M: Sea moderates climate.
+X: Give three factors affecting climate. >> Latitude, altitude, distance from the sea
+X: Douala is 30 °C at sea level. Estimate temperature at 2 000 m. >> About 18 °C
+X: Why are coastal areas wetter? >> Moist winds from the sea
+Q: Temperature decreases with increasing | altitude | rainfall | population | longitude
+@W 14
+C: Types of rainfall: convectional (intense heating causes air to rise, common in equatorial areas, afternoon storms), relief/orographic (moist air forced over mountains, windward side wet, leeward rain shadow), frontal/cyclonic (warm and cold air meet).
+E: Debundscha, on the windward side of Mount Cameroon, gets over 10 000 mm a year (relief rain).
+M: Convectional: heating, afternoon storms.
+M: Relief: over mountains, rain shadow.
+M: Frontal: air masses meet.
+X: Name the three types of rainfall. >> Convectional, relief, frontal
+X: What is a rain shadow? >> The dry leeward side of a mountain
+X: Which type is common in the equatorial south? >> Convectional
+Q: Rain caused by mountains is | relief rainfall | convectional rainfall | frontal rainfall | acid rain
+@W 15
+C: A climate graph shows monthly temperature (line) and rainfall (bars). Read the maximum, minimum, range, total rainfall and seasons. Identify the climate type.
+E: A graph with high rainfall all year and 26 °C every month shows an equatorial climate.
+M: Line = temperature; bars = rainfall.
+M: Range = max − min.
+M: Total = sum of monthly rainfall.
+X: Max 28 °C, min 22 °C. Find the annual range. >> 6 °C
+X: What does a long dry season on a graph suggest? >> Tropical/savanna or Sahel climate
+X: How is rainfall shown on a climate graph? >> Bars
+Q: On a climate graph temperature is shown by a | line | bar | pie | map
+@W 16
+C: Africa's climatic regions: equatorial (hot, wet all year, e.g. Congo Basin), tropical/savanna (wet and dry seasons), hot desert (Sahara, Kalahari: very dry), Mediterranean (hot dry summers, mild wet winters), mountain (cooler).
+E: The Sahara gets less than 250 mm of rain a year.
+M: Equatorial: hot and wet.
+M: Savanna: wet and dry seasons.
+M: Desert: very dry.
+X: Name two hot deserts in Africa. >> Sahara and Kalahari (Namib)
+X: Describe the Mediterranean climate. >> Hot dry summers, mild wet winters
+X: Where is the equatorial climate found? >> Congo Basin / near the equator
+Q: A climate with hot dry summers and wet winters is | Mediterranean | equatorial | desert | savanna
+@W 17
+C: Vegetation of Africa: tropical rainforest (tall evergreen, layered canopy), savanna (grass with scattered trees, baobab, acacia), desert (sparse, cacti, thorny scrub), Mediterranean (evergreen shrubs, cork oak), mountain vegetation.
+E: The baobab stores water in its trunk to survive the dry season.
+M: Rainforest: layered evergreens.
+M: Savanna: grass and scattered trees.
+M: Desert plants adapted to drought.
+X: Give two features of the rainforest. >> Tall evergreen trees, dense canopy layers
+X: Give one adaptation of desert plants. >> Thick waxy stems / long roots / spines
+X: Name a savanna tree. >> Baobab / acacia
+Q: Tall trees forming layers of canopy are found in | rainforest | desert | savanna | steppe
+@W 18
+C: Climate change is the long-term change in climate, mainly global warming caused by greenhouse gases (CO₂, methane) from burning fuels and deforestation. Effects: rising temperatures, sea-level rise, droughts, floods, drying of Lake Chad. Responses: mitigation (cut emissions, plant trees) and adaptation.
+E: Lake Chad has shrunk greatly since the 1960s.
+M: Greenhouse gases trap heat.
+M: Causes: fossil fuels, deforestation.
+M: Mitigate and adapt.
+X: Name two greenhouse gases. >> Carbon dioxide and methane
+X: Give two effects of climate change in Cameroon. >> Droughts in the north and shrinking Lake Chad (floods)
+X: Give one way to reduce climate change. >> Plant trees / use renewable energy
+Q: The main cause of global warming is | greenhouse gases | volcanoes only | the moon | rain
+@W 19
+C: Cameroon is in Central Africa between latitudes 2°N–13°N and longitudes 8°E–16°E, area about 475 000 km². Neighbours: Nigeria (west), Chad (north-east), Central African Republic (east), Congo, Gabon, Equatorial Guinea (south) and the Atlantic Ocean (Gulf of Guinea, south-west). It has 10 regions.
+E: Cameroon is called "Africa in miniature" because of its varied relief, climate and cultures.
+M: Area ≈ 475 000 km².
+M: Six neighbouring countries.
+M: Ten regions.
+X: Name Cameroon's six neighbours. >> Nigeria, Chad, CAR, Congo, Gabon, Equatorial Guinea
+X: How many regions does Cameroon have? >> Ten
+X: Which water body borders Cameroon? >> The Atlantic Ocean (Gulf of Guinea)
+Q: Cameroon's western neighbour is | Nigeria | Chad | Gabon | Congo
+@W 20
+C: Relief regions of Cameroon: coastal lowlands (Douala, Kribi), the Western Highlands (Mount Cameroon, Bamenda, Bamboutos, Manengouba), the South Cameroon Plateau, the Adamawa Plateau (water tower), and the northern lowlands (Benue and Lake Chad plains), plus the Mandara Mountains.
+E: The Adamawa Plateau is the source of many rivers, including the Sanaga, Benue and Vina.
+M: Coastal lowlands, Western Highlands.
+M: Adamawa Plateau = water tower.
+M: Northern lowlands: Benue and Chad.
+X: Name four relief regions of Cameroon. >> Coastal lowlands, Western Highlands, Adamawa Plateau, northern lowlands
+X: Why is Adamawa called the water tower? >> Many rivers rise there
+X: Name a mountain range in the Far North. >> Mandara Mountains
+Q: The water tower of Cameroon is the | Adamawa Plateau | coastal plain | Mandara Mountains | Lake Chad
+@W 21
+C: Cameroon's drainage basins: Atlantic basin (Sanaga, Wouri, Nyong, Ntem, Mungo), Niger basin (Benue), Lake Chad basin (Logone, Chari) and Congo basin (Sangha, Dja). Rivers provide water, HEP, fishing and transport.
+E: The Benue flows west into Nigeria to join the Niger; Garoua is a river port on it.
+M: Four basins: Atlantic, Niger, Chad, Congo.
+M: Sanaga is the longest river.
+M: Rivers give HEP and fish.
+X: Name the four drainage basins. >> Atlantic, Niger, Lake Chad, Congo
+X: Which river is in the Niger basin? >> The Benue
+X: Give two uses of rivers. >> HEP and fishing (transport, irrigation)
+Q: The Logone flows into | Lake Chad | the Atlantic | the Congo | the Benue
+@W 22
+C: Seasons in Cameroon: the south has two rainy and two dry seasons (equatorial); the north has one rainy season and a long dry season. The south-west monsoon brings rain; the Harmattan (dry, dusty, north-east trade wind) brings the dry season (November–February).
+E: Maroua's dry season lasts 7 months; Yaoundé has two rainy seasons.
+M: South: two rainy seasons.
+M: North: one long dry season.
+M: Harmattan: dry, dusty wind.
+X: Which wind brings rain to Cameroon? >> South-west monsoon
+X: When does the Harmattan blow? >> November to February
+X: How many rainy seasons has Yaoundé? >> Two
+Q: The dry dusty wind from the Sahara is the | Harmattan | monsoon | sea breeze | hurricane
+@W 23
+C: Soils: volcanic soils (very fertile, West and South West), ferralitic/laterite soils (red, leached, in the forest south), alluvial soils (along rivers, fertile), sandy soils in the north. Vegetation zones follow climate: rainforest, mangrove, savanna, Sahel, montane.
+E: Fertile volcanic soils around Mount Cameroon support tea, rubber and banana plantations.
+M: Volcanic soils: very fertile.
+M: Laterite: red, leached.
+M: Alluvial: river deposits.
+X: Where are volcanic soils found? >> Around Mount Cameroon and Western Highlands
+X: Why are laterite soils less fertile? >> Nutrients are leached by heavy rain
+X: Name three vegetation zones. >> Rainforest, savanna, mangrove
+Q: Red, leached soils in the south are | laterite soils | volcanic soils | alluvial soils | desert sand
+@W 25
+C: Cameroon's population (about 28 million) is unevenly distributed. Dense: Western Highlands, Littoral (Douala), Far North plains; sparse: East, South, Adamawa. Factors: climate, soil, water, jobs, transport, history, disease.
+E: Douala and Yaoundé each have over 3 million people because of jobs and services.
+M: Unevenly distributed.
+M: Dense: West, Littoral, Far North.
+M: Sparse: East, Adamawa.
+X: Name two densely populated areas. >> Western Highlands and Littoral
+X: Give two factors attracting people. >> Fertile soil and jobs
+X: Why is the East sparsely populated? >> Dense forest, poor roads
+Q: A sparsely populated region of Cameroon is | the East | the West | the Littoral | the Centre's Yaoundé
+@W 26
+C: Agriculture: peasant/subsistence farming (food crops: cassava, maize, plantains, yams, millet) and plantation agriculture (CDC estates: rubber, palm oil, bananas, tea). Cash crops: cocoa (Centre, South, South West), coffee (West, North West), cotton (North).
+E: CDC (Cameroon Development Corporation) runs plantations around Tiko and Limbe.
+M: Peasant farming: food crops.
+M: Plantations: large-scale cash crops.
+M: Cocoa, coffee, cotton are key exports.
+X: Name two cash crops of Cameroon. >> Cocoa and coffee (cotton, banana)
+X: Give two features of plantation agriculture. >> Large estates and many workers (one crop)
+X: Where is cotton grown? >> In the North
+Q: CDC plantations are mainly in the | South West | Far North | East | Adamawa
+@W 27
+C: Fishing: sea fishing (Limbe, Kribi), river and lake fishing (Lake Chad, Lagdo dam). Forestry: timber (sapele, iroko, ayous) from the East and South for export. Problems: overfishing, illegal logging. Conservation: quotas, reforestation, protected forests.
+E: Timber logs are transported by road and rail to Douala port.
+M: Sea and freshwater fishing.
+M: Timber from the East and South.
+M: Conservation is needed.
+X: Name two fishing areas in Cameroon. >> Limbe and Lake Chad
+X: Name two timber species. >> Sapele and iroko (ayous)
+X: Give one problem of forestry. >> Deforestation / illegal logging
+Q: Most timber in Cameroon comes from the | East and South | Far North | Littoral beaches | Sahel
+@W 28
+C: Mining: crude oil (Rio del Rey, Kribi), natural gas, bauxite (Minim-Martap, Fongo-Tongo), iron ore (Mbalam), limestone (Figuil) for cement, gold (East). Industry: ALUCAM aluminium smelter at Edea, SONARA refinery at Limbe, breweries, cement, agro-industries.
+E: ALUCAM uses cheap HEP from Edea to smelt aluminium.
+M: Oil: Rio del Rey.
+M: Bauxite: Minim-Martap.
+M: ALUCAM Edea; SONARA Limbe.
+X: Where is oil refined in Cameroon? >> SONARA, Limbe
+X: Why is ALUCAM at Edea? >> Cheap hydroelectricity
+X: Name a cement raw material and its location. >> Limestone at Figuil
+Q: Aluminium is smelted at | Edea | Garoua | Bertoua | Ebolowa
+@W 29
+C: Tourism attractions: beaches (Kribi, Limbe), Mount Cameroon, national parks (Waza, Korup, Benue), waterfalls (Lobé falls at Kribi), cultural sites (Foumban palace, Bafut palace), festivals. Benefits: income, jobs; problems: poor roads, insecurity.
+E: The Lobé Falls fall directly into the sea near Kribi.
+M: Attractions: nature and culture.
+M: Brings income and jobs.
+M: Needs roads and security.
+X: Name three tourist attractions in Cameroon. >> Kribi beaches, Waza park, Foumban palace
+X: Give two benefits of tourism. >> Foreign exchange and jobs
+X: Give one problem of tourism in Cameroon. >> Poor roads / insecurity
+Q: The waterfall that falls into the sea near Kribi is | Lobé Falls | Menchum Falls | Ekom-Nkam | Mami Wata
+@W 30
+C: Trade: exports (crude oil, timber, cocoa, coffee, cotton, aluminium, bananas); imports (machinery, vehicles, fuel, rice, fish, clothing). Transport: roads, Camrail railway, ports (Douala, Kribi, Limbe, Garoua), airports. Douala is the main port, also serving Chad and CAR.
+E: Goods for Chad travel from Douala by rail to Ngaoundéré, then by road.
+M: Exports: oil, timber, cocoa.
+M: Douala: main port.
+M: Transit trade with Chad and CAR.
+X: Give three exports of Cameroon. >> Crude oil, timber, cocoa
+X: Give two imports. >> Machinery and rice
+X: Why is Douala port important to Chad? >> Chad is landlocked and uses it for trade
+Q: Cameroon's main seaport is | Douala | Garoua | Maroua | Bamenda
+@W 31
+C: Map work review: topographic maps, grid references, contours, cross-sections, gradients, bearings and interpretation of relief, drainage and settlement.
+E: Practice: give a six-figure reference of a school and describe the relief around it.
+M: Eastings first.
+M: Contours: spacing shows slope.
+M: Bearings clockwise from north.
+X: Back bearing of 210°? >> 030°
+X: What does a V-shaped contour pointing uphill show? >> A valley
+X: Gradient: 50 m rise over 1 km? >> 1 : 20
+Q: A six-figure grid reference locates | a point | a whole map | a region | a country
+@W 32
+C: Physical review: earth movements, volcanoes, earthquakes, rivers, coasts, climate factors, rainfall types, African climates and vegetation, and climate change.
+E: Explain why Debundscha is very wet (relief rain on the windward side of Mount Cameroon).
+M: Link processes to landforms.
+M: Know rainfall types.
+M: Know climate and vegetation zones.
+X: Name a feature of river deposition. >> Delta / floodplain
+X: What causes convectional rainfall? >> Strong heating making moist air rise
+X: Name the volcanic gas disaster in Cameroon. >> Lake Nyos (1986)
+Q: Folding is caused by | compression | tension | erosion | rainfall
+@W 33
+C: Cameroon review: location, relief regions, drainage basins, climate and seasons, soils, vegetation, population, agriculture, fishing, forestry, mining, industry, tourism, trade and transport.
+E: Question: "Describe the relief of Cameroon and its influence on population."
+M: Know the regions and resources.
+M: Link physical and human geography.
+M: Use Cameroonian examples.
+X: Where is bauxite found? >> Minim-Martap (Adamawa)
+X: Name the four drainage basins. >> Atlantic, Niger, Chad, Congo
+X: Name a major cash crop of the West Region. >> Coffee
+Q: Cameroon's crude oil is mainly from | Rio del Rey | Mandara Mountains | Lake Chad only | Adamawa
+@W 34
+C: Fieldwork report: choose a topic (land use, a river, a market), plan, collect data (observation, measurements, interviews), present maps, tables, graphs and photos, analyse and conclude with recommendations.
+E: Fieldwork on a local market: count stalls by product type and draw a bar chart.
+M: Aim, method, results, conclusion.
+M: Use maps, tables and graphs.
+M: Give recommendations.
+X: Give three parts of a fieldwork report. >> Aim, findings, conclusion
+X: Suggest a fieldwork topic. >> Land use in the school area / a local stream
+X: Why are photos useful? >> They give visual evidence
+Q: Measuring a stream's speed is | data collection | conclusion | a recommendation | the title
+@W 35
+C: Year review: map skills, internal and external processes, climate and vegetation of Africa, climate change, and the physical and human geography of Cameroon.
+E: Self-check: draw a sketch map of Cameroon showing relief regions and main rivers.
+M: Practise map work.
+M: Revise processes and landforms.
+M: Revise Cameroon's resources.
+X: Name Cameroon's highest mountain. >> Mount Cameroon
+X: What is a rain shadow? >> The dry leeward side of a mountain
+X: Name a national park in the Far North. >> Waza National Park
+Q: The vertical lines on a grid are | eastings | northings | contours | parallels

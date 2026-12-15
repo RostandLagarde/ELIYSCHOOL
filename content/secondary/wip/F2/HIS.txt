@@ -1,0 +1,331 @@
+# Form 2 History
+@W 1
+C: Ancient Ghana (Wagadu), founded by the Soninke, flourished from about AD 300 to 1076 between the Senegal and Niger rivers (not modern Ghana). Its capital was Kumbi Saleh. It grew rich by controlling the gold–salt trade and taxing traders. It declined after Almoravid attacks (1076), drought and loss of trade.
+E: The king (the Ghana) taxed salt entering and leaving the empire.
+M: Soninke empire, capital Kumbi Saleh.
+M: Wealth from gold and salt trade.
+M: Declined after Almoravid attacks (1076).
+X: Name the capital of Ancient Ghana. >> Kumbi Saleh
+X: Give two sources of Ghana's wealth. >> Gold trade and taxes on trade
+X: Give one cause of Ghana's decline. >> Almoravid invasion (1076)
+Q: Ancient Ghana was founded by the | Soninke | Fulani | Bantu | Sao
+@W 2
+C: The Mali Empire was founded by Sundiata Keita after the Battle of Kirina (1235). Its greatest ruler, Mansa Musa (1312–1337), made a famous pilgrimage to Mecca (1324) with so much gold that its price fell in Cairo. Timbuktu became a centre of Islamic learning (Sankore).
+E: Mansa Musa brought back scholars and the architect Es-Saheli who built mosques.
+M: Founded by Sundiata Keita (1235).
+M: Mansa Musa's pilgrimage (1324).
+M: Timbuktu: centre of learning.
+X: Who founded the Mali Empire? >> Sundiata Keita
+X: Why was Mansa Musa's pilgrimage famous? >> He spent so much gold that its value fell
+X: Name a centre of learning in Mali. >> Timbuktu (Sankore University)
+Q: Mansa Musa went on pilgrimage to | Mecca | Rome | Cairo only | Timbuktu
+@W 3
+C: The Songhai Empire (capital Gao) rose under Sunni Ali (1464–1492), a great soldier who captured Timbuktu and Djenné. Askia Muhammad (1493–1528) organised the empire into provinces, promoted Islam and learning. Songhai fell to Moroccan invaders with guns at Tondibi (1591).
+E: Moroccan musketeers defeated Songhai's large army at the Battle of Tondibi.
+M: Capital: Gao.
+M: Sunni Ali: conqueror; Askia Muhammad: organiser.
+M: Fell to Morocco in 1591.
+X: Name the capital of Songhai. >> Gao
+X: Give one achievement of Askia Muhammad. >> Organised provinces / promoted Islam and learning
+X: When and how did Songhai fall? >> 1591, Moroccan invasion with guns
+Q: Songhai was defeated at the Battle of | Tondibi | Kirina | Berlin | Adwa
+@W 4
+C: The trans-Saharan trade linked West Africa and North Africa across the Sahara using camel caravans. West Africa sold gold, ivory, kola nuts and slaves; North Africa supplied salt, cloth, horses, books and weapons. Towns grew along routes; Islam and literacy spread.
+E: Salt from Taghaza was exchanged for gold from Wangara.
+M: Camels: "ships of the desert".
+M: Gold south ↔ salt north.
+M: Spread Islam and towns.
+X: Why were camels used? >> They survive long without water in the desert
+X: Name two goods from West Africa. >> Gold and kola nuts (ivory)
+X: Give two effects of the trade. >> Spread of Islam and growth of towns
+Q: The main item from North Africa was | salt | gold | kola nuts | ivory
+@W 5
+C: Islam spread to West Africa mainly through traders and scholars along the trans-Saharan routes, then through rulers who converted, and later through jihads. It brought literacy in Arabic, schools, mosques, Islamic law and links with the wider Muslim world.
+E: Rulers of Mali and Songhai built mosques and supported scholars.
+M: Spread by traders and scholars.
+M: Rulers' conversion helped.
+M: Brought literacy and learning.
+X: Give two agents of the spread of Islam. >> Traders and scholars
+X: Give two effects of Islam in West Africa. >> Literacy in Arabic and mosques/schools
+X: Name a famous mosque in Mali. >> Djinguereber (Timbuktu) / Djenné mosque
+Q: Islam first reached West Africa mainly through | traders | colonial governments | the Portuguese | missionaries from Europe
+@W 6
+C: Kanem-Bornu around Lake Chad lasted over 1 000 years under the Sefawa dynasty. Kanem (east of the lake) was the first centre; the rulers moved to Bornu (west) in the 14th century. Mai Idris Alooma (1571–1603) used firearms and reforms. Trade in salt, horses and slaves linked it to North Africa. It influenced northern Cameroon (e.g. the Kotoko).
+E: Mai Idris Alooma imported muskets and Turkish instructors.
+M: Around Lake Chad; Sefawa dynasty.
+M: Mai Idris Alooma: greatest ruler.
+M: Influenced northern Cameroon.
+X: Where was Kanem-Bornu located? >> Around Lake Chad
+X: Name its greatest ruler. >> Mai Idris Alooma
+X: Give one reason for its long survival. >> Strong rulers / trade / Islam / army
+Q: Kanem-Bornu was centred on | Lake Chad | the Nile | the Congo | the Wouri
+@W 7
+C: The Bamum Kingdom in the Western Highlands was founded by Nchare Yen (about 1394) with its capital at Foumban. It had a centralised monarchy (the Mfon), a strong army, councils of notables, craftsmen (brass, carving, weaving) and a famous royal palace.
+E: The Foumban palace (now museum) shows Bamum royal art and history.
+M: Founded by Nchare Yen.
+M: Capital: Foumban.
+M: Known for arts and crafts.
+X: Who founded the Bamum Kingdom? >> Nchare Yen
+X: Name the capital of Bamum. >> Foumban
+X: Give two Bamum crafts. >> Brass casting and wood carving
+Q: The capital of the Bamum kingdom is | Foumban | Kumbo | Bafut | Garoua
+@W 8
+C: King Ibrahim Njoya (ruled about 1886–1933) was an innovator: he invented the Shü-mom script, created schools, a calendar, a map of his kingdom, a corn mill and a new religion blending Islam and Christianity, and built a new palace. The French exiled him to Yaoundé in 1931.
+E: Njoya's script was used to record Bamum history and medicine.
+M: Invented the Bamum script.
+M: Built schools and a palace.
+M: Exiled by the French (1931).
+X: Name two innovations of Njoya. >> Bamum script and schools (map, calendar)
+X: Why did the French exile Njoya? >> They saw his power as a threat
+X: Where did Njoya die in exile? >> Yaoundé
+Q: King Njoya is famous for inventing a | script | car | telescope | flag
+@W 9
+C: The Nso Kingdom (capital Kumbo, North West) was founded by Ngonnso, a Tikar princess. It is ruled by the Fon with the Ngiri (royal) and Ngwerong (regulatory) societies. Nso expanded through wars, defeating the Bamum around 1880 under Fon Sehm Mbinglo.
+E: The Ngonnso statue, taken to Germany, is a symbol of Nso heritage; its return was requested.
+M: Founded by Ngonnso, capital Kumbo.
+M: Ruled by the Fon with societies.
+M: Ngwerong regulates society.
+X: Who founded Nso? >> Ngonnso
+X: Name the capital of Nso. >> Kumbo
+X: Name a regulatory society of Nso. >> Ngwerong
+Q: The founder of Nso was | Ngonnso | Njoya | Nachtigal | Modibo Adama
+@W 10
+C: The Bafut Kingdom (North West) is ruled by a Fon with councils and the Kwifor regulatory society. Bafut resisted German conquest (Bafut wars 1901–1907) under Fon Abumbi I. The Bafut palace (Achum shrine) is a heritage site.
+E: Fon Abumbi I fought German forces before being defeated and exiled.
+M: Ruled by a Fon with Kwifor.
+M: Resisted the Germans (1901–1907).
+M: Famous palace and Abin festival.
+X: Which Fon of Bafut resisted the Germans? >> Abumbi I
+X: Name the regulatory society of Bafut. >> Kwifor
+X: Give one importance of the Bafut palace. >> Heritage/tourism site
+Q: Bafut fought wars against the | Germans | Portuguese | Fulani only | British in 1960
+@W 11
+C: In 1809 Modibo Adama received a flag from Usman dan Fodio to wage jihad in the area later called Adamawa. He founded Yola as capital (1841) and created lamidates (Ngaoundéré, Garoua, Maroua, Tibati, Rey Bouba). Effects: spread of Islam, Fulani rule, slave raiding, displacement of peoples.
+E: Lamidos of Ngaoundéré and Garoua paid tribute to Yola.
+M: Modibo Adama led the jihad.
+M: Lamidates ruled by Lamidos.
+M: Spread Islam in northern Cameroon.
+X: Who gave Modibo Adama his flag? >> Usman dan Fodio
+X: Name two lamidates in Cameroon. >> Ngaoundéré and Garoua (Maroua, Tibati)
+X: Give one effect of the jihad. >> Spread of Islam / Fulani rule
+Q: The capital of the Adamawa Emirate was | Yola | Garoua | Kano | Foumban
+@W 13
+C: The Portuguese explorer Fernando Po reached the Cameroon coast around 1472. Seeing many prawns in the Wouri estuary, they named it Rio dos Camarões ("river of prawns"), the origin of the name Cameroon. The Portuguese traded and began the slave trade on the coast.
+E: Bioko island was once named Fernando Po after the explorer.
+M: Fernando Po arrived c. 1472.
+M: Rio dos Camarões = river of prawns.
+M: Origin of the name Cameroon.
+X: Who was the first European to reach the Cameroon coast? >> Fernando Po
+X: What does "Rio dos Camarões" mean? >> River of prawns
+X: Which river was named? >> The Wouri
+Q: The name "Cameroon" comes from the | Portuguese | Germans | English | French
+@W 14
+C: The Atlantic slave trade (16th–19th centuries) carried millions of Africans to the Americas. The triangular trade: Europe → Africa (manufactured goods) → Americas (enslaved people, the Middle Passage) → Europe (sugar, cotton, tobacco). Conditions on ships were terrible.
+E: Enslaved people were chained in crowded holds during the Middle Passage; many died.
+M: Triangular trade: Europe–Africa–Americas.
+M: Middle Passage: Africa to Americas.
+M: Millions were enslaved.
+X: What was the Middle Passage? >> The voyage of enslaved Africans to the Americas
+X: Name two goods taken to Europe from the Americas. >> Sugar and cotton (tobacco)
+X: Give two goods Europeans brought to Africa. >> Guns and cloth (alcohol, beads)
+Q: The voyage from Africa to the Americas was the | Middle Passage | Silk Road | trans-Saharan route | Berlin route
+@W 15
+C: Effects of the slave trade: depopulation, loss of skilled and young people, wars and insecurity, decline of crafts and agriculture, introduction of guns, enrichment of some coastal middlemen, racism, and the African diaspora in the Americas.
+E: Villages near the coast were abandoned as people fled slave raiders.
+M: Depopulation and insecurity.
+M: Decline of crafts and farming.
+M: African diaspora formed.
+X: Give three negative effects of the slave trade. >> Depopulation, wars, decline of crafts
+X: Give one positive effect for some Africans. >> Enrichment of middlemen / new crops (maize, cassava)
+X: What is the African diaspora? >> People of African descent living outside Africa
+Q: A major effect of the slave trade on Africa was | depopulation | industrialisation | more schools | peace
+@W 16
+C: Abolition: Britain banned the slave trade in 1807 and slavery in 1833. Causes: humanitarian campaigners (William Wilberforce, Olaudah Equiano), Christian beliefs, economic changes (industrial revolution needed raw materials and markets), slave revolts (Haiti 1791). The British navy patrolled the West African coast.
+E: British naval ships captured slave ships and freed captives, some resettled at Fernando Po.
+M: Britain abolished the trade in 1807.
+M: Humanitarian and economic reasons.
+M: Navy patrols enforced abolition.
+X: When did Britain abolish the slave trade? >> 1807
+X: Name two abolitionists. >> William Wilberforce and Olaudah Equiano
+X: Give one economic reason for abolition. >> Industry needed raw materials and markets, not slaves
+Q: A leading British abolitionist was | William Wilberforce | Gustav Nachtigal | Mansa Musa | Fernando Po
+@W 17
+C: Legitimate trade replaced the slave trade: Africans exported palm oil, palm kernels, ivory, rubber and timber in exchange for European goods. The Duala chiefs (Bell, Akwa, Deido) were middlemen between European traders and inland producers. British traders were most active on the Cameroon coast.
+E: Palm oil was used in Britain for soap and machine lubricants.
+M: Palm oil, ivory, rubber exported.
+M: Duala were middlemen.
+M: British traders dominated before 1884.
+X: Define legitimate trade. >> Trade in goods (not slaves) after abolition
+X: Name three products of legitimate trade. >> Palm oil, ivory, rubber
+X: Who were the middlemen on the Cameroon coast? >> The Duala chiefs
+Q: Palm oil was used in Europe to make | soap | gold | salt | cloth dye only
+@W 18
+C: Christian missions: Joseph Merrick (Jamaican Baptist, 1843) and Alfred Saker (English Baptist Missionary Society, 1845) worked in Douala and Bimbia. Saker founded Victoria (Limbe) in 1858 when the Spanish expelled missionaries from Fernando Po. Missions built churches, schools, translated the Bible into Duala, and brought printing and health care.
+E: Alfred Saker translated the Bible into the Duala language.
+M: Joseph Merrick and Alfred Saker were pioneers.
+M: Saker founded Victoria in 1858.
+M: Missions built schools and churches.
+X: Who founded Victoria (Limbe)? >> Alfred Saker
+X: In what year was Victoria founded? >> 1858
+X: Give two contributions of missionaries. >> Schools and Bible translation (health care)
+Q: Victoria (Limbe) was founded by | Alfred Saker | Gustav Nachtigal | Njoya | Fernando Po
+@W 19
+C: The Scramble for Africa (1880s) was the rush by European powers to colonise Africa. Causes: need for raw materials and markets (Industrial Revolution), prestige and nationalism, strategic interests, missionary and "civilising" motives, exploration reports, and rivalry among powers.
+E: Germany sought colonies to compete with Britain and France.
+M: Economic: raw materials, markets.
+M: Political: prestige, rivalry.
+M: Social: missionaries, explorers.
+X: Define the Scramble for Africa. >> Rush by European powers to colonise Africa
+X: Give two economic causes. >> Raw materials and markets
+X: Give one political cause. >> National prestige / rivalry
+Q: A major economic cause of the Scramble was the need for | raw materials | slaves | gold only | ships
+@W 20
+C: The Berlin Conference (1884–1885), called by Bismarck, set rules for the partition of Africa: effective occupation, notification of claims, free navigation on the Niger and Congo, and ending the slave trade. No African was invited. It led to arbitrary borders.
+E: Borders drawn in Europe split ethnic groups, e.g. between Cameroon and Nigeria.
+M: Berlin Conference 1884–1885.
+M: Effective occupation rule.
+M: No Africans were present.
+X: Who called the Berlin Conference? >> Otto von Bismarck
+X: State the principle of effective occupation. >> A power must control an area to claim it
+X: Give one effect of the conference on Africa. >> Arbitrary borders dividing peoples
+Q: The Berlin Conference took place in | 1884–1885 | 1919 | 1960 | 1472
+@W 21
+C: On 12 July 1884, Duala chiefs (King Bell, King Akwa) signed the Germano-Duala Treaty with German traders Woermann and Jantzen & Thormählen; on 14 July Dr Gustav Nachtigal hoisted the German flag (annexation). The British envoy Hewett arrived too late ("Too-late Consul").
+E: The British consul Edward Hewett arrived five days after the treaty — hence "Too-late Consul".
+M: Germano-Duala Treaty: 12 July 1884.
+M: Nachtigal annexed Cameroon (14 July 1884).
+M: Hewett: the "Too-late Consul".
+X: Who annexed Cameroon for Germany? >> Gustav Nachtigal
+X: When was the Germano-Duala Treaty signed? >> 12 July 1884
+X: Why was Hewett called the "Too-late Consul"? >> He arrived after Germany had annexed Cameroon
+Q: Cameroon was annexed by Germany in | 1884 | 1914 | 1960 | 1858
+@W 22
+C: Africans resisted German rule: the Bakweri under Kuva Likenye (1891–1894), Bafut (1901–1907), Nso, the Bulu, the Maka and the Fulani lamidos. Rudolf Duala Manga Bell opposed land expropriation in Douala and was hanged in 1914 with Ngoso Din. Martin-Paul Samba was also executed.
+E: Rudolf Duala Manga Bell petitioned against Germans seizing Duala land and was executed on 8 August 1914.
+M: Kuva Likenye led Bakweri resistance.
+M: Rudolf Duala Manga Bell hanged in 1914.
+M: Many peoples resisted.
+X: Name two Cameroonians who resisted the Germans. >> Kuva Likenye and Rudolf Duala Manga Bell
+X: Why did Duala Manga Bell oppose the Germans? >> They seized Duala land
+X: Give one reason resistance failed. >> Superior German weapons
+Q: Rudolf Duala Manga Bell was executed in | 1914 | 1884 | 1960 | 1972
+@W 23
+C: German administration (1884–1916): capital Buea (from 1901), then Douala and Yaoundé. Features: plantations (Victoria, Tiko) using forced labour, roads and railways (Douala–Nkongsamba, Douala–Eseka), ports, schools and hospitals, harsh punishments and land seizures. Germany lost Cameroon in WWI (1916).
+E: Germans built the governor's residence (Schloss) in Buea.
+M: Capital Buea (1901).
+M: Plantations with forced labour.
+M: Built railways and roads.
+X: Name the German capital from 1901. >> Buea
+X: Give two achievements of German rule. >> Railways and plantations (roads, schools)
+X: Give two negative effects. >> Forced labour and land seizures
+Q: The German governor's residence was in | Buea | Garoua | Bamenda | Kribi
+@W 25
+C: Historical interpretation: different historians may explain the same event differently because of their perspective, sources, nationality or time. Bias is a one-sided view. Compare sources to reach a balanced judgement.
+E: German records praised their "civilising" work; Cameroonian oral accounts remember forced labour.
+M: Interpretations differ.
+M: Detect bias.
+M: Compare several sources.
+X: Why do interpretations differ? >> Different perspectives and sources
+X: Define perspective. >> The point of view from which events are seen
+X: How can bias be reduced? >> Using many sources
+Q: Seeing an event from one side only is | bias | evidence | chronology | archaeology
+@W 26
+C: Local heroes contributed to Cameroon's history: rulers (Njoya, Fon Abumbi), resisters (Duala Manga Bell, Kuva Likenye), educators, religious and community leaders. A hero is remembered for courage, service or achievements that benefit others.
+E: Streets and schools are named after Rudolf Duala Manga Bell.
+M: Heroes serve and inspire.
+M: Learn their contributions.
+M: Their legacy guides us today.
+X: Name a Cameroonian national hero. >> Rudolf Duala Manga Bell / Njoya
+X: Give two qualities of a hero. >> Courage and service
+X: How are heroes remembered? >> Monuments, street names, holidays
+Q: Someone admired for courage and service is a | hero | traitor | colonist | trader
+@W 27
+C: Monuments are structures that remember people or events: statues, memorials, buildings, graves. Examples: the Reunification Monument (Yaoundé), the German Bismarck fountain (Buea), the Douala Manga Bell palace (Pagode, Douala), the Bimbia slave trade site.
+E: The Reunification Monument in Yaoundé commemorates the 1961 reunification.
+M: Monuments preserve memory.
+M: Examples: Reunification Monument.
+M: They are heritage sites.
+X: Define a monument. >> A structure built to remember a person or event
+X: Name a monument in Yaoundé. >> Reunification Monument
+X: What does Bimbia remind us of? >> The slave trade
+Q: The Reunification Monument is in | Yaoundé | Garoua | Limbe | Bertoua
+@W 28
+C: Heritage is what we inherit from the past: buildings, objects, traditions, languages, festivals, knowledge. Preserve it through museums, archives, restoration, laws, documentation, teaching and celebrating culture. Heritage strengthens identity and tourism.
+E: Restoring the Foumban palace and recording elders' stories preserve heritage.
+M: Heritage = inherited culture.
+M: Museums and archives preserve it.
+M: Heritage builds identity.
+X: Define heritage. >> Things inherited from the past that are valued
+X: Give two ways to preserve heritage. >> Museums and recording oral history
+X: Why preserve heritage? >> It builds identity and attracts tourists
+Q: Old traditions and buildings we inherit are our | heritage | budget | climate | debt
+@W 29
+C: Oral history project: plan questions, get permission, interview an elder, record (notes or audio), transcribe (write down exactly), check facts with other sources and present the findings.
+E: Interviewing a grandparent about life during reunification in 1961.
+M: Prepare questions.
+M: Ask permission and record.
+M: Transcribe and cross-check.
+X: What does "transcribe" mean? >> Write down a recording word for word
+X: Why get permission? >> To respect the interviewee
+X: Why cross-check oral accounts? >> Memories may be inaccurate
+Q: Writing down a recorded interview is | transcribing | excavating | translating only | mapping
+@W 30
+C: Presenting history: choose a clear format (poster, talk, timeline, drama, slides), use evidence and dates, credit sources and engage your audience.
+E: A timeline poster of German rule with pictures and dates.
+M: Use evidence and dates.
+M: Credit sources.
+M: Engage the audience.
+X: Give two formats for presenting history. >> Poster and slide presentation (drama)
+X: Why include dates? >> To show chronology
+X: Why credit sources? >> To show where information came from
+Q: A visual line showing events in order is a | timeline | map key | bar chart | budget
+@W 31
+C: Timeline review: Ghana (300–1076), Mali (1235), Mansa Musa (1324), Songhai (Tondibi 1591), Portuguese (1472), abolition (1807), Saker in Victoria (1858), Berlin Conference (1884–85), annexation (1884), Duala Manga Bell (1914), German defeat (1916).
+E: Order: 1472 Portuguese → 1807 abolition → 1858 Victoria → 1884 annexation → 1916 German defeat.
+M: Learn key dates.
+M: Arrange events in order.
+M: Link causes and effects.
+X: Which came first: Mali Empire or Songhai's fall? >> Mali Empire
+X: Put in order: 1884, 1858, 1914. >> 1858, 1884, 1914
+X: What happened in 1916? >> Germans were defeated in Cameroon
+Q: Cameroon was annexed in | 1884 | 1472 | 1807 | 1858
+@W 32
+C: Source work: identify the source type, author, date and purpose; extract information; check for bias; compare with other sources; judge usefulness and reliability.
+E: A German officer's diary praises the railway; a Cameroonian song mourns forced labour — both useful, both one-sided.
+M: Who, when, why?
+M: Check bias.
+M: Judge usefulness.
+X: Give two questions to ask about a source. >> Who wrote it? Why was it written?
+X: Is a German governor's report likely to be biased? >> Yes, it may favour German rule
+X: How can a biased source still be useful? >> It shows the author's views
+Q: A source written at the time of an event is | primary | secondary | fiction | oral only
+@W 33
+C: Essay skills: introduction (context, define terms, thesis), body paragraphs (topic sentence, explanation, evidence, link back), conclusion (summary and judgement). Plan before writing.
+E: "Explain the causes of the Scramble for Africa": one paragraph each for economic, political and social causes.
+M: Thesis in the introduction.
+M: One point per paragraph with evidence.
+M: Conclude with a judgement.
+X: What is a thesis? >> The main argument of an essay
+X: What should each paragraph start with? >> A topic sentence
+X: What goes in a conclusion? >> Summary and final judgement
+Q: An essay's main argument is the | thesis | evidence | bibliography | title page
+@W 34
+C: Revision quiz covering West African empires, Cameroonian kingdoms, Europeans on the coast, the slave trade and abolition, missionaries, the Scramble and German rule.
+E: Quick quiz: Who? (Njoya) What? (Berlin Conference) When? (1884) Where? (Kumbi Saleh).
+M: Who, what, when, where, why.
+M: Learn key people and dates.
+M: Practise quick recall.
+X: Who invented the Bamum script? >> King Njoya
+X: Who was Mansa Musa? >> Ruler of Mali famous for his pilgrimage
+X: What was legitimate trade? >> Trade in goods replacing the slave trade
+Q: The founder of the Adamawa Emirate was | Modibo Adama | Askia Muhammad | Sunni Ali | Njoya
+@W 35
+C: Year review: West African empires (Ghana, Mali, Songhai, Kanem-Bornu), trans-Saharan trade and Islam, Cameroonian kingdoms (Bamum, Nso, Bafut, Adamawa), Europeans and the slave trade, abolition, missions, Scramble, Berlin Conference, German annexation, resistance and administration, heritage.
+E: Self-check: make a timeline of ten key dates from memory.
+M: Revise people, places and dates.
+M: Practise source and essay skills.
+M: Set targets for Form 3.
+X: Name the German who annexed Cameroon. >> Gustav Nachtigal
+X: Name the capital of Ancient Ghana. >> Kumbi Saleh
+X: Give one cause of the Scramble. >> Need for raw materials
+Q: Alfred Saker was a | missionary | German governor | Fulani ruler | trader of slaves
