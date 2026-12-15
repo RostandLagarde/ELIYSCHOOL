@@ -19,6 +19,10 @@ import com.eliyschool.data.remote.StudyGroup
 import org.json.JSONArray
 import org.json.JSONObject
 import com.eliyschool.ui.theme.ThemePreference
+import com.eliyschool.ui.components.Celebration
+import kotlinx.coroutines.flow.MutableSharedFlow
+import kotlinx.coroutines.flow.SharedFlow
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
@@ -125,6 +129,18 @@ class KamerViewModel(
             _isReady.value = true
             repo.refreshCatalog()
         }
+        viewModelScope.launch {
+            delay(4_000L)
+            while (true) {
+                checkMessages()
+                delay(30_000L)
+            }
+        }
+    }
+
+    /** Checks messages right away (e.g. when the app comes back to the screen). */
+    fun checkMessagesNow() {
+        viewModelScope.launch { checkMessages() }
     }
 
     /** Called when a lesson is opened: downloads it if it is not on the phone yet. */
@@ -186,11 +202,42 @@ class KamerViewModel(
         }
     }
 
+    private val _celebration = MutableStateFlow<Celebration?>(null)
+    /** Celebration card to show over the app (lesson finished, level up, daily goal). */
+    val celebration: StateFlow<Celebration?> = _celebration.asStateFlow()
+    private var celebrationCounter = 0
+
+    fun dismissCelebration() { _celebration.value = null }
+
     fun completeLesson(lesson: LessonEntity, practiceSolved: Boolean) {
         viewModelScope.launch {
-            repo.completeLesson(lesson, practiceSolved)
+            val before = prefs.profileFlow.first()
+            val xp = repo.completeLesson(lesson, practiceSolved)
+            val after = prefs.profileFlow.first()
+            val goalJustMet = before.xpTodayNow < after.dailyGoalXp && after.xpTodayNow >= after.dailyGoalXp
+            val streakUp = after.liveStreak > before.liveStreak
+            val msg = buildList {
+                add(if (practiceSolved) "You nailed the quick check too!" else "Lesson done. Review the quick check to earn full XP next time.")
+                if (streakUp) add("Streak: ${after.liveStreak} day${if (after.liveStreak > 1) "s" else ""} in a row!")
+                if (goalJustMet) add("Daily goal reached!")
+            }.joinToString("\n")
+            _celebration.value = Celebration(
+                id = ++celebrationCounter,
+                title = if (practiceSolved) "Brilliant work!" else "Lesson complete!",
+                message = msg,
+                xp = xp,
+                positive = true,
+                levelUp = if (after.levelNumber > before.levelNumber) after.levelNumber else null
+            )
         }
     }
+
+    fun setSoundOn(on: Boolean) = viewModelScope.launch { prefs.setSoundOn(on) }
+
+    fun setDailyGoal(xp: Int) = viewModelScope.launch { prefs.setDailyGoal(xp) }
+
+    fun updateAboutMe(motto: String, school: String, dreamJob: String, favouriteSubject: String) =
+        viewModelScope.launch { prefs.updateAboutMe(motto, school, dreamJob, favouriteSubject) }
 
     fun startQuizSession(
         title: String,
@@ -351,6 +398,9 @@ class KamerViewModel(
             while (true) {
                 runCatching { groupsRepo.syncMessages(myName(), groupId) }
                     .onFailure { e -> if ((e as? ApiException)?.status == 404) { closeGroup(); refreshGroups(); return@launch } }
+                runCatching { groupsRepo.markRead(groupId) }
+                _unread.update { it - groupId }
+                com.eliyschool.notifications.MessageNotifier.cancel(container.appContext, groupId)
                 delay(4_000L)
             }
         }
@@ -432,8 +482,40 @@ class KamerViewModel(
     }
 
     fun handleDeepLink(uri: Uri) {
+        if (uri.host == "open") {
+            val gid = uri.getQueryParameter("group") ?: return
+            refreshGroups()
+            openGroup(gid)
+            return
+        }
         val code = uri.getQueryParameter("code") ?: return
         joinGroup(code)
+    }
+
+    // ------------------------------------------------------------ unread messages
+
+    private val _unread = MutableStateFlow<Map<String, Int>>(emptyMap())
+    /** Unread message count per study group. */
+    val unread: StateFlow<Map<String, Int>> = _unread.asStateFlow()
+
+    private val _incoming = MutableSharedFlow<String>(extraBufferCapacity = 4)
+    /** One line per newly arrived message batch, for the in-app banner. */
+    val incoming: SharedFlow<String> = _incoming
+
+    private suspend fun checkMessages() {
+        if (!com.eliyschool.notifications.AppVisibility.foreground) return
+        val list = runCatching { groupsRepo.checkUnread(myName(), skipGroupId = _groupsState.value.openGroupId) }.getOrNull() ?: return
+        _unread.value = list.filter { it.unread.isNotEmpty() }.associate { it.groupId to it.unread.size }
+        val fresh = list.filter { it.fresh.isNotEmpty() }
+        if (fresh.isNotEmpty()) {
+            val g = fresh.last()
+            val m = g.fresh.last()
+            val more = fresh.sumOf { it.fresh.size } - 1
+            _incoming.tryEmit(
+                "${m.senderName} · ${g.groupName}: ${com.eliyschool.notifications.MessageNotifier.preview(m)}" +
+                    if (more > 0) "  (+$more more)" else ""
+            )
+        }
     }
 
     override fun onCleared() {

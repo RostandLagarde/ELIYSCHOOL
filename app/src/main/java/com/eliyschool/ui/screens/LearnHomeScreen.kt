@@ -1,8 +1,6 @@
 package com.eliyschool.ui.screens
 
-import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.BorderStroke
-import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -25,25 +23,15 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowForward
-import androidx.compose.material.icons.rounded.AutoAwesome
-import androidx.compose.material.icons.rounded.Close
+import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.KeyboardArrowDown
 import androidx.compose.material.icons.rounded.LocalFireDepartment
-import androidx.compose.material.icons.rounded.Quiz
-import androidx.compose.material.icons.rounded.Search
-import androidx.compose.material.icons.rounded.Star
-import androidx.compose.material3.Button
-import androidx.compose.material3.ButtonDefaults
-import androidx.compose.material3.FilterChip
-import androidx.compose.material3.FilterChipDefaults
+import androidx.compose.material.icons.rounded.PlayArrow
+import androidx.compose.material.icons.rounded.WorkspacePremium
 import androidx.compose.material3.Icon
-import androidx.compose.material3.IconButton
-import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
-import androidx.compose.material3.minimumInteractiveComponentSize
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -52,28 +40,36 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import com.eliyschool.R
 import com.eliyschool.data.local.ClassLevel
 import com.eliyschool.data.local.LessonEntity
 import com.eliyschool.data.local.LessonProgressEntity
 import com.eliyschool.data.local.SubjectEntity
 import com.eliyschool.data.preferences.LearnerProfile
-import com.eliyschool.ui.components.AvatarBadge
 import com.eliyschool.ui.components.ClassLevelPickerSheet
-import com.eliyschool.ui.components.OfflineStatusPill
-import com.eliyschool.ui.components.ThemeCycleButton
-import com.eliyschool.ui.components.VibrantCard
+import com.eliyschool.ui.components.ProgressRing
+import com.eliyschool.ui.components.PushButton
 import com.eliyschool.ui.components.subjectIconFor
 import com.eliyschool.ui.theme.LocalKamerColors
-import com.eliyschool.ui.theme.ThemePreference
+
+private val dayLetters = listOf("M", "T", "W", "T", "F", "S", "S")
+
+/** Encouraging line for the daily-goal card, depending on how far the learner is today. */
+private fun goalMessage(profile: LearnerProfile): String {
+    val today = profile.xpTodayNow
+    val goal = profile.dailyGoalXp
+    return when {
+        today >= goal * 2 -> "Double goal! You are on fire today."
+        today >= goal -> "Goal reached. Every extra lesson is a bonus!"
+        today == 0 && profile.liveStreak > 0 -> "Keep your ${profile.liveStreak}-day streak alive: one lesson is enough."
+        today == 0 -> "Start a lesson to light your streak."
+        else -> "${goal - today} XP to go. You can do it!"
+    }
+}
 
 @Composable
 fun LearnHomeScreen(
@@ -82,31 +78,24 @@ fun LearnHomeScreen(
     allLessons: List<LessonEntity>,
     progressMap: Map<String, LessonProgressEntity>,
     onSelectClassLevel: (ClassLevel) -> Unit,
-    onToggleTheme: (ThemePreference) -> Unit,
     onOpenSubject: (SubjectEntity) -> Unit,
+    onOpenLesson: (LessonEntity) -> Unit,
     onQuickStartExams: () -> Unit,
     modifier: Modifier = Modifier
 ) {
     var showClassPicker by remember { mutableStateOf(false) }
-    var searchQuery by remember { mutableStateOf("") }
-    var showSearch by remember { mutableStateOf(false) }
-
     val extra = LocalKamerColors.current
-    val lessonsBySubject = remember(allLessons) { allLessons.groupBy { it.subjectId } }
+    val lessonsBySubject = remember(allLessons) { allLessons.groupBy { it.subjectId }.mapValues { (_, v) -> v.sortedBy { it.orderIndex } } }
 
-    val filteredSubjects = remember(subjects, searchQuery) {
-        if (searchQuery.isBlank()) subjects
-        else subjects.filter {
-            it.name.contains(searchQuery, ignoreCase = true) ||
-                it.description.contains(searchQuery, ignoreCase = true)
+    // "Continue" = next lesson in the subject the learner worked on most recently
+    val continueTarget = remember(subjects, lessonsBySubject, progressMap) {
+        val ids = subjects.map { it.id }.toSet()
+        val recentSubjectId = progressMap.values.filter { it.subjectId in ids }.maxByOrNull { it.completedAt }?.subjectId
+        val ordered = listOfNotNull(subjects.firstOrNull { it.id == recentSubjectId }) + subjects.filter { it.id != recentSubjectId }
+        ordered.firstNotNullOfOrNull { s ->
+            lessonsBySubject[s.id]?.firstOrNull { progressMap[it.id]?.completed != true }?.let { s to it }
         }
     }
-
-    val classLessonsCount = subjects.sumOf { lessonsBySubject[it.id]?.size ?: 0 }
-    val classCompletedCount = subjects.sumOf { subj ->
-        lessonsBySubject[subj.id]?.count { progressMap[it.id]?.completed == true } ?: 0
-    }
-    val classMastery = if (classLessonsCount > 0) classCompletedCount.toFloat() / classLessonsCount else 0f
 
     if (showClassPicker) {
         ClassLevelPickerSheet(
@@ -116,242 +105,74 @@ fun LearnHomeScreen(
         )
     }
 
-    Box(
-        modifier = modifier
-            .fillMaxSize()
-            .background(MaterialTheme.colorScheme.background),
-        contentAlignment = Alignment.TopCenter
-    ) {
+    Box(modifier.fillMaxSize().background(MaterialTheme.colorScheme.background), contentAlignment = Alignment.TopCenter) {
         LazyColumn(
             modifier = Modifier
                 .widthIn(max = 680.dp)
                 .fillMaxSize(),
-            contentPadding = PaddingValues(horizontal = 16.dp, vertical = 12.dp),
-            verticalArrangement = Arrangement.spacedBy(14.dp)
+            contentPadding = PaddingValues(horizontal = 14.dp, vertical = 12.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp)
         ) {
-            // Top Greeting & Controls
-            item {
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.SpaceBetween
-                ) {
-                    Row(
-                        verticalAlignment = Alignment.CenterVertically,
-                        horizontalArrangement = Arrangement.spacedBy(10.dp),
-                        modifier = Modifier.weight(1f)
-                    ) {
-                        AvatarBadge(avatarIndex = profile.avatarIndex, size = 46.dp)
-                        Column {
-                            Text(
-                                text = "Hello, ${profile.name.ifBlank { "Scholar" }}!",
-                                style = MaterialTheme.typography.titleLarge,
-                                color = MaterialTheme.colorScheme.onBackground,
-                                maxLines = 1,
-                                overflow = TextOverflow.Ellipsis
-                            )
-                            Text(
-                                text = "Lv ${profile.levelNumber} • ${profile.rankTitle}",
-                                style = MaterialTheme.typography.labelMedium,
-                                color = MaterialTheme.colorScheme.primary
-                            )
-                        }
-                    }
-
-                    Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                        Surface(
-                            shape = CircleShape,
-                            color = MaterialTheme.colorScheme.surfaceVariant
-                        ) {
-                            IconButton(
-                                onClick = { showSearch = !showSearch },
-                                modifier = Modifier.testTag("toggle_search_button")
-                            ) {
-                                Icon(
-                                    imageVector = if (showSearch) Icons.Rounded.Close else Icons.Rounded.Search,
-                                    contentDescription = "Search subjects"
-                                )
-                            }
-                        }
-                        ThemeCycleButton(
-                            themePreference = profile.themePreference,
-                            onToggle = onToggleTheme
-                        )
-                    }
-                }
-            }
-
-            // Gamified XP + Streak + Offline Pills Row
-            item {
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(8.dp),
-                    verticalAlignment = Alignment.CenterVertically
-                ) {
-                    Surface(
-                        shape = RoundedCornerShape(50),
-                        color = MaterialTheme.colorScheme.tertiaryContainer
-                    ) {
-                        Row(
-                            modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp),
-                            verticalAlignment = Alignment.CenterVertically,
-                            horizontalArrangement = Arrangement.spacedBy(5.dp)
-                        ) {
-                            Icon(
-                                Icons.Rounded.Star,
-                                contentDescription = null,
-                                tint = extra.goldAccent,
-                                modifier = Modifier.size(16.dp)
-                            )
-                            Text(
-                                text = "${profile.totalXp} XP",
-                                style = MaterialTheme.typography.labelLarge,
-                                color = MaterialTheme.colorScheme.onTertiaryContainer
-                            )
-                        }
-                    }
-                    Surface(
-                        shape = RoundedCornerShape(50),
-                        color = MaterialTheme.colorScheme.errorContainer
-                    ) {
-                        Row(
-                            modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp),
-                            verticalAlignment = Alignment.CenterVertically,
-                            horizontalArrangement = Arrangement.spacedBy(4.dp)
-                        ) {
-                            Icon(
-                                Icons.Rounded.LocalFireDepartment,
-                                contentDescription = null,
-                                tint = extra.coralAccent,
-                                modifier = Modifier.size(16.dp)
-                            )
-                            Text(
-                                text = "${profile.streakDays}d Streak",
-                                style = MaterialTheme.typography.labelLarge,
-                                color = MaterialTheme.colorScheme.onErrorContainer
-                            )
-                        }
-                    }
-                    Spacer(modifier = Modifier.weight(1f))
-                    OfflineStatusPill()
-                }
-            }
-
-            // Optional Search Bar
-            item {
-                AnimatedVisibility(visible = showSearch) {
-                    OutlinedTextField(
-                        value = searchQuery,
-                        onValueChange = { searchQuery = it },
-                        placeholder = { Text("Search subject or topic...") },
-                        leadingIcon = { Icon(Icons.Rounded.Search, contentDescription = null) },
-                        singleLine = true,
-                        shape = RoundedCornerShape(16.dp),
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .testTag("subject_search_input")
-                    )
-                }
-            }
-
-            // Hero Banner Card with Class Mastery & Exam Jump
+            // Daily goal + streak week
             item {
                 Surface(
-                    shape = MaterialTheme.shapes.large,
+                    shape = MaterialTheme.shapes.medium,
+                    color = MaterialTheme.colorScheme.surface,
                     border = BorderStroke(1.dp, extra.cardBorder),
                     modifier = Modifier.fillMaxWidth()
                 ) {
-                    Box {
-                        Image(
-                            painter = painterResource(id = R.drawable.img_hero_study_1797250175197),
-                            contentDescription = "Cameroon study banner",
-                            contentScale = ContentScale.Crop,
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .height(186.dp)
-                        )
-                        Box(
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .height(186.dp)
-                                .background(
-                                    Brush.horizontalGradient(
-                                        colors = listOf(Color(0xE80F1221), Color(0xB8182246), Color(0x660F1221))
-                                    )
-                                )
-                        )
-                        Column(
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .padding(18.dp),
-                            verticalArrangement = Arrangement.spacedBy(10.dp)
-                        ) {
-                            Surface(
-                                shape = RoundedCornerShape(50),
-                                color = Color(0x33FFFFFF),
-                                modifier = Modifier
-                                    .clickable { showClassPicker = true }
-                                    .testTag("class_picker_pill")
+                    Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                            val today = profile.xpTodayNow
+                            ProgressRing(
+                                progress = today.toFloat() / profile.dailyGoalXp.coerceAtLeast(1),
+                                color = if (today >= profile.dailyGoalXp) extra.emeraldAccent else Color(0xFFF97316),
+                                size = 52.dp,
+                                stroke = 5.dp
                             ) {
-                                Row(
-                                    modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp),
-                                    verticalAlignment = Alignment.CenterVertically,
-                                    horizontalArrangement = Arrangement.spacedBy(4.dp)
-                                ) {
-                                    Text(
-                                        text = "${profile.classLevel.displayName} • ${profile.classLevel.examTag}",
-                                        style = MaterialTheme.typography.labelLarge,
-                                        color = Color.White
-                                    )
-                                    Icon(
-                                        Icons.Rounded.KeyboardArrowDown,
-                                        contentDescription = "Switch class level",
-                                        tint = Color.White,
-                                        modifier = Modifier.size(18.dp)
-                                    )
-                                }
+                                Icon(
+                                    Icons.Rounded.LocalFireDepartment,
+                                    contentDescription = null,
+                                    tint = if (profile.studiedToday) Color(0xFFF97316) else MaterialTheme.colorScheme.outline,
+                                    modifier = Modifier.size(24.dp)
+                                )
                             }
-
-                            Text(
-                                text = "Master ${profile.classLevel.displayName} Offline",
-                                style = MaterialTheme.typography.headlineMedium,
-                                color = Color.White
-                            )
-
-                            Row(
-                                verticalAlignment = Alignment.CenterVertically,
-                                horizontalArrangement = Arrangement.spacedBy(10.dp)
-                            ) {
-                                LinearProgressIndicator(
-                                    progress = { classMastery },
-                                    color = extra.emeraldAccent,
-                                    trackColor = Color(0x44FFFFFF),
-                                    modifier = Modifier
-                                        .weight(1f)
-                                        .height(8.dp)
-                                        .clip(RoundedCornerShape(50))
-                                )
+                            Column(Modifier.weight(1f)) {
                                 Text(
-                                    text = "$classCompletedCount/$classLessonsCount lessons",
-                                    style = MaterialTheme.typography.labelMedium,
-                                    color = Color(0xFFE6E4DD)
+                                    "Daily goal · ${profile.xpTodayNow}/${profile.dailyGoalXp} XP",
+                                    style = MaterialTheme.typography.titleSmall,
+                                    fontWeight = FontWeight.Bold,
+                                    color = MaterialTheme.colorScheme.onSurface
                                 )
+                                Text(goalMessage(profile), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurface)
                             }
-
-                            Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                                Button(
-                                    onClick = onQuickStartExams,
-                                    shape = RoundedCornerShape(12.dp),
-                                    colors = ButtonDefaults.buttonColors(
-                                        containerColor = extra.goldAccent,
-                                        contentColor = Color(0xFF1A1402)
-                                    ),
-                                    contentPadding = PaddingValues(horizontal = 14.dp, vertical = 8.dp),
-                                    modifier = Modifier.minimumInteractiveComponentSize()
-                                ) {
-                                    Icon(Icons.Rounded.Quiz, contentDescription = null, modifier = Modifier.size(16.dp))
-                                    Spacer(Modifier.width(6.dp))
-                                    Text("Exam Prep & Mocks", style = MaterialTheme.typography.labelLarge)
+                            Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                                Text("${profile.liveStreak}", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold, color = Color(0xFFEA580C))
+                                Text("day streak", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurface)
+                            }
+                        }
+                        // Last 7 days: filled = studied that day
+                        val week = profile.lastSevenDays()
+                        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+                            week.forEachIndexed { i, (day, xp) ->
+                                val dow = ((day + 3) % 7).toInt() // epoch day 0 was a Thursday
+                                val isToday = i == week.lastIndex
+                                Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(3.dp)) {
+                                    Text(
+                                        dayLetters[dow],
+                                        style = MaterialTheme.typography.labelSmall,
+                                        fontWeight = if (isToday) FontWeight.ExtraBold else FontWeight.Medium,
+                                        color = MaterialTheme.colorScheme.onSurface
+                                    )
+                                    Box(
+                                        Modifier
+                                            .size(24.dp)
+                                            .clip(CircleShape)
+                                            .background(if (xp > 0) Color(0xFFF97316) else MaterialTheme.colorScheme.surfaceVariant),
+                                        contentAlignment = Alignment.Center
+                                    ) {
+                                        if (xp > 0) Icon(Icons.Rounded.CheckCircle, null, tint = Color.White, modifier = Modifier.size(16.dp))
+                                    }
                                 }
                             }
                         }
@@ -359,168 +180,176 @@ fun LearnHomeScreen(
                 }
             }
 
-            // Quick Class Switcher Strip (Class 1 -> Upper Sixth)
+            // Continue where you left off
+            continueTarget?.let { (subj, lesson) ->
+                item {
+                    val accent = Color(subj.colorHex)
+                    Surface(
+                        shape = MaterialTheme.shapes.medium,
+                        color = accent.copy(alpha = if (extra.isDark) 0.22f else 0.1f),
+                        border = BorderStroke(1.dp, accent.copy(alpha = 0.45f)),
+                        modifier = Modifier.fillMaxWidth()
+                    ) {
+                        Row(Modifier.padding(12.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                            SubjectIcon(subj, size = 40)
+                            Column(Modifier.weight(1f)) {
+                                Text("Continue · ${subj.name}", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurface, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                                Text(lesson.title, style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.onSurface, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                                Text("${lesson.durationMinutes} min · +${lesson.xpReward} XP", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurface)
+                            }
+                            PushButton(
+                                text = "Start",
+                                onClick = { onOpenLesson(lesson) },
+                                color = accent.darker(0.1f),
+                                icon = Icons.Rounded.PlayArrow,
+                                height = 38.dp,
+                                modifier = Modifier.width(96.dp).testTag("continue_lesson_button")
+                            )
+                        }
+                    }
+                }
+            }
+
+            // Class level switcher
             item {
                 Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.SpaceBetween,
-                        verticalAlignment = Alignment.CenterVertically
-                    ) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
                         Text(
-                            text = "Jump Class (Class 1 – Upper Sixth)",
+                            "${profile.classLevel.displayName} subjects",
                             style = MaterialTheme.typography.titleMedium,
-                            color = MaterialTheme.colorScheme.onBackground
+                            fontWeight = FontWeight.Bold,
+                            color = MaterialTheme.colorScheme.onBackground,
+                            modifier = Modifier.weight(1f)
                         )
-                        Text(
-                            text = "All 13 Levels",
-                            style = MaterialTheme.typography.labelMedium,
-                            color = MaterialTheme.colorScheme.primary,
-                            modifier = Modifier
+                        Row(
+                            Modifier
+                                .clip(RoundedCornerShape(50))
                                 .clickable { showClassPicker = true }
-                                .padding(4.dp)
-                        )
+                                .padding(horizontal = 8.dp, vertical = 4.dp)
+                                .testTag("class_picker_pill"),
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            Text("Change class", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold)
+                            Icon(Icons.Rounded.KeyboardArrowDown, null, tint = MaterialTheme.colorScheme.primary, modifier = Modifier.size(18.dp))
+                        }
                     }
-                    LazyRow(
-                        horizontalArrangement = Arrangement.spacedBy(8.dp)
-                    ) {
+                    LazyRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                         items(ClassLevel.entries) { level ->
                             val selected = level == profile.classLevel
-                            FilterChip(
-                                selected = selected,
-                                onClick = { onSelectClassLevel(level) },
-                                label = { Text(level.displayName) },
-                                colors = FilterChipDefaults.filterChipColors(
-                                    selectedContainerColor = MaterialTheme.colorScheme.primary,
-                                    selectedLabelColor = MaterialTheme.colorScheme.onPrimary
-                                ),
-                                modifier = Modifier.testTag("quick_level_${level.name}")
+                            Text(
+                                level.shortName,
+                                style = MaterialTheme.typography.labelMedium,
+                                fontWeight = FontWeight.Bold,
+                                color = if (selected) MaterialTheme.colorScheme.onPrimary else MaterialTheme.colorScheme.onSurface,
+                                modifier = Modifier
+                                    .clip(RoundedCornerShape(50))
+                                    .background(if (selected) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.surfaceVariant)
+                                    .clickable { onSelectClassLevel(level) }
+                                    .padding(horizontal = 12.dp, vertical = 6.dp)
+                                    .testTag("quick_level_${level.name}")
                             )
                         }
                     }
                 }
             }
 
-            // Subjects Header
-            item {
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.SpaceBetween,
-                    verticalAlignment = Alignment.CenterVertically
-                ) {
-                    Text(
-                        text = "${profile.classLevel.displayName} Subjects (${filteredSubjects.size})",
-                        style = MaterialTheme.typography.headlineSmall,
-                        color = MaterialTheme.colorScheme.onBackground
-                    )
-                    Icon(
-                        imageVector = Icons.Rounded.AutoAwesome,
-                        contentDescription = null,
-                        tint = extra.goldAccent
-                    )
-                }
-            }
-
-            // Subject Cards List
-            items(filteredSubjects, key = { it.id }) { subject ->
-                val subjLessons = lessonsBySubject[subject.id].orEmpty()
-                val done = subjLessons.count { progressMap[it.id]?.completed == true }
-                val total = subjLessons.size.coerceAtLeast(1)
-                val progress = done.toFloat() / total
-                val accent = Color(subject.colorHex)
-
-                VibrantCard(
-                    onClick = { onOpenSubject(subject) },
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .testTag("subject_card_${subject.id}")
-                ) {
-                    Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        verticalAlignment = Alignment.CenterVertically,
-                        horizontalArrangement = Arrangement.spacedBy(14.dp)
-                    ) {
-                        Box(
-                            modifier = Modifier
-                                .size(54.dp)
-                                .clip(RoundedCornerShape(16.dp))
-                                .background(accent.copy(alpha = 0.16f)),
-                            contentAlignment = Alignment.Center
-                        ) {
-                            Icon(
-                                imageVector = subjectIconFor(subject.iconKey),
-                                contentDescription = subject.name,
-                                tint = accent,
-                                modifier = Modifier.size(28.dp)
-                            )
-                        }
-
-                        Column(
-                            modifier = Modifier.weight(1f),
-                            verticalArrangement = Arrangement.spacedBy(5.dp)
-                        ) {
-                            Row(
-                                verticalAlignment = Alignment.CenterVertically,
-                                horizontalArrangement = Arrangement.spacedBy(8.dp)
-                            ) {
-                                Text(
-                                    text = subject.name,
-                                    style = MaterialTheme.typography.titleMedium,
-                                    color = MaterialTheme.colorScheme.onSurface,
-                                    maxLines = 1,
-                                    overflow = TextOverflow.Ellipsis,
-                                    modifier = Modifier.weight(1f, fill = false)
-                                )
-                                Surface(
-                                    shape = RoundedCornerShape(50),
-                                    color = accent.copy(alpha = 0.14f)
-                                ) {
-                                    Text(
-                                        text = subject.examFocus,
-                                        style = MaterialTheme.typography.labelSmall,
-                                        color = accent,
-                                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp)
-                                    )
-                                }
-                            }
-                            Text(
-                                text = subject.description,
-                                style = MaterialTheme.typography.bodySmall,
-                                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                                maxLines = 2,
-                                overflow = TextOverflow.Ellipsis
-                            )
-                            Row(
-                                verticalAlignment = Alignment.CenterVertically,
-                                horizontalArrangement = Arrangement.spacedBy(8.dp)
-                            ) {
-                                LinearProgressIndicator(
-                                    progress = { progress },
-                                    color = accent,
-                                    trackColor = MaterialTheme.colorScheme.surfaceVariant,
-                                    modifier = Modifier
-                                        .weight(1f)
-                                        .height(6.dp)
-                                        .clip(RoundedCornerShape(50))
-                                )
-                                Text(
-                                    text = "$done/$total",
-                                    style = MaterialTheme.typography.labelSmall,
-                                    color = MaterialTheme.colorScheme.onSurfaceVariant
-                                )
-                            }
-                        }
-
-                        Icon(
-                            imageVector = Icons.AutoMirrored.Rounded.ArrowForward,
-                            contentDescription = "Open ${subject.name}",
-                            tint = MaterialTheme.colorScheme.onSurfaceVariant
+            // Subjects, two per row
+            val rows = subjects.chunked(2)
+            items(rows.size) { r ->
+                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                    rows[r].forEach { subject ->
+                        val subjLessons = lessonsBySubject[subject.id].orEmpty()
+                        val done = subjLessons.count { progressMap[it.id]?.completed == true }
+                        SubjectTile(
+                            subject = subject,
+                            done = done,
+                            total = subjLessons.size,
+                            onClick = { onOpenSubject(subject) },
+                            modifier = Modifier.weight(1f)
                         )
                     }
+                    if (rows[r].size == 1) Spacer(Modifier.weight(1f))
                 }
             }
 
-            item { Spacer(modifier = Modifier.height(16.dp)) }
+            // Exam prep shortcut
+            item {
+                Surface(
+                    shape = MaterialTheme.shapes.medium,
+                    color = MaterialTheme.colorScheme.tertiaryContainer,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .clickable(onClick = onQuickStartExams)
+                ) {
+                    Row(Modifier.padding(12.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                        Icon(Icons.Rounded.WorkspacePremium, null, tint = MaterialTheme.colorScheme.onTertiaryContainer, modifier = Modifier.size(24.dp))
+                        Column(Modifier.weight(1f)) {
+                            Text("${profile.classLevel.examTag}: timed mock exams", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.onTertiaryContainer)
+                            Text("Practise past questions against the clock.", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onTertiaryContainer)
+                        }
+                        Icon(Icons.AutoMirrored.Rounded.ArrowForward, null, tint = MaterialTheme.colorScheme.onTertiaryContainer, modifier = Modifier.size(20.dp))
+                    }
+                }
+            }
+            item { Spacer(Modifier.height(8.dp)) }
+        }
+    }
+}
+
+private fun Color.darker(f: Float) = Color(red * (1 - f), green * (1 - f), blue * (1 - f), alpha)
+
+@Composable
+fun SubjectIcon(subject: SubjectEntity, size: Int = 36) {
+    val accent = Color(subject.colorHex)
+    Box(
+        Modifier
+            .size(size.dp)
+            .clip(RoundedCornerShape((size / 3.5f).dp))
+            .background(accent),
+        contentAlignment = Alignment.Center
+    ) {
+        Icon(subjectIconFor(subject.iconKey), contentDescription = null, tint = Color.White, modifier = Modifier.size((size * 0.55f).dp))
+    }
+}
+
+@Composable
+private fun SubjectTile(
+    subject: SubjectEntity,
+    done: Int,
+    total: Int,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    val extra = LocalKamerColors.current
+    val accent = Color(subject.colorHex)
+    val progress = if (total > 0) done.toFloat() / total else 0f
+    Surface(
+        shape = MaterialTheme.shapes.medium,
+        color = MaterialTheme.colorScheme.surface,
+        border = BorderStroke(1.dp, extra.cardBorder),
+        modifier = modifier
+            .clip(MaterialTheme.shapes.medium)
+            .clickable(onClick = onClick)
+            .testTag("subject_card_${subject.id}")
+    ) {
+        Column(Modifier.padding(10.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                SubjectIcon(subject, 34)
+                Spacer(Modifier.weight(1f))
+                ProgressRing(progress = progress, color = accent, size = 30.dp, stroke = 3.dp) {
+                    Text("${(progress * 100).toInt()}", style = MaterialTheme.typography.labelSmall, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.onSurface)
+                }
+            }
+            Text(
+                subject.name,
+                style = MaterialTheme.typography.titleSmall,
+                fontWeight = FontWeight.Bold,
+                color = MaterialTheme.colorScheme.onSurface,
+                maxLines = 2,
+                overflow = TextOverflow.Ellipsis,
+                minLines = 2
+            )
+            Text("$done / $total lessons", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurface)
         }
     }
 }

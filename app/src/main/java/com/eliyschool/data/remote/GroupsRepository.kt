@@ -5,6 +5,7 @@ import androidx.datastore.core.DataStore
 import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.intPreferencesKey
+import androidx.datastore.preferences.core.longPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
 import com.eliyschool.data.local.AppDatabase
@@ -15,6 +16,15 @@ import org.json.JSONObject
 import java.util.Locale
 
 private val Context.accountStore: DataStore<Preferences> by preferencesDataStore(name = "eliyschool_account")
+
+/** New messages from other members in one group, since the learner last read it. */
+data class UnreadInGroup(
+    val groupId: String,
+    val groupName: String,
+    val unread: List<StudyGroupMessageEntity>,
+    /** Messages not announced yet (no notification or in-app banner shown for them). */
+    val fresh: List<StudyGroupMessageEntity>
+)
 
 data class GroupMember(val userId: Int, val name: String, val role: String)
 
@@ -45,6 +55,48 @@ class GroupsRepository(
     private val dao = db.studyGroupDao()
 
     suspend fun myUserId(): Int = context.accountStore.data.first()[Keys.USER_ID] ?: 0
+
+    /** True once this phone has a server account (it made or joined a group). */
+    suspend fun hasAccount(): Boolean = context.accountStore.data.first()[Keys.TOKEN] != null
+
+    private fun seenKey(groupId: String) = longPreferencesKey("seen_$groupId")
+    private fun announcedKey(groupId: String) = longPreferencesKey("announced_$groupId")
+
+    /** Marks everything in a group as read (called while the group's conversation is open). */
+    suspend fun markRead(groupId: String) {
+        val last = dao.getLastMessageId(groupId) ?: 0L
+        context.accountStore.edit {
+            it[seenKey(groupId)] = last
+            if ((it[announcedKey(groupId)] ?: 0L) < last) it[announcedKey(groupId)] = last
+        }
+    }
+
+    /**
+     * Downloads new messages of every group and returns what the learner has not read yet.
+     * Messages already on the phone the first time a group is checked count as read, so updating
+     * the app does not flood the learner with old messages.
+     */
+    suspend fun checkUnread(name: String, skipGroupId: String? = null): List<UnreadInGroup> {
+        if (!hasAccount()) return emptyList()
+        val groups = listGroups(name)
+        val result = mutableListOf<UnreadInGroup>()
+        for (g in groups) {
+            runCatching { syncMessages(name, g.id) }
+            val prefs = context.accountStore.data.first()
+            val last = dao.getLastMessageId(g.id) ?: 0L
+            val seen = prefs[seenKey(g.id)]
+            if (seen == null || g.id == skipGroupId) {
+                markRead(g.id)
+                continue
+            }
+            val announced = prefs[announcedKey(g.id)] ?: seen
+            val unread = dao.messagesFromOthersAfter(g.id, seen)
+            val fresh = unread.filter { it.id > announced }
+            if (fresh.isNotEmpty()) context.accountStore.edit { it[announcedKey(g.id)] = last }
+            result += UnreadInGroup(g.id, g.name, unread, fresh)
+        }
+        return result
+    }
 
     /** Returns this phone's account token, creating an account on first use. */
     private suspend fun token(displayName: String): String {

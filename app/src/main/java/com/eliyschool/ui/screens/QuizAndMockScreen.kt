@@ -1,5 +1,23 @@
 package com.eliyschool.ui.screens
 
+import com.eliyschool.ui.components.CompactTopBar
+
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
+import androidx.compose.foundation.border
+import androidx.compose.material.icons.rounded.LocalFireDepartment
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.mutableIntStateOf
+import com.eliyschool.ui.components.AnswerFeedbackPanel
+import com.eliyschool.ui.components.ConfettiBurst
+import com.eliyschool.ui.components.JuicyProgressBar
+import com.eliyschool.ui.components.LearnerAvatar
+import com.eliyschool.ui.components.PushButton
+import com.eliyschool.ui.sound.LocalSoundFx
+import com.eliyschool.ui.sound.Sfx
+
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -42,7 +60,6 @@ import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
-import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.material3.minimumInteractiveComponentSize
 import androidx.compose.runtime.Composable
@@ -61,18 +78,31 @@ import com.eliyschool.ui.viewmodel.ActiveQuizState
 @Composable
 fun QuizAndMockScreen(
     quizState: ActiveQuizState,
+    avatarIndex: Int = 0,
     onSelectAnswer: (Int, Int) -> Unit,
     onNavigateQuestion: (Int) -> Unit,
     onToggleFlag: (Int) -> Unit,
     onSubmit: () -> Unit,
     onExit: () -> Unit
 ) {
+    // Practice quizzes run one question at a time with instant feedback, like a game
+    if (!quizState.isTimedMock && !quizState.isSubmitted && quizState.questions.isNotEmpty()) {
+        PracticeRunner(
+            state = quizState,
+            onSelectAnswer = onSelectAnswer,
+            onNavigateQuestion = onNavigateQuestion,
+            onSubmit = onSubmit,
+            onExit = onExit
+        )
+        return
+    }
     val extra = LocalKamerColors.current
 
     Scaffold(
+        contentWindowInsets = androidx.compose.foundation.layout.WindowInsets(0, 0, 0, 0),
         containerColor = MaterialTheme.colorScheme.background,
         topBar = {
-            TopAppBar(
+            CompactTopBar(
                 title = { Text(quizState.title, maxLines = 1) },
                 navigationIcon = {
                     IconButton(onClick = onExit, modifier = Modifier.testTag("quiz_exit_button")) {
@@ -140,10 +170,159 @@ fun QuizAndMockScreen(
             } else {
                 QuizResultsAndSolutionsView(
                     state = quizState,
+                    avatarIndex = avatarIndex,
                     onDone = onExit
                 )
             }
         }
+    }
+}
+
+/** Game-style practice: answer, check, instant feedback with sound, combo counter, progress bar. */
+@Composable
+private fun PracticeRunner(
+    state: ActiveQuizState,
+    onSelectAnswer: (Int, Int) -> Unit,
+    onNavigateQuestion: (Int) -> Unit,
+    onSubmit: () -> Unit,
+    onExit: () -> Unit
+) {
+    val extra = LocalKamerColors.current
+    val sound = LocalSoundFx.current
+    val idx = state.currentIndex
+    val q = state.questions[idx]
+    val picked = state.selectedAnswers[idx]
+    var checked by remember(idx) { mutableStateOf(false) }
+    var combo by remember { mutableIntStateOf(0) }
+    var bestCombo by remember { mutableIntStateOf(0) }
+    val isCorrect = picked == q.correctIndex
+    val letters = listOf("A", "B", "C", "D", "E")
+
+    Box(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) {
+        Column(Modifier.fillMaxSize().widthIn(max = 680.dp).align(Alignment.TopCenter)) {
+            Row(
+                Modifier.fillMaxWidth().padding(start = 4.dp, end = 12.dp, top = 6.dp, bottom = 6.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                IconButton(onClick = onExit, modifier = Modifier.testTag("quiz_exit_button")) {
+                    Icon(Icons.Rounded.Close, contentDescription = "Quit practice", tint = MaterialTheme.colorScheme.onBackground)
+                }
+                JuicyProgressBar(
+                    progress = (idx + if (checked) 1 else 0).toFloat() / state.questions.size,
+                    color = extra.emeraldAccent,
+                    modifier = Modifier.weight(1f),
+                    height = 12.dp
+                )
+                Row(Modifier.padding(start = 10.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Icon(Icons.Rounded.LocalFireDepartment, contentDescription = "Combo", tint = if (combo > 0) Color(0xFFF97316) else MaterialTheme.colorScheme.outline, modifier = Modifier.size(20.dp))
+                    Text("$combo", style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.ExtraBold, color = MaterialTheme.colorScheme.onBackground)
+                }
+            }
+
+            LazyColumn(
+                Modifier.weight(1f).fillMaxWidth(),
+                contentPadding = PaddingValues(horizontal = 16.dp, vertical = 8.dp),
+                verticalArrangement = Arrangement.spacedBy(10.dp)
+            ) {
+                item { Column {
+                    Text(
+                        "Question ${idx + 1} of ${state.questions.size}",
+                        style = MaterialTheme.typography.labelMedium,
+                        fontWeight = FontWeight.Bold,
+                        color = MaterialTheme.colorScheme.primary
+                    )
+                    if (combo >= 3) {
+                        Text(
+                            "$combo in a row! Keep going!",
+                            style = MaterialTheme.typography.labelMedium,
+                            fontWeight = FontWeight.ExtraBold,
+                            color = Color(0xFFEA580C),
+                            modifier = Modifier.padding(top = 2.dp)
+                        )
+                    }
+                    Spacer(Modifier.height(6.dp))
+                    Text(q.questionText, style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.onBackground)
+                } }
+                itemsIndexed(q.optionsList()) { optIdx, opt ->
+                    val selected = picked == optIdx
+                    val showRight = checked && optIdx == q.correctIndex
+                    val showWrong = checked && selected && !isCorrect
+                    val border = when {
+                        showRight -> extra.emeraldAccent
+                        showWrong -> extra.coralAccent
+                        selected -> MaterialTheme.colorScheme.primary
+                        else -> extra.cardBorder
+                    }
+                    val bg = when {
+                        showRight -> MaterialTheme.colorScheme.secondaryContainer
+                        showWrong -> MaterialTheme.colorScheme.errorContainer
+                        selected -> MaterialTheme.colorScheme.primaryContainer
+                        else -> MaterialTheme.colorScheme.surface
+                    }
+                    Surface(
+                        shape = RoundedCornerShape(12.dp),
+                        color = bg,
+                        border = BorderStroke(if (selected || showRight) 2.dp else 1.dp, border),
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .clickable(enabled = !checked) {
+                                sound?.play(Sfx.TAP, 0.4f)
+                                onSelectAnswer(idx, optIdx)
+                            }
+                            .testTag("quiz_option_$optIdx")
+                    ) {
+                        Row(Modifier.padding(horizontal = 12.dp, vertical = 11.dp), verticalAlignment = Alignment.CenterVertically) {
+                            Box(
+                                Modifier.size(28.dp).clip(RoundedCornerShape(8.dp)).border(1.5.dp, border, RoundedCornerShape(8.dp)),
+                                contentAlignment = Alignment.Center
+                            ) {
+                                Text(letters.getOrElse(optIdx) { "${optIdx + 1}" }, style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.onSurface)
+                            }
+                            Text(opt, style = MaterialTheme.typography.bodyLarge, color = MaterialTheme.colorScheme.onSurface, modifier = Modifier.weight(1f).padding(start = 12.dp))
+                        }
+                    }
+                }
+                item { Spacer(Modifier.height(140.dp)) }
+            }
+
+            if (!checked) {
+                PushButton(
+                    text = "Check",
+                    onClick = {
+                        checked = true
+                        if (isCorrect) {
+                            combo += 1
+                            bestCombo = maxOf(bestCombo, combo)
+                            sound?.play(Sfx.CORRECT)
+                        } else {
+                            combo = 0
+                            sound?.play(Sfx.WRONG)
+                        }
+                    },
+                    enabled = picked != null,
+                    color = extra.emeraldAccent,
+                    clickSound = false,
+                    modifier = Modifier.fillMaxWidth().padding(16.dp).testTag("quiz_check_button")
+                )
+            }
+        }
+
+        val explanation = buildString {
+            if (!isCorrect) append("Correct answer: ").append(q.optionsList().getOrElse(q.correctIndex) { "" }).append("\n")
+            append(q.solutionSteps().take(3).joinToString("\n"))
+            if (q.examinerTip.isNotBlank()) append("\nTip: ").append(q.examinerTip)
+        }
+        AnswerFeedbackPanel(
+            visible = checked,
+            correct = isCorrect,
+            title = if (isCorrect) listOf("Excellent!", "Correct!", "Great job!", "Spot on!")[idx % 4] else "Not quite",
+            detail = explanation.trim(),
+            buttonText = if (idx < state.questions.lastIndex) "Continue" else "See results",
+            onContinue = {
+                if (idx < state.questions.lastIndex) onNavigateQuestion(idx + 1) else onSubmit()
+            },
+            modifier = Modifier.align(Alignment.BottomCenter)
+        )
     }
 }
 
@@ -367,12 +546,26 @@ private fun ActiveQuestionView(
 @Composable
 private fun QuizResultsAndSolutionsView(
     state: ActiveQuizState,
+    avatarIndex: Int,
     onDone: () -> Unit
 ) {
     val extra = LocalKamerColors.current
+    val sound = LocalSoundFx.current
     val total = state.questions.size.coerceAtLeast(1)
     val score = state.score
     val pct = (score * 100) / total
+    val passed = pct >= 50
+    // Victory and applause for a pass, a gentle "try again" tune otherwise
+    LaunchedEffect(Unit) {
+        if (passed) {
+            sound?.play(Sfx.VICTORY)
+            kotlinx.coroutines.delay(400)
+            sound?.play(Sfx.APPLAUSE, 0.7f)
+        } else {
+            sound?.play(Sfx.DEFEAT)
+        }
+    }
+    Box(Modifier.fillMaxSize()) {
 
     LazyColumn(
         modifier = Modifier
@@ -393,11 +586,17 @@ private fun QuizResultsAndSolutionsView(
                     horizontalAlignment = Alignment.CenterHorizontally,
                     verticalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
-                    Icon(
-                        imageVector = Icons.Rounded.EmojiEvents,
-                        contentDescription = null,
-                        tint = extra.goldAccent,
-                        modifier = Modifier.size(46.dp)
+                    LearnerAvatar(avatarIndex = avatarIndex, size = 64.dp, ring = if (passed) extra.goldAccent else MaterialTheme.colorScheme.outline)
+                    Text(
+                        text = when {
+                            pct == 100 -> "Perfect score!"
+                            pct >= 80 -> "Outstanding!"
+                            passed -> "Well done!"
+                            else -> "Keep practising!"
+                        },
+                        style = MaterialTheme.typography.titleLarge,
+                        fontWeight = FontWeight.Bold,
+                        color = MaterialTheme.colorScheme.onPrimaryContainer
                     )
                     Text(
                         text = "$score / $total Correct ($pct%)",
@@ -520,5 +719,7 @@ private fun QuizResultsAndSolutionsView(
             }
             Spacer(Modifier.height(16.dp))
         }
+    }
+    if (passed) ConfettiBurst(trigger = 1)
     }
 }

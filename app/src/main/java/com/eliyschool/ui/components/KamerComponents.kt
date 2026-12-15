@@ -127,54 +127,14 @@ fun AvatarBadge(
     avatarIndex: Int,
     size: Dp = 44.dp,
     modifier: Modifier = Modifier
-) {
-    val idx = avatarIndex.coerceIn(0, avatarIcons.lastIndex)
-    val bg = avatarBgColors[idx]
-    Box(
-        modifier = modifier
-            .size(size)
-            .clip(CircleShape)
-            .background(
-                Brush.linearGradient(
-                    colors = listOf(bg, bg.copy(alpha = 0.78f))
-                )
-            ),
-        contentAlignment = Alignment.Center
-    ) {
-        Icon(
-            imageVector = avatarIcons[idx],
-            contentDescription = "Learner avatar",
-            tint = Color.White,
-            modifier = Modifier.size(size * 0.56f)
-        )
-    }
-}
+) = LearnerAvatar(avatarIndex = avatarIndex, size = size, modifier = modifier)
 
 @Composable
 fun AvatarPickerRow(
     selectedIndex: Int,
     onSelect: (Int) -> Unit,
     modifier: Modifier = Modifier
-) {
-    Row(
-        modifier = modifier.fillMaxWidth(),
-        horizontalArrangement = Arrangement.spacedBy(10.dp)
-    ) {
-        avatarIcons.indices.take(6).forEach { idx ->
-            val selected = idx == selectedIndex
-            Surface(
-                shape = CircleShape,
-                border = if (selected) BorderStroke(3.dp, MaterialTheme.colorScheme.primary) else null,
-                modifier = Modifier
-                    .minimumInteractiveComponentSize()
-                    .clickable { onSelect(idx) }
-                    .testTag("avatar_option_$idx")
-            ) {
-                AvatarBadge(avatarIndex = idx, size = 44.dp, modifier = Modifier.padding(2.dp))
-            }
-        }
-    }
-}
+) = AvatarPickerGrid(selectedIndex = selectedIndex, onSelect = onSelect, modifier = modifier)
 
 @Composable
 fun OfflineStatusPill(modifier: Modifier = Modifier) {
