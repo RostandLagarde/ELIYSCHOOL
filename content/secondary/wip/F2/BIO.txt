@@ -1,0 +1,331 @@
+# Form 2 Biology
+@W 1
+C: Food tests identify nutrients: starch — iodine turns blue-black; reducing sugar — Benedict's solution, heat, turns brick-red; protein — biuret reagent turns purple; fat — ethanol emulsion test gives a cloudy white layer (or grease spot on paper).
+E: Cassava turns blue-black with iodine (starch); groundnut leaves a translucent spot on paper (fat).
+M: Starch + iodine → blue-black.
+M: Reducing sugar + Benedict's + heat → brick-red.
+M: Protein + biuret → purple.
+X: What reagent tests for protein? >> Biuret reagent
+X: What colour shows starch with iodine? >> Blue-black
+X: What must be done in the Benedict's test? >> Heat the mixture
+Q: A brick-red colour with Benedict's shows | reducing sugar | starch | fat | protein
+@W 2
+C: Enzymes are biological catalysts, made of protein, that speed up reactions without being used up. Each enzyme acts on a specific substrate (lock and key). Enzymes work best at an optimum temperature (about 37 °C in humans) and pH; high heat denatures them.
+E: Amylase in saliva breaks starch into maltose.
+M: Enzymes are protein catalysts.
+M: Specific to a substrate.
+M: Denatured by high temperature.
+X: Define an enzyme. >> A protein that speeds up a biological reaction
+X: What does amylase digest? >> Starch
+X: What happens to enzymes at high temperatures? >> They are denatured
+Q: Enzymes are made of | protein | fat | starch | glucose
+@W 3
+C: The digestive system (alimentary canal): mouth → oesophagus → stomach → small intestine (duodenum, ileum) → large intestine (colon) → rectum → anus. Associated organs: salivary glands, liver (bile), gall bladder, pancreas.
+E: Food moves along the gut by peristalsis — waves of muscle contraction.
+M: Order: mouth, oesophagus, stomach, small then large intestine.
+M: Liver makes bile; pancreas makes enzymes.
+M: Peristalsis moves food.
+X: Name the tube from mouth to stomach. >> Oesophagus
+X: What is peristalsis? >> Waves of muscle contraction moving food along the gut
+X: Which organ makes bile? >> The liver
+Q: Bile is stored in the | gall bladder | pancreas | stomach | colon
+@W 4
+C: Digestion breaks large insoluble food into small soluble molecules: starch → glucose, protein → amino acids, fats → fatty acids and glycerol. Absorption occurs in the ileum through villi, which have a large surface area, thin walls and rich blood supply.
+E: Glucose passes into blood capillaries in the villi; water is absorbed in the colon.
+M: Digestion: large → small soluble molecules.
+M: Absorption in the ileum by villi.
+M: Water absorbed in the colon.
+X: What are proteins digested into? >> Amino acids
+X: Give two adaptations of villi. >> Large surface area and thin walls (rich blood supply)
+X: Where is most water absorbed? >> Large intestine (colon)
+Q: Absorption of digested food takes place mainly in the | ileum | stomach | oesophagus | mouth
+@W 5
+C: Human teeth: incisors (cutting), canines (tearing), premolars and molars (grinding). Adults have 32 teeth. Tooth decay is caused by bacteria turning sugar into acid that dissolves enamel. Prevent by brushing, flossing, less sugar and dental check-ups.
+E: Eating sweets often without brushing leads to cavities.
+M: Incisors cut, canines tear, molars grind.
+M: Adults have 32 teeth.
+M: Sugar + bacteria → acid → decay.
+X: Which teeth grind food? >> Molars and premolars
+X: How many teeth does an adult have? >> 32
+X: Give two ways to prevent tooth decay. >> Brush twice a day; reduce sugar
+Q: Teeth used for tearing meat are | canines | incisors | molars | premolars
+@W 6
+C: Plants make food by photosynthesis: carbon dioxide + water → glucose + oxygen, using light energy absorbed by chlorophyll in chloroplasts. Glucose is stored as starch. Testing a leaf for starch shows photosynthesis occurred.
+E: A leaf kept in the dark for 48 hours (destarched) shows no starch with iodine.
+M: CO₂ + water → glucose + oxygen.
+M: Needs light and chlorophyll.
+M: Glucose stored as starch.
+X: Write the word equation for photosynthesis. >> Carbon dioxide + water → glucose + oxygen
+X: What is destarching? >> Keeping a plant in darkness to remove starch
+X: What gas is released? >> Oxygen
+Q: The green pigment that absorbs light is | chlorophyll | haemoglobin | starch | xylem
+@W 7
+C: Aerobic respiration releases energy from glucose using oxygen in the mitochondria: glucose + oxygen → carbon dioxide + water + energy (much). It happens in all living cells all the time.
+E: Energy from respiration is used for movement, growth, keeping warm and active transport.
+M: Glucose + oxygen → CO₂ + water + energy.
+M: Takes place in mitochondria.
+M: Releases much energy.
+X: Write the word equation for aerobic respiration. >> Glucose + oxygen → carbon dioxide + water + energy
+X: Where does respiration occur in a cell? >> Mitochondria
+X: Give two uses of energy. >> Movement and growth
+Q: Aerobic respiration needs | oxygen | no oxygen | light | chlorophyll
+@W 8
+C: Anaerobic respiration releases a little energy without oxygen. In yeast: glucose → ethanol + carbon dioxide (fermentation, used in brewing and baking). In muscles: glucose → lactic acid, causing fatigue and oxygen debt.
+E: Palm wine ferments; bread dough rises because of CO₂ from yeast.
+M: No oxygen, less energy.
+M: Yeast: ethanol + CO₂.
+M: Muscles: lactic acid.
+X: Give the products of fermentation in yeast. >> Ethanol and carbon dioxide
+X: Why do muscles ache after a sprint? >> Lactic acid builds up
+X: Give one use of fermentation. >> Making bread / beer
+Q: Anaerobic respiration in muscles produces | lactic acid | ethanol | oxygen | starch
+@W 9
+C: The breathing system: nose → trachea (with cartilage rings) → bronchi → bronchioles → alveoli. Breathing in: intercostal muscles contract, ribs move up and out, diaphragm flattens, volume increases, pressure falls, air enters.
+E: Cilia and mucus in the trachea trap dust and germs.
+M: Air path: trachea → bronchi → bronchioles → alveoli.
+M: Inhaling: diaphragm flattens, ribs rise.
+M: Cilia and mucus clean the air.
+X: What keeps the trachea open? >> Rings of cartilage
+X: What happens to the diaphragm when breathing in? >> It contracts and flattens
+X: What is the function of cilia? >> Sweep mucus and dirt up out of the airways
+Q: Gas exchange occurs in the | alveoli | trachea | bronchi | nose
+@W 10
+C: Gas exchange in alveoli is by diffusion: oxygen moves into blood, carbon dioxide moves out. Alveoli are adapted: large surface area, thin walls (one cell), moist surface, rich capillary network.
+E: Inhaled air has 21% O₂ and 0.04% CO₂; exhaled air about 16% O₂ and 4% CO₂.
+M: Exchange by diffusion.
+M: Alveoli: large area, thin, moist, many capillaries.
+M: Exhaled air has more CO₂.
+X: Give three adaptations of alveoli. >> Thin walls, large surface area, good blood supply
+X: By what process do gases move? >> Diffusion
+X: Which gas increases in exhaled air? >> Carbon dioxide
+Q: Oxygen enters blood in the lungs by | diffusion | osmosis | digestion | excretion
+@W 11
+C: Tobacco smoke contains nicotine (addictive), tar (causes cancer, damages cilia), carbon monoxide (reduces oxygen carried by blood). Diseases: lung cancer, bronchitis, emphysema, heart disease. Passive smoking also harms.
+E: Smokers often cough because tar damages cilia and mucus collects.
+M: Nicotine is addictive.
+M: Tar causes cancer.
+M: Carbon monoxide reduces oxygen transport.
+X: Name three harmful substances in cigarette smoke. >> Nicotine, tar, carbon monoxide
+X: Give two diseases caused by smoking. >> Lung cancer and bronchitis
+X: What is passive smoking? >> Breathing in other people's smoke
+Q: The addictive drug in tobacco is | nicotine | tar | oxygen | caffeine
+@W 13
+C: The heart is a muscular pump with four chambers: right and left atria (receive blood), right and left ventricles (pump blood out). Valves prevent backflow. The left ventricle wall is thickest as it pumps blood to the whole body.
+E: The right side pumps deoxygenated blood to the lungs; the left side pumps oxygenated blood to the body.
+M: Four chambers: 2 atria, 2 ventricles.
+M: Valves prevent backflow.
+M: Left ventricle has the thickest wall.
+X: Name the four chambers of the heart. >> Right atrium, right ventricle, left atrium, left ventricle
+X: What is the function of valves? >> Prevent backflow of blood
+X: Why is the left ventricle wall thick? >> It pumps blood around the whole body
+Q: Blood returns to the heart into the | atria | ventricles | aorta | lungs
+@W 14
+C: Arteries carry blood away from the heart at high pressure (thick muscular walls, narrow lumen). Veins carry blood to the heart at low pressure (thin walls, wide lumen, valves). Capillaries are tiny, one-cell thick, for exchange with tissues.
+E: The aorta is the largest artery; the vena cava is the largest vein.
+M: Arteries: away, thick walls.
+M: Veins: towards, valves.
+M: Capillaries: exchange.
+X: Which vessels have valves? >> Veins
+X: Why are capillary walls thin? >> For easy exchange of materials
+X: Name the largest artery. >> Aorta
+Q: Blood vessels that carry blood away from the heart are | arteries | veins | capillaries | valves
+@W 15
+C: Blood consists of plasma (carries dissolved food, CO₂, hormones, urea), red blood cells (carry oxygen with haemoglobin, no nucleus), white blood cells (fight infection: phagocytes engulf germs, lymphocytes make antibodies) and platelets (clotting).
+E: A cut stops bleeding when platelets form a clot.
+M: Red cells carry oxygen (haemoglobin).
+M: White cells fight disease.
+M: Platelets clot blood.
+X: What carries oxygen in red cells? >> Haemoglobin
+X: Give the function of platelets. >> Blood clotting
+X: Name two things transported by plasma. >> Glucose and carbon dioxide (urea, hormones)
+Q: Cells that make antibodies are | lymphocytes | red cells | platelets | phagocytes only
+@W 16
+C: Humans have double circulation: blood passes through the heart twice per circuit. Pulmonary circulation: heart → lungs → heart. Systemic circulation: heart → body → heart.
+E: Pulmonary artery carries deoxygenated blood to the lungs; pulmonary vein returns oxygenated blood.
+M: Double circulation.
+M: Pulmonary: heart–lungs.
+M: Systemic: heart–body.
+X: What is double circulation? >> Blood passes through the heart twice in one circuit
+X: Which vessel carries blood to the lungs? >> Pulmonary artery
+X: Which unusual vein carries oxygenated blood? >> Pulmonary vein
+Q: The circulation to and from the lungs is | pulmonary | systemic | portal | coronary
+@W 17
+C: The pulse is the heart beat felt in an artery (wrist, neck). Resting rate about 60–80 beats per minute. Exercise raises heart rate and breathing to supply more oxygen and glucose to muscles. Regular exercise strengthens the heart.
+E: Pulse 72 at rest rises to 130 after running, then returns to normal (recovery).
+M: Pulse = heart beats per minute.
+M: Exercise raises heart rate.
+M: Fit people recover faster.
+X: Where can you feel a pulse? >> Wrist or neck
+X: Why does heart rate increase during exercise? >> To deliver more oxygen to muscles
+X: Give two benefits of regular exercise. >> Stronger heart and healthy weight
+Q: A normal resting pulse is about | 70 beats/min | 20 beats/min | 200 beats/min | 5 beats/min
+@W 18
+C: Plants transport water and minerals in xylem (from roots up) and sugars in phloem (both ways). Water enters root hairs by osmosis. Transpiration is the loss of water vapour through stomata; it pulls water up. It is faster in hot, dry, windy conditions.
+E: Celery in coloured water shows red-stained xylem vessels.
+M: Xylem: water and minerals.
+M: Phloem: food (sugars).
+M: Transpiration through stomata.
+X: Which tissue carries water? >> Xylem
+X: Define transpiration. >> Loss of water vapour from leaves
+X: Give two conditions that increase transpiration. >> Heat and wind (low humidity)
+Q: Food made in leaves is carried in | phloem | xylem | stomata | root hairs
+@W 19
+C: Asexual reproduction needs one parent and produces identical offspring (clones). Types: binary fission (bacteria, Amoeba), budding (yeast), spores (fungi), vegetative propagation (cassava stems, plantain suckers, potato tubers).
+E: Farmers plant cassava stem cuttings; the new plants are identical to the parent.
+M: One parent, identical offspring.
+M: Binary fission, budding, spores.
+M: Vegetative propagation in crops.
+X: Give two types of asexual reproduction. >> Binary fission and budding
+X: How is cassava propagated? >> By stem cuttings
+X: Give one disadvantage of asexual reproduction. >> No variation (all affected by the same disease)
+Q: Yeast reproduces asexually by | budding | binary fission only | seeds | pollination
+@W 20
+C: Flowers are reproductive organs. Stamens (anther, filament) produce pollen; carpels (stigma, style, ovary) contain ovules. Pollination transfers pollen to stigma (by insects or wind). Fertilisation: pollen nucleus fuses with ovule; ovule → seed, ovary → fruit.
+E: Bees carry pollen between coffee flowers.
+M: Stamen = male; carpel = female.
+M: Pollination: pollen to stigma.
+M: Ovule → seed; ovary → fruit.
+X: Name the male part of a flower. >> Stamen
+X: Define pollination. >> Transfer of pollen from anther to stigma
+X: What does the ovary become? >> The fruit
+Q: After fertilisation the ovule becomes the | seed | fruit | petal | pollen
+@W 21
+C: The human reproductive systems. Male: testes (produce sperm and testosterone), sperm ducts, penis. Female: ovaries (produce eggs and oestrogen), oviducts (fertilisation), uterus (where a baby develops), vagina. Hormones control development.
+E: Each month an ovary releases an egg (ovulation) as part of the menstrual cycle.
+M: Testes make sperm.
+M: Ovaries make eggs.
+M: Baby develops in the uterus.
+X: Where are sperm produced? >> In the testes
+X: Where does fertilisation take place? >> In the oviduct
+X: Name one female sex hormone. >> Oestrogen
+Q: Eggs are produced in the | ovaries | uterus | oviducts | testes
+@W 22
+C: Puberty is when the body becomes sexually mature, controlled by hormones. Boys: voice deepens, body hair, muscles grow. Girls: breasts develop, menstruation begins, hips widen. Adolescence brings emotional changes too. Good hygiene is important.
+E: Daily bathing and clean clothes help manage sweat and body odour during puberty.
+M: Puberty is controlled by hormones.
+M: Physical and emotional changes.
+M: Keep good personal hygiene.
+X: Give two changes in boys at puberty. >> Voice deepens and body hair grows
+X: Give two changes in girls at puberty. >> Breasts develop and menstruation starts
+X: Why is hygiene important at puberty? >> More sweat and oil production
+Q: Puberty is controlled by | hormones | enzymes | bacteria | vitamins
+@W 23
+C: Responsible choices protect health: respect your body and others, say no to pressure, understand consent, avoid risky situations and drugs, and talk to a trusted adult (parent, teacher, counsellor, health worker) for advice or if unsafe.
+E: A student who feels pressured by an older person tells the school counsellor.
+M: Your body belongs to you.
+M: Say no to pressure.
+M: Seek help from trusted adults.
+X: Name two trusted adults you can talk to. >> Parent and school counsellor
+X: Give one way to resist pressure. >> Say no firmly and walk away
+X: Why avoid drugs and alcohol? >> They harm health and lead to poor decisions
+Q: If you feel unsafe you should | tell a trusted adult | keep it secret | ignore it | blame yourself
+@W 25
+C: An ecosystem is a community of living things interacting with their non-living environment. Habitat = where an organism lives; population = members of one species in an area; community = all populations in an area.
+E: A pond: fish, frogs, algae (community) with water, light and mud (non-living).
+M: Ecosystem = living + non-living.
+M: Population = one species.
+M: Community = all species.
+X: Define habitat. >> The place where an organism lives
+X: Define population. >> All organisms of one species in an area
+X: Give two non-living factors. >> Light and temperature (water, soil)
+Q: All the populations in an area form a | community | habitat | species | biome
+@W 26
+C: A food chain shows energy flow: producer (green plant) → primary consumer (herbivore) → secondary consumer → tertiary consumer. Decomposers (bacteria, fungi) break down dead matter. Interlinked chains form a food web.
+E: Grass → grasshopper → lizard → hawk.
+M: Chains start with producers.
+M: Arrows show energy flow.
+M: Decomposers recycle nutrients.
+X: What is a producer? >> A green plant that makes its own food
+X: Write a food chain of three organisms. >> Grass → goat → lion
+X: Give two decomposers. >> Bacteria and fungi
+Q: In grass → antelope → lion, the antelope is a | primary consumer | producer | decomposer | tertiary consumer
+@W 27
+C: Nutrients are recycled. Carbon cycle: plants take in CO₂ (photosynthesis); animals and plants release CO₂ (respiration); decomposition and burning (combustion) also release CO₂. Deforestation and burning fuels increase CO₂.
+E: Burning firewood returns carbon to the air as CO₂.
+M: Photosynthesis removes CO₂.
+M: Respiration and combustion add CO₂.
+M: Decomposers release CO₂.
+X: Which process removes CO₂ from the air? >> Photosynthesis
+X: Give two processes that add CO₂. >> Respiration and combustion
+X: How does deforestation affect CO₂? >> It increases CO₂ (fewer plants absorb it)
+Q: Burning fuels releases | carbon dioxide | oxygen only | nitrogen only | starch
+@W 28
+C: Sampling estimates populations. A quadrat (square frame) is placed randomly; organisms inside are counted; the average is multiplied by total area. Capture–recapture is used for animals.
+E: Average 4 plants per 1 m² quadrat; field 200 m² → about 800 plants.
+M: Place quadrats randomly.
+M: Estimate = average × area.
+M: Many samples give better results.
+X: What is a quadrat? >> A square frame used for sampling
+X: Average 3 per m², area 50 m². Estimate the population. >> 150
+X: Why place quadrats randomly? >> To avoid bias
+Q: A quadrat is used to | sample plants | measure temperature | catch fish | weigh soil
+@W 29
+C: Human impact: deforestation (habitat loss, erosion), pollution (air, water, plastics), overgrazing, overfishing, bush fires and poaching. These reduce biodiversity.
+E: Clearing forest for farms in the East region destroys gorilla habitats.
+M: Deforestation causes habitat loss.
+M: Pollution harms living things.
+M: Biodiversity is declining.
+X: Give two effects of deforestation. >> Soil erosion and loss of habitats
+X: What is biodiversity? >> The variety of living things in an area
+X: Give one effect of water pollution. >> Fish die / disease spreads
+Q: Illegal hunting of wild animals is | poaching | farming | sampling | reforestation
+@W 30
+C: Conservation protects nature: national parks and reserves (Korup, Waza, Dja, Campo Ma'an), reforestation, laws against poaching, sustainable farming and fishing, and education.
+E: Waza National Park protects elephants and giraffes in the Far North.
+M: Parks protect wildlife.
+M: Reforestation restores forests.
+M: Laws control hunting.
+X: Name two national parks in Cameroon. >> Korup and Waza (Dja, Campo Ma'an)
+X: Define conservation. >> Protection and wise use of natural resources
+X: Give one way students can help. >> Plant trees / avoid littering
+Q: Waza National Park is in the | Far North | South West | Littoral | Centre
+@W 31
+C: Practical review: food tests, starch test in leaves, measuring pulse, observing flowers and teeth, sampling with quadrats. Record observations, results and conclusions clearly.
+E: Practical: test a sample for starch and protein; record colours in a table.
+M: Use the correct reagent.
+M: Record observations in tables.
+M: State precautions.
+X: Give the reagent and positive colour for starch. >> Iodine; blue-black
+X: Why boil a leaf in ethanol in the starch test? >> To remove chlorophyll
+X: Give one safety precaution with ethanol. >> Heat it in a water bath, away from flames
+Q: Biuret test positive colour is | purple | blue-black | brick-red | green
+@W 32
+C: Biological drawings: use a sharp pencil, clean continuous lines, no shading, label lines ruled and not crossing, labels in print to one side, a title and magnification.
+E: Drawing of a flower in section: label stigma, style, ovary, anther, filament, petal.
+M: Pencil, clear lines, no shading.
+M: Ruled label lines, no arrowheads.
+M: Title and magnification.
+X: Why avoid shading? >> It hides detail
+X: Give the formula for magnification. >> Drawing size ÷ actual size
+X: Drawing 8 cm, actual 2 cm. Find magnification. >> ×4
+Q: Label lines in a biological drawing should | be ruled and not cross | have arrows | be curved | cross each other
+@W 33
+C: Theory review: nutrition and digestion, enzymes, respiration, breathing, circulation, transport in plants, reproduction, puberty, ecology and conservation.
+E: Compare aerobic and anaerobic respiration: oxygen, products and energy released.
+M: Learn definitions.
+M: Compare processes in tables.
+M: Use correct terms.
+X: Give two differences between arteries and veins. >> Arteries carry blood away and have thick walls; veins carry blood to the heart and have valves
+X: Name the site of absorption. >> Ileum (villi)
+X: What is a food web? >> Interconnected food chains
+Q: The pump of the circulatory system is the | heart | lung | liver | kidney
+@W 34
+C: A biology project investigates a question: e.g. "Which drink has the most sugar?" or "How does exercise affect pulse?" Plan, collect data, present tables and graphs, and conclude.
+E: Measuring classmates' pulse before and after skipping and plotting a bar chart.
+M: Ask a testable question.
+M: Control variables (fair test).
+M: Present results clearly.
+X: What is a fair test? >> Changing only one variable at a time
+X: Suggest a Form 2 biology project. >> Effect of exercise on pulse / food tests on local foods
+X: How can results be presented? >> Tables and graphs
+Q: In a fair test you change | one variable | all variables | nothing | the results
+@W 35
+C: Year review: food tests, digestion, teeth, photosynthesis, respiration, breathing, heart and blood, plant transport, reproduction, puberty and responsible choices, ecosystems and conservation.
+E: Self-check: draw and label the heart and the digestive system from memory.
+M: Revise diagrams with labels.
+M: Revise word equations.
+M: Revise ecology terms.
+X: Write the equation for photosynthesis. >> Carbon dioxide + water → glucose + oxygen
+X: What do white blood cells do? >> Fight infection
+X: What is the role of decomposers? >> Break down dead matter and recycle nutrients
+Q: Tar in cigarettes causes | cancer | strong lungs | more oxygen | good health

@@ -1,0 +1,331 @@
+# Form 2 Chemistry
+@W 1
+C: An atom is the smallest particle of an element that can take part in a chemical reaction. An element contains only one kind of atom. Dalton's ideas: atoms are tiny, cannot be created or destroyed in reactions, and atoms of the same element are alike.
+E: A piece of copper wire is made of billions of copper atoms.
+M: Atom = smallest particle of an element.
+M: Element = one kind of atom.
+M: Atoms rearrange in reactions.
+X: Define an atom. >> The smallest particle of an element that can take part in a chemical reaction
+X: Define an element. >> A substance made of only one type of atom
+X: Give one of Dalton's ideas. >> Atoms cannot be created or destroyed
+Q: The smallest particle of an element is | an atom | a molecule always | an ion only | a compound
+@W 2
+C: Atoms contain protons (+1 charge, mass 1) and neutrons (0 charge, mass 1) in the nucleus, and electrons (−1 charge, mass about 1/1840) in shells around it. Atoms are neutral: protons = electrons.
+E: A sodium atom has 11 protons and 11 electrons, so it has no overall charge.
+M: Proton +1, neutron 0, electron −1.
+M: Nucleus holds protons and neutrons.
+M: Neutral atom: protons = electrons.
+X: Give the charge of a neutron. >> 0 (neutral)
+X: Where are electrons found? >> In shells around the nucleus
+X: An atom has 8 protons. How many electrons? >> 8
+Q: The positive particle in the nucleus is the | proton | electron | neutron | ion
+@W 3
+C: Atomic (proton) number Z = number of protons. Mass (nucleon) number A = protons + neutrons. Neutrons = A − Z. Notation: ²³₁₁Na (A on top, Z below).
+E: ³⁵₁₇Cl: 17 protons, 17 electrons, 35 − 17 = 18 neutrons.
+M: Z = protons.
+M: A = protons + neutrons.
+M: Neutrons = A − Z.
+X: ²⁷₁₃Al: find protons, neutrons, electrons. >> 13, 14, 13
+X: An atom has 6 protons and 6 neutrons. Find A. >> 12
+X: What does the atomic number identify? >> The element
+Q: In ²³₁₁Na the number of neutrons is | 12 | 11 | 23 | 34
+@W 4
+C: Isotopes are atoms of the same element with the same number of protons but different numbers of neutrons (different mass numbers). They have the same chemical properties. Relative atomic mass is the average mass of the isotopes.
+E: Carbon-12 and carbon-14 are isotopes; chlorine-35 and chlorine-37 give Cl an average of 35.5.
+M: Same protons, different neutrons.
+M: Same chemical properties.
+M: Relative atomic mass is an average.
+X: Define isotopes. >> Atoms of the same element with different numbers of neutrons
+X: How many neutrons in carbon-14 (Z = 6)? >> 8
+X: Why do isotopes react the same way? >> They have the same number of electrons
+Q: Isotopes differ in the number of | neutrons | protons | electrons | elements
+@W 5
+C: Electrons fill shells: first holds up to 2, second up to 8, third up to 8 (for the first 20 elements). Electron configuration is written e.g. 2,8,1. The outer (valence) electrons decide chemical properties.
+E: Na (11): 2,8,1; Cl (17): 2,8,7; Ca (20): 2,8,8,2.
+M: Shells: 2, 8, 8.
+M: Write as 2,8,1.
+M: Valence electrons decide reactions.
+X: Write the configuration of oxygen (Z = 8). >> 2,6
+X: Write the configuration of magnesium (Z = 12). >> 2,8,2
+X: How many valence electrons has chlorine? >> 7
+Q: The configuration 2,8,3 belongs to | aluminium (13) | sodium (11) | neon (10) | sulphur (16)
+@W 6
+C: An ion is a charged particle formed when an atom gains or loses electrons. Metals lose electrons to form positive ions (cations): Na⁺, Mg²⁺. Non-metals gain electrons to form negative ions (anions): Cl⁻, O²⁻. Ions get a full outer shell.
+E: Na (2,8,1) loses 1 electron → Na⁺ (2,8).
+M: Lose electrons → positive ion.
+M: Gain electrons → negative ion.
+M: Ions have full outer shells.
+X: What ion does magnesium form? >> Mg²⁺
+X: What ion does oxygen form? >> O²⁻
+X: Define a cation. >> A positive ion
+Q: A chlorine atom gains one electron to form | Cl⁻ | Cl⁺ | Cl²⁺ | Cl²⁻
+@W 7
+C: Mendeleev (1869) arranged elements by atomic mass and similar properties, leaving gaps for undiscovered elements and predicting their properties. The modern Periodic Table arranges elements by atomic number.
+E: Mendeleev predicted "eka-silicon", later discovered as germanium.
+M: Mendeleev created the Periodic Table (1869).
+M: He left gaps and made predictions.
+M: Modern table: by atomic number.
+X: Who created the Periodic Table? >> Dmitri Mendeleev
+X: How is the modern table arranged? >> By increasing atomic number
+X: Why did Mendeleev leave gaps? >> For elements not yet discovered
+Q: The modern Periodic Table is arranged by | atomic number | mass only | colour | date of discovery
+@W 8
+C: Vertical columns are groups: elements have the same number of outer electrons and similar properties. Horizontal rows are periods: the period number = number of occupied shells. Metals are on the left, non-metals on the right.
+E: Sodium (2,8,1) is in Group 1, Period 3.
+M: Group = outer electrons.
+M: Period = number of shells.
+M: Metals left, non-metals right.
+X: Find the group and period of 2,8,6. >> Group 6, Period 3 (sulphur)
+X: What do elements in a group have in common? >> Same number of outer electrons, similar properties
+X: Is chlorine a metal or non-metal? >> Non-metal
+Q: Elements in the same group have the same number of | outer electrons | shells | neutrons | protons
+@W 9
+C: Group 1 (alkali metals: Li, Na, K) are soft, low-density, very reactive metals stored in oil. They react with water to give hydrogen and an alkaline hydroxide. Reactivity increases down the group.
+E: Sodium + water → sodium hydroxide + hydrogen; the sodium fizzes and moves on the water.
+M: Alkali metals: 1 outer electron.
+M: React with water → hydroxide + hydrogen.
+M: Reactivity increases down the group.
+X: Why is sodium stored in oil? >> To prevent reaction with air and water
+X: Write the word equation for potassium and water. >> Potassium + water → potassium hydroxide + hydrogen
+X: Which is more reactive: lithium or potassium? >> Potassium
+Q: Group 1 metals react with water to produce | hydrogen | oxygen | chlorine | carbon dioxide
+@W 10
+C: Group 7 (halogens: F, Cl, Br, I) are non-metals with 7 outer electrons, existing as diatomic molecules (Cl₂). Reactivity decreases down the group. A more reactive halogen displaces a less reactive one from its salt solution.
+E: Chlorine + potassium bromide → potassium chloride + bromine (orange solution).
+M: Halogens: 7 outer electrons.
+M: Diatomic: Cl₂, Br₂, I₂.
+M: Reactivity decreases down the group.
+X: What is the state of bromine at room temperature? >> Liquid (red-brown)
+X: Will iodine displace chlorine from sodium chloride? >> No, iodine is less reactive
+X: Give one use of chlorine. >> Water treatment / bleach
+Q: The most reactive halogen is | fluorine | iodine | bromine | astatine
+@W 11
+C: Group 0 (noble gases: He, Ne, Ar) have full outer shells, so they are unreactive (inert) and exist as single atoms. Uses: helium in balloons, neon in advertising lights, argon in light bulbs.
+E: Argon fills light bulbs because it does not react with the hot filament.
+M: Full outer shell → unreactive.
+M: Monatomic gases.
+M: Uses: balloons, lights, bulbs.
+X: Why are noble gases unreactive? >> They have full outer shells
+X: Give a use of helium. >> Filling balloons/airships
+X: Give a use of neon. >> Advertising signs
+Q: The gas used in light bulbs is | argon | oxygen | chlorine | hydrogen
+@W 13
+C: Atoms bond to become stable by gaining a full outer shell (usually 8 electrons — the octet rule; 2 for hydrogen/helium). They do this by transferring or sharing electrons.
+E: Sodium gives its one outer electron to chlorine so both get full shells.
+M: Atoms bond to get a full outer shell.
+M: Octet = 8 outer electrons.
+M: Transfer or share electrons.
+X: State the octet rule. >> Atoms tend to gain, lose or share electrons to get 8 outer electrons
+X: Why don't noble gases bond easily? >> They already have full shells
+X: Give two ways atoms achieve stability. >> Transferring and sharing electrons
+Q: Atoms bond in order to | get a full outer shell | lose protons | gain neutrons | become noble gases
+@W 14
+C: Ionic bonding occurs between metals and non-metals by transfer of electrons, forming oppositely charged ions held by strong electrostatic attraction in a giant lattice.
+E: NaCl: Na → Na⁺ + e⁻; Cl + e⁻ → Cl⁻; ions attract to form sodium chloride.
+M: Metal + non-metal → ionic.
+M: Electrons transferred.
+M: Giant ionic lattice.
+X: Which type of elements form ionic bonds? >> A metal and a non-metal
+X: Describe bonding in MgO. >> Mg gives 2 electrons to O, forming Mg²⁺ and O²⁻
+X: What holds ions together? >> Strong electrostatic attraction
+Q: Sodium chloride has | ionic bonding | covalent bonding | metallic bonding | no bonding
+@W 15
+C: Covalent bonding occurs between non-metals by sharing pairs of electrons to form molecules. Single bond = 1 shared pair, double bond = 2 pairs. Examples: H₂, Cl₂, H₂O, CH₄, O₂ (double), CO₂.
+E: In water, oxygen shares one pair with each hydrogen atom.
+M: Non-metals share electrons.
+M: Shared pair = covalent bond.
+M: Forms molecules.
+X: What type of bond is in methane (CH₄)? >> Covalent
+X: How many shared pairs in O₂? >> Two (double bond)
+X: Why is hydrogen chloride covalent? >> Both are non-metals sharing electrons
+Q: A covalent bond is a | shared pair of electrons | transferred electron | sea of electrons | proton
+@W 16
+C: Ionic compounds: high melting and boiling points, often soluble in water, conduct electricity when molten or dissolved (ions free to move), not as solids. Simple covalent compounds: low melting/boiling points, often insoluble in water, do not conduct.
+E: Salt melts at 801 °C; wax (covalent) melts at about 60 °C.
+M: Ionic: high melting point, conduct when molten/dissolved.
+M: Covalent: low melting point, no conduction.
+M: Ions must move to conduct.
+X: Why does solid salt not conduct? >> Its ions cannot move
+X: Give two properties of covalent compounds. >> Low melting point; do not conduct
+X: Is sugar ionic or covalent? >> Covalent
+Q: Molten sodium chloride conducts electricity because | ions are free to move | electrons are shared | it is a gas | it is covalent
+@W 17
+C: Valency is the combining power of an element (often the number of electrons lost, gained or shared). Radicals are groups of atoms acting as one: SO₄²⁻, NO₃⁻, CO₃²⁻, OH⁻, NH₄⁺. Write formulae by balancing valencies (swap and simplify).
+E: Aluminium (3) and oxygen (2) → Al₂O₃. Calcium (2) and hydroxide (1) → Ca(OH)₂.
+M: Valency = combining power.
+M: Swap valencies, then simplify.
+M: Brackets for more than one radical.
+X: Write the formula of magnesium chloride. >> MgCl₂
+X: Write the formula of sodium sulphate. >> Na₂SO₄
+X: Give the valency of the nitrate radical. >> 1
+Q: The formula of calcium oxide is | CaO | Ca₂O | CaO₂ | Ca₂O₃
+@W 18
+C: Metallic bonding: metal atoms lose outer electrons into a "sea" of delocalised electrons that surrounds positive ions. This explains why metals conduct electricity and heat, are malleable and ductile, and have high melting points.
+E: Copper wires conduct because delocalised electrons move freely.
+M: Positive ions in a sea of electrons.
+M: Free electrons conduct.
+M: Layers slide → malleable.
+X: Why do metals conduct electricity? >> Delocalised electrons move freely
+X: Define malleable. >> Can be hammered into shapes
+X: Why are metals ductile? >> Layers of ions can slide over each other
+Q: Metals conduct because they have | free electrons | ions fixed in place | shared pairs only | no electrons
+@W 19
+C: A word equation names reactants (starting substances) and products (new substances) with an arrow meaning "forms". Reactants → products.
+E: Magnesium + oxygen → magnesium oxide.
+M: Reactants on the left.
+M: Products on the right.
+M: Arrow means "forms".
+X: Write the word equation for burning carbon in oxygen. >> Carbon + oxygen → carbon dioxide
+X: Name the reactants in: iron + sulphur → iron sulphide. >> Iron and sulphur
+X: Write the word equation for zinc + hydrochloric acid. >> Zinc + hydrochloric acid → zinc chloride + hydrogen
+Q: In "A + B → C", C is the | product | reactant | catalyst | solvent
+@W 20
+C: A balanced equation has the same number of each type of atom on both sides (conservation of mass). Balance by changing coefficients (numbers in front), never subscripts.
+E: H₂ + O₂ → H₂O becomes 2H₂ + O₂ → 2H₂O.
+M: Same atoms on both sides.
+M: Change coefficients only.
+M: Check each element.
+X: Balance: Mg + O₂ → MgO >> 2Mg + O₂ → 2MgO
+X: Balance: Na + Cl₂ → NaCl >> 2Na + Cl₂ → 2NaCl
+X: Why can't you change subscripts? >> It changes the substance
+Q: Balanced: N₂ + 3H₂ → | 2NH₃ | NH₃ | 3NH₃ | NH₆
+@W 21
+C: State symbols show physical states: (s) solid, (l) liquid, (g) gas, (aq) aqueous — dissolved in water.
+E: Zn(s) + 2HCl(aq) → ZnCl₂(aq) + H₂(g).
+M: (s) solid, (l) liquid.
+M: (g) gas, (aq) dissolved in water.
+M: Water itself is (l).
+X: What does (aq) mean? >> Dissolved in water
+X: Give the state symbol for steam. >> (g)
+X: Add state symbols: CaCO₃ → CaO + CO₂ >> CaCO₃(s) → CaO(s) + CO₂(g)
+Q: Salt dissolved in water is written | NaCl(aq) | NaCl(l) | NaCl(g) | NaCl(s)
+@W 22
+C: Types of reactions: combination/synthesis (A + B → AB), decomposition (AB → A + B, often by heat — thermal), displacement (more reactive element replaces less reactive one), neutralisation (acid + base → salt + water).
+E: Heating calcium carbonate → calcium oxide + carbon dioxide (thermal decomposition).
+M: Combination: two → one.
+M: Decomposition: one → two or more.
+M: Displacement: more reactive replaces.
+X: Classify: iron + copper sulphate → iron sulphate + copper. >> Displacement
+X: Classify: 2H₂ + O₂ → 2H₂O. >> Combination (synthesis)
+X: Give an example of thermal decomposition. >> Heating limestone (CaCO₃ → CaO + CO₂)
+Q: Breaking a compound into simpler substances is | decomposition | combination | neutralisation | combustion
+@W 23
+C: Law of conservation of mass: in a chemical reaction, total mass of reactants = total mass of products (in a closed system). Atoms are rearranged, not created or destroyed.
+E: 24 g magnesium + 16 g oxygen → 40 g magnesium oxide.
+M: Mass is conserved.
+M: Atoms are rearranged.
+M: Use a closed system to show it.
+X: State the law of conservation of mass. >> Mass is neither created nor destroyed in a chemical reaction
+X: 10 g of A reacts with 5 g of B. Mass of products? >> 15 g
+X: Why might mass seem to drop in an open beaker? >> A gas escapes
+Q: In a closed system, total mass after reaction is | the same | less | more | zero
+@W 25
+C: Oxygen is prepared by decomposing hydrogen peroxide with manganese(IV) oxide catalyst: 2H₂O₂ → 2H₂O + O₂. It is collected over water. Test: relights a glowing splint.
+E: Bubbles from the flask fill an inverted gas jar of water.
+M: H₂O₂ with MnO₂ catalyst.
+M: Collect over water.
+M: Relights a glowing splint.
+X: Name the catalyst used to prepare oxygen. >> Manganese(IV) oxide
+X: Give the test for oxygen. >> It relights a glowing splint
+X: Why can oxygen be collected over water? >> It is only slightly soluble in water
+Q: A gas that relights a glowing splint is | oxygen | hydrogen | carbon dioxide | nitrogen
+@W 26
+C: Oxides are compounds of oxygen. Metal oxides are basic (MgO, CaO) and neutralise acids. Non-metal oxides are acidic (CO₂, SO₂) and form acids with water. Amphoteric oxides (ZnO, Al₂O₃) react with both acids and bases. Neutral: CO, H₂O.
+E: Sulphur dioxide + water → acid rain.
+M: Metal oxides: basic.
+M: Non-metal oxides: acidic.
+M: ZnO and Al₂O₃: amphoteric.
+X: Classify carbon dioxide. >> Acidic oxide
+X: Classify calcium oxide. >> Basic oxide
+X: Define amphoteric oxide. >> An oxide that reacts with both acids and bases
+Q: Sulphur dioxide is | acidic | basic | neutral | amphoteric
+@W 27
+C: Hydrogen is prepared by reacting zinc with dilute hydrochloric or sulphuric acid: Zn + 2HCl → ZnCl₂ + H₂. It is collected over water or by downward displacement of air. Test: burns with a squeaky "pop" with a lighted splint.
+E: Hydrogen is the lightest gas; it was once used in balloons.
+M: Zinc + dilute acid → hydrogen.
+M: Pop test with a lighted splint.
+M: Lightest gas.
+X: Give the test for hydrogen. >> Burns with a squeaky pop with a lighted splint
+X: Write the word equation for its preparation. >> Zinc + hydrochloric acid → zinc chloride + hydrogen
+X: Give one use of hydrogen. >> Making ammonia / margarine / fuel
+Q: The "pop" test identifies | hydrogen | oxygen | chlorine | carbon dioxide
+@W 28
+C: Combustion is burning a substance in oxygen, releasing heat and light. The fire triangle needs fuel, oxygen and heat; remove one to stop a fire. Complete combustion of hydrocarbons gives CO₂ and water; incomplete gives poisonous carbon monoxide and soot.
+E: A charcoal stove in a closed room can produce deadly carbon monoxide.
+M: Fire triangle: fuel, oxygen, heat.
+M: Complete combustion → CO₂ + water.
+M: Incomplete → CO (poisonous).
+X: Name the three sides of the fire triangle. >> Fuel, oxygen, heat
+X: Why is a fire blanket effective? >> It cuts off oxygen
+X: Why is carbon monoxide dangerous? >> It prevents blood carrying oxygen
+Q: Incomplete combustion produces | carbon monoxide | only oxygen | nitrogen | helium
+@W 29
+C: Rusting is the corrosion of iron needing both water and oxygen, forming hydrated iron(III) oxide. Salt speeds it up. Prevention: painting, oiling/greasing, galvanising (zinc coat), tin-plating, sacrificial protection, stainless steel.
+E: Iron roofing sheets are galvanised to resist rust in rainy Douala.
+M: Rust needs water + oxygen.
+M: Salt speeds up rusting.
+M: Prevent with paint, oil, zinc.
+X: Name two conditions for rusting. >> Water and oxygen
+X: What is galvanising? >> Coating iron with zinc
+X: Why do cars rust faster near the sea? >> Salt speeds up rusting
+Q: Coating iron with zinc is | galvanising | painting | tin-plating | oiling
+@W 30
+C: Water treatment makes water potable (safe to drink): screening, sedimentation, coagulation (alum), filtration (sand beds), chlorination (kills germs), storage. At home: boiling, filtering, or using purification tablets.
+E: CAMWATER treatment plants add chlorine before pumping water to towns.
+M: Screening, settling, filtration, chlorination.
+M: Chlorine kills germs.
+M: Boil water at home if unsure.
+X: Define potable water. >> Water safe for drinking
+X: Why is chlorine added? >> To kill germs
+X: Give two ways to purify water at home. >> Boiling and filtering
+Q: The stage of water treatment that kills germs is | chlorination | screening | sedimentation | storage
+@W 31
+C: Practical review: preparing and testing gases (O₂, H₂, CO₂), observing reactions, reading apparatus, safety, and writing observations and conclusions.
+E: Test for CO₂: bubble through limewater; it turns milky.
+M: Gas tests: splint, pop, limewater.
+M: Record observations precisely.
+M: Follow safety rules.
+X: Give the test for carbon dioxide. >> Turns limewater milky
+X: What is the difference between an observation and a conclusion? >> Observation is what you see; conclusion explains it
+X: Give one safety precaution when heating. >> Point the test tube away from people
+Q: Limewater turns milky with | carbon dioxide | oxygen | hydrogen | nitrogen
+@W 32
+C: Equations review: write formulae using valency, write word and symbol equations, balance them, and add state symbols.
+E: Calcium + water → calcium hydroxide + hydrogen: Ca(s) + 2H₂O(l) → Ca(OH)₂(aq) + H₂(g).
+M: Correct formulae first.
+M: Balance with coefficients.
+M: Add state symbols.
+X: Balance: Al + O₂ → Al₂O₃ >> 4Al + 3O₂ → 2Al₂O₃
+X: Write the formula of potassium nitrate. >> KNO₃
+X: Balance: CH₄ + O₂ → CO₂ + H₂O >> CH₄ + 2O₂ → CO₂ + 2H₂O
+Q: The formula of aluminium chloride is | AlCl₃ | AlCl | Al₃Cl | Al₂Cl
+@W 33
+C: Theory review: atomic structure, isotopes, electron configuration, the Periodic Table and groups 1, 7, 0, bonding (ionic, covalent, metallic), formulae and equations, gases, combustion, rusting and water treatment.
+E: Explain why sodium chloride has a high melting point (strong ionic bonds in a giant lattice).
+M: Link structure to properties.
+M: Know group trends.
+M: Know gas tests.
+X: Give the configuration of potassium (Z = 19). >> 2,8,8,1
+X: Which group are the halogens? >> Group 7
+X: What type of bond is in water? >> Covalent
+Q: Elements in Group 0 are | unreactive | very reactive metals | halogens | alkali metals
+@W 34
+C: A chemistry project might model atoms with local materials, compare rusting under different conditions, or test the purity of local water. Present aim, method, results and conclusion.
+E: Nails in dry air, water, salt water and oil: the salt-water nail rusts most.
+M: Choose a testable aim.
+M: Use controls.
+M: Present data and conclude.
+X: Suggest a rusting experiment. >> Nails in different conditions observed over a week
+X: What is a control in an experiment? >> A setup for comparison where the variable is not changed
+X: Suggest a material for atom models. >> Clay / beads / bottle tops
+Q: In the nail experiment the nail in oil does not rust because | water and air are excluded | it is heavier | oil is acidic | it is magnetic
+@W 35
+C: Year review: atoms and particles, isotopes, electron arrangement, ions, the Periodic Table, bonding, formulae and equations, reaction types, oxygen and hydrogen, oxides, combustion, rusting and water treatment.
+E: Self-check: write the electron configuration for elements 1–20 from memory.
+M: Revise structure and bonding.
+M: Practise balancing equations.
+M: Revise gas tests and uses.
+X: Define isotope. >> Atoms with the same protons but different neutrons
+X: Balance: H₂ + Cl₂ → HCl >> H₂ + Cl₂ → 2HCl
+X: How can rusting be prevented? >> Painting / galvanising / oiling
+Q: An ion with a negative charge is an | anion | cation | isotope | atom
