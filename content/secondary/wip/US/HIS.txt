@@ -1,0 +1,331 @@
+# Upper Sixth History
+@W 1
+C: The Federal Republic of Cameroon was born on 1 October 1961 when British Southern Cameroons joined the Republic of Cameroon after the plebiscite of 11 February 1961. The Foumban Conference (July 1961) drafted a federal constitution with two federated states: East Cameroon and West Cameroon. Ahmadou Ahidjo was federal President and John Ngu Foncha Vice-President and Prime Minister of West Cameroon. Power became increasingly centralised, and in 1966 the parties merged into the single Cameroon National Union (CNU).
+E: West Cameroon kept its House of Assembly and House of Chiefs in Buea, but federal powers grew steadily.
+M: Reunification: 1 October 1961.
+M: Foumban Conference: July 1961.
+M: CNU single party: 1966.
+X: Who was the first federal President? >> Ahmadou Ahidjo
+X: Where was the federal constitution drafted? >> Foumban
+X: When was the CNU formed? >> 1966
+Q: Cameroon became a federation on | 1 October 1961 | 1 January 1960 | 20 May 1972 | 11 February 1961
+@W 2
+C: After a referendum on 20 May 1972, the federation was replaced by the United Republic of Cameroon, a unitary state with seven provinces. Ahidjo ruled through the CNU with strong central control. He resigned on 4 November 1982 and Paul Biya, his Prime Minister, became President on 6 November 1982. In February 1984 the name changed to the Republic of Cameroon, and an attempted coup in April 1984 failed.
+E: 20 May became National Day, marking the unitary state.
+M: Referendum: 20 May 1972.
+M: Ahidjo resigned in November 1982.
+M: Name changed to Republic of Cameroon: 1984.
+X: Who succeeded Ahidjo? >> Paul Biya
+X: What replaced the federation in 1972? >> The United Republic of Cameroon
+X: What happened in April 1984? >> An attempted coup failed
+Q: The unitary state was created by a referendum held in | 1972 | 1961 | 1984 | 1990
+@W 3
+C: Economic policies since 1960: Ahidjo's "planned liberalism" used five-year plans, agricultural development (Green Revolution, 1973) and state corporations. Oil production from 1977 boosted growth. From 1986–87 falling oil, cocoa and coffee prices caused a severe crisis. Cameroon adopted a Structural Adjustment Programme (1988) with the IMF and World Bank: privatisation, salary cuts and reduced spending. The CFA franc was devalued by 50% in January 1994. Debt relief came under HIPC in 2006.
+E: Civil servants' salaries were cut sharply in 1993 during the crisis.
+M: Planned liberalism and five-year plans.
+M: Crisis from 1987; SAP in 1988.
+M: CFA devaluation: January 1994.
+X: When did Cameroon start producing oil? >> 1977
+X: By how much was the CFA franc devalued in 1994? >> 50%
+X: Name one SAP measure. >> Privatisation of state companies
+Q: The CFA franc was devalued in | 1994 | 1972 | 1982 | 2006
+@W 4
+C: Political change since 1982: Biya promised a "New Deal" of rigour and moralisation. The CNU became the Cameroon People's Democratic Movement (CPDM) at Bamenda in 1985. Pressure for democracy led to multiparty laws in December 1990; the Social Democratic Front (SDF) was launched in Bamenda on 26 May 1990. Multiparty elections were held in 1992. The 1996 constitution created a Senate and regions; term limits were removed in 2008; the Senate first sat in 2013 and regional councils were elected in 2020.
+E: The 1992 presidential election was closely contested between Paul Biya and John Fru Ndi.
+M: CPDM founded 1985 in Bamenda.
+M: Multiparty laws: 1990.
+M: 1996 constitution: Senate and regions.
+X: Who led the SDF? >> John Fru Ndi
+X: Where was the CPDM created? >> Bamenda
+X: Which constitution created regions? >> The 1996 constitution
+Q: Multiparty politics returned to Cameroon in | 1990 | 1966 | 1972 | 2008
+@W 5
+C: Cameroon's foreign policy stresses non-alignment, peaceful settlement of disputes, African unity and international cooperation. It joined the UN (1960), was a founding member of the OAU (1963), joined the Commonwealth (1995) and the Francophonie. The Bakassi peninsula dispute with Nigeria was settled by the International Court of Justice (10 October 2002) in Cameroon's favour; the Greentree Agreement (2006) led to the handover completed in August 2008.
+E: The peaceful Bakassi settlement is often cited as a model of conflict resolution.
+M: Non-alignment and peaceful settlement.
+M: Commonwealth member since 1995.
+M: Bakassi: ICJ ruling 2002, Greentree 2006.
+X: Which court ruled on Bakassi? >> The International Court of Justice
+X: When did Cameroon join the Commonwealth? >> 1995
+X: What agreement arranged the Bakassi handover? >> The Greentree Agreement
+Q: The Bakassi dispute was between Cameroon and | Nigeria | Chad | Gabon | Equatorial Guinea
+@W 6
+C: The Anglophone question has historical roots: Southern Cameroons was administered by Britain as part of Nigeria, gained a separate legislature (1954), voted to join Cameroon in the 1961 plebiscite, and entered a federation with guarantees. Many Anglophones felt marginalised by the 1972 unitary state, the 1984 name change and the erosion of English legal and education systems. The All Anglophone Conference met in Buea in 1993. Lawyers' and teachers' strikes in 2016 led to a crisis; a Major National Dialogue (2019) gave the North West and South West a special status.
+E: The 1993 Buea Declaration called for a return to federation.
+M: British administration as part of Nigeria.
+M: Grievances: centralisation, legal and education systems.
+M: Special status after 2019 dialogue.
+X: When did the All Anglophone Conference meet? >> 1993
+X: What started the 2016 protests? >> Strikes by lawyers and teachers
+X: What did the 2019 dialogue grant? >> Special status for the two regions
+Q: Southern Cameroons was administered by Britain as part of | Nigeria | Ghana | Kenya | Sierra Leone
+@W 7
+C: Political instability in Africa after independence included military coups (Togo 1963, Ghana 1966, Nigeria 1966), civil wars (Congo crisis 1960–65, Nigerian civil war 1967–70), genocide (Rwanda 1994) and insurgencies. Causes: ethnic divisions, weak institutions, poverty, colonial borders, Cold War interference and personal rule. In Cameroon, the UPC rebellion continued until Ernest Ouandié was executed in 1971.
+E: The Biafran war (1967–70) followed the secession of Nigeria's Eastern Region.
+M: Coups, civil wars, genocide.
+M: Causes: ethnicity, weak institutions.
+M: UPC rebellion ended 1971.
+X: When was the Rwandan genocide? >> 1994
+X: What was Biafra? >> The seceding Eastern Region of Nigeria
+X: Give one cause of instability. >> Weak institutions
+Q: The Nigerian civil war lasted from | 1967 to 1970 | 1960 to 1965 | 1975 to 1980 | 1990 to 1994
+@W 8
+C: Economic challenges in post-independence Africa: dependence on primary exports, falling terms of trade, debt crises (1980s), Structural Adjustment Programmes, corruption, poor infrastructure, rapid population growth and unemployment. Recent responses include debt relief (HIPC), regional integration (AfCFTA) and diversification.
+E: Falling cocoa and coffee prices in the late 1980s hurt Cameroon and Côte d'Ivoire.
+M: Primary export dependence.
+M: Debt crisis and SAPs.
+M: Corruption and unemployment.
+X: Give one effect of SAPs. >> Cuts in public spending
+X: What is the AfCFTA? >> The African Continental Free Trade Area
+X: Why are primary exports risky? >> Prices fluctuate
+Q: Programmes imposed by the IMF and World Bank in the 1980s were | Structural Adjustment Programmes | Marshall Plans | Five-Year Plans only | New Deals
+@W 9
+C: Pan-Africanism promoted the unity and liberation of Africans everywhere. Early leaders: W. E. B. Du Bois, Marcus Garvey and Henry Sylvester Williams. The Manchester Pan-African Congress (1945) brought Nkrumah and Kenyatta to the fore. The Organisation of African Unity (OAU) was founded in Addis Ababa on 25 May 1963 after the Casablanca (radical) and Monrovia (moderate) groups compromised. It supported liberation movements but was weak on human rights because of its non-interference principle.
+E: The OAU Liberation Committee helped fund movements against apartheid and Portuguese rule.
+M: Manchester Congress: 1945.
+M: OAU founded 25 May 1963.
+M: Weakness: non-interference.
+X: Who led Ghana and championed African unity? >> Kwame Nkrumah
+X: Where was the OAU founded? >> Addis Ababa
+X: Give one OAU success. >> Supporting liberation movements
+Q: The OAU was founded in | 1963 | 1945 | 1957 | 2002
+@W 10
+C: The African Union (AU) replaced the OAU: the Sirte Declaration (9 September 1999) led to its launch in Durban in July 2002. Organs include the Assembly, the AU Commission (Addis Ababa), the Pan-African Parliament (Midrand, South Africa), the Peace and Security Council and the African Court. Unlike the OAU, the AU may intervene in grave circumstances (genocide, war crimes). Agenda 2063 sets long-term goals; AfCFTA began trading in 2021.
+E: The AU suspends member states after unconstitutional changes of government.
+M: Launched in Durban, 2002.
+M: Right to intervene in grave cases.
+M: Agenda 2063.
+X: Where is the Pan-African Parliament? >> Midrand, South Africa
+X: What declaration led to the AU? >> The Sirte Declaration
+X: Name an AU organ. >> The Peace and Security Council
+Q: The AU was launched in | 2002 | 1963 | 1999 | 2010
+@W 11
+C: Democratisation in the 1990s followed the end of the Cold War, economic crisis and popular protests. France's La Baule speech (June 1990) linked aid to democracy. Benin's National Conference (February 1990) became a model. Many states legalised opposition parties. In Cameroon, "ghost town" operations (1991) demanded a sovereign national conference; the Tripartite Conference (October–November 1991) led to multiparty elections in 1992.
+E: Benin's National Conference peacefully transferred power after elections in 1991.
+M: End of Cold War and La Baule.
+M: National conferences.
+M: Cameroon: ghost towns and tripartite talks.
+X: What was La Baule (1990)? >> A French speech linking aid to democracy
+X: Which country held the first national conference? >> Benin
+X: What were "ghost towns"? >> Strikes where cities shut down
+Q: The model national conference of 1990 was held in | Benin | Ghana | Kenya | Egypt
+@W 13
+C: The Cold War (1947–1991) between the USA and USSR affected Africa through proxy wars and support for friendly regimes. Examples: the Congo crisis (1960–65, Lumumba's murder), Angola (MPLA backed by USSR and Cuba; UNITA by USA and South Africa), and the Ogaden war (Ethiopia vs Somalia, 1977–78). Many states joined the Non-Aligned Movement (Bandung 1955, Belgrade 1961).
+E: Cuban troops fought in Angola from 1975 in support of the MPLA.
+M: Proxy wars in Africa.
+M: Congo, Angola, Ogaden.
+M: Non-Aligned Movement.
+X: Who backed the MPLA? >> The USSR and Cuba
+X: Which Congolese leader was murdered in 1961? >> Patrice Lumumba
+X: Where did the NAM hold its first summit? >> Belgrade, 1961
+Q: The Non-Aligned Movement aimed to | stay out of Cold War blocs | join NATO | support the USSR only | end trade
+@W 14
+C: The United Nations was founded on 24 October 1945. Main organs: General Assembly, Security Council (5 permanent members with veto: USA, UK, France, Russia, China, plus 10 elected), Economic and Social Council, Trusteeship Council, International Court of Justice and Secretariat. Agencies include WHO, UNESCO, UNICEF, FAO. The UN supervised Cameroon as a trust territory and organised the 1961 plebiscite.
+E: Ghanaian Kofi Annan was UN Secretary-General from 1997 to 2006.
+M: Founded 24 October 1945.
+M: Five permanent Security Council members.
+M: Trusteeship over Cameroon.
+X: Name the five permanent members. >> USA, UK, France, Russia, China
+X: Which UN organ oversaw trust territories? >> The Trusteeship Council
+X: Name a UN agency. >> WHO
+Q: The UN organ whose permanent members have a veto is the | Security Council | General Assembly | ECOSOC | Secretariat
+@W 15
+C: Decolonisation worldwide: India and Pakistan (1947), Indonesia (1949), Ghana (1957), the "Year of Africa" 1960 with 17 new states, Algeria after a war (1962), Kenya after the Mau Mau struggle (1963), Portuguese colonies after the 1974 Lisbon coup (1975), Zimbabwe (1980) and Namibia (1990). Apartheid in South Africa ended with elections in 1994. Causes: nationalism, World War II, the UN, superpower pressure and weakened colonial powers.
+E: In 1960, 17 African countries including Cameroon and Nigeria became independent.
+M: 1960: Year of Africa.
+M: Wars: Algeria, Kenya, Angola, Mozambique.
+M: Apartheid ended 1994.
+X: When did India gain independence? >> 1947
+X: Which coup speeded Portuguese decolonisation? >> The 1974 Lisbon coup
+X: When did Zimbabwe become independent? >> 1980
+Q: The year 17 African states gained independence is | 1960 | 1957 | 1975 | 1990
+@W 16
+C: The post-Cold War order: the USSR collapsed in December 1991, leaving the USA as sole superpower (unipolarity). Globalisation spread, the European Union expanded, and new threats emerged (terrorism after 11 September 2001, regional conflicts). China's rise (Forum on China–Africa Cooperation, from 2000) and other emerging powers point to a multipolar world.
+E: Chinese loans and construction have built roads, stadiums and the Kribi port.
+M: USSR collapsed 1991.
+M: Unipolar then multipolar trends.
+M: China's growing role in Africa.
+X: When did the USSR collapse? >> December 1991
+X: What is FOCAC? >> Forum on China–Africa Cooperation
+X: What does multipolar mean? >> Several major powers
+Q: The Cold War ended with the collapse of the | USSR | USA | EU | UN
+@W 17
+C: International organisations Cameroon belongs to: UN, AU, Commonwealth, Organisation internationale de la Francophonie, CEMAC, ECCAS, Lake Chad Basin Commission, Organisation of Islamic Cooperation, WTO, IMF and World Bank. Membership brings aid, trade, security cooperation and a voice in world affairs.
+E: The Lake Chad Basin Commission coordinates action on water and security around Lake Chad.
+M: Cameroon is bilingual: Commonwealth and Francophonie.
+M: Regional: CEMAC, ECCAS.
+M: Benefits: aid, trade, security.
+X: Name a regional body Cameroon belongs to. >> CEMAC
+X: Why is Cameroon in both the Commonwealth and the Francophonie? >> Its British and French colonial heritage
+X: What does the Lake Chad Basin Commission manage? >> Water resources and cooperation around Lake Chad
+Q: The organisation of French-speaking countries is the | Francophonie | Commonwealth | ECOWAS | Arab League
+@W 18
+C: Historical debates: historians disagree on interpretations. Causes of the Scramble for Africa: economic (Hobson, Lenin), strategic (Robinson and Gallagher), political prestige or African initiative. Effects of colonialism: Walter Rodney's How Europe Underdeveloped Africa (1972) versus views stressing infrastructure and education. Evaluate arguments using evidence.
+E: Robinson and Gallagher argued the British occupation of Egypt (1882) triggered the Scramble.
+M: Interpretations differ.
+M: Economic vs strategic causes.
+M: Use evidence to judge.
+X: Who wrote How Europe Underdeveloped Africa? >> Walter Rodney
+X: Name a historian with an economic explanation of imperialism. >> J. A. Hobson
+X: What triggered the Scramble for Robinson and Gallagher? >> The British occupation of Egypt
+Q: Walter Rodney argued that colonialism | underdeveloped Africa | civilised Africa | had no effect | was legal
+@W 19
+C: Essay planning: identify the command words (explain, assess, to what extent) and key terms, decide your line of argument, plan an introduction with a thesis, 4–6 analytical paragraphs each with evidence (dates, names, statistics), and a conclusion that answers the question.
+E: "To what extent was the 1961 plebiscite a fair choice?" needs both sides and a judgement.
+M: Read command words.
+M: Thesis in the introduction.
+M: Evidence in every paragraph.
+X: What does "to what extent" require? >> A balanced judgement
+X: What should each paragraph start with? >> A clear point
+X: Give an example of precise evidence. >> 11 February 1961 plebiscite
+Q: An essay's main argument stated early is its | thesis | bibliography | appendix | footnote
+@W 20
+C: Source evaluation: identify the origin (who, when), purpose, content and context of a source; judge its reliability and usefulness; compare with other sources and your own knowledge. Primary sources come from the time; secondary sources are later interpretations.
+E: A speech by Foncha in 1961 is primary but may be biased towards reunification.
+M: Origin, purpose, content, context.
+M: Primary vs secondary sources.
+M: Cross-check with other evidence.
+X: Is a 1990 textbook on the 1961 plebiscite primary or secondary? >> Secondary
+X: Why might a politician's speech be biased? >> To persuade supporters
+X: What makes a source useful? >> It provides relevant evidence for the question
+Q: A letter written during an event is a | primary source | secondary source | tertiary source | fiction
+@W 21
+C: Timed essay 1: write a full essay in 45 minutes on Cameroon history (e.g. causes of the 1972 unitary state). Plan for 5 minutes, write for 35 and check for 5. Focus on analysis rather than narration.
+E: Plan: centralisation, economic arguments, Ahidjo's power, Anglophone reactions, conclusion.
+M: 5 min plan, 35 min write, 5 min check.
+M: Analyse, do not narrate.
+M: Conclude with judgement.
+X: How long to plan in a 45-minute essay? >> About 5 minutes
+X: Give one reason for the 1972 change. >> Ahidjo wanted centralised control
+X: What should be avoided? >> Pure narration
+Q: Telling the story without analysis is | narration | evaluation | argument | judgement
+@W 22
+C: Timed essay 2: write on African or world history (e.g. the successes and failures of the OAU). Use a balanced structure, specific examples and a clear conclusion. Manage time strictly.
+E: Successes: liberation support, mediation; failures: non-interference, Rwanda, coups.
+M: Balanced structure.
+M: Specific examples.
+M: Strict timing.
+X: Give one OAU failure. >> Failure to prevent the Rwandan genocide
+X: Give one OAU success. >> Support for liberation movements
+X: Why manage time strictly? >> To finish all questions
+Q: A balanced essay examines | successes and failures | only successes | only dates | only opinions
+@W 23
+C: Error clinic: common errors are narration without analysis, inaccurate dates, missing evidence, ignoring the question and weak conclusions. Rewrite weak paragraphs using PEEL (Point, Evidence, Explanation, Link).
+E: Weak: "The UN did many things." Better: "The UN organised the 1961 plebiscite, which decided Southern Cameroons' future."
+M: PEEL paragraphs.
+M: Accurate dates.
+M: Link back to the question.
+X: What does PEEL stand for? >> Point, Evidence, Explanation, Link
+X: Fix "Cameroon became independent in 1961." >> French Cameroun became independent on 1 January 1960
+X: Why link back to the question? >> To stay relevant
+Q: The L in PEEL stands for | link | list | label | length
+@W 25
+C: Revision of Africa before colonial rule: historiography and sources; states such as Ghana, Mali, Songhai, Kanem-Bornu; the Sokoto Caliphate and Adamawa emirate (Modibo Adama); Grassfields kingdoms (Bamum, Nso, Bali); coastal peoples (Duala); trade, religion and political organisation.
+E: Sultan Njoya of Bamum created the Shümom script around 1896.
+M: Sokoto Caliphate and Adamawa.
+M: Grassfields kingdoms.
+M: Oral and written sources.
+X: Who founded the Adamawa emirate? >> Modibo Adama
+X: Which Bamum king invented a script? >> Sultan Njoya
+X: Name a West African empire. >> Mali
+Q: The Adamawa emirate was part of the | Sokoto Caliphate | Asante Empire | Zulu Kingdom | Kongo Kingdom
+@W 26
+C: Revision of the slave trade and legitimate commerce: the trans-Atlantic slave trade (causes, organisation, effects), abolition (British 1807, Royal Navy patrols), and legitimate trade in palm oil, ivory and rubber. Missionaries (Alfred Saker, Baptist Missionary Society; Victoria founded 1858) and traders on the Cameroon coast.
+E: Alfred Saker founded Victoria (now Limbe) in 1858.
+M: Britain abolished the slave trade in 1807.
+M: Legitimate commerce: palm oil.
+M: Saker founded Victoria, 1858.
+X: Who founded Victoria? >> Alfred Saker
+X: When did Britain abolish the slave trade? >> 1807
+X: Main product of legitimate commerce? >> Palm oil
+Q: Victoria (Limbe) was founded in | 1858 | 1884 | 1916 | 1961
+@W 27
+C: Revision of European partition and conquest: causes of the Scramble, the Berlin Conference (1884–85), the German–Duala treaty of 12 July 1884, German annexation of Kamerun, resistance (Bulu, Bakweri under Kuva Likenye, Rudolf Duala Manga Bell executed 1914), and the defeat of Germany in Kamerun in 1916.
+E: Rudolf Duala Manga Bell was hanged in 1914 for opposing land expropriation in Douala.
+M: German–Duala treaty: 12 July 1884.
+M: Berlin Conference: 1884–85.
+M: Resistance: Duala Manga Bell.
+X: Date of the German–Duala treaty? >> 12 July 1884
+X: When were the Germans defeated in Kamerun? >> 1916
+X: Who led Bakweri resistance? >> Kuva Likenye
+Q: The Berlin Conference took place in | 1884–85 | 1919 | 1945 | 1961
+@W 28
+C: Revision of colonial administration: German rule (forced labour, plantations, Buea capital), the 1919 partition and League of Nations mandates (1922), British indirect rule in Southern Cameroons through Nigeria, French direct rule and assimilation in Cameroun, and UN trusteeship from 1946.
+E: Britain ruled its Cameroons through native authorities as part of Nigeria.
+M: Mandates from 1922; trusteeship from 1946.
+M: British indirect rule.
+M: French assimilation and direct rule.
+X: Which body granted the mandates? >> The League of Nations
+X: What is indirect rule? >> Ruling through traditional authorities
+X: When did trusteeship begin? >> 1946
+Q: British administration in Southern Cameroons mainly used | indirect rule | assimilation | direct military rule | apartheid
+@W 29
+C: Revision of nationalism and decolonisation: the UPC (1948, Um Nyobè) and its rebellion, French Cameroun's independence (1 January 1960), Southern Cameroons parties (KNC, KNDP, CPNC), Endeley and Foncha, the 1961 plebiscite and reunification.
+E: In the plebiscite, Southern Cameroons voted to join Cameroun; Northern Cameroons joined Nigeria.
+M: UPC founded 1948.
+M: Independence of Cameroun: 1 January 1960.
+M: Plebiscite: 11 February 1961.
+X: Who led the KNDP? >> John Ngu Foncha
+X: What did Northern Cameroons choose? >> To join Nigeria
+X: Who led the UPC? >> Ruben Um Nyobè
+Q: French Cameroun became independent on | 1 January 1960 | 1 October 1961 | 20 May 1972 | 11 February 1961
+@W 30
+C: Revision of this year's Terms 1–2 units: the federal and unitary republics, economic policies, political change, foreign policy, the Anglophone question, African instability and challenges, Pan-Africanism, OAU and AU, democratisation, the Cold War, the UN, decolonisation and the post-Cold War order. Make timelines and essay plans.
+E: A timeline from 1961 to 2019 helps link events in Cameroon.
+M: Timelines for each theme.
+M: Essay plans.
+M: Learn key dates.
+X: Year of the unitary state? >> 1972
+X: Year the AU was launched? >> 2002
+X: Year multiparty laws were passed in Cameroon? >> 1990
+Q: Making a timeline helps you | link events in order | avoid dates | skip revision | draw maps
+@W 31
+C: Paper 1 (objective questions) in History: read each item carefully, recall dates, names and events, eliminate wrong options and watch for words like "not" and "first".
+E: "Which was NOT an organ of the UN?" — check each option against the six organs.
+M: Recall dates and names.
+M: Watch for NOT and FIRST.
+M: Eliminate wrong options.
+X: First Secretary-General of the OAU? >> Diallo Telli
+X: Which year was the Foumban Conference? >> 1961
+X: Which is not a UN organ: ICJ, Secretariat, OAU? >> OAU
+Q: Which body is not a UN organ | the OAU | the Security Council | the ICJ | the Secretariat
+@W 32
+C: Paper 2 (structured / essay): answer the required number of questions, plan each, use analytical paragraphs with precise evidence, evaluate interpretations and conclude with a clear judgement.
+E: Use historians' views where relevant (e.g. Rodney on colonialism).
+M: Plan each essay.
+M: Precise evidence.
+M: Clear judgement.
+X: Why include historians' views? >> To show awareness of interpretations
+X: What is a judgement? >> Your reasoned answer to the question
+X: How many minutes per essay if 4 essays in 3 hours? >> 45
+Q: A strong history essay ends with a | clear judgement | new topic | list of dates | question
+@W 33
+C: Mock examination: sit both History papers in timed conditions without notes. Plan essays, manage time and leave a few minutes to check dates and names.
+E: Spend 45 minutes on each of four essays in a 3-hour paper.
+M: Timed, no notes.
+M: Plan essays.
+M: Check dates and names.
+X: Why check dates? >> Errors lose marks
+X: What should you do first? >> Read all questions and choose
+X: Why leave checking time? >> To correct mistakes
+Q: In a mock exam, notes are | not allowed | encouraged | required | marked
+@W 34
+C: Mock feedback and re-teaching: identify weaknesses (narration, wrong dates, lack of evidence, weak conclusions), re-teach topics, rewrite essays and keep an error log.
+E: Error log: "Confused 1960 (Cameroun independence) with 1961 (reunification)."
+M: Identify weaknesses.
+M: Rewrite essays.
+M: Keep an error log.
+X: Date of reunification? >> 1 October 1961
+X: Common essay weakness? >> Narration without analysis
+X: How to improve conclusions? >> Give a clear, supported judgement
+Q: Writing a story without analysis is a common | weakness | strength | requirement | rule
+@W 35
+C: Final revision and exam technique: revise timelines, key people and essay plans; practise past papers; read questions carefully; plan and manage time; write analytically.
+E: Key people: Ahidjo, Biya, Foncha, Endeley, Um Nyobè, Nkrumah, Lumumba, Nyerere.
+M: Revise timelines and key people.
+M: Practise past papers.
+M: Write analytically.
+X: Name two key Cameroonian leaders. >> Ahmadou Ahidjo and John Ngu Foncha
+X: Why practise past papers? >> To learn question style
+X: What should you do before writing? >> Plan your answer
+Q: Before writing an essay, you should | plan | memorise the question | skip it | draw a map only
