@@ -1,4 +1,4 @@
-# Form 3 Citizenship
+# Form 3 Citizenship Education
 @W 1
 C: A constitution is the supreme (highest) law of a country. It sets out how the state is organised, the powers of each institution, how leaders are chosen and the rights and duties of citizens. All other laws must agree with it; a law that contradicts it is unconstitutional.
 E: Cameroon's constitution states that Cameroon is a decentralised unitary state and that English and French are official languages of equal status.

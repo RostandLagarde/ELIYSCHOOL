@@ -1,0 +1,331 @@
+# Form 3 French
+@W 1
+C: Pour exprimer ses goûts: j'adore, j'aime beaucoup, j'aime bien, je n'aime pas, je déteste + article défini (le, la, les) ou + infinitif. Pour justifier: parce que + phrase, car…
+E: J'adore le football parce que c'est passionnant. Je déteste faire la vaisselle.
+M: J'aime / j'adore / je déteste + le, la, les.
+M: J'aime + infinitif: j'aime lire.
+M: Parce que = because.
+X: Traduis: "I hate homework." >> Je déteste les devoirs
+X: Complète: J'adore ___ musique. >> la
+X: Traduis: "I like reading because it is interesting." >> J'aime lire parce que c'est intéressant
+Q: « Je déteste » signifie | I hate | I love | I prefer | I like
+@W 2
+C: Le caractère: sérieux/sérieuse, timide, généreux/généreuse, gentil/gentille, travailleur/travailleuse, paresseux/paresseuse, drôle, sympathique. L'adjectif s'accorde avec le nom: masculin/féminin, singulier/pluriel.
+E: Mon frère est travailleur; ma sœur est généreuse et drôle.
+M: -eux → -euse au féminin.
+M: -eur → -euse (travailleur → travailleuse).
+M: L'adjectif s'accorde avec le nom.
+X: Donne le féminin de « généreux ». >> généreuse
+X: Traduis: "My friend (f) is shy and kind." >> Mon amie est timide et gentille
+X: Donne le contraire de « travailleur ». >> paresseux
+Q: Le féminin de « sérieux » est | sérieuse | sérieuxe | sérieuse s | sérieus
+@W 3
+C: Le comparatif: plus + adjectif + que (supériorité), moins + adjectif + que (infériorité), aussi + adjectif + que (égalité). L'adjectif s'accorde avec le premier nom.
+E: Paul est plus grand que Marie. Marie est aussi intelligente que Paul.
+M: plus … que = more … than.
+M: moins … que = less … than.
+M: aussi … que = as … as.
+X: Traduis: "Ali is taller than Ben." >> Ali est plus grand que Ben
+X: Complète avec égalité: Awa est ___ gentille ___ Rose. >> aussi … que
+X: Traduis: "Maths is less difficult than physics." >> Les maths sont moins difficiles que la physique
+Q: « aussi … que » exprime | l'égalité | la supériorité | l'infériorité | le superlatif
+@W 4
+C: Le superlatif: le/la/les plus + adjectif (de), le/la/les moins + adjectif. Irréguliers: bon → meilleur → le meilleur; mauvais → pire → le pire.
+E: Mbappé est le joueur le plus rapide de l'équipe. C'est la meilleure élève de la classe.
+M: le plus / le moins + adjectif.
+M: bon → meilleur → le meilleur.
+M: « de » après le superlatif (de la classe).
+X: Traduis: "She is the best student in the class." >> Elle est la meilleure élève de la classe
+X: Complète: C'est la ville ___ plus grande du Cameroun. >> la
+X: Donne le superlatif de « bon » (masculin). >> le meilleur
+Q: « the best » (masculin) se dit | le meilleur | le plus bon | le mieux bon | le bonne
+@W 5
+C: Les pronoms toniques: moi, toi, lui, elle, nous, vous, eux, elles. On les emploie après une préposition (avec moi), pour insister (Moi, j'aime…), après c'est (c'est lui) et dans les comparaisons (plus grand que toi).
+E: Tu viens avec moi? — Oui, je viens avec toi. Lui, il est timide.
+M: moi, toi, lui, elle, nous, vous, eux, elles.
+M: Après une préposition: avec eux.
+M: Pour insister: Moi, je…
+X: Complète: Je vais au marché avec ___ (them, m). >> eux
+X: Traduis: "It's her." >> C'est elle
+X: Complète: Il est plus grand que ___ (me). >> moi
+Q: Le pronom tonique de « ils » est | eux | leur | les | elles
+@W 6
+C: Rédaction « mon meilleur ami »: introduction (qui est-ce? depuis quand?), description physique (grand, mince, yeux…), caractère (gentil, drôle…), activités ensemble, conclusion (pourquoi c'est ton meilleur ami). Utilise des adjectifs, des comparatifs et des connecteurs (d'abord, ensuite, enfin).
+E: Mon meilleur ami s'appelle Eric. Il est grand et mince. Il est plus calme que moi…
+M: Introduction – description – activités – conclusion.
+M: Adjectifs et comparatifs.
+M: Connecteurs: d'abord, ensuite, enfin.
+X: Donne deux adjectifs de caractère pour un ami. >> gentil, drôle
+X: Donne trois connecteurs. >> d'abord, ensuite, enfin
+X: Écris une phrase de conclusion. >> C'est mon meilleur ami parce qu'il m'aide toujours
+Q: « D'abord » sert à | commencer | conclure | comparer | nier
+@W 7
+C: Formation de l'imparfait: radical de « nous » au présent sans -ons + terminaisons -ais, -ais, -ait, -ions, -iez, -aient. Seul « être » est irrégulier: j'étais.
+E: finir → nous finissons → je finissais; avoir → nous avons → j'avais.
+M: Radical de « nous » + -ais, -ais, -ait, -ions, -iez, -aient.
+M: Être: j'étais.
+M: Parler: je parlais.
+X: Conjugue « manger » à l'imparfait (je). >> je mangeais
+X: Conjugue « être » à l'imparfait (nous). >> nous étions
+X: Conjugue « faire » à l'imparfait (ils). >> ils faisaient
+Q: « Je finissais » est à | l'imparfait | au présent | au futur | au passé composé
+@W 8
+C: Emploi de l'imparfait: les habitudes dans le passé (autrefois, souvent, chaque jour, d'habitude), les descriptions (temps, personnes, lieux) et les actions en cours dans le passé.
+E: Quand j'étais petit, j'allais à l'école à pied chaque jour. Il faisait beau.
+M: Habitude passée: chaque jour, souvent.
+M: Description dans le passé.
+M: Action en cours.
+X: Traduis: "Every Sunday we used to go to church." >> Chaque dimanche, nous allions à l'église
+X: Traduis: "It was hot." >> Il faisait chaud
+X: Pourquoi l'imparfait dans « Autrefois, il jouait au foot »? >> Habitude passée
+Q: L'imparfait exprime souvent | une habitude passée | un ordre | un futur | une action unique terminée
+@W 9
+C: Imparfait ou passé composé? Le passé composé raconte une action précise et terminée (soudain, hier, un jour). L'imparfait décrit le décor ou une action en cours. Ensemble: Je regardais la télé quand mon père est arrivé.
+E: Il pleuvait (décor) quand l'accident est arrivé (action).
+M: Passé composé: action ponctuelle.
+M: Imparfait: description / action en cours.
+M: « quand » relie les deux.
+X: Complète: Je ___ (dormir) quand le téléphone ___ (sonner). >> dormais … a sonné
+X: Quel temps après « soudain »? >> Le passé composé
+X: Quel temps pour décrire la météo dans un récit? >> L'imparfait
+Q: « Soudain, il ___ » demande | le passé composé | l'imparfait | le futur | le présent
+@W 10
+C: Raconter son enfance: Quand j'étais petit(e), j'habitais à…, j'allais à l'école…, je jouais…, j'aimais… Utilise l'imparfait pour les habitudes et le passé composé pour un événement marquant (un jour, je suis tombé…).
+E: Quand j'étais petite, j'habitais à Kumba. Un jour, j'ai gagné un concours.
+M: Quand j'étais petit(e)…
+M: Habitudes à l'imparfait.
+M: Événement au passé composé.
+X: Traduis: "When I was small, I lived in Limbe." >> Quand j'étais petit, j'habitais à Limbe
+X: Traduis: "One day, I fell." >> Un jour, je suis tombé
+X: Écris une habitude d'enfance. >> Je jouais au football avec mes amis
+Q: « Quand j'étais petit » utilise | l'imparfait | le futur | le conditionnel | le présent
+@W 11
+C: Le conte commence souvent par « Il était une fois… », présente des personnages (animaux rusés comme la tortue ou le lièvre, rois), une situation, un problème, des péripéties, une fin et une morale (leçon). Les contes africains sont souvent racontés le soir.
+E: La tortue rusée trompe les autres animaux, mais à la fin elle est punie: la ruse ne paie pas toujours.
+M: Il était une fois…
+M: Situation – problème – péripéties – fin.
+M: La morale est la leçon.
+X: Comment commence un conte? >> Il était une fois…
+X: Qu'est-ce que la morale? >> La leçon du conte
+X: Nomme un animal rusé des contes africains. >> La tortue / le lièvre
+Q: La leçon d'un conte s'appelle | la morale | le titre | le décor | la rime
+@W 13
+C: Les médias: la radio, la télévision, le journal (la presse), Internet, les réseaux sociaux. Ils informent, éduquent et divertissent. Vocabulaire: une émission, les informations (le journal télévisé), un journaliste, un article, une chaîne.
+E: Je regarde le journal télévisé sur la CRTV chaque soir.
+M: Les médias informent, éduquent, divertissent.
+M: une émission = a programme.
+M: les informations = the news.
+X: Traduis: "the news" >> les informations
+X: Traduis: "a journalist" >> un journaliste
+X: Donne un rôle des médias. >> Informer / éduquer / divertir
+Q: « Une chaîne » à la télévision est | a channel | a chain only | a newspaper | a radio
+@W 14
+C: Le téléphone portable: avantages (communiquer, apprendre, payer avec le mobile money, s'informer) et inconvénients (distraction, dépendance, cyberharcèlement, coût). Expressions: d'un côté… de l'autre côté…, cependant, par contre.
+E: D'un côté, le portable aide à étudier; de l'autre côté, il distrait les élèves.
+M: Avantage / inconvénient.
+M: D'un côté… de l'autre côté…
+M: Cependant = however.
+X: Donne un avantage du portable. >> Communiquer avec la famille
+X: Donne un inconvénient du portable. >> Distraction / dépendance
+X: Traduis: "However" >> Cependant
+Q: « Un inconvénient » est | a disadvantage | an advantage | a phone | a network
+@W 15
+C: Les pronoms COI remplacent un complément introduit par « à » + personne: me, te, lui, nous, vous, leur. Ils se placent avant le verbe. Verbes: parler à, téléphoner à, donner à, écrire à, répondre à.
+E: Je téléphone à ma mère → Je lui téléphone. Il parle aux élèves → Il leur parle.
+M: me, te, lui, nous, vous, leur.
+M: Remplace « à + personne ».
+M: Avant le verbe.
+X: Remplace: Je parle à mon frère. >> Je lui parle
+X: Remplace: Nous écrivons à nos amis. >> Nous leur écrivons
+X: Quel pronom remplace « à Marie »? >> lui
+Q: « Je donne le livre aux enfants » → Je ___ donne le livre. | leur | les | lui | eux
+@W 16
+C: Lire un article: regarde le titre, le chapeau (introduction), les sous-titres et les images. Cherche les réponses aux questions: Qui? Quoi? Où? Quand? Pourquoi? Comment? Repère les mots-clés avant de lire en détail.
+E: Titre: « Inondations à Douala » – Qui? les habitants; Quand? hier soir; Pourquoi? fortes pluies.
+M: Titre, chapeau, sous-titres.
+M: Qui? Quoi? Où? Quand? Pourquoi?
+M: Mots-clés d'abord.
+X: Quelles six questions aident à comprendre un article? >> Qui, quoi, où, quand, pourquoi, comment
+X: Qu'est-ce que le chapeau d'un article? >> Le court texte d'introduction
+X: Traduis: "headline" >> le titre
+Q: La question « Où? » cherche | le lieu | la personne | le temps | la cause
+@W 17
+C: Écrire un message ou un courriel: objet (sujet), formule d'appel (Cher Paul / Bonjour Madame), corps du message (raison, détails), formule finale (Amicalement, Cordialement), signature. Registre familier pour un ami, formel pour un professeur.
+E: Objet: Devoir de maths. Bonjour Monsieur, je voudrais savoir… Cordialement, Awa.
+M: Objet – appel – corps – formule finale.
+M: Ami: Amicalement / Bisous.
+M: Formel: Cordialement.
+X: Donne une formule finale formelle. >> Cordialement
+X: Comment commences-tu un courriel à un ami? >> Cher… / Salut…
+X: Que contient l'objet? >> Le sujet du message
+Q: « Cordialement » s'utilise dans un message | formel | très familier | poétique | oral seulement
+@W 18
+C: Le futur simple: infinitif + -ai, -as, -a, -ons, -ez, -ont (les verbes en -re perdent le e). Irréguliers: être → je serai, avoir → j'aurai, aller → j'irai, faire → je ferai, venir → je viendrai, pouvoir → je pourrai.
+E: L'année prochaine, je serai en Form 4 et j'étudierai beaucoup.
+M: Infinitif + -ai, -as, -a, -ons, -ez, -ont.
+M: être → serai; avoir → aurai.
+M: aller → irai; faire → ferai.
+X: Conjugue « parler » au futur (nous). >> nous parlerons
+X: Conjugue « aller » au futur (je). >> j'irai
+X: Conjugue « prendre » au futur (ils). >> ils prendront
+Q: « Je serai » est le futur de | être | savoir | aller | avoir
+@W 19
+C: La nature: la forêt, la rivière, le fleuve, la montagne, la colline, la plage, la mer, l'arbre, la fleur, l'oiseau, le singe, l'éléphant. Le Cameroun est « l'Afrique en miniature »: forêt au sud, savane au nord, montagnes à l'ouest.
+E: Le mont Cameroun est la plus haute montagne du pays.
+M: forêt, rivière, montagne, plage.
+M: Le fleuve se jette dans la mer.
+M: Cameroun = Afrique en miniature.
+X: Traduis: "the forest" >> la forêt
+X: Traduis: "a bird" >> un oiseau
+X: Pourquoi appelle-t-on le Cameroun « l'Afrique en miniature »? >> Il a tous les paysages de l'Afrique
+Q: « Une colline » est | a hill | a river | a beach | a tree
+@W 20
+C: Les problèmes environnementaux: la pollution (de l'air, de l'eau), les déchets (ordures, plastiques), la déforestation, les feux de brousse, le changement climatique, la sécheresse, les inondations. Causes et conséquences: à cause de…, ce qui provoque…
+E: À cause de la déforestation, les animaux perdent leur habitat.
+M: pollution, déchets, déforestation.
+M: à cause de = because of.
+M: provoquer = to cause.
+X: Traduis: "waste / rubbish" >> les déchets / les ordures
+X: Donne une conséquence de la déforestation. >> Les animaux perdent leur habitat / érosion
+X: Traduis: "Because of pollution…" >> À cause de la pollution…
+Q: Couper trop d'arbres s'appelle | la déforestation | le recyclage | l'irrigation | la pollution sonore
+@W 21
+C: Exprimer l'obligation: il faut + infinitif (impersonnel); devoir + infinitif (je dois, tu dois, il doit, nous devons, vous devez, ils doivent). Interdiction: il ne faut pas…, on ne doit pas…
+E: Il faut protéger la nature. On ne doit pas jeter les ordures dans la rue.
+M: Il faut + infinitif.
+M: devoir: je dois… ils doivent.
+M: Interdiction: il ne faut pas.
+X: Conjugue « devoir » (nous). >> nous devons
+X: Traduis: "We must plant trees." >> Il faut planter des arbres / Nous devons planter des arbres
+X: Traduis: "You must not burn the bush." >> Il ne faut pas brûler la brousse
+Q: « Il faut » est suivi de | l'infinitif | du participe passé | du subjonctif toujours | d'un nom seulement
+@W 22
+C: Les solutions: recycler, réutiliser, réduire les déchets, planter des arbres, protéger les animaux, économiser l'eau et l'électricité, utiliser l'énergie solaire, sensibiliser la population. Utilise « il faut », « on doit », « nous devons ».
+E: Pour protéger l'environnement, nous devons recycler les bouteilles en plastique.
+M: recycler, réutiliser, réduire.
+M: planter, protéger, économiser.
+M: sensibiliser = raise awareness.
+X: Traduis: "to recycle" >> recycler
+X: Donne deux solutions contre la pollution. >> Recycler et réduire les déchets
+X: Écris une phrase avec « il faut ». >> Il faut planter des arbres
+Q: « Économiser l'eau » veut dire | save water | waste water | sell water | drink water
+@W 23
+C: L'exposé oral: choisis un sujet, fais un plan (introduction, deux ou trois parties, conclusion), prépare des notes courtes, parle clairement, regarde le public, utilise des connecteurs (d'abord, ensuite, enfin, pour conclure).
+E: Exposé: « Protéger l'environnement dans ma ville » – problèmes, causes, solutions.
+M: Introduction – parties – conclusion.
+M: Notes courtes, pas de lecture.
+M: Parle clairement, regarde le public.
+X: Donne les parties d'un exposé. >> Introduction, développement, conclusion
+X: Donne un connecteur pour conclure. >> Pour conclure / Enfin
+X: Donne un conseil pour bien présenter. >> Parler clairement / regarder le public
+Q: « Pour conclure » s'utilise | à la fin | au début | au milieu seulement | jamais
+@W 25
+C: Les métiers: médecin, infirmier/infirmière, ingénieur, enseignant(e), commerçant(e), agriculteur/agricultrice, avocat(e), policier, mécanicien, couturier/couturière, informaticien(ne). Pas d'article après « être »: Il est médecin.
+E: Ma mère est commerçante au marché Mokolo; mon oncle est ingénieur.
+M: Il est médecin (sans article).
+M: -ier → -ière; -eur → -euse/-rice.
+M: Où travaille…? à l'hôpital, à l'école…
+X: Traduis: "My father is a teacher." >> Mon père est enseignant
+X: Donne le féminin de « infirmier ». >> infirmière
+X: Où travaille un médecin? >> À l'hôpital
+Q: « Il est ___ » : choisis | médecin | un médecin le | le médecin un | médecins un
+@W 26
+C: Projets d'avenir: je voudrais devenir…, j'aimerais être…, je vais étudier…, plus tard je serai…, mon rêve est de… Donne des raisons: parce que je veux aider les gens, gagner ma vie, servir mon pays.
+E: Plus tard, je voudrais devenir ingénieur parce que j'aime la technologie.
+M: Je voudrais devenir…
+M: Plus tard, je serai…
+M: Mon rêve est de + infinitif.
+X: Traduis: "I would like to become a doctor." >> Je voudrais devenir médecin
+X: Traduis: "My dream is to travel." >> Mon rêve est de voyager
+X: Donne une raison de choisir un métier. >> Aider les gens / gagner ma vie
+Q: « Plus tard » signifie | later | earlier | today | never
+@W 27
+C: Le conditionnel présent: radical du futur + terminaisons de l'imparfait (-ais, -ais, -ait, -ions, -iez, -aient). Il exprime un souhait, une politesse, une hypothèse: je voudrais, j'aimerais, si j'étais riche, j'achèterais…
+E: Si j'avais de l'argent, je construirais une école.
+M: Radical du futur + -ais, -ait…
+M: Souhait / politesse: je voudrais.
+M: Si + imparfait → conditionnel.
+X: Conjugue « aimer » au conditionnel (je). >> j'aimerais
+X: Conjugue « être » au conditionnel (nous). >> nous serions
+X: Complète: Si j'étais président, je ___ (construire) des routes. >> construirais
+Q: « Je voudrais » exprime | un souhait poli | un ordre | un passé | une obligation
+@W 28
+C: Une offre d'emploi (annonce) indique: le poste, l'entreprise, les qualités demandées (sérieux, dynamique), les diplômes, l'expérience, le salaire et comment postuler (envoyer un CV et une lettre de motivation).
+E: Recherche: vendeur dynamique, BEPC minimum, envoyer CV avant le 30 juin.
+M: Poste, qualités, diplômes, contact.
+M: CV + lettre de motivation.
+M: Postuler = to apply.
+X: Traduis: "to apply for a job" >> postuler à un emploi
+X: Que faut-il envoyer pour postuler? >> Un CV et une lettre de motivation
+X: Donne deux qualités demandées dans une annonce. >> Sérieux et dynamique
+Q: Le document qui résume tes études et expériences est | le CV | l'annonce | le salaire | le poste
+@W 29
+C: Une interview: questions polies (Pouvez-vous…? Quel est…? Pourquoi…? Depuis quand…?), écoute, relances. Utilise « vous » pour un adulte. Le compte rendu reprend les réponses importantes.
+E: — Depuis quand êtes-vous infirmière? — Depuis dix ans.
+M: Questions: Quel…? Pourquoi…? Depuis quand…?
+M: Vouvoiement pour un adulte.
+M: Écouter et relancer.
+X: Pose une question sur le métier: (why) >> Pourquoi avez-vous choisi ce métier?
+X: Traduis: "Since when…?" >> Depuis quand…?
+X: Quel pronom utilises-tu pour interviewer un adulte? >> vous
+Q: « Depuis quand travaillez-vous ici? » demande | la durée | le lieu | le prix | la raison
+@W 30
+C: Rédaction « mon métier idéal »: introduction (quel métier), description (ce que fait la personne, où elle travaille), raisons (parce que, car), qualités nécessaires, études à faire, conclusion (rêve). Utilise le futur et le conditionnel.
+E: Je voudrais devenir avocate. Je défendrais les droits des pauvres…
+M: Métier – description – raisons – études – conclusion.
+M: Futur et conditionnel.
+M: Connecteurs logiques.
+X: Écris une phrase d'introduction. >> Mon métier idéal est enseignant
+X: Écris une phrase au conditionnel sur ton métier. >> J'aiderais les malades
+X: Donne une qualité nécessaire pour être médecin. >> Patient / sérieux
+Q: Dans cette rédaction on utilise surtout | le futur et le conditionnel | seulement l'imparfait | l'impératif | le passé simple
+@W 31
+C: Révision des temps: présent (je parle), passé composé (j'ai parlé / je suis allé), imparfait (je parlais), futur (je parlerai), conditionnel (je parlerais). Repère les marqueurs de temps: hier, autrefois, demain, si…
+E: Hier, je suis allé au marché; autrefois j'allais à pied; demain j'irai en taxi.
+M: Hier → passé composé.
+M: Autrefois → imparfait.
+M: Demain → futur.
+X: Conjugue « finir » au passé composé (nous). >> nous avons fini
+X: Conjugue « venir » au futur (tu). >> tu viendras
+X: Quel temps après « autrefois »? >> L'imparfait
+Q: « Demain, je ___ au marché » | irai | allais | suis allé | vais allé
+@W 32
+C: Compréhension écrite: lis le texte une fois pour l'idée générale, lis les questions, relis pour trouver les réponses. Réponds avec des phrases complètes et tes propres mots; cherche le sens des mots inconnus grâce au contexte.
+E: Question: « Pourquoi Paul est-il triste? » — Paul est triste parce qu'il a perdu son livre.
+M: Lire deux fois.
+M: Phrases complètes.
+M: Deviner les mots par le contexte.
+X: Comment trouver le sens d'un mot inconnu? >> Par le contexte
+X: Combien de fois faut-il lire le texte? >> Au moins deux fois
+X: Réponds en phrase complète: Où habite Awa? (Buea) >> Awa habite à Buea
+Q: Pour répondre aux questions, il faut utiliser | des phrases complètes | un seul mot toujours | l'anglais | des dessins
+@W 33
+C: Production écrite: lettre amicale (lieu et date, Cher/Chère…, nouvelles, questions, Amicalement), lettre formelle, rédaction. Fais un plan, utilise des connecteurs, varie les temps et relis l'orthographe et les accords.
+E: Buea, le 15 mai 2026. Chère Marie, comment vas-tu? …
+M: Lieu et date en haut à droite.
+M: Plan + connecteurs.
+M: Relire accords et orthographe.
+X: Où écrit-on le lieu et la date dans une lettre? >> En haut à droite
+X: Donne une formule d'appel amicale. >> Cher… / Chère…
+X: Que faut-il vérifier à la fin? >> L'orthographe et les accords
+Q: « Amicalement » termine une lettre | amicale | formelle | administrative | commerciale
+@W 34
+C: Expression orale: présente-toi, parle de ta famille, de ton école, de tes loisirs, de tes projets. Réponds avec des phrases complètes, donne des raisons et des exemples, et pose des questions si tu ne comprends pas (Pouvez-vous répéter, s'il vous plaît?).
+E: Je m'appelle Ngwa, j'ai quinze ans, je suis en Form 3. J'aime le football parce que…
+M: Phrases complètes + raisons.
+M: Pouvez-vous répéter, s'il vous plaît?
+M: Parle lentement et clairement.
+X: Comment demander de répéter poliment? >> Pouvez-vous répéter, s'il vous plaît?
+X: Présente-toi en une phrase. >> Je m'appelle … et j'ai … ans
+X: Donne une raison pour un loisir. >> J'aime lire parce que j'apprends beaucoup
+Q: « Pouvez-vous répéter? » sert à | demander de redire | dire au revoir | remercier | refuser
+@W 35
+C: Bilan de l'année: liste tes progrès (temps verbaux, vocabulaire, oral, écrit) et tes difficultés. Fixe des objectifs pour la Form 4: lire en français chaque semaine, écouter la radio, parler avec des francophones.
+E: Objectif: lire un article en français par semaine et noter cinq mots nouveaux.
+M: Progrès et difficultés.
+M: Objectifs précis.
+M: Pratiquer chaque jour.
+X: Écris un objectif pour la Form 4. >> Je vais lire en français chaque semaine
+X: Donne un moyen d'améliorer ton oral. >> Parler avec des francophones / écouter la radio
+X: Conjugue « progresser » au futur (je). >> je progresserai
+Q: « Un objectif » est | a goal | a problem | a lesson | a mistake
