@@ -1,0 +1,331 @@
+# Form 3 History
+@W 1
+C: After annexing Kamerun on 14 July 1884, the Germans controlled only the coast. They moved inland through expeditions: Kund and Tappenbeck founded Yaoundé station (1889); Eugen Zintgraff reached Bali (1889) and allied with the Bali against Mankon and Bafut. Inland expansion was driven by trade, plantations and control of the hinterland, and met frequent resistance.
+E: Zintgraff's alliance with Fon Galega I of Bali gave the Germans soldiers and a base in the Grassfields.
+M: Annexation: 14 July 1884 (coast first).
+M: Zintgraff reached Bali in 1889.
+M: Expansion used expeditions, alliances and force.
+X: Name the German explorer who reached Bali in 1889. >> Eugen Zintgraff
+X: Give one reason the Germans moved inland. >> Control trade / land for plantations / labour
+X: Which station was founded in 1889 in the centre? >> Yaoundé
+Q: The Germans annexed Kamerun in | 1884 | 1914 | 1919 | 1922
+@W 2
+C: German economic policy aimed to make the colony profitable. Large plantations (cocoa, rubber, oil palm, bananas) were set up on fertile volcanic soils around Mount Cameroon, using land seized from the Bakweri and forced/migrant labour. They built the Victoria Botanical Garden (1892), roads, and railways: the Northern Railway (Bonabéri–Nkongsamba, 1911) and the Midland Railway from Douala towards Yaoundé.
+E: The WAPV plantation company at Victoria used thousands of labourers recruited from the Grassfields.
+M: Plantations around Mount Cameroon.
+M: Forced labour and land seizure.
+M: Railways: Northern (Bonabéri–Nkongsamba) and Midland.
+X: Why were plantations set up around Mount Cameroon? >> Fertile volcanic soil
+X: Name one railway built by the Germans. >> Northern Railway (Bonabéri–Nkongsamba) / Midland Railway
+X: Give one negative effect of German plantations. >> Loss of land / forced labour / poor conditions
+Q: The Victoria Botanical Garden was created in | 1892 | 1884 | 1916 | 1946
+@W 3
+C: Education was mainly run by missions: the Basel Mission (took over from English Baptists in 1886), the Pallottine Catholic Fathers (from 1890), American Presbyterians and German Baptists. Missions taught reading, religion and crafts; the government opened a few schools and, from 1910, required German as the language of teaching. Schools produced clerks, catechists and interpreters.
+E: Basel Mission schools at Buea and Bali trained teachers and catechists.
+M: Missions ran most schools.
+M: Basel Mission came in 1886.
+M: German made the teaching language (1910).
+X: Name two missions that ran schools in German Kamerun. >> Basel Mission and Pallottine Fathers
+X: Which language did Germany impose in schools? >> German
+X: Give one aim of German education. >> Train clerks, interpreters and catechists
+Q: The Basel Mission replaced the English Baptists in | 1886 | 1845 | 1914 | 1961
+@W 4
+C: Many peoples resisted German rule: the Bakweri under Kuva Likenye defeated a German force at Buea in 1891 before being conquered in 1894; the Bulu revolted in 1899–1901 against traders and labour demands; the Nso were conquered in 1906 after killing a German party; Mankon and Bafut also fought. Resistance failed because of superior German weapons, divisions among peoples and alliances like that with Bali.
+E: The Bulu revolt was a reaction to German traders cutting out Bulu middlemen.
+M: Bakweri (Kuva Likenye) 1891.
+M: Bulu revolt 1899–1901.
+M: Nso conquered 1906.
+X: Who led Bakweri resistance? >> Kuva Likenye
+X: Give one reason resistance failed. >> Superior German weapons / disunity
+X: Name a people who resisted in 1899–1901. >> Bulu
+Q: The Bakweri resisted the Germans at | Buea | Foumban | Garoua | Kribi
+@W 5
+C: Rudolf Duala Manga Bell, paramount chief of the Duala, opposed the German plan (1910–1914) to expropriate Duala land on the Joss plateau and move people inland. He sent petitions to the Reichstag and sought foreign help. He was accused of treason and hanged with Ngoso Din on 8 August 1914. He is now a national hero.
+E: The Manga Bell statue and square in Douala honour him.
+M: Opposed Duala land expropriation.
+M: Hanged 8 August 1914 with Ngoso Din.
+M: National hero.
+X: What did Manga Bell oppose? >> German seizure of Duala land
+X: In which year was Manga Bell hanged? >> 1914
+X: Name one man executed with him. >> Ngoso Din
+Q: Rudolf Duala Manga Bell was a chief of the | Duala | Bulu | Nso | Bakweri
+@W 6
+C: Assessing German rule means weighing benefits and costs. Positive: plantations, roads, railways, ports (Douala), schools, the botanical garden, borders that shaped Cameroon. Negative: forced labour, land seizure, brutal punishments, crushing of resistance, exploitation for Germany's benefit. Their legacy includes the name Kamerun and plantations later run by CDC.
+E: German plantations became the core of the CDC in 1947.
+M: Benefits: infrastructure, schools, plantations.
+M: Costs: forced labour, land loss, brutality.
+M: Legacy: borders, plantations.
+X: Give two positive legacies of German rule. >> Railways and plantations (also schools, ports)
+X: Give two negative aspects. >> Forced labour and land seizure
+X: Which corporation took over German plantations after WWII? >> CDC
+Q: German plantations later became part of the | CDC | UPC | BEAC | ENEO
+@W 7
+C: World War I (1914–1918) had long-term causes summarised as MAIN: Militarism (arms race), Alliances (Triple Alliance vs Triple Entente), Imperialism (rivalry for colonies), Nationalism. The immediate cause was the assassination of Archduke Franz Ferdinand of Austria-Hungary at Sarajevo on 28 June 1914.
+E: Germany and Britain competed to build battleships (naval race).
+M: MAIN: militarism, alliances, imperialism, nationalism.
+M: Immediate cause: Sarajevo, 28 June 1914.
+M: Triple Entente: Britain, France, Russia.
+X: What was the immediate cause of WWI? >> Assassination of Franz Ferdinand
+X: Name the members of the Triple Entente. >> Britain, France, Russia
+X: How did imperialism cause the war? >> Rivalry over colonies
+Q: Archduke Franz Ferdinand was killed in | Sarajevo | Berlin | Paris | Douala
+@W 8
+C: The Cameroon Campaign (1914–1916): British, French and Belgian forces invaded from Nigeria, the sea, Chad and Gabon. Douala fell in September 1914. German forces retreated to Yaoundé and then crossed into Spanish Guinea (Rio Muni) in early 1916; the fort at Mora surrendered in February 1916. Germany lost because it was cut off from supplies and outnumbered.
+E: The Allies captured Douala on 27 September 1914.
+M: Allies: Britain, France, Belgium.
+M: Douala fell September 1914.
+M: Germans fled to Spanish Guinea, 1916.
+X: Name two Allied powers in the Cameroon campaign. >> Britain and France
+X: Where did German troops escape to in 1916? >> Spanish Guinea (Rio Muni)
+X: Give one reason for German defeat. >> Cut off from supplies / outnumbered
+Q: The last German fort to surrender in Cameroon was at | Mora | Buea | Douala | Bamenda
+@W 9
+C: After the campaign Britain and France divided Kamerun. The provisional Picot line (March 1916) gave France about four-fifths. The Milner-Simon Declaration (10 July 1919) fixed the boundary, giving Britain two strips along Nigeria (British Northern and Southern Cameroons) and France the rest. The partition split ethnic groups and created two colonial heritages.
+E: The boundary cut through peoples like the Mbo and Bakossi.
+M: Picot line 1916: provisional.
+M: Milner-Simon 1919: final boundary.
+M: France ~4/5, Britain ~1/5.
+X: What was the Picot line? >> Provisional Anglo-French boundary of 1916
+X: Which agreement of 1919 fixed the boundary? >> Milner-Simon Declaration
+X: Give one effect of the partition. >> Split peoples / two colonial cultures
+Q: The share of Kamerun given to France was about | four-fifths | one-fifth | half | one-third
+@W 10
+C: The League of Nations (1920) was set up after WWI to keep peace. Former German colonies became mandates, supervised by the Permanent Mandates Commission. British and French Cameroons were Class B mandates (confirmed 1922): the powers ruled them but had to promote welfare, ban slavery and arms trade, and report annually.
+E: Britain sent annual reports on the Cameroons to the Mandates Commission in Geneva.
+M: League of Nations founded 1920.
+M: Cameroons: Class B mandates (1922).
+M: Mandatory powers had to report annually.
+X: What class of mandate was Cameroon? >> Class B
+X: Name the body that supervised mandates. >> Permanent Mandates Commission
+X: Give one duty of a mandatory power. >> Promote welfare / report annually / ban slave trade
+Q: The League of Nations had its seat in | Geneva | New York | London | Paris
+@W 11
+C: The Treaty of Versailles (28 June 1919) ended WWI with Germany. Germany accepted war guilt, paid reparations, lost land in Europe and, under Article 119, gave up all its colonies, which became League mandates. Germans resented the treaty, which later helped Hitler's rise.
+E: Kamerun, Togo, Tanganyika and South West Africa ceased to be German colonies.
+M: Signed 28 June 1919.
+M: Germany lost all colonies (Article 119).
+M: Harsh terms caused German resentment.
+X: When was the Treaty of Versailles signed? >> 28 June 1919
+X: Give two terms imposed on Germany. >> Reparations and loss of colonies (also war guilt, army limits)
+X: How did Versailles affect Cameroon? >> It became a League mandate under Britain and France
+Q: Under Versailles, Germany's colonies became | mandates | independent states | French provinces | German states
+@W 13
+C: Britain ruled its Cameroons through indirect rule, a system developed by Lord Lugard in Northern Nigeria. Traditional rulers (Fons, chiefs, Lamibe) governed as Native Authorities under British officers, collecting taxes, keeping order and running native courts. It was cheap and respected local customs but strengthened some chiefs and ignored educated elites.
+E: The Fon of Nso ran a Native Authority with a native court and treasury.
+M: Indirect rule: through traditional rulers.
+M: Developed by Lord Lugard.
+M: Cheap; kept customs.
+X: Who developed indirect rule? >> Lord Lugard
+X: Give one advantage of indirect rule for Britain. >> Cheap / few officers needed
+X: What was a Native Authority? >> A traditional ruler's local government under British supervision
+Q: Indirect rule used | traditional rulers | French officials | only soldiers | elected parliaments
+@W 14
+C: Britain administered its Cameroons as part of Nigeria. Northern Cameroons was joined to Northern Nigeria; Southern Cameroons formed part of the Southern Provinces, later the Eastern Provinces and Eastern Region, governed from Enugu and Lagos. Cameroonians complained of neglect, Igbo domination of trade and jobs, and few representatives.
+E: Decisions for Buea and Bamenda were made far away in Enugu and Lagos.
+M: Ruled as part of Nigeria.
+M: Southern Cameroons: Eastern Region.
+M: Complaints of neglect.
+X: Which region of Nigeria included Southern Cameroons? >> Eastern Region
+X: Give one complaint against administration from Nigeria. >> Neglect / Igbo domination / few representatives
+X: To which part of Nigeria was Northern Cameroons attached? >> Northern Nigeria
+Q: Southern Cameroons was administered from | Lagos and Enugu | Paris | Yaoundé | Berlin
+@W 15
+C: Under Britain the economy was largely neglected. German plantations were auctioned in 1924 and bought back by former German owners. After WWII they were taken over and the Cameroon Development Corporation (CDC) was created (1946–47) to run them, becoming the main employer. Roads were few and the territory exported mostly bananas, cocoa, palm products and timber.
+E: The CDC paid workers and funded some social services.
+M: Plantations returned to Germans in 1924.
+M: CDC created 1946–47.
+M: Few roads; neglect.
+X: What happened to German plantations in 1924? >> Auctioned and bought back by Germans
+X: When was the CDC created? >> 1946–47
+X: Give one sign of economic neglect. >> Few roads / little investment
+Q: The CDC was created after | World War II | World War I | independence | reunification
+@W 16
+C: Education and health under Britain were mainly provided by missions (Basel, Catholic, Baptist). The first secondary school in Southern Cameroons, St Joseph's College Sasse, opened in 1939. Government built few schools. Hospitals and dispensaries (e.g. Victoria, Bamenda) were limited, and mission hospitals filled the gap. English became the official language.
+E: Many early nationalists studied at Sasse College or in Nigeria.
+M: Missions ran most schools and clinics.
+M: Sasse College: first secondary school (1939).
+M: English became official language.
+X: Name the first secondary school in Southern Cameroons. >> St Joseph's College Sasse
+X: Who provided most education under Britain? >> Missions
+X: Give one effect of British education. >> English language / trained elite
+Q: St Joseph's College Sasse opened in | 1939 | 1884 | 1961 | 1919
+@W 17
+C: Early political awareness grew among Cameroonians in Nigeria. The Cameroon Welfare Union (1939) and the Cameroon Youth League (1940, founded in Lagos by Peter Kale and Emmanuel Endeley) demanded better treatment and separate status. The Cameroons National Federation (1949) and Kamerun United National Congress followed. Causes: neglect, education, WWII ideas, Nigerian nationalism.
+E: The Cameroon Youth League petitioned for Southern Cameroons interests.
+M: Cameroon Youth League 1940 (Kale, Endeley).
+M: Cameroons National Federation 1949.
+M: Causes: neglect, education, WWII.
+X: Who founded the Cameroon Youth League? >> P.M. Kale and E.M.L. Endeley
+X: Give one cause of early nationalism. >> Neglect / Western education / WWII
+X: Where was the Cameroon Youth League formed? >> Lagos
+Q: The Cameroon Youth League was formed in | 1940 | 1961 | 1919 | 1884
+@W 18
+C: France ruled French Cameroun by direct rule and a policy of assimilation (making Africans French in culture). French officers ruled directly; chiefs were agents. The indigénat allowed punishment without trial; forced labour built roads and the railway. Compared with Britain, France invested more in infrastructure but allowed less local self-rule.
+E: The Douala–Yaoundé railway was completed by forced labour in 1927.
+M: Direct rule and assimilation.
+M: Indigénat: punishment without trial.
+M: More infrastructure, less self-rule.
+X: What was assimilation? >> Policy to make Africans French in culture
+X: What was the indigénat? >> System of punishment without trial
+X: Give one difference between British and French rule. >> Indirect vs direct rule
+Q: France's policy of making Africans French was | assimilation | indirect rule | apartheid | trusteeship
+@W 19
+C: Causes of World War II (1939–1945): the harsh Treaty of Versailles, the Great Depression, the rise of fascism (Mussolini) and Nazism (Hitler), the failure of the League, and appeasement – letting Hitler take land (e.g. Munich, 1938) to avoid war. The immediate cause was Germany's invasion of Poland on 1 September 1939.
+E: Britain and France declared war on Germany on 3 September 1939.
+M: Versailles, Depression, fascism, appeasement.
+M: Immediate cause: invasion of Poland.
+M: War: 1939–1945.
+X: What was appeasement? >> Giving in to Hitler's demands to avoid war
+X: Which invasion started WWII? >> Germany's invasion of Poland
+X: Give one long-term cause of WWII. >> Treaty of Versailles / League's failure / fascism
+Q: WWII began in | 1939 | 1914 | 1945 | 1919
+@W 20
+C: Africa contributed soldiers, labour, food and raw materials (rubber, palm oil, minerals). Cameroonians fought in North Africa and Burma. In August 1940 French Cameroun rallied to General de Gaulle's Free France (Leclerc in Douala), becoming a base. The war spread new ideas: Africans saw Europeans defeated and heard the Atlantic Charter's promise of self-determination.
+E: The Brazzaville Conference (1944) promised reforms in French Africa.
+M: Africa gave soldiers and resources.
+M: Cameroun joined Free France in 1940.
+M: War boosted nationalism.
+X: Which leader did French Cameroun support in 1940? >> General de Gaulle (Free France)
+X: Give one way Africa helped the Allies. >> Soldiers / raw materials
+X: How did WWII encourage nationalism? >> Ex-soldiers' experience / Atlantic Charter / weakened Europe
+Q: French Cameroun joined Free France in | 1940 | 1945 | 1916 | 1960
+@W 21
+C: The United Nations was founded on 24 October 1945 (Charter signed in San Francisco) to keep peace and promote cooperation. Main organs: General Assembly (all members), Security Council (5 permanent members with veto: USA, UK, France, Russia, China), Secretariat, International Court of Justice, ECOSOC and Trusteeship Council.
+E: Cameroon joined the UN on 20 September 1960.
+M: Founded 24 October 1945.
+M: Security Council: 5 permanent members with veto.
+M: HQ in New York.
+X: Name the five permanent members of the Security Council. >> USA, UK, France, Russia, China
+X: When was the UN founded? >> 24 October 1945
+X: Give one aim of the UN. >> Keep world peace / promote cooperation
+Q: UN headquarters are in | New York | Geneva | Paris | Addis Ababa
+@W 22
+C: In 1946 the Cameroons became UN Trust Territories under Britain and France. Unlike mandates, trusteeship required powers to lead territories towards self-government or independence. The Trusteeship Council received reports and petitions and sent visiting missions (1949, 1952, 1955, 1958). Cameroonian nationalists petitioned the UN directly.
+E: Um Nyobè of the UPC addressed the UN in New York in 1952.
+M: Trust territories from 13 December 1946.
+M: Goal: self-government or independence.
+M: Visiting missions and petitions.
+X: How did trusteeship differ from the mandate system? >> It aimed at self-government/independence
+X: Name one way the UN supervised trust territories. >> Visiting missions / reports / petitions
+X: Which UPC leader spoke at the UN in 1952? >> Ruben Um Nyobè
+Q: The UN body that supervised trust territories was the | Trusteeship Council | Security Council | ICJ | League Council
+@W 23
+C: Nationalism grew after WWII. In French Cameroun the UPC (founded 10 April 1948, Ruben Um Nyobè) demanded independence and reunification; it was banned in 1955 and fought an armed struggle. In Southern Cameroons the KNC (Endeley, 1953) and KNDP (John Ngu Foncha, 1955) led politics. French Cameroun became independent on 1 January 1960; reunification followed on 1 October 1961 after the plebiscite of 11 February 1961.
+E: The 1953 Eastern House crisis led Southern Cameroons members to break with Nigeria.
+M: UPC 1948: independence and reunification.
+M: KNC (Endeley), KNDP (Foncha).
+M: 1 Jan 1960 independence; 1 Oct 1961 reunification.
+X: Who founded the KNDP? >> John Ngu Foncha
+X: When was French Cameroun independent? >> 1 January 1960
+X: What were the two main UPC demands? >> Independence and reunification
+Q: The UPC was founded in | 1948 | 1955 | 1960 | 1940
+@W 25
+C: Historians explain events through cause (why it happened) and consequence (what followed). Causes can be long-term or short-term (trigger); consequences can be immediate or long-term, intended or unintended. Significance is how important an event was – how many people it affected and for how long.
+E: Cause of partition: German defeat; consequence: two colonial cultures in Cameroon.
+M: Long-term vs short-term causes.
+M: Immediate vs long-term consequences.
+M: Significance = importance over time.
+X: Give a long-term cause of WWI. >> Alliances / militarism / imperialism / nationalism
+X: Give one long-term consequence of the 1919 partition. >> Anglophone and Francophone heritages
+X: What is a trigger cause? >> The immediate event that starts it
+Q: The event that sets off a war is its | immediate cause | consequence | significance | continuity
+@W 26
+C: Change is what becomes different over time; continuity is what stays the same. Historians compare periods: e.g. from German to British rule, plantations continued (continuity) while language and administration changed. Turning points are moments of major change.
+E: Plantations around Mount Cameroon continued through German, British and independent eras.
+M: Change: what differs.
+M: Continuity: what stays the same.
+M: Turning point: moment of big change.
+X: Give one change from German to British rule. >> Language changed from German to English
+X: Give one continuity in that period. >> Plantation economy / mission schools
+X: Name a turning point in Cameroon's history. >> 1916 partition / 1961 reunification
+Q: Something that stays the same over time is | continuity | change | cause | bias
+@W 27
+C: Using documents: ask who wrote it, when, why and for whom (provenance). Primary sources come from the time (letters, treaties, petitions); secondary sources are later accounts (textbooks). Reliability depends on the author's knowledge and bias. Compare sources and support answers with quotes.
+E: A German officer's report on a revolt may play down German brutality.
+M: Primary: from the time; secondary: later.
+M: Provenance: who, when, why.
+M: Check for bias.
+X: Is a 1914 letter by Manga Bell primary or secondary? >> Primary
+X: What is provenance? >> Origin of a source: who, when, why
+X: Give one reason a source might be unreliable. >> Bias / author not present / propaganda
+Q: A textbook written in 2020 about 1914 is a | secondary source | primary source | artefact | treaty
+@W 28
+C: Pictures and maps are sources too. For a photograph ask: who took it, why, what is shown and what is left out. Cartoons use symbols and exaggeration to make a point. Historical maps show borders, routes and battles; check the date, key and scale.
+E: A 1916 map shows the Picot line dividing Kamerun.
+M: Ask who, why, what is missing.
+M: Cartoons exaggerate to make a point.
+M: Read map date, key and scale.
+X: What should you check first on a historical map? >> Date and key
+X: Why might a photograph mislead? >> It shows only one chosen moment / can be staged
+X: What does a cartoon usually use? >> Symbols and exaggeration
+Q: A historical map's key explains | the symbols | the author's bias | the price | the photograph
+@W 29
+C: Structured answers depend on command words. Describe: give features. Explain: give reasons (because…). Assess/evaluate: weigh up and judge, with a conclusion. Use a paragraph per point: Point – Evidence – Explain (PEE).
+E: Explain why Germany lost in Cameroon: point (outnumbered), evidence (three Allied armies), explain (could not defend all fronts).
+M: Describe = what; explain = why.
+M: Assess = weigh and judge.
+M: Point – Evidence – Explain.
+X: Which command word asks for reasons? >> Explain
+X: What must an "assess" answer end with? >> A judgement / conclusion
+X: What does PEE stand for? >> Point, Evidence, Explain
+Q: "Give the features of" asks you to | describe | explain | assess | compare
+@W 30
+C: A research project: choose a question (e.g. "How did German rule affect my area?"), find sources (books, elders, archives, internet), take notes with references, organise into sections, write a report with introduction, findings and conclusion, and list your references.
+E: Interviewing elders about the history of a local chiefdom.
+M: Clear question first.
+M: Use varied sources; record references.
+M: Intro – findings – conclusion.
+X: Give two sources for local history research. >> Elders' interviews and books (also archives)
+X: Why record references? >> To show where information came from / avoid plagiarism
+X: Name the three main parts of a report. >> Introduction, findings, conclusion
+Q: Copying someone's work without credit is | plagiarism | research | referencing | evidence
+@W 31
+C: Timeline review: 1884 annexation; 1891 Bakweri resistance; 1914 Manga Bell hanged and WWI; 1916 Germans defeated, Picot line; 1919 Versailles and Milner-Simon; 1922 mandates; 1939 WWII; 1945 UN; 1946 trusteeship; 1948 UPC; 1960 independence; 1961 reunification.
+E: Place events in order on a timeline drawn to scale.
+M: 1884 – 1916 – 1919 – 1922.
+M: 1945 – 1946 – 1948.
+M: 1960 – 1961.
+X: Which came first: Versailles or the Picot line? >> Picot line (1916)
+X: In what year did trusteeship begin? >> 1946
+X: What happened on 1 October 1961? >> Reunification
+Q: Kamerun became a League mandate in | 1922 | 1946 | 1884 | 1961
+@W 32
+C: Source review: read the question, identify the source type, use its content and provenance, check bias and compare with your own knowledge. Quote briefly and explain.
+E: "Source A suggests…; it is reliable because the author witnessed…".
+M: Content + provenance + own knowledge.
+M: Quote briefly.
+M: Compare sources.
+X: What two things judge a source's usefulness? >> Content and provenance
+X: Give one sign of bias. >> One-sided language / exaggeration
+X: Should you use your own knowledge in source questions? >> Yes, to test the source
+Q: Comparing two sources helps check | reliability | handwriting | price | length only
+@W 33
+C: Essay review: plan with an introduction (answer the question), paragraphs each with one point and evidence, and a conclusion with a judgement. Manage time: plan 5 minutes, write, check.
+E: "Assess the impact of German rule" – positives, negatives, judgement.
+M: Introduction answers the question.
+M: One point per paragraph.
+M: Conclude with a judgement.
+X: What should an introduction do? >> Answer the question directly / outline argument
+X: How many main points per paragraph? >> One
+X: Why plan before writing? >> To organise ideas and save time
+Q: An essay conclusion should | give a judgement | add new topics | repeat the question only | be skipped
+@W 34
+C: Revision quiz: test yourself on key people (Zintgraff, Manga Bell, Lugard, Endeley, Foncha, Um Nyobè), dates, treaties and organisations. Use flash cards and quiz a partner.
+E: Flash card: "Milner-Simon" → 1919 Anglo-French boundary.
+M: Flash cards for names and dates.
+M: Quiz a partner.
+M: Review mistakes.
+X: Who led the KNC? >> E.M.L. Endeley
+X: What did the Milner-Simon Declaration do? >> Fixed the Anglo-French boundary in 1919
+X: Who was hanged with Manga Bell? >> Ngoso Din
+Q: Ruben Um Nyobè led the | UPC | KNDP | KNC | CDC
+@W 35
+C: Year review: list strengths and weaknesses in German rule, the world wars, mandates and trusteeship, British and French rule, and history skills. Set targets for Form 4.
+E: Weak on dates? Make a wall timeline and review it daily.
+M: Identify weak topics.
+M: Set clear targets.
+M: Revise regularly.
+X: Give one topic to improve and a plan. >> Any topic with a plan
+X: When did WWII end? >> 1945
+X: Name the system Britain used to rule through chiefs. >> Indirect rule
+Q: A good revision habit is | regular short practice | cramming the night before only | skipping hard topics | not testing yourself

@@ -1,0 +1,331 @@
+# Form 3 Economics
+@W 1
+C: Economics is the study of how people and societies use scarce resources to satisfy their unlimited wants. It studies choices made by households, firms and governments. Microeconomics looks at individual markets; macroeconomics looks at the whole economy (inflation, unemployment, growth).
+E: A family deciding whether to spend 20 000 FCFA on school books or a phone is making an economic choice.
+M: Economics: use of scarce resources to satisfy wants.
+M: Micro: individuals and markets.
+M: Macro: the whole economy.
+X: Define economics. >> Study of how scarce resources are used to satisfy unlimited wants
+X: Is inflation a micro or macro topic? >> Macro
+X: Give one economic choice a student makes. >> How to spend pocket money / time
+Q: Economics studies how to use | scarce resources | unlimited resources | only money | only land
+@W 2
+C: Scarcity means resources are limited compared with human wants, which are unlimited. Because of scarcity, people must choose. Wants are desires; needs are essentials for survival (food, shelter, clothing). Free goods (air) are not scarce; economic goods are scarce and have a price.
+E: A farmer with 2 hectares must choose between maize and cassava.
+M: Scarcity: limited resources, unlimited wants.
+M: Scarcity forces choice.
+M: Free goods vs economic goods.
+X: Why must people make choices? >> Because resources are scarce
+X: Give an example of a free good. >> Air / sunlight
+X: Distinguish needs and wants. >> Needs are essential for survival; wants are desires
+Q: The basic economic problem is | scarcity | inflation | taxation | banking
+@W 3
+C: Opportunity cost is the next best alternative given up when a choice is made. It measures the real cost of a decision. Every choice involves a trade-off. A scale of preference ranks wants in order of importance to help choose.
+E: Spending 5 000 FCFA on a textbook instead of a football: the opportunity cost is the football.
+M: Opportunity cost: next best alternative forgone.
+M: Scale of preference ranks wants.
+M: Every choice has a trade-off.
+X: Define opportunity cost. >> The next best alternative given up
+X: A student chooses to study instead of watching a match. What is the opportunity cost? >> Watching the match
+X: What is a scale of preference? >> A list of wants in order of importance
+Q: Opportunity cost is the | next best alternative forgone | money price | total cost | first choice
+@W 4
+C: A production possibility curve (PPC) shows the maximum combinations of two goods an economy can produce with its resources and technology. Points on the curve are efficient; inside shows unemployed resources; outside is unattainable now. Moving along the curve shows opportunity cost. Economic growth shifts the curve outward.
+E: More cocoa means less maize along the PPC; new technology shifts it outward.
+M: On curve: efficient.
+M: Inside: unemployment of resources.
+M: Outward shift: economic growth.
+X: What does a point inside the PPC show? >> Unemployed/inefficient use of resources
+X: What shifts the PPC outward? >> More resources / better technology
+X: What does a point outside the PPC show? >> Unattainable with current resources
+Q: An outward shift of the PPC shows | economic growth | inflation | unemployment | scarcity
+@W 5
+C: An economic system decides what to produce, how and for whom. Market (free enterprise): private ownership, price mechanism decides. Command (planned): government owns resources and plans. Mixed: both private and public sectors – most countries, including Cameroon. Traditional: custom decides.
+E: In Cameroon, private shops operate alongside state firms like Camtel.
+M: Market: prices decide.
+M: Command: government plans.
+M: Mixed: both – like Cameroon.
+X: What are the three basic economic questions? >> What, how and for whom to produce
+X: What type of economy is Cameroon? >> Mixed
+X: Give one disadvantage of a market economy. >> Inequality / neglect of public goods
+Q: An economy where government plans everything is a | command economy | market economy | mixed economy | traditional economy
+@W 6
+C: Economic agents are decision-makers. Households own factors and consume goods. Firms combine factors to produce goods and services for profit. Government provides public goods, collects taxes and regulates. The circular flow shows households giving factors to firms and receiving income, which they spend on firms' goods.
+E: A worker earns wages from a brewery and spends them in the market.
+M: Households: consume, supply factors.
+M: Firms: produce for profit.
+M: Government: taxes, services, rules.
+X: Name the three economic agents. >> Households, firms, government
+X: What do households receive for supplying labour? >> Wages
+X: Give one role of government in the economy. >> Provide public goods / collect taxes / regulate
+Q: Units that produce goods for profit are | firms | households | consumers | taxes
+@W 7
+C: Factors of production are resources used to produce goods: land (natural resources), labour (human effort), capital (man-made aids like machines and buildings) and entrepreneurship (organising and taking risks). Capital is created by saving and investing.
+E: A bakery uses land (site), labour (bakers), capital (oven) and an entrepreneur (owner).
+M: Land, labour, capital, entrepreneur.
+M: Capital is man-made.
+M: Entrepreneur bears risk.
+X: Name the four factors of production. >> Land, labour, capital, entrepreneurship
+X: Classify a tractor. >> Capital
+X: What does an entrepreneur do? >> Organises other factors and bears risk
+Q: A machine is an example of | capital | land | labour | entrepreneurship
+@W 8
+C: Each factor earns a reward: land earns rent, labour earns wages/salaries, capital earns interest, the entrepreneur earns profit (the reward for risk). These rewards are incomes to households.
+E: A landlord in Bamenda receives rent; the shopkeeper's reward is profit.
+M: Land → rent.
+M: Labour → wages.
+M: Capital → interest; entrepreneur → profit.
+X: What is the reward for capital? >> Interest
+X: What is the reward for entrepreneurship? >> Profit
+X: What reward does a teacher earn? >> Salary/wages
+Q: The reward for land is | rent | interest | profit | wages
+@W 9
+C: Division of labour splits production into small tasks, each done by a different worker; specialisation means concentrating on one task, product or area. Advantages: increased output, skill, time saved, use of machines. Disadvantages: boredom, loss of craft skills, dependence and risk of unemployment. It is limited by the size of the market.
+E: In a tailoring workshop, one person cuts, another sews and another irons.
+M: Division of labour: split into tasks.
+M: Increases output and skill.
+M: Limited by size of market.
+X: Give one advantage of division of labour. >> Higher output / skill / time saved
+X: Give one disadvantage. >> Boredom / dependence / unemployment risk
+X: What limits division of labour? >> Size of the market
+Q: Concentrating on one task is | specialisation | barter | scarcity | saving
+@W 10
+C: Production is creating goods and services to satisfy wants. Primary production extracts natural resources (farming, fishing, mining). Secondary production manufactures or constructs (factories, building). Tertiary production provides services: commercial services (trade, banking, transport, insurance, advertising) and direct services (teachers, doctors).
+E: Cocoa farmer (primary) → chocolate factory (secondary) → shop and transport (tertiary).
+M: Primary: extract.
+M: Secondary: manufacture.
+M: Tertiary: services.
+X: Classify a timber logger. >> Primary
+X: Classify a bank. >> Tertiary
+X: Classify a brewery. >> Secondary
+Q: Teaching is | tertiary production | primary production | secondary production | extraction
+@W 11
+C: Scale of production is the size of output. Large-scale firms enjoy economies of scale – falling average cost as output rises – from bulk buying, specialised machines, cheaper finance and marketing. Too large a size causes diseconomies (management problems). Small firms survive by giving personal service, serving small markets and being flexible.
+E: A large brewery buys bottles in bulk at a lower price per unit.
+M: Economies of scale: lower average cost.
+M: Examples: bulk buying, finance, machines.
+M: Small firms: personal service, small markets.
+X: Define economies of scale. >> Cost advantages of producing on a large scale
+X: Give one example of an economy of scale. >> Bulk buying / cheaper loans
+X: Give one reason small firms survive. >> Personal service / small market
+Q: Falling average cost as output rises is | economies of scale | diseconomies of scale | inflation | opportunity cost
+@W 13
+C: Demand is the quantity of a good consumers are willing and able to buy at each price over a period. Effective demand needs money to back the desire. The law of demand: as price falls, quantity demanded rises (and vice versa). A demand curve slopes downward from left to right.
+E: When the price of bread falls from 250 to 200 FCFA, more loaves are bought.
+M: Demand: willing and able to buy.
+M: Price ↓ → quantity demanded ↑.
+M: Demand curve slopes downward.
+X: State the law of demand. >> As price falls, quantity demanded rises, other things equal
+X: What is effective demand? >> Desire backed by ability to pay
+X: Which way does a demand curve slope? >> Downward from left to right
+Q: When price rises, quantity demanded usually | falls | rises | stays the same | doubles
+@W 14
+C: Besides price, demand depends on: income, prices of related goods (substitutes and complements), tastes and fashion, population, expectations and advertising. A change in these shifts the whole demand curve (right = increase, left = decrease). A price change only causes movement along the curve.
+E: If the price of rice rises, demand for its substitute, couscous, increases.
+M: Income, tastes, related goods, population.
+M: Non-price factors shift the curve.
+M: Price change: movement along the curve.
+X: What happens to demand for tea if sugar (a complement) becomes dearer? >> It falls
+X: Give two determinants of demand. >> Income and tastes (also population, related prices)
+X: What causes a movement along the demand curve? >> A change in the good's own price
+Q: Goods used together, like cars and petrol, are | complements | substitutes | inferior goods | free goods
+@W 15
+C: Supply is the quantity producers are willing and able to offer for sale at each price over a period. The law of supply: as price rises, quantity supplied rises, because higher prices give more profit. A supply curve slopes upward from left to right.
+E: When the price of tomatoes rises, farmers bring more to market.
+M: Supply: willing and able to sell.
+M: Price ↑ → quantity supplied ↑.
+M: Supply curve slopes upward.
+X: State the law of supply. >> As price rises, quantity supplied rises, other things equal
+X: Why do sellers supply more at higher prices? >> More profit
+X: Which way does a supply curve slope? >> Upward from left to right
+Q: The supply curve slopes | upward | downward | horizontally only | vertically only
+@W 16
+C: Supply also depends on: cost of production (inputs, wages), technology, weather (for farm goods), prices of other goods, taxes and subsidies, number of firms. Lower costs, better technology and subsidies shift supply right; higher taxes and bad weather shift it left.
+E: A drought in the North reduces the supply of millet.
+M: Costs, technology, weather, taxes.
+M: Subsidy shifts supply right.
+M: Tax or bad weather shifts supply left.
+X: What happens to supply if fertiliser becomes cheaper? >> It increases (shifts right)
+X: How does a tax affect supply? >> It decreases (shifts left)
+X: Give one determinant of supply of cocoa. >> Weather / cost / technology
+Q: Better technology makes the supply curve shift | right | left | up only | nowhere
+@W 17
+C: Market equilibrium is where demand equals supply; the equilibrium price clears the market. Above it there is a surplus (excess supply) pushing price down; below it a shortage (excess demand) pushing price up. Shifts in demand or supply change the equilibrium.
+E: At 300 FCFA, 100 kg demanded and 100 kg supplied – equilibrium.
+M: Equilibrium: demand = supply.
+M: Above: surplus; below: shortage.
+M: Price adjusts to clear the market.
+X: What happens when price is above equilibrium? >> Surplus; price falls
+X: What happens when price is below equilibrium? >> Shortage; price rises
+X: If demand rises, what happens to equilibrium price? >> It rises
+Q: Excess demand creates a | shortage | surplus | equilibrium | subsidy
+@W 18
+C: Governments sometimes control prices. A maximum price (ceiling) is set below equilibrium to protect consumers – it causes shortages, queues and black markets. A minimum price (floor) is set above equilibrium to protect producers or workers (e.g. minimum wage) – it causes surpluses.
+E: Cameroon sets maximum prices for fuel at the pump.
+M: Ceiling: below equilibrium → shortage.
+M: Floor: above equilibrium → surplus.
+M: Black markets follow price ceilings.
+X: Why set a maximum price? >> To protect consumers / keep goods affordable
+X: What problem does a minimum price cause? >> Surplus
+X: Give an example of a price floor. >> Minimum wage
+Q: A price ceiling set below equilibrium causes a | shortage | surplus | equilibrium | tax
+@W 19
+C: Barter is the direct exchange of goods for goods. Its problems: need for a double coincidence of wants, no common measure of value, indivisibility of goods, difficulty of storing wealth and deferred payment. Money solved these problems. Qualities of good money: acceptable, durable, divisible, portable, homogeneous, scarce, hard to forge.
+E: A fisherman wanting yams must find a yam farmer who wants fish.
+M: Barter: goods for goods.
+M: Main problem: double coincidence of wants.
+M: Money: acceptable, durable, divisible, portable.
+X: What is double coincidence of wants? >> Each trader must want what the other has
+X: Give two qualities of good money. >> Durability and portability (also divisibility, acceptability)
+X: Give one problem of barter besides double coincidence. >> Indivisibility / no measure of value
+Q: Exchanging goods directly for goods is | barter | banking | credit | saving
+@W 20
+C: Functions of money: medium of exchange (used to buy and sell), unit of account/measure of value (prices), store of value (saving), standard of deferred payment (debts settled later). Inflation weakens money as a store of value.
+E: Saving 10 000 FCFA to use next month uses money as a store of value.
+M: Medium of exchange.
+M: Unit of account; store of value.
+M: Standard of deferred payment.
+X: Name the four functions of money. >> Medium of exchange, unit of account, store of value, standard of deferred payment
+X: Which function allows buying on credit? >> Standard of deferred payment
+X: How does inflation affect money? >> Reduces its value as a store of value
+Q: Using money to buy goods is its function as a | medium of exchange | store of value | unit of account | deferred payment
+@W 21
+C: Cameroon uses the CFA franc (Central African CFA franc, XAF), shared by the six CEMAC states and issued by the BEAC (Bank of Central African States), headquartered in Yaoundé. Functions of a central bank: issues currency, banker to government and commercial banks, lender of last resort, controls money supply and interest rates, manages foreign reserves. The CFA franc is pegged to the euro.
+E: 1 euro = 655.957 FCFA (fixed peg).
+M: BEAC: central bank, HQ Yaoundé.
+M: CFA franc shared by six CEMAC states.
+M: Pegged to the euro.
+X: What does BEAC stand for? >> Bank of Central African States
+X: Give two functions of a central bank. >> Issues currency; banker to government (also lender of last resort)
+X: To which currency is the CFA franc pegged? >> Euro
+Q: The central bank for Cameroon is the | BEAC | BCEAO | CDC | World Bank
+@W 22
+C: Commercial banks accept deposits (current accounts for daily payments, savings and fixed deposit accounts that earn interest), give loans and overdrafts, provide payment services (cheques, cards, transfers), keep valuables, and give financial advice. They earn profit from the difference between interest charged on loans and interest paid on deposits.
+E: Afriland First Bank and SCB Cameroun are commercial banks.
+M: Accept deposits; give loans.
+M: Current vs savings/fixed accounts.
+M: Profit from interest difference.
+X: Give two functions of commercial banks. >> Accept deposits and give loans
+X: Which account is best for daily payments? >> Current account
+X: How do banks make profit? >> Charge more interest on loans than they pay on deposits
+Q: Allowing a customer to withdraw more than they have is an | overdraft | deposit | dividend | tax
+@W 23
+C: Microfinance institutions (MFIs) give small loans and savings services to poor people and small businesses who cannot access banks, often in groups. Mobile money (MTN MoMo, Orange Money) lets people send, receive, save and pay using phones without a bank account, improving financial inclusion. Njangi (tontines) are traditional savings groups.
+E: A market woman takes a 100 000 FCFA microloan to expand her stall.
+M: Microfinance: small loans to the poor.
+M: Mobile money: phone payments.
+M: Njangi: traditional savings group.
+X: Give one advantage of mobile money. >> Quick transfers without a bank account
+X: Who benefits most from microfinance? >> Poor people and small businesses
+X: What is a njangi? >> A rotating savings group
+Q: MTN MoMo is an example of | mobile money | a central bank | a cooperative | barter
+@W 25
+C: A sole proprietorship is a business owned and controlled by one person (e.g. provision store, tailor). Advantages: easy to start, owner keeps all profit, quick decisions, personal contact. Disadvantages: unlimited liability (owner's property can be taken to pay debts), limited capital, no continuity at death, heavy workload.
+E: A woman running a small restaurant in Kumba is a sole trader.
+M: One owner.
+M: Unlimited liability.
+M: Easy to start; limited capital.
+X: Define unlimited liability. >> Owner's personal property can be used to pay business debts
+X: Give one advantage of a sole proprietorship. >> Easy to start / keeps all profit / quick decisions
+X: Give one disadvantage. >> Unlimited liability / limited capital
+Q: A business owned by one person is a | sole proprietorship | partnership | company | cooperative
+@W 26
+C: A partnership is owned by 2 to 20 people (usually) who share capital, work and profit. A partnership deed sets out capital, profit-sharing, duties and how disputes are settled. Advantages: more capital and skills, shared work. Disadvantages: unlimited liability for general partners, disagreements, ends on death or withdrawal of a partner.
+E: Two lawyers in Buea run a law firm as partners.
+M: 2–20 partners.
+M: Partnership deed sets terms.
+M: Usually unlimited liability.
+X: What is a partnership deed? >> A written agreement setting partnership terms
+X: Give one advantage of a partnership over a sole trader. >> More capital and skills
+X: Give one disadvantage of a partnership. >> Disagreements / unlimited liability
+Q: The document setting out partners' terms is the | partnership deed | memorandum | prospectus | invoice
+@W 27
+C: A limited company is owned by shareholders who buy shares; it is a separate legal entity and owners have limited liability (lose only what they invested). Private limited companies (SARL / Ltd) cannot sell shares to the public; public limited companies (SA / Plc) can. Directors manage; shareholders receive dividends.
+E: A brewery owned by thousands of shareholders is a public company.
+M: Owned by shareholders.
+M: Limited liability.
+M: Profit paid as dividends.
+X: What is limited liability? >> Owners lose only what they invested
+X: Distinguish a private and a public company. >> Public can sell shares to the public; private cannot
+X: What is a dividend? >> A share of profit paid to shareholders
+Q: Shareholders receive profit as | dividends | wages | rent | interest
+@W 28
+C: A cooperative is a business owned and run by its members for their common benefit, with one member one vote. Types: producer (e.g. coffee farmers marketing together), consumer, and credit cooperatives (credit unions). Profits are shared as dividends according to members' use. Problems: poor management, lack of capital, dishonest leaders.
+E: Coffee farmers in the North West sell through a cooperative union.
+M: Owned by members; one member one vote.
+M: Producer, consumer, credit cooperatives.
+M: Dividends by members' use.
+X: Give one advantage of a farmers' cooperative. >> Better prices / bulk buying / shared costs
+X: What voting rule do cooperatives use? >> One member, one vote
+X: Name one type of cooperative. >> Producer / consumer / credit
+Q: A credit union is a type of | cooperative | sole proprietorship | public enterprise | partnership
+@W 29
+C: Public enterprises are owned and controlled by the state, e.g. Camtel (telecoms), CDC (plantations), SNH (oil), Port Authority of Douala. Aims: provide essential services, control strategic industries, create jobs, avoid private monopoly. Problems: inefficiency, losses, corruption, political interference; some are privatised.
+E: ENEO, the electricity company, was previously the state-owned SONEL before privatisation.
+M: Owned by government.
+M: Aim: essential services and jobs.
+M: Problems: inefficiency, losses.
+X: Name two public enterprises in Cameroon. >> Camtel and CDC (also SNH)
+X: Give one reason for public enterprises. >> Provide essential services / control strategic sectors
+X: Give one problem of public enterprises. >> Inefficiency / corruption / losses
+Q: Camtel is a | public enterprise | sole proprietorship | partnership | cooperative
+@W 30
+C: Choosing a business form depends on: capital needed, risk and liability, size of market, control wanted, number of owners and legal formalities. Small, low-risk businesses suit sole proprietorship; professions suit partnerships; large, capital-intensive businesses suit companies; farmers with common interests suit cooperatives.
+E: A cement factory needing billions of FCFA should be a public company.
+M: Consider capital, risk, control.
+M: Small → sole trader; large → company.
+M: Shared interest → cooperative.
+X: Which form suits a small barber's shop? >> Sole proprietorship
+X: Why would a large factory become a company? >> Raise large capital with limited liability
+X: Give one factor in choosing a business form. >> Capital needed / liability / control
+Q: A business needing huge capital is best as a | public limited company | sole proprietorship | partnership | njangi
+@W 31
+C: Concepts review: scarcity, choice, opportunity cost, PPC, economic systems, factors of production and rewards, division of labour, types and scale of production, demand, supply, equilibrium, money, banks and business units. Learn definitions precisely and give examples.
+E: Define then illustrate: "Opportunity cost – e.g. forgoing a football for a textbook."
+M: Precise definitions earn marks.
+M: Add a local example.
+M: Link concepts together.
+X: Define scarcity. >> Limited resources compared with unlimited wants
+X: Name the reward for labour. >> Wages
+X: Give one function of money. >> Medium of exchange / store of value
+Q: The reward for capital is | interest | rent | wages | profit
+@W 32
+C: Diagrams review: draw PPCs, demand and supply curves, shifts and equilibrium. Label axes (price on vertical, quantity on horizontal), curves (D, S), equilibrium (Pe, Qe) and arrows for shifts. Explain each diagram in words.
+E: Increase in demand: D shifts to D1, price rises from Pe to P1, quantity from Qe to Q1.
+M: Price on vertical; quantity on horizontal.
+M: Label curves and equilibrium.
+M: Explain the diagram in words.
+X: Which axis shows price? >> Vertical (y-axis)
+X: What happens to price and quantity when supply increases? >> Price falls, quantity rises
+X: What label marks equilibrium? >> Pe and Qe (point E)
+Q: A rightward shift of demand raises | price and quantity | only quantity falls | price falls | nothing
+@W 33
+C: Data response: read tables and graphs carefully, quote figures with units, calculate changes and percentages, describe trends (rise, fall, fluctuate), then explain using economic theory.
+E: Price rose from 200 to 250 FCFA: change = 50; % change = 50/200 × 100 = 25%.
+M: Quote figures with units.
+M: % change = change ÷ original × 100.
+M: Describe the trend, then explain.
+X: Price rises from 400 to 500 FCFA. Find the % change. >> 25%
+X: Name three words to describe trends. >> Rise, fall, fluctuate
+X: Why use economic theory in data answers? >> To explain the reasons behind the data
+Q: A rise from 1 000 to 1 200 is a percentage increase of | 20% | 12% | 200% | 2%
+@W 34
+C: Project: carry out a local market price survey – choose goods (rice, tomatoes, oil), record prices at different markets or weeks, present in tables and graphs, explain differences using demand and supply, and present findings.
+E: Tomato prices are higher in the dry season because supply falls.
+M: Plan, collect, present, explain.
+M: Use tables and graphs.
+M: Link findings to demand and supply.
+X: Give one reason tomato prices rise in the dry season. >> Supply falls
+X: Name one way to present survey data. >> Table / line graph / bar chart
+X: Why compare several markets? >> To see price differences and causes
+Q: A price survey collects | prices of goods | only opinions | tax rates | bank interest only
+@W 35
+C: Year review: list strong and weak topics in basic concepts, production, demand and supply, money and banking, and business units. Set targets for Form 4 and practise definitions, diagrams and data questions.
+E: Weak in diagrams? Draw one demand-supply shift each day.
+M: Identify weak areas.
+M: Practise diagrams and definitions.
+M: Set targets.
+X: Give one topic to improve and how. >> Any topic with a plan
+X: State the law of supply. >> Price rises → quantity supplied rises
+X: Name one business unit with limited liability. >> Limited company
+Q: Regular practice of diagrams helps | exam performance | nothing | only teachers | forgetting
