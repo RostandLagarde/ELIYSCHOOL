@@ -264,8 +264,11 @@ private fun PathNode(
         else -> MaterialTheme.colorScheme.surfaceVariant
     }
     val iconTint = if (completed || current) Color.White else MaterialTheme.colorScheme.onSurface
-    val pulse = rememberInfiniteTransition(label = "node")
-    val scale by pulse.animateFloat(1f, if (current) 1.07f else 1f, infiniteRepeatable(tween(850, easing = FastOutSlowInEasing), RepeatMode.Reverse), label = "s")
+    // Only the next lesson pulses (an infinite animation on every node would waste battery)
+    val scale = if (current) {
+        val pulse = rememberInfiniteTransition(label = "node")
+        pulse.animateFloat(1f, 1.07f, infiniteRepeatable(tween(850, easing = FastOutSlowInEasing), RepeatMode.Reverse), label = "s").value
+    } else 1f
 
     Column(
         Modifier
