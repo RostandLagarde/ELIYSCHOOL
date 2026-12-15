@@ -1,0 +1,331 @@
+# Form 1 Literature in English
+@W 1
+C: Literature is imaginative writing or speech that expresses human experience artistically. The three main genres are prose (stories and novels), poetry (verse in lines and stanzas) and drama (plays written to be performed).
+E: A novel is prose; a praise song is poetry; a play staged on Culture Day is drama.
+M: Literature expresses human experience creatively.
+M: Genres: prose, poetry, drama.
+M: Oral literature is also literature.
+X: Name the three genres of literature. >> Prose, poetry, drama
+X: Which genre is written to be performed? >> Drama
+X: Give one importance of literature. >> It teaches moral lessons / entertains / preserves culture
+Q: A story written in sentences and paragraphs is | prose | poetry | drama | a chorus
+@W 2
+C: Oral literature is passed on by word of mouth: folktales, myths, legends, proverbs, riddles, songs and praise poems. It entertains, teaches morals, preserves history and builds wisdom.
+E: Proverb: "A single hand cannot tie a bundle" teaches cooperation.
+M: Oral literature: spoken, not written.
+M: Forms: folktales, proverbs, riddles, songs.
+M: It teaches morals and culture.
+X: Give three forms of oral literature. >> Folktales, proverbs, riddles
+X: Give one function of folktales. >> They teach moral lessons
+X: Explain the proverb "A single hand cannot tie a bundle". >> We need to work together
+Q: A short wise saying is a | proverb | novel | stanza | stage direction
+@W 3
+C: Reading for pleasure builds vocabulary, imagination and understanding. A book review gives the title, author, a short summary without spoiling the ending, your opinion with reasons and a recommendation.
+E: "I recommend this book to Form 1 students because the hero's courage is inspiring."
+M: Read widely and daily.
+M: Review: title, author, summary, opinion.
+M: Give reasons for your opinion.
+X: List four parts of a book review. >> Title/author, summary, opinion, recommendation
+X: Give two benefits of reading. >> Better vocabulary and imagination
+X: Why should a review not reveal the ending? >> To keep the reader interested
+Q: The person who writes a book is the | author | reader | narrator always | publisher
+@W 4
+C: Elements of a story: plot (sequence of events), setting (time and place), characters (people in the story), conflict (problem), theme (message) and point of view (who tells it).
+E: In a folktale, Tortoise (character) tricks the animals at a feast (plot) in the forest long ago (setting).
+M: Plot = what happens.
+M: Setting = where and when.
+M: Characters = people/animals in the story.
+X: Define setting. >> The time and place of a story
+X: What is plot? >> The sequence of events in a story
+X: Name the six elements of a story. >> Plot, setting, characters, conflict, theme, point of view
+Q: The time and place of a story is the | setting | plot | theme | climax
+@W 5
+C: Point of view is the perspective from which a story is told. First person: the narrator is a character ("I", "we"). Third person: the narrator is outside the story ("he", "she", "they"); omniscient narrators know all characters' thoughts.
+E: "I walked to Mile 17 market" — first person.
+M: First person uses "I".
+M: Third person uses "he/she/they".
+M: Omniscient narrator knows everything.
+X: Identify the point of view: "She opened the door slowly." >> Third person
+X: What is a narrator? >> The person who tells the story
+X: Give one advantage of first-person narration. >> We feel the narrator's thoughts directly
+Q: A story told with "I" is in the | first person | third person | second act | chorus
+@W 6
+C: The theme is the central idea or message of a literary work (e.g. greed, friendship, courage, justice). A moral is a lesson taught, common in folktales. Themes are shown through what characters do and what happens to them.
+E: In "The Tortoise and the Birds", Tortoise's greed leads to his fall — theme: greed.
+M: Theme = central idea.
+M: Moral = lesson.
+M: Support a theme with evidence from the text.
+X: Define theme. >> The central idea or message of a work
+X: Give three common themes. >> Greed, friendship, courage
+X: How do we find the theme? >> From the characters' actions and the outcome
+Q: The central idea of a story is its | theme | setting | rhyme | act
+@W 7
+C: A short story is a brief prose narrative with few characters and one main event. Plot structure: exposition (introduction), rising action, climax (turning point), falling action, resolution.
+E: In a story about a lost goat: exposition (boy herds goats), rising action (goat lost), climax (found at the river), resolution (returns home).
+M: Short story: brief, few characters.
+M: Climax = turning point.
+M: Resolution = how it ends.
+X: Define climax. >> The turning point or most exciting moment of a story
+X: List the five stages of plot. >> Exposition, rising action, climax, falling action, resolution
+X: How is a short story different from a novel? >> It is shorter with fewer characters and events
+Q: The turning point of a story is the | climax | exposition | setting | title
+@W 8
+C: Characterisation is how a writer presents characters: directly (telling us their traits) or indirectly (through their actions, speech, thoughts and others' reactions). A trait is a quality (brave, selfish). A motive is the reason for an action.
+E: "Ngwe shared his last fufu with the stranger" shows indirectly that he is generous.
+M: Direct: the writer tells us.
+M: Indirect: actions and speech show us.
+M: Motive = reason for action.
+X: Define characterisation. >> How a writer presents characters
+X: What trait does "She returned the lost wallet" show? >> Honesty
+X: What is a motive? >> The reason a character acts
+Q: Showing a character through actions is | indirect characterisation | direct characterisation | rhyme | setting
+@W 9
+C: Conflict is the struggle that drives a story. Internal conflict is within a character's mind; external conflict is with another person, society or nature.
+E: A girl deciding whether to tell the truth is internal conflict; a village fighting a flood is external.
+M: Conflict drives the plot.
+M: Internal: inside the mind.
+M: External: person, society, nature.
+X: Define conflict. >> The struggle or problem in a story
+X: Give an example of external conflict. >> Two neighbours quarrelling over land
+X: Is a boy's fear of failing internal or external? >> Internal
+Q: A struggle inside a character's mind is | internal conflict | external conflict | climax | setting
+@W 10
+C: Atmosphere (mood) is the feeling a passage creates in the reader: fearful, joyful, peaceful, tense. Writers create it with setting, descriptive words, sounds and weather.
+E: "Thunder rolled; the dark forest whispered" creates a fearful atmosphere.
+M: Atmosphere = feeling created.
+M: Built by setting and word choice.
+M: Quote words that create mood.
+X: Define atmosphere. >> The mood or feeling created in a passage
+X: What mood does "children laughed under the bright sun" create? >> Joyful/happy
+X: How do writers create atmosphere? >> Through setting, description and sounds
+Q: The feeling a passage creates is its | atmosphere | plot | rhyme scheme | title
+@W 11
+C: A literary response answers a question with a point, a quotation (evidence) and an explanation (PEE). Quotations are short and in quotation marks.
+E: Point: Tortoise is greedy. Evidence: "All of you". Explanation: he takes all the food meant for everyone.
+M: Point – Evidence – Explanation.
+M: Keep quotations short and accurate.
+M: Explain how the quote proves the point.
+X: What does PEE stand for? >> Point, Evidence, Explanation
+X: Why use quotations? >> To support your point with evidence
+X: How should quotations be written? >> Short, accurate, in quotation marks
+Q: Evidence in a literature answer is usually a | quotation | drawing | rhyme | title
+@W 13
+C: A poem is a piece of writing arranged in lines and stanzas, using rhythm, sound and imagery to express feelings and ideas concisely. A stanza is a group of lines; a verse is a line or stanza.
+E: A four-line stanza is a quatrain; a two-line stanza is a couplet.
+M: Poems are written in lines.
+M: Stanza = group of lines.
+M: Couplet = 2 lines; quatrain = 4 lines.
+X: Define a stanza. >> A group of lines in a poem
+X: How many lines in a quatrain? >> Four
+X: How is poetry different from prose? >> Written in lines with rhythm and imagery
+Q: A two-line stanza is a | couplet | quatrain | sonnet | paragraph
+@W 14
+C: Sound devices: rhyme (same end sounds: sun/fun), rhythm (beat), alliteration (repeated first consonant sounds: "big brown bird"), assonance (repeated vowel sounds), onomatopoeia (words that sound like their meaning: buzz, bang).
+E: "The drums drummed, boom, boom" uses alliteration and onomatopoeia.
+M: Rhyme: same end sounds.
+M: Alliteration: same first sounds.
+M: Onomatopoeia: sound words.
+X: Identify the device: "Peter picked purple plums." >> Alliteration
+X: Give two onomatopoeic words. >> Buzz and splash (bang, hiss)
+X: What is a rhyme scheme of "cat, hat, dog, log"? >> aabb
+Q: "The bees buzzed" uses | onomatopoeia | personification | simile | metaphor
+@W 15
+C: Imagery is language that appeals to the senses (sight, sound, smell, taste, touch). A simile compares using "like" or "as"; a metaphor compares directly by saying one thing is another.
+E: Simile: "Her voice was as sweet as honey." Metaphor: "The classroom was a zoo."
+M: Imagery appeals to the senses.
+M: Simile uses like/as.
+M: Metaphor says one thing is another.
+X: Identify: "He runs like a deer." >> Simile
+X: Identify: "Time is money." >> Metaphor
+X: What is imagery? >> Language that creates pictures through the senses
+Q: "As brave as a lion" is a | simile | metaphor | personification | rhyme
+@W 16
+C: Personification gives human qualities to non-human things. It is a type of figurative language (words used beyond their literal meaning) and makes writing vivid.
+E: "The wind whispered through the trees"; "The sun smiled on the farm."
+M: Personification: human qualities to objects.
+M: Figurative ≠ literal.
+M: It makes descriptions lively.
+X: Identify: "The angry sea swallowed the canoe." >> Personification
+X: Write one sentence using personification. >> The old house groaned in the storm
+X: What is figurative language? >> Words used with a non-literal meaning
+Q: "The trees danced in the wind" is | personification | simile | alliteration | rhyme
+@W 17
+C: African poetry draws on oral traditions (praise songs, dirges, lullabies) and themes such as nature, tradition, colonialism, identity and change. Poets include Bate Besong, Mbella Sonne Dipoko, Gabriel Okara, David Diop and Léopold Senghor.
+E: Diop's "Africa" celebrates the continent and mourns its suffering under colonial rule.
+M: African poetry uses oral forms and imagery.
+M: Themes: tradition, identity, colonialism.
+M: Know some Cameroonian poets.
+X: Name a Cameroonian poet. >> Bate Besong / Mbella Sonne Dipoko
+X: Give two common themes of African poetry. >> Tradition and colonialism (identity, nature)
+X: What is a dirge? >> A song or poem of mourning
+Q: A poem of mourning is a | dirge | lullaby | praise song | riddle
+@W 18
+C: Writing poems: choose a subject, use vivid imagery, sound devices and figurative language, arrange lines in stanzas, and revise to choose the best words. Poems can rhyme or be in free verse.
+E: A short poem about the rainy season using personification: "The clouds wept all night."
+M: Choose a clear subject.
+M: Use imagery and devices.
+M: Free verse need not rhyme.
+X: What is free verse? >> Poetry without regular rhyme or rhythm
+X: Give two devices to use in a poem. >> Simile and alliteration
+X: Why revise a poem? >> To improve word choice and rhythm
+Q: Poetry without a regular rhyme is | free verse | prose | drama | a proverb
+@W 19
+C: Drama is literature written to be performed. A play is divided into acts and scenes. It has dialogue (characters' speech), stage directions (instructions in brackets or italics about actions, setting and tone) and a cast list.
+E: (Enters slowly, holding a lantern) is a stage direction.
+M: Drama is for performance.
+M: Acts are divided into scenes.
+M: Stage directions guide actors.
+X: What are stage directions? >> Instructions about action, setting or tone
+X: What is dialogue? >> Conversation between characters
+X: What is a cast? >> The list of characters/actors in a play
+Q: A major division of a play is an | act | stanza | chapter | verse
+@W 20
+C: Reading a play script: read the cast list, follow the speaker names, read stage directions carefully, and imagine the action. Playwrights include Bole Butake, Victor Musinga and Wole Soyinka.
+E: Bole Butake's plays such as "Lake God" deal with Cameroonian society.
+M: Script = written text of a play.
+M: Read speaker names and directions.
+M: Know Cameroonian playwrights.
+X: Name a Cameroonian playwright. >> Bole Butake / Victor Musinga
+X: What is a script? >> The written text of a play
+X: Why read stage directions? >> To understand action and setting
+Q: A person who writes plays is a | playwright | poet | novelist | narrator
+@W 21
+C: In drama, character is revealed mainly through dialogue and action (there is usually no narrator), as well as what others say about them and stage directions.
+E: A character who shouts "Get out of my house!" and slams the door is shown as angry and harsh.
+M: Dialogue reveals character.
+M: Actions reveal character.
+M: Others' comments reveal character.
+X: How is character revealed in drama? >> Through dialogue and action
+X: What does a character's tone show? >> Their feelings/attitude
+X: Why is there usually no narrator in a play? >> The story is shown through performance
+Q: In drama, character is shown mainly through | dialogue and action | a narrator | footnotes | rhyme
+@W 22
+C: Performing a scene requires clear voice (projection), expression, gestures, facial expressions, movement on stage and teamwork. Actors face the audience and rehearse.
+E: An actor playing an old chief speaks slowly, walks with a stick and uses dignified gestures.
+M: Project your voice.
+M: Use gestures and facial expressions.
+M: Rehearse with your group.
+X: Define projection. >> Speaking loudly and clearly for the audience
+X: Give two non-verbal ways to act. >> Gestures and facial expressions
+X: Why rehearse? >> To remember lines and improve performance
+Q: Speaking clearly so the audience hears is | projection | whispering | narration | rhyme
+@W 23
+C: Writing a scene: create characters, a setting and a conflict, write dialogue with speaker names, add stage directions in brackets, and end with a resolution or cliffhanger.
+E: Scene: two friends argue about a borrowed phone; a teacher helps them resolve it.
+M: Name each speaker before their line.
+M: Put stage directions in brackets.
+M: Include a conflict.
+X: How are stage directions written? >> In brackets or italics
+X: What makes a scene interesting? >> Conflict
+X: Set out one line of dialogue in script form. >> AMINA: (angrily) Where is my phone?
+Q: In a script, the speaker's name comes | before the line | after the line | in the title | at the end
+@W 25
+C: A novel is a long prose narrative with many characters, events and chapters. Introducing a novel: study the title, cover, author, setting and opening chapter. Examples read in Cameroon: "The Old Man and the Medal" (Oyono), "Things Fall Apart" (Achebe).
+E: "Things Fall Apart" is set in an Igbo village, Umuofia, before and during colonial rule.
+M: Novel: long prose with chapters.
+M: Study title, author, setting.
+M: The opening introduces main characters.
+X: How is a novel different from a short story? >> Longer, with more characters and chapters
+X: Name an African novelist. >> Chinua Achebe / Ferdinand Oyono
+X: What can the title tell us? >> The theme or main subject
+Q: A novel is divided into | chapters | acts | stanzas | scenes only
+@W 26
+C: Plot development in a novel: exposition, rising action (complications), climax, falling action and resolution. Subplots are secondary stories. Writers use suspense and flashback.
+E: In "Things Fall Apart", Okonkwo's exile is part of the rising action leading to the climax.
+M: Rising action builds tension.
+M: Subplot = secondary story.
+M: Flashback goes back in time.
+X: What is a subplot? >> A secondary story in a novel
+X: Define flashback. >> A scene that goes back to earlier events
+X: What is suspense? >> A feeling of excitement about what will happen
+Q: Going back to earlier events is a | flashback | climax | resolution | rhyme
+@W 27
+C: The protagonist is the main character; the antagonist opposes the protagonist. Characters may be round (complex, change) or flat (simple, one trait). Study their traits, actions and growth.
+E: Okonkwo is the protagonist of "Things Fall Apart"; his pride is his key trait.
+M: Protagonist = main character.
+M: Antagonist = opponent.
+M: Round characters change; flat ones don't.
+X: Define protagonist. >> The main character
+X: Define antagonist. >> The character or force opposing the protagonist
+X: What is a round character? >> A complex character who changes
+Q: The main character is the | protagonist | antagonist | narrator always | author
+@W 28
+C: Themes in a novel are developed through events and characters. Find a theme, then support it with incidents and short quotations from different chapters.
+E: Theme of change: the arrival of missionaries divides Umuofia.
+M: Identify major themes.
+M: Support with incidents and quotes.
+M: Link themes to characters.
+X: How do you prove a theme? >> With incidents and quotations from the text
+X: Name two common themes in African novels. >> Tradition vs change, colonialism (pride, family)
+X: Can a novel have more than one theme? >> Yes
+Q: Themes are supported with | evidence from the text | guesses | the cover colour | page numbers only
+@W 29
+C: Language and style: diction (word choice), tone (writer's attitude), imagery, proverbs, dialogue, humour and irony (when the opposite of what is expected happens).
+E: Achebe uses Igbo proverbs: "Proverbs are the palm oil with which words are eaten."
+M: Diction = word choice.
+M: Tone = attitude.
+M: Irony = opposite of what is expected.
+X: Define diction. >> The writer's choice of words
+X: What is irony? >> When the opposite of what is expected happens
+X: Why do African writers use proverbs? >> To reflect culture and add wisdom
+Q: A writer's attitude to the subject is | tone | plot | setting | climax
+@W 30
+C: A novel review: introduce title, author and setting; summarise the plot briefly; discuss characters, themes and style; give your opinion with reasons and a recommendation.
+E: "The novel's vivid language and strong hero make it worth reading."
+M: Introduce, summarise, analyse, judge.
+M: Support opinions with examples.
+M: End with a recommendation.
+X: What should come first in a review? >> Title, author and brief introduction
+X: Give two things to discuss in a review. >> Characters and themes (style)
+X: Why give reasons for your opinion? >> To make the review convincing
+Q: A review ends with a | recommendation | stage direction | stanza | chapter list
+@W 31
+C: Prose review: elements of a story, point of view, characterisation, conflict, theme, setting and atmosphere, plot structure, and PEE answers.
+E: Exam question: "Describe the character of the protagonist with evidence."
+M: Use PEE in answers.
+M: Know plot stages.
+M: Know characterisation methods.
+X: Name the stages of plot. >> Exposition, rising action, climax, falling action, resolution
+X: What is the narrator in "I ran home"? >> First person
+X: What is an antagonist? >> A character opposing the main character
+Q: Indirect characterisation uses | actions and speech | the author telling us | rhyme | stage lights
+@W 32
+C: Unseen poetry: read twice, identify subject and speaker, note mood and tone, find devices (simile, metaphor, personification, alliteration), explain their effect, and state the theme.
+E: "The moon, a silver coin" — a metaphor showing the moon's brightness and value.
+M: Read the poem twice.
+M: Identify devices and their effect.
+M: State the theme and mood.
+X: What is the first step with an unseen poem? >> Read it carefully (twice)
+X: Identify: "The stars are diamonds." >> Metaphor
+X: Why explain the effect of a device? >> To show how it creates meaning
+Q: "Silver moon smiled" contains | personification | onomatopoeia | free verse | stage direction
+@W 33
+C: Drama review: features of drama (acts, scenes, dialogue, stage directions), how character is revealed, performance skills and writing a scene.
+E: Question: "How do stage directions help an actor?"
+M: Drama: dialogue + action.
+M: Stage directions guide performance.
+M: Character shown by speech and action.
+X: What are acts and scenes? >> Major and minor divisions of a play
+X: Give two performance skills. >> Voice projection and gestures
+X: Why do plays have stage directions? >> To guide actors on action and setting
+Q: Words in brackets telling actors what to do are | stage directions | dialogue | stanzas | footnotes
+@W 34
+C: Literature Day celebrates literature through recitations, drama sketches, storytelling, poetry readings and book displays. It builds confidence and love for literature.
+E: Students recite a praise poem, act a folktale and display book reviews.
+M: Perform with confidence.
+M: Choose a suitable text.
+M: Rehearse and cooperate.
+X: Give two activities for Literature Day. >> Recitation and drama sketch (storytelling)
+X: Give one benefit of performing. >> Builds confidence
+X: How should you prepare? >> Rehearse several times
+Q: Saying a poem aloud from memory is | recitation | narration | review | climax
+@W 35
+C: Year review: genres, oral literature, elements of prose, poetry and its devices, drama and performance, the novel, and writing responses with PEE.
+E: Self-check: Can you name and give examples of five literary devices?
+M: Revise definitions with examples.
+M: Practise PEE answers.
+M: Read one book in the holidays.
+X: Name three literary genres. >> Prose, poetry, drama
+X: Identify: "as cold as ice". >> Simile
+X: What is the climax? >> The turning point of a story
+Q: Giving human qualities to objects is | personification | simile | rhyme | alliteration

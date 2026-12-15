@@ -1,0 +1,331 @@
+# Form 1 History
+@W 1
+C: History is the study of past human events, based on evidence. It helps us understand the present, learn from mistakes, know our identity and appreciate other cultures. A historian collects and interprets evidence.
+E: Studying how Cameroon became independent helps us understand the country today.
+M: History = study of the past using evidence.
+M: It explains the present and builds identity.
+M: Historians interpret evidence.
+X: Define history. >> The study of past human events based on evidence
+X: Give two importances of history. >> Understand the present; learn from past mistakes
+X: Who is a historian? >> A person who studies and writes about the past
+Q: History is based on | evidence | guesswork | weather | magic
+@W 2
+C: Primary sources come from the time studied (letters, artefacts, photographs, eyewitness accounts). Secondary sources are written later using primary sources (textbooks, articles). An artefact is an object made by people.
+E: A German colonial letter from 1900 is primary; a 2020 textbook on colonial Cameroon is secondary.
+M: Primary: from the time (eyewitness).
+M: Secondary: written later.
+M: Artefacts are objects made by people.
+X: Give two primary sources. >> Letters and photographs (artefacts, diaries)
+X: Is a history textbook primary or secondary? >> Secondary
+X: Define an artefact. >> An object made and used by people in the past
+Q: An eyewitness account is a | primary source | secondary source | myth | map
+@W 3
+C: Chronology is arranging events in order of time. BC = Before Christ; AD = Anno Domini (in the year of our Lord). BC years count backwards. A decade = 10 years, a century = 100 years, a millennium = 1000 years. The 20th century = 1901–2000.
+E: 1960 (Cameroon's independence) is in the 20th century; 500 BC is earlier than 100 BC.
+M: BC counts backwards; AD forwards.
+M: Century = 100 years.
+M: 1960 is in the 20th century.
+X: Which century is the year 1884? >> The 19th century
+X: How many years from 200 BC to AD 300? >> 500 years
+X: Define chronology. >> Arranging events in time order
+Q: A period of 100 years is a | century | decade | millennium | generation
+@W 4
+C: Oral tradition is history passed down by word of mouth: stories, songs, proverbs, genealogies and praise poems, often kept by elders and griots. Strengths: preserves unwritten history. Weaknesses: can be exaggerated, forgotten or changed.
+E: Elders of a Grassfields chiefdom recite the list of past Fons and their deeds.
+M: Oral tradition = history by word of mouth.
+M: Kept by elders and griots.
+M: It may be exaggerated or changed.
+X: Define oral tradition. >> History passed on by word of mouth
+X: Give one advantage of oral tradition. >> It preserves history of people without writing
+X: Give one weakness of oral tradition. >> It can be exaggerated or forgotten
+Q: History passed by word of mouth is | oral tradition | archaeology | an archive | a textbook
+@W 5
+C: Archaeology studies the past by excavating (digging up) and analysing material remains: tools, pottery, bones, buildings. Dating methods such as carbon-14 tell their age.
+E: Excavations at Shum Laka rock shelter near Bamenda found stone tools and human remains thousands of years old.
+M: Archaeology = study of material remains.
+M: Excavation = careful digging.
+M: Carbon dating gives age.
+X: Define archaeology. >> The study of the past through material remains
+X: Name an archaeological site in Cameroon. >> Shum Laka (near Bamenda)
+X: Give two things archaeologists find. >> Tools and pottery (bones, beads)
+Q: Digging up remains of the past is | excavation | oral tradition | farming | carving
+@W 6
+C: Museums collect, preserve and display artefacts. Archives keep written records and documents. In Cameroon: the National Museum (Yaoundé), the Bamum Palace Museum (Foumban), the Buea and National Archives.
+E: The Foumban palace museum displays King Njoya's script and royal objects.
+M: Museums keep objects.
+M: Archives keep documents.
+M: Both preserve history for the future.
+X: Distinguish a museum and an archive. >> A museum keeps objects; an archive keeps documents
+X: Name a museum in Cameroon. >> National Museum Yaoundé / Foumban Palace Museum
+X: Why are archives important? >> They preserve written records for research
+Q: A place that keeps old documents is an | archive | museum of animals | market | library of novels
+@W 7
+C: Africa is the cradle of humankind. Fossils of early hominids (human-like beings) were found at Olduvai Gorge (Tanzania), in Ethiopia ("Lucy") and Chad ("Toumaï"). Humans spread from Africa to other continents.
+E: Louis and Mary Leakey found early tools and fossils at Olduvai Gorge.
+M: Africa is the cradle of humankind.
+M: Olduvai Gorge: famous fossil site.
+M: Toumaï (Chad) and Lucy (Ethiopia).
+X: Why is Africa called the cradle of mankind? >> The oldest human fossils were found there
+X: Name a site where early fossils were found. >> Olduvai Gorge
+X: What is a fossil? >> Remains of a living thing preserved in rock
+Q: The famous fossil site in Tanzania is | Olduvai Gorge | Shum Laka | Meroe | Axum
+@W 8
+C: The Stone Age is the period when people used stone tools. Early, Middle and Late Stone Age. People were hunter-gatherers: they hunted animals, gathered fruits and roots, lived in caves and moved from place to place.
+E: Hand axes made by chipping stones were used to cut meat and dig roots.
+M: Stone Age = use of stone tools.
+M: People were hunter-gatherers.
+M: They were nomadic and lived in caves.
+X: What is a hunter-gatherer? >> A person who lives by hunting and collecting wild food
+X: Name a Stone Age tool. >> Hand axe (scraper, spear point)
+X: Why did Stone Age people move often? >> To follow animals and find food
+Q: Stone Age people got food by | hunting and gathering | buying in markets | factories | irrigation
+@W 9
+C: The discovery of fire changed human life: cooking food, warmth, light, protection from wild animals, hardening tools, and gathering people together, which encouraged language and social life.
+E: Cooked meat is easier to chew and digest than raw meat.
+M: Fire: cooking, warmth, light.
+M: Fire protected from wild animals.
+M: Fire encouraged social life.
+X: Give three uses of fire to early man. >> Cooking, warmth, protection
+X: How was fire made? >> Rubbing sticks or striking stones
+X: How did fire improve health? >> Cooked food is safer and easier to digest
+Q: Fire helped early man to | cook food | build cars | write books | fly
+@W 10
+C: Agriculture began when people domesticated plants and animals (Neolithic Revolution). They settled in villages, produced surplus food, population grew, and crafts, trade and leadership developed.
+E: In Africa early farmers grew sorghum, millet and yams and kept cattle and goats.
+M: Domestication = taming plants and animals.
+M: Farming led to settled villages.
+M: Surplus food allowed crafts and trade.
+X: Define domestication. >> Taming wild plants and animals for human use
+X: Give two results of the start of farming. >> Settled life, population growth (surplus, trade)
+X: Name two crops first grown in Africa. >> Sorghum and millet (yams)
+Q: Farming made people | settle in villages | always nomadic | stop eating meat | live in caves
+@W 11
+C: The Iron Age began when people learned to smelt iron from ore. Iron tools (hoes, axes) improved farming and clearing forests; iron weapons strengthened armies. The Nok culture (Nigeria) was an early iron-working and terracotta culture.
+E: Iron hoes let Bantu farmers clear forests and grow more food.
+M: Smelting = extracting iron from ore.
+M: Iron improved farming and warfare.
+M: Nok culture: iron and terracotta.
+X: Define smelting. >> Heating ore to extract metal
+X: Give two uses of iron tools. >> Farming (hoes) and clearing forests (axes)
+X: Name an early iron-working culture. >> Nok culture
+Q: The Nok culture is known for | terracotta figures | pyramids | the Olympics | hieroglyphics
+@W 13
+C: The Baka (and other forest peoples such as the Bakola/Bagyeli) are among the earliest inhabitants of Cameroon's forests in the East and South. They traditionally hunt, gather and fish, have deep knowledge of plants, and live in huts of leaves.
+E: Baka hunters use nets and spears; women gather wild yams, honey and mushrooms.
+M: Baka: early forest inhabitants of Cameroon.
+M: Live by hunting, gathering and fishing.
+M: Expert knowledge of forest medicine.
+X: Where do the Baka live? >> In the forests of the East and South Regions
+X: Give two economic activities of the Baka. >> Hunting and gathering
+X: Give one problem forest peoples face today. >> Deforestation / loss of land
+Q: The Baka live mainly in the | forests of East and South | Sahel | coast only | highlands of Bamenda
+@W 14
+C: The Sao civilisation flourished around Lake Chad (about AD 500–1500) in the far north of Cameroon, Chad and Nigeria. The Sao built walled towns, made bronze and terracotta works, fished and farmed. They declined after attacks by the Kanem-Bornu empire. The Kotoko claim descent from them.
+E: Sao terracotta heads and bronze ornaments are displayed in museums.
+M: Sao lived around Lake Chad.
+M: Known for bronze, terracotta and walled towns.
+M: Declined after Kanem-Bornu attacks.
+X: Where did the Sao live? >> Around Lake Chad
+X: Give two achievements of the Sao. >> Bronze/terracotta art and walled towns
+X: Which group claims descent from the Sao? >> The Kotoko
+Q: The Sao civilisation was near | Lake Chad | Mount Cameroon | the Wouri estuary | Kribi
+@W 15
+C: The Bantu migrations were movements of Bantu-speaking peoples from the Cameroon–Nigeria border area across central, eastern and southern Africa over about 2000 years. Causes: population growth, need for land, wars, iron tools. They spread farming, iron working and Bantu languages.
+E: Languages like Duala, Swahili and Zulu are all Bantu languages.
+M: Bantu cradle: Cameroon–Nigeria border.
+M: Causes: population, land, wars.
+M: Spread iron, farming and languages.
+X: Where is the original home of the Bantu? >> The Cameroon–Nigeria border area
+X: Give two causes of the Bantu migrations. >> Population growth and search for land
+X: Give one result of the Bantu migrations. >> Spread of iron working / Bantu languages
+Q: The Bantu originated near the | Cameroon–Nigeria border | Nile delta | Sahara | Cape of Good Hope
+@W 16
+C: The Grassfields (Western Highlands) are home to peoples such as the Tikar, Bamileke, Bamum and the North West chiefdoms (Nso, Kom, Bafut, Bali). Many trace origins to Tikar migrations. They have centralised chiefdoms ruled by Fons, with secret societies and rich arts.
+E: The Bamum King Njoya created an alphabet (Shü-mom) around 1900.
+M: Grassfields peoples: Tikar, Bamileke, Bamum, Nso.
+M: Ruled by Fons/kings in chiefdoms.
+M: King Njoya invented the Bamum script.
+X: Name three Grassfields peoples. >> Bamileke, Bamum, Nso (Kom, Bafut)
+X: What title do many Grassfields rulers bear? >> Fon
+X: What did King Njoya invent? >> The Bamum script
+Q: King Njoya ruled the | Bamum | Duala | Fulani | Sao
+@W 17
+C: Coastal peoples include the Duala, Bakweri, Bakossi, Batanga and Bassa. The Duala were traders and middlemen between Europeans and the hinterland. The Bakweri live on the slopes of Mount Cameroon; their famous leader Kuva Likenye resisted the Germans.
+E: Duala kings like King Bell and King Akwa signed the 1884 treaty with Germany.
+M: Duala: coastal traders/middlemen.
+M: Bakweri: Mount Cameroon slopes.
+M: Coastal peoples met Europeans first.
+X: Name three coastal peoples. >> Duala, Bakweri, Batanga (Bassa)
+X: What was the main occupation of the Duala? >> Trade (middlemen)
+X: Who was Kuva Likenye? >> A Bakweri chief who resisted the Germans
+Q: The Duala were famous as | traders | herders | desert nomads | ironsmiths only
+@W 18
+C: The Fulani are pastoral cattle herders who moved into northern Cameroon from the west. In the early 1800s, under the jihad of Usman dan Fodio and Modibo Adama, they founded the Adamawa Emirate (capital Yola) and spread Islam. Lamidates include Ngaoundéré, Garoua and Maroua.
+E: Lamidos (rulers) in Ngaoundéré and Rey Bouba still play important roles today.
+M: Fulani: cattle herders, Muslims.
+M: Modibo Adama founded the Adamawa Emirate.
+M: Rulers are called Lamidos.
+X: Who founded the Adamawa Emirate? >> Modibo Adama
+X: What is the main occupation of the Fulani? >> Cattle herding
+X: What is a Fulani ruler called? >> Lamido
+Q: The Fulani spread | Islam | Christianity | Buddhism | Bantu languages
+@W 19
+C: Traditional political systems were centralised (chiefdoms, kingdoms with a Fon, Lamido or king, councils and secret societies like Kwifon) or decentralised/acephalous (village councils of elders, no single ruler, as among some forest peoples).
+E: In Nso, the Fon rules with the Kwifon regulatory society.
+M: Centralised: chief or king with councils.
+M: Acephalous: elders, no single ruler.
+M: Secret societies helped enforce laws.
+X: What is an acephalous society? >> A society without a central ruler
+X: Give an example of a regulatory society. >> Kwifon (Ngumba)
+X: Give one duty of a traditional ruler. >> Settling disputes / leading rituals
+Q: A society ruled by elders without a chief is | acephalous | centralised | an empire | a republic
+@W 20
+C: The traditional economy was based on farming, hunting, fishing, crafts (weaving, pottery, blacksmithing, carving) and trade. Early trade was by barter (goods for goods), later using cowries, iron bars and brass rods as money.
+E: Grassfields peoples traded palm oil and kola for salt and cloth.
+M: Activities: farming, crafts, trade.
+M: Barter = exchanging goods for goods.
+M: Cowries were used as money.
+X: Define barter trade. >> Exchanging goods for goods without money
+X: Give one disadvantage of barter. >> Hard to find someone who wants your goods (double coincidence of wants)
+X: Name two traditional crafts. >> Pottery and weaving (carving, blacksmithing)
+Q: Exchanging goods for goods is | barter | taxation | banking | credit
+@W 21
+C: Traditional religion: belief in a Supreme Being (creator), lesser gods and spirits, and ancestors who protect the living. Worship through sacrifices, libation, shrines and diviners. Religion guided morals and social life.
+E: Pouring palm wine on the ground (libation) to honour ancestors at ceremonies.
+M: Belief in a Supreme Being and ancestors.
+M: Worship at shrines with sacrifices.
+M: Religion guided morals.
+X: What is libation? >> Pouring a drink as an offering to ancestors or gods
+X: Who were diviners? >> People who consulted the spirits for guidance
+X: Why were ancestors respected? >> They were believed to protect the living
+Q: A place of traditional worship is a | shrine | mosque | parliament | market
+@W 22
+C: The family is the basic social unit. Kinship links people by blood or marriage. A lineage traces descent from a common ancestor; a clan is a group of lineages. Descent can be patrilineal (father's line) or matrilineal (mother's line).
+E: Among the Kom, inheritance was traditionally matrilineal.
+M: Kinship = blood or marriage ties.
+M: Lineage → clan.
+M: Patrilineal vs matrilineal.
+X: Define kinship. >> Relationship by blood or marriage
+X: What is a clan? >> A group of lineages sharing a common ancestor
+X: What is matrilineal descent? >> Tracing descent through the mother
+Q: Tracing descent through the father is | patrilineal | matrilineal | acephalous | barter
+@W 23
+C: Culture is the way of life of a people: language, dress, food, music, dance, beliefs. Festivals celebrate harvests, rulers and ancestors with masks, dances and music, e.g. Ngondo (Duala), Nguon (Bamum), Lela (Bali), Medumba (Bangangte).
+E: The Ngondo festival of the Sawa peoples is held on the Wouri river.
+M: Culture = way of life.
+M: Festivals unite people and preserve culture.
+M: Ngondo, Nguon, Lela are Cameroonian festivals.
+X: Define culture. >> The total way of life of a people
+X: Name two Cameroonian festivals. >> Ngondo and Nguon (Lela)
+X: Give one importance of festivals. >> They unite people / preserve traditions
+Q: The Ngondo festival belongs to the | Sawa (Duala) peoples | Fulani | Baka | Sao
+@W 25
+C: Ancient Egypt developed along the River Nile from about 3100 BC, when Menes united Upper and Lower Egypt. Rulers were pharaohs, regarded as gods. The Nile's floods gave fertile soil. Pyramids were built as royal tombs.
+E: The Great Pyramid of Giza was built for Pharaoh Khufu.
+M: Egypt grew along the Nile.
+M: Rulers were pharaohs.
+M: Pyramids were royal tombs.
+X: Why is Egypt called "the gift of the Nile"? >> The Nile provided water and fertile soil
+X: Who united Upper and Lower Egypt? >> Menes (Narmer)
+X: What were pyramids used for? >> Tombs for pharaohs
+Q: The rulers of ancient Egypt were | pharaohs | Fons | emperors of Rome | Lamidos
+@W 26
+C: Egyptian contributions: hieroglyphics (picture writing) on papyrus, a 365-day calendar, mathematics and geometry, medicine and mummification, architecture (pyramids, temples) and irrigation (shaduf).
+E: The Rosetta Stone helped scholars read hieroglyphics.
+M: Hieroglyphics on papyrus.
+M: 365-day calendar.
+M: Medicine, mummification, architecture.
+X: What are hieroglyphics? >> Egyptian picture writing
+X: Give two contributions of Egypt to civilisation. >> Calendar and writing (medicine, geometry)
+X: What is a shaduf? >> A device for lifting water for irrigation
+Q: Egyptian picture writing is | hieroglyphics | alphabet | cuneiform only | Braille
+@W 27
+C: Kush (Nubia), south of Egypt, had capitals at Napata and Meroe. Meroe was a great iron-working centre. Axum (Ethiopia) grew rich from Red Sea trade, minted coins, built tall stone stelae and adopted Christianity under King Ezana in the 4th century AD.
+E: Meroe was called "the Birmingham of Africa" because of its iron industry.
+M: Kush: capital Meroe, iron working.
+M: Axum: trade, coins, stelae.
+M: King Ezana made Axum Christian.
+X: Why was Meroe important? >> It was a great iron-working centre
+X: Name a king of Axum. >> Ezana
+X: What were the stelae of Axum? >> Tall carved stone monuments
+Q: Meroe was famous for | iron working | pyramids of Giza | democracy | the Olympics
+@W 28
+C: Ancient Greece (city-states like Athens and Sparta) gave the world democracy (Athens), philosophy (Socrates, Plato, Aristotle), the Olympic Games (776 BC), drama, mathematics (Pythagoras) and architecture.
+E: Citizens of Athens voted in an assembly — the first democracy.
+M: Athens: democracy; Sparta: military.
+M: Philosophers: Socrates, Plato, Aristotle.
+M: Olympic Games began in Greece.
+X: Define democracy. >> Government by the people
+X: Name two Greek philosophers. >> Socrates and Plato (Aristotle)
+X: When did the Olympic Games begin? >> 776 BC
+Q: Democracy began in | Athens | Rome | Egypt | Axum
+@W 29
+C: Ancient Rome grew from a city to a republic (elected senators and consuls) and then an empire under emperors (Augustus). Contributions: Roman law, roads, aqueducts, Latin language, calendar, architecture. The Western Empire fell in AD 476.
+E: Roman roads and aqueducts carried people and water across the empire.
+M: Rome: republic → empire.
+M: Contributions: law, roads, Latin.
+M: Western Empire fell in AD 476.
+X: Name two Roman contributions. >> Roman law and roads (Latin, aqueducts)
+X: Who was the first Roman emperor? >> Augustus
+X: When did the Western Roman Empire fall? >> AD 476
+Q: The language of the Romans was | Latin | Greek | Arabic | Bantu
+@W 30
+C: Comparing civilisations: all developed where food was plentiful, had organised government, religion, writing or records, trade and arts. Their legacies continue: calendars, laws, democracy, architecture, iron technology.
+E: Egypt and Kush both built pyramids; Greece and Rome both influenced modern government.
+M: Civilisations need food surplus and organisation.
+M: Each left a legacy.
+M: African civilisations were advanced.
+X: Give two features common to ancient civilisations. >> Organised government and religion (writing, trade)
+X: Name one legacy of Rome. >> Roman law / Latin
+X: Name one legacy of Egypt. >> Calendar / pyramids
+Q: A legacy is something | passed on to later generations | destroyed | forgotten | bought
+@W 31
+C: Timeline review: arrange key events in order — human origins in Africa, Stone Age, agriculture, Iron Age, Egypt (3100 BC), Greek Olympics (776 BC), Rome's fall (AD 476), Sao (AD 500–1500), Fulani jihad (1800s).
+E: A timeline places 3100 BC (Egypt) before 776 BC (Olympics) before AD 476 (fall of Rome).
+M: Older BC dates have bigger numbers.
+M: Draw timelines to scale.
+M: Know key dates.
+X: Which came first: the fall of Rome or the Olympic Games? >> The Olympic Games (776 BC)
+X: In which century did the Fulani jihad begin? >> 19th century (early 1800s)
+X: Put in order: Iron Age, Stone Age, agriculture. >> Stone Age, agriculture, Iron Age
+Q: 3100 BC is linked to | the unification of Egypt | the fall of Rome | the Olympics | the Sao
+@W 32
+C: Source work: identify the type of source (primary/secondary), who made it and when, its purpose, what it tells us, and its reliability (bias, exaggeration).
+E: A praise song about a Fon is useful but may exaggerate his victories.
+M: Ask: who, when, why.
+M: Check bias and reliability.
+M: Compare with other sources.
+X: Why might a source be biased? >> The author takes one side
+X: Give two questions to ask about a source. >> Who made it? When and why?
+X: How can you check a source's accuracy? >> Compare it with other sources
+Q: A one-sided source is | biased | primary | neutral | archaeological
+@W 33
+C: History essays: introduction (define terms, state main idea), body paragraphs (one point each, explained with evidence and examples), conclusion (summary or judgement). Use instruction words: describe, explain, compare.
+E: "Explain three causes of the Bantu migrations": one paragraph per cause with an example.
+M: Introduction, body, conclusion.
+M: One point per paragraph with evidence.
+M: Answer the instruction word.
+X: What does "explain" ask for? >> Reasons or causes with details
+X: What goes in an introduction? >> Definitions and the main idea
+X: How many points per paragraph? >> One
+Q: A history essay ends with a | conclusion | title page | bibliography only | map
+@W 34
+C: A local history project investigates the history of your village, chiefdom, school or festival using oral interviews, objects, photos and documents, and presents the findings clearly.
+E: Interviewing elders about the founding of a quarter and the origin of its name.
+M: Use oral and written sources.
+M: Record who, when and where.
+M: Present clearly with evidence.
+X: Suggest a local history project topic. >> History of my village/school/chiefdom
+X: Give two sources for a local history project. >> Interviews with elders and old photos
+X: Why record the name of the person interviewed? >> To show the source of information
+Q: Interviewing elders is using | oral sources | archaeology | archives only | maps
+@W 35
+C: Year review: meaning and sources of history, chronology, prehistory (Stone Age, fire, farming, Iron Age), peoples of Cameroon (Baka, Sao, Bantu, Grassfields, coastal, Fulani), traditional society and ancient civilisations (Egypt, Kush, Axum, Greece, Rome).
+E: Self-check: Can you name Cameroon's peoples and one fact about each?
+M: Revise key dates.
+M: Revise peoples of Cameroon.
+M: Revise ancient civilisations' contributions.
+X: Name the founder of the Adamawa Emirate. >> Modibo Adama
+X: Name two sources of history. >> Oral tradition and archaeology
+X: Give one contribution of ancient Greece. >> Democracy / Olympic Games
+Q: Pyramids are linked to | Egypt | Greece | Sao | Baka

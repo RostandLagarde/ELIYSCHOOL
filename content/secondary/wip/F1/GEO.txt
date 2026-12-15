@@ -1,0 +1,331 @@
+# Form 1 Geography
+@W 1
+C: Geography is the study of the Earth's surface, its people and how they interact with the environment. Physical geography studies landforms, climate, rivers and vegetation; human geography studies population, settlements and economic activities.
+E: Studying Mount Cameroon's rocks is physical geography; studying why people farm on its slopes is human geography.
+M: Geography = study of the Earth and its people.
+M: Physical geography: natural features.
+M: Human geography: people and their activities.
+X: Define geography. >> The study of the Earth's surface, people and environment
+X: Give two branches of geography. >> Physical and human geography
+X: Is the study of towns physical or human geography? >> Human geography
+Q: The study of landforms and climate is | physical geography | human geography | history | economics
+@W 2
+C: The Earth is one of eight planets in the solar system, orbiting the Sun. Order: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune. The Earth is the third planet and the only one known to support life. The Moon is its natural satellite.
+E: Mnemonic: "My Very Educated Mother Just Served Us Nuts."
+M: Eight planets orbit the Sun.
+M: Earth is the third planet from the Sun.
+M: The Moon is Earth's satellite.
+X: Name the planet closest to the Sun. >> Mercury
+X: Which is the largest planet? >> Jupiter
+X: Why can the Earth support life? >> It has water, air and a suitable temperature
+Q: Earth is the ___ planet from the Sun | third | first | fifth | eighth
+@W 3
+C: The Earth is a sphere (slightly flattened at the poles, an oblate spheroid). Its circumference at the equator is about 40 000 km. Evidence: ships disappear hull first, circular shadow in lunar eclipses, photos from space, circumnavigation.
+E: A ship sailing away from Douala port disappears bottom first, showing the Earth's curve.
+M: The Earth is spherical.
+M: Equatorial circumference ≈ 40 000 km.
+M: Evidence: ships, eclipses, satellite photos.
+X: Give two proofs that the Earth is round. >> Ship hull disappears first; round shadow in lunar eclipse
+X: What is the circumference of the Earth? >> About 40 000 km
+X: What shape is the Earth exactly? >> Oblate spheroid (flattened at the poles)
+Q: A proof that the Earth is round is | photos from space | flat rivers | tall trees | rainfall
+@W 4
+C: Rotation: the Earth spins on its axis from west to east once every 24 hours, causing day and night and the sun's apparent movement. Revolution: the Earth moves round the Sun in 365¼ days, causing seasons (with the tilted axis) and leap years.
+E: The sun rises in the east over Bamenda because the Earth rotates west to east.
+M: Rotation = 24 hours → day and night.
+M: Revolution = 365¼ days → seasons, leap year.
+M: Earth's axis is tilted at 23½°.
+X: What causes day and night? >> The rotation of the Earth
+X: How long does one revolution take? >> 365¼ days
+X: Why do we have a leap year? >> The extra ¼ day adds up to one day every 4 years
+Q: Day and night are caused by | rotation | revolution | the Moon | rainfall
+@W 5
+C: Lines of latitude run east–west and measure distance north or south of the equator (0° to 90°). Lines of longitude (meridians) run north–south and measure distance east or west of the Prime (Greenwich) Meridian (0° to 180°).
+E: Yaoundé is at about 4°N, 11.5°E.
+M: Latitude: N/S of the equator (0°–90°).
+M: Longitude: E/W of Greenwich (0°–180°).
+M: Equator 0° latitude; Greenwich 0° longitude.
+X: What is the latitude of the equator? >> 0°
+X: What do lines of longitude measure? >> Distance east or west of the Prime Meridian
+X: Name two important lines of latitude. >> Tropic of Cancer and Tropic of Capricorn
+Q: The Prime Meridian passes through | Greenwich | Yaoundé | the North Pole only | the equator only
+@W 6
+C: The Earth turns 360° in 24 hours, so 15° = 1 hour (1° = 4 minutes). Places east of Greenwich are ahead in time; places west are behind. GMT is time at Greenwich. Cameroon uses GMT + 1.
+E: When it is 12 noon at Greenwich, a place at 45°E has 12 + 3 = 3 p.m.
+M: 15° of longitude = 1 hour.
+M: East gains (+), west loses (−).
+M: Cameroon time = GMT + 1.
+X: It is 10 a.m. at Greenwich. What time is it at 30°E? >> 12 noon
+X: How many minutes for 1° of longitude? >> 4 minutes
+X: It is 2 p.m. at 0°. What is the time at 60°W? >> 10 a.m.
+Q: 15° of longitude equals | 1 hour | 4 hours | 15 minutes | 1 day
+@W 7
+C: A map is a representation of part or all of the Earth's surface on a flat surface, drawn to scale. Essentials: title, key (legend), scale, north direction, frame and grid.
+E: A map of Cameroon shows regions, a key for roads and rivers, a scale bar and a north arrow.
+M: Map = Earth's surface drawn to scale.
+M: Essentials: title, key, scale, north arrow.
+M: Types: topographical, atlas, sketch maps.
+X: Define a map. >> A scaled drawing of part of the Earth's surface on a flat surface
+X: List four essentials of a map. >> Title, key, scale, north arrow
+X: What is the function of a key? >> It explains the symbols used
+Q: The part of a map that explains symbols is the | key | scale | title | frame
+@W 8
+C: Direction is found with a compass. The 4 cardinal points are N, E, S, W; with intermediate points there are 8 (NE, SE, SW, NW) and 16. A bearing is an angle measured clockwise from north (000°–360°).
+E: Due east is a bearing of 090°; south-west is 225°.
+M: Cardinal points: N, E, S, W.
+M: Bearings measured clockwise from north.
+M: Bearings use three figures (e.g. 045°).
+X: What is the bearing of due south? >> 180°
+X: Give the bearing of north-east. >> 045°
+X: Which direction is opposite north-west? >> South-east
+Q: A bearing of 270° is | west | east | north | south
+@W 9
+C: Scale shows the relationship between map distance and ground distance. Forms: statement (1 cm represents 1 km), representative fraction (1:100 000) and linear scale (bar). Measure distance and convert with the scale.
+E: On a 1:50 000 map, 4 cm = 4 × 50 000 cm = 200 000 cm = 2 km.
+M: Scale = map distance : ground distance.
+M: Types: statement, RF, linear.
+M: 100 000 cm = 1 km.
+X: Convert 1:100 000 to a statement scale. >> 1 cm represents 1 km
+X: On a 1:50 000 map, 6 cm = ? km >> 3 km
+X: Name three ways of showing scale. >> Statement, representative fraction, linear scale
+Q: 1:100 000 means 1 cm represents | 1 km | 10 km | 100 m | 100 km
+@W 10
+C: Conventional signs are agreed symbols used on maps: roads (red lines), rivers (blue), forests (green), churches (cross), schools, hospitals, contour lines (brown). They are explained in the key.
+E: A blue line marks a river; a cross on a building marks a church.
+M: Conventional signs are standard map symbols.
+M: Colours: blue water, green vegetation, brown relief.
+M: Always check the key.
+X: What colour shows water on maps? >> Blue
+X: Why are conventional signs used? >> They save space and are understood by all
+X: What do brown lines usually show? >> Contours (relief/height)
+Q: On maps, forests are usually shown in | green | blue | red | black
+@W 11
+C: A sketch map is a simple, rough map drawn from memory or observation, not exactly to scale, showing main features and landmarks. A plan is a detailed drawing of a small area such as a classroom or compound.
+E: A sketch map from home to school showing the road, a church, a market and the school gate.
+M: Sketch map: simple, not exactly to scale.
+M: Show landmarks and a key.
+M: Plan = scaled drawing of a small area.
+X: Define a sketch map. >> A rough map showing main features, not exactly to scale
+X: Give two landmarks to include on a route sketch. >> Church and market (bridge, hospital)
+X: What is a plan? >> A detailed drawing of a small area seen from above
+Q: A drawing of a classroom from above is a | plan | globe | sketch of a hill | photograph
+@W 13
+C: The Earth has three layers: crust (thin outer layer, continental and oceanic), mantle (hot semi-molten rock, magma) and core (outer liquid, inner solid, iron and nickel, very hot).
+E: Magma from the mantle reaches the surface at volcanoes like Mount Cameroon.
+M: Layers: crust, mantle, core.
+M: Crust is the thinnest layer.
+M: Core is mainly iron and nickel.
+X: Name the three layers of the Earth. >> Crust, mantle, core
+X: Which layer do we live on? >> The crust
+X: What is the core made of? >> Iron and nickel
+Q: The thinnest layer of the Earth is the | crust | mantle | outer core | inner core
+@W 14
+C: Rocks: igneous (from cooled magma, e.g. granite, basalt), sedimentary (layers of deposited material, e.g. sandstone, limestone, clay), metamorphic (changed by heat and pressure, e.g. marble from limestone, slate from shale).
+E: Basalt around Buea is igneous; limestone near Figuil is sedimentary.
+M: Igneous: cooled magma (granite, basalt).
+M: Sedimentary: layers (sandstone, limestone).
+M: Metamorphic: changed by heat/pressure (marble).
+X: Name the three types of rocks. >> Igneous, sedimentary, metamorphic
+X: How is metamorphic rock formed? >> Existing rock changed by heat and pressure
+X: Give one use of rocks. >> Building / making cement / road construction
+Q: Granite is a(n) | igneous rock | sedimentary rock | metamorphic rock | soil
+@W 15
+C: Major landforms: mountains (high, steep), plateaux (high, flat tops), plains (low, flat land), valleys and hills. Cameroon has the Adamawa Plateau, the Bamenda Highlands, the coastal plain and the Benue plain.
+E: Ngaoundéré is on the Adamawa Plateau; Douala is on the coastal plain.
+M: Mountain: high and steep.
+M: Plateau: high, flat-topped.
+M: Plain: low, flat land.
+X: Distinguish a plateau and a plain. >> A plateau is high and flat; a plain is low and flat
+X: Name a plateau in Cameroon. >> Adamawa Plateau
+X: Give one use of plains. >> Farming / settlement / transport
+Q: Douala lies on a | coastal plain | plateau | mountain | volcano crater
+@W 16
+C: Weathering is the breakdown of rocks in place: physical (temperature changes, frost, plant roots), chemical (rain water dissolving rocks) and biological. Erosion is the removal of the broken material by water, wind or ice.
+E: Heavy rain on bare slopes in the Western Highlands washes away soil (erosion).
+M: Weathering = breaking rocks in place.
+M: Erosion = moving the material away.
+M: Agents of erosion: water, wind, ice.
+X: Distinguish weathering and erosion. >> Weathering breaks rocks in place; erosion carries them away
+X: Give two agents of erosion. >> Running water and wind
+X: How can plant roots cause weathering? >> They grow into cracks and split rocks
+Q: The removal of broken rock by water is | erosion | weathering | deposition only | folding
+@W 17
+C: A river starts at its source, flows through a course (upper, middle, lower) and ends at its mouth (in a sea, lake or another river). Tributaries join the main river; the land drained is the basin. Main rivers of Cameroon: Sanaga, Wouri, Nyong, Benue, Logone.
+E: The Sanaga, Cameroon's longest river, rises on the Adamawa Plateau and enters the Atlantic.
+M: Source → course → mouth.
+M: Tributary = smaller river joining the main one.
+M: Sanaga is Cameroon's longest river.
+X: Define a tributary. >> A smaller river that joins a main river
+X: Name Cameroon's longest river. >> The Sanaga
+X: What is a river basin? >> The area drained by a river and its tributaries
+Q: The end of a river is its | mouth | source | tributary | basin
+@W 18
+C: Mount Cameroon (about 4 095 m) near Buea is the highest mountain in West and Central Africa and an active volcano. Recent eruptions: 1982, 1999 and 2000. Volcanic soils are fertile, supporting tea, bananas and other crops.
+E: The 1999 eruption sent lava flows towards the sea near Bakingili.
+M: Mount Cameroon ≈ 4 095 m, active volcano.
+M: Eruptions: 1982, 1999, 2000.
+M: Volcanic soil is very fertile.
+X: What is the height of Mount Cameroon? >> About 4 095 m
+X: Give one advantage of the volcano. >> Fertile soils / tourism
+X: Give one danger of the volcano. >> Lava destroys property / earth tremors
+Q: Mount Cameroon is near | Buea | Maroua | Bertoua | Ebolowa
+@W 19
+C: Weather is the condition of the atmosphere at a place at a particular time. Climate is the average weather of a place over a long period (about 30 years). Elements: temperature, rainfall, humidity, wind, sunshine, air pressure, cloud cover.
+E: "It is raining in Bamenda today" is weather; "Bamenda has a long rainy season" is climate.
+M: Weather = short term.
+M: Climate = average over about 30 years.
+M: Elements: temperature, rainfall, wind, humidity, pressure.
+X: Distinguish weather and climate. >> Weather is short-term; climate is the long-term average
+X: Name four elements of weather. >> Temperature, rainfall, wind, humidity
+X: How long is climate averaged over? >> About 30 years
+Q: The average weather over 30 years is | climate | weather | humidity | a forecast
+@W 20
+C: Weather instruments: rain gauge (rainfall, mm), thermometer and six's (max–min) thermometer (temperature), wind vane (direction), anemometer (speed), barometer (pressure), hygrometer (humidity), sunshine recorder. They are kept in a Stevenson screen and a weather station.
+E: A school weather station has a rain gauge in an open place and thermometers in a Stevenson screen.
+M: Rain gauge: rainfall.
+M: Wind vane: direction; anemometer: speed.
+M: Barometer: pressure; hygrometer: humidity.
+X: Which instrument measures wind speed? >> Anemometer
+X: Why is a Stevenson screen painted white? >> To reflect the sun's rays
+X: In which unit is rainfall measured? >> Millimetres (mm)
+Q: A wind vane shows wind | direction | speed | pressure | humidity
+@W 21
+C: Weather data are recorded daily at the same time. Calculations: mean temperature = (max + min) ÷ 2; temperature range = max − min; total annual rainfall = sum of monthly totals. Data are shown in climate graphs (bars for rain, line for temperature).
+E: Max 31 °C, min 21 °C: mean = 26 °C, range = 10 °C.
+M: Mean = (max + min) ÷ 2.
+M: Range = max − min.
+M: Climate graph: rainfall bars, temperature line.
+X: Max 30 °C, min 18 °C. Find the range. >> 12 °C
+X: Max 28 °C, min 20 °C. Find the mean. >> 24 °C
+X: How is rainfall shown on a climate graph? >> By bars
+Q: Temperature range = | max − min | max + min | max × min | min ÷ max
+@W 22
+C: Cameroon's climate types: equatorial in the south (hot, wet all year, two rainy seasons), tropical (Sudan) in the centre/north (one rainy and one dry season), Sahel in the far north (hot, very dry), mountain climate in the highlands (cooler). Debundscha is one of the wettest places on Earth.
+E: Kribi (equatorial) gets rain most months; Maroua (Sahel) has a long dry season with the Harmattan.
+M: South: equatorial; centre-north: tropical.
+M: Far north: Sahel (dry).
+M: Highlands are cooler.
+X: Name the climate of the South Region. >> Equatorial
+X: What is the Harmattan? >> A dry, dusty wind from the Sahara (Nov–Feb)
+X: Why is Bamenda cooler than Douala? >> Higher altitude
+Q: The far north of Cameroon has a | Sahel climate | equatorial climate | mountain climate | cold climate
+@W 23
+C: Vegetation follows climate: equatorial rainforest in the south and east (tall evergreen trees, mahogany, iroko); mangroves on the coast (Rio del Rey, Douala); savanna (grassland with scattered trees) in the centre and north; Sahel/steppe in the far north; montane grassland in the highlands.
+E: The Dja Reserve protects rainforest; mangroves line the Wouri estuary.
+M: Rainforest in the south and east.
+M: Mangroves along the coast.
+M: Savanna in the centre and north.
+X: Name three vegetation zones of Cameroon. >> Rainforest, savanna, mangrove (Sahel, montane)
+X: Give one tree found in the rainforest. >> Mahogany / iroko / sapele
+X: Where are mangroves found? >> Along the coast and estuaries
+Q: Grassland with scattered trees is | savanna | rainforest | mangrove | desert
+@W 25
+C: The local area is the place around the school or home. Study it by observing settlements, land use (farms, houses, markets, roads), landmarks and relief, then draw a sketch map and describe it.
+E: Around a school: a main road, a market, farms of maize and cassava, a church and a stream.
+M: Local area: around home/school.
+M: Observe land use and landmarks.
+M: Present findings with a sketch map.
+X: Give three land uses in a local area. >> Housing, farming, trading
+X: What is a landmark? >> A feature easily recognised
+X: How can you record observations? >> Notes, sketches, photographs
+Q: Using land for farms and houses is called | land use | relief | climate | scale
+@W 26
+C: Population is the number of people living in an area. A census counts them. Population density = population ÷ area (people per km²). Densely populated areas: Western Highlands, Littoral; sparsely: East Region.
+E: A region with 1 000 000 people on 20 000 km² has a density of 50 people/km².
+M: Census = official count of people.
+M: Density = population ÷ area.
+M: High density: Western Highlands; low: East.
+X: Define population density. >> The number of people per square kilometre
+X: 600 000 people on 12 000 km². Find density. >> 50 people/km²
+X: Give two reasons for high density. >> Fertile soil, good climate (jobs, transport)
+Q: A count of the whole population is a | census | survey of rocks | map | budget
+@W 27
+C: A settlement is a place where people live. Types: hamlet, village, town, city. Patterns: nucleated (clustered), dispersed (scattered), linear (along a road or river). Rural settlements depend on farming; urban settlements on industry, trade and services.
+E: Houses built along the Douala–Yaoundé road form a linear settlement.
+M: Hamlet < village < town < city.
+M: Patterns: nucleated, dispersed, linear.
+M: Rural vs urban.
+X: Name three settlement patterns. >> Nucleated, dispersed, linear
+X: Give one factor that attracts settlement. >> Water supply / fertile soil / roads
+X: Distinguish rural and urban. >> Rural: countryside, farming; urban: towns, industry and services
+Q: Houses built along a road form a | linear settlement | dispersed settlement | nucleated village | city
+@W 28
+C: Occupations are what people do for a living. Primary: farming, fishing, mining, lumbering. Secondary: manufacturing. Tertiary: trading, transport, teaching, health. In Cameroon farming employs most people.
+E: Fishermen in Limbe (primary), workers at a brewery (secondary), traders in Mokolo market (tertiary).
+M: Primary: from nature.
+M: Secondary: manufacturing.
+M: Tertiary: services.
+X: Classify fishing. >> Primary
+X: Classify teaching. >> Tertiary (service)
+X: Give two cash crops in Cameroon. >> Cocoa and coffee (cotton, bananas)
+Q: Making soap in a factory is a | secondary activity | primary activity | tertiary activity | hobby
+@W 29
+C: Transport moves people and goods by road, rail, water, air and pipeline. Cameroon has the Camrail line (Douala–Yaoundé–Ngaoundéré), ports at Douala and Kribi, and airports at Douala, Yaoundé-Nsimalen and Garoua.
+E: Goods imported through Douala port go north by rail to Ngaoundéré, then by road to Chad.
+M: Modes: road, rail, water, air, pipeline.
+M: Main ports: Douala and Kribi.
+M: Railway: Douala–Ngaoundéré.
+X: Name two seaports in Cameroon. >> Douala and Kribi
+X: Give one advantage of rail transport. >> Carries heavy goods cheaply
+X: Give one problem of road transport in Cameroon. >> Poor roads / accidents
+Q: The deep-sea port in the South Region is | Kribi | Garoua | Bafoussam | Bamenda
+@W 30
+C: Environmental problems: deforestation (cutting forests), soil erosion, pollution (air, water, land, noise), desertification in the north, overgrazing and bush fires. Solutions: afforestation, contour farming, waste management, laws and education.
+E: Planting trees in the far north (Green Sahel project) fights desertification.
+M: Problems: deforestation, erosion, pollution.
+M: Desertification threatens the north.
+M: Solutions: tree planting, good farming, laws.
+X: Define deforestation. >> The large-scale cutting down of forests
+X: Give two causes of soil erosion. >> Deforestation, overgrazing (bush fires)
+X: Suggest two ways to protect the environment. >> Plant trees, manage waste
+Q: Planting trees to replace cut forests is | afforestation | deforestation | erosion | pollution
+@W 31
+C: Map work review: map essentials, scale and distance, direction and bearings, conventional signs, latitude and longitude, time calculations and sketch maps.
+E: On a 1:50 000 map, 7 cm = 3.5 km; a bearing of 135° is south-east.
+M: Scale conversions.
+M: Bearings from north, clockwise.
+M: 15° = 1 hour.
+X: 1:25 000 map, 8 cm = ? km >> 2 km
+X: What is the bearing of south-west? >> 225°
+X: At 0° it is 8 a.m. What time at 45°E? >> 11 a.m.
+Q: A bearing of 135° is | south-east | north-east | south-west | north-west
+@W 32
+C: Physical geography review: the solar system, Earth movements, structure of the Earth, rocks, landforms, weathering and erosion, rivers, Mount Cameroon, weather, climate and vegetation of Cameroon.
+E: Linking ideas: Mount Cameroon (igneous rock, volcano) → fertile soils → cash crops.
+M: Rotation vs revolution.
+M: Three rock types.
+M: Climate and vegetation zones of Cameroon.
+X: What causes seasons? >> Revolution and the tilt of the Earth's axis
+X: Give an example of a sedimentary rock. >> Sandstone / limestone
+X: Which vegetation grows in the equatorial south? >> Tropical rainforest
+Q: Rainforest is linked to | equatorial climate | Sahel climate | desert climate | cold climate
+@W 33
+C: Human geography review: local area study, population and density, settlements and their patterns, occupations (primary, secondary, tertiary), transport and environmental problems.
+E: A question: explain why the Western Highlands are densely populated (fertile soil, cool climate, history).
+M: Density = population ÷ area.
+M: Three settlement patterns.
+M: Three sectors of occupation.
+X: Give the formula for population density. >> Population ÷ area
+X: Classify trading. >> Tertiary
+X: Name one environmental problem in the far north. >> Desertification
+Q: Mining is a | primary activity | secondary activity | tertiary activity | service
+@W 34
+C: Fieldwork is studying geography outside the classroom. Steps: aim, preparation, data collection (observation, interviews, measurement, photos), analysis and a written report with sketch maps, tables and conclusions.
+E: A field trip to a local stream: measure its width and speed, note land use and pollution, then report.
+M: Fieldwork: aim, collect, analyse, report.
+M: Use observation, interviews, measurements.
+M: Include maps, tables and conclusions.
+X: List the steps of fieldwork. >> Aim, preparation, data collection, analysis, report
+X: Give two methods of collecting data. >> Observation and interviews (measurement)
+X: Why include a sketch map in a report? >> To show the location of the study area
+Q: Asking people questions in fieldwork is | interviewing | mapping | measuring | sketching
+@W 35
+C: Year review: geography and the Earth in space, maps and map skills, physical geography of Cameroon (landforms, rivers, Mount Cameroon, climate, vegetation) and human geography (population, settlements, occupations, transport, environment).
+E: Self-check: can you calculate time, scale distance and population density? List weak topics to revise.
+M: Revise calculations: time, scale, density.
+M: Revise Cameroon's physical features.
+M: Set a target for Form 2.
+X: Name Cameroon's highest mountain. >> Mount Cameroon
+X: 1 cm represents 2 km; 5 cm = ? >> 10 km
+X: Give one cause of deforestation. >> Farming / lumbering / firewood
+Q: The longest river in Cameroon is the | Sanaga | Wouri | Nyong | Mungo
