@@ -1,0 +1,331 @@
+# Form 4 Physics
+@W 1
+C: A projectile moves under gravity only (air resistance ignored). Its horizontal and vertical motions are independent: horizontal velocity stays constant; vertical motion has acceleration g = 10 m/s² downward. For a ball thrown horizontally from height h: time of fall t = √(2h/g); horizontal range = u × t.
+E: A ball rolls off a 5 m table at 3 m/s: t = √(2×5/10) = 1 s; range = 3 m.
+M: Horizontal velocity constant.
+M: Vertical acceleration g downward.
+M: Treat motions separately.
+X: A stone is thrown horizontally at 4 m/s from a 20 m cliff. Find the time to land. >> 2 s
+X: Find the horizontal distance in that case. >> 8 m
+X: What is the horizontal acceleration of a projectile (no air resistance)? >> Zero
+Q: The vertical acceleration of a projectile is | g downward | zero | g upward | variable horizontal
+@W 2
+C: An object moving in a circle at constant speed is accelerating because its direction changes. The resultant force towards the centre is the centripetal force F = mv²/r. It is provided by tension, friction or gravity. If the force stops, the object moves off along a tangent.
+E: A car of 1 000 kg rounding a bend of radius 50 m at 10 m/s needs F = 1000 × 100/50 = 2 000 N (friction).
+M: Centripetal force towards centre.
+M: F = mv²/r.
+M: Without it, motion is along a tangent.
+X: Find the centripetal force on 2 kg moving at 3 m/s in a circle of radius 1.5 m. >> 12 N
+X: What provides the centripetal force for a satellite? >> Gravity
+X: What happens if a string whirling a stone breaks? >> The stone flies off along a tangent
+Q: Centripetal force acts | towards the centre | away from the centre | along the tangent | upwards
+@W 3
+C: The moment of a force = force × perpendicular distance from the pivot (N m). Principle of moments: in equilibrium, sum of clockwise moments = sum of anticlockwise moments, and resultant force is zero. A couple is two equal, opposite, parallel forces producing turning only; its torque = one force × distance between them.
+E: 20 N at 0.3 m balances 30 N at 0.2 m (6 N m each).
+M: Moment = F × perpendicular distance.
+M: Clockwise = anticlockwise in equilibrium.
+M: Couple: turning without translation.
+X: A 40 N force acts 0.5 m from a pivot. Find its moment. >> 20 N m
+X: A 600 N child sits 1.5 m from a seesaw pivot. Where must a 450 N child sit? >> 2 m on the other side
+X: Give an example of a couple. >> Turning a steering wheel / tap
+Q: Moment of a force is measured in | N m | N | J/s | kg m
+@W 4
+C: Work = force × distance moved in the direction of the force (J). Power = work ÷ time (W). Efficiency = useful output ÷ total input × 100%. Kinetic energy = ½mv²; gravitational potential energy = mgh. Energy is conserved.
+E: A 60 kg student climbs 4 m in 8 s: work = 60×10×4 = 2 400 J; power = 300 W.
+M: W = Fd; P = W/t.
+M: KE = ½mv²; PE = mgh.
+M: Efficiency = useful/total × 100%.
+X: A motor lifts 50 kg through 10 m in 20 s. Find its power. >> 250 W
+X: A machine uses 800 J and gives 600 J useful work. Efficiency? >> 75%
+X: Find the speed of a 2 kg ball dropped from 5 m just before landing. >> 10 m/s
+Q: Power is the rate of | doing work | change of momentum | change of velocity | flow of charge
+@W 5
+C: Hooke's law: the extension of a spring is proportional to the load, provided the limit of proportionality is not exceeded: F = ke, where k is the spring constant (N/m). Beyond the elastic limit, the spring is permanently deformed. Energy stored = ½Fe = ½ke².
+E: A spring stretches 4 cm with 2 N: k = 2/0.04 = 50 N/m.
+M: F = ke.
+M: k = spring constant (N/m).
+M: Beyond elastic limit: permanent stretch.
+X: A spring of k = 200 N/m has a 10 N load. Find the extension. >> 0.05 m (5 cm)
+X: What happens beyond the elastic limit? >> Permanent deformation
+X: Find the energy stored in a spring k = 100 N/m stretched 0.1 m. >> 0.5 J
+Q: In Hooke's law, extension is proportional to | load | length | mass of spring | temperature
+@W 6
+C: Archimedes' principle: an object in a fluid experiences an upthrust equal to the weight of fluid displaced. Law of flotation: a floating object displaces its own weight of fluid. Objects float if their average density is less than the fluid's. Pressure in a fluid p = hρg.
+E: A ship floats because its hull displaces water equal to its weight.
+M: Upthrust = weight of fluid displaced.
+M: Floating: upthrust = weight.
+M: p = hρg.
+X: An object weighs 10 N in air and 6 N in water. Find the upthrust. >> 4 N
+X: Why does a steel ship float? >> Its average density (with air) is less than water's
+X: Find the pressure at 5 m depth in water (ρ = 1000 kg/m³, g = 10). >> 50 000 Pa
+Q: Upthrust equals the weight of | fluid displaced | the object | the container | air
+@W 7
+C: Ray diagrams for a converging lens use three rays: parallel to the axis → through F; through the optical centre → undeviated; through F → parallel. Object beyond 2F: real, inverted, diminished (camera). Between F and 2F: real, inverted, magnified (projector). Inside F: virtual, upright, magnified (magnifying glass).
+E: A magnifying glass forms a virtual image when the object is closer than F.
+M: Three standard rays.
+M: Beyond 2F → diminished real image.
+M: Inside F → virtual magnified image.
+X: Describe the image when the object is between F and 2F. >> Real, inverted, magnified
+X: Where must the object be for a magnifying glass? >> Inside the focal length
+X: Which ray passes undeviated? >> The ray through the optical centre
+Q: A camera forms an image that is | real, inverted, diminished | virtual, upright, magnified | real, upright | virtual, inverted
+@W 8
+C: Lens formula: 1/f = 1/u + 1/v (real-is-positive convention); magnification m = v/u = image height ÷ object height. Power of a lens P = 1/f (f in metres), unit dioptre (D). A negative v means a virtual image.
+E: f = 10 cm, u = 30 cm: 1/v = 1/10 − 1/30 = 2/30 → v = 15 cm; m = 0.5.
+M: 1/f = 1/u + 1/v.
+M: m = v/u.
+M: Power = 1/f (dioptres).
+X: f = 20 cm, u = 60 cm. Find v. >> 30 cm
+X: Find the power of a lens with f = 0.5 m. >> 2 D
+X: Object 2 cm, image 6 cm. Magnification? >> 3
+Q: A lens of focal length 0.25 m has power | 4 D | 0.25 D | 25 D | 2 D
+@W 9
+C: Optical instruments: the camera (converging lens, adjustable distance to focus a real diminished image on the sensor), the projector (object between F and 2F, magnified real image on the screen; slide inverted), the simple magnifier (object inside F) and the compound microscope (objective + eyepiece).
+E: To focus a near object, the camera lens moves further from the sensor.
+M: Camera: real, diminished image.
+M: Projector: real, magnified image.
+M: Magnifier: virtual, magnified image.
+X: Why are slides inserted upside down in a projector? >> The image is inverted
+X: How does a camera focus on near objects? >> Moves the lens away from the film/sensor
+X: Name the two lenses in a compound microscope. >> Objective and eyepiece
+Q: A slide projector produces an image that is | real and magnified | virtual | diminished | upright
+@W 10
+C: Short sight (myopia): distant objects blurred; image forms in front of the retina (eyeball too long); corrected with a diverging (concave) lens. Long sight (hypermetropia): near objects blurred; image behind the retina; corrected with a converging (convex) lens. Presbyopia comes with age.
+E: A student who cannot read the board clearly may need concave lenses.
+M: Myopia: concave lens.
+M: Hypermetropia: convex lens.
+M: Eye focuses by changing lens shape.
+X: Which lens corrects short sight? >> Diverging (concave)
+X: Where is the image in long sight? >> Behind the retina
+X: Which defect makes near objects blurred? >> Long sight (hypermetropia)
+Q: Myopia is corrected by a | diverging lens | converging lens | prism | mirror
+@W 11
+C: Total internal reflection occurs when light travels from a denser to a less dense medium at an angle of incidence greater than the critical angle c. sin c = 1/n. Uses: optical fibres (communication, endoscopes), prisms in periscopes and binoculars, sparkle of diamonds.
+E: Glass n = 1.5: sin c = 0.667 → c ≈ 42°.
+M: Denser → less dense, i > c.
+M: sin c = 1/n.
+M: Optical fibres use TIR.
+X: Find the critical angle for n = 2. >> 30°
+X: State two conditions for TIR. >> Dense to less dense; angle greater than critical angle
+X: Give one use of optical fibres. >> Internet cables / endoscopes
+Q: The critical angle for glass (n = 1.5) is about | 42° | 30° | 60° | 90°
+@W 13
+C: The EMF (E) of a cell is the energy given per coulomb of charge. A real cell has internal resistance r, so some energy is lost inside: E = V + Ir, where V = IR is the terminal p.d. With more current, terminal p.d. falls ("lost volts" = Ir).
+E: E = 6 V, r = 1 Ω, R = 5 Ω: I = 6/6 = 1 A; V = 5 V; lost volts 1 V.
+M: E = V + Ir.
+M: I = E/(R + r).
+M: Lost volts = Ir.
+X: E = 12 V, r = 2 Ω, R = 4 Ω. Find I. >> 2 A
+X: Find the terminal p.d. in that circuit. >> 8 V
+X: Why does a car's lights dim when starting? >> Large current causes large lost volts
+Q: EMF equals terminal p.d. plus | lost volts | resistance | current | power
+@W 14
+C: A potential divider uses two resistors in series to give a fraction of the supply voltage: Vout = Vin × R2/(R1 + R2). Replacing R2 with an LDR or thermistor makes a sensor circuit whose output changes with light or temperature.
+E: Vin = 9 V, R1 = 2 kΩ, R2 = 1 kΩ: Vout across R2 = 3 V.
+M: Vout = Vin × R2/(R1 + R2).
+M: Larger resistor gets larger share.
+M: LDR/thermistor make sensors.
+X: Vin = 12 V, R1 = R2 = 10 Ω. Find V across R2. >> 6 V
+X: What happens to an LDR's resistance in bright light? >> It decreases
+X: Vin = 10 V, R1 = 3 Ω, R2 = 2 Ω. Find V across R2. >> 4 V
+Q: A thermistor's resistance mainly depends on | temperature | light | pressure | time
+@W 15
+C: A capacitor stores charge on two plates separated by an insulator. Capacitance C = Q/V, unit farad (F); usually μF. Energy stored = ½QV = ½CV². Capacitors smooth rectified voltage, store energy (camera flash) and are used in timing circuits.
+E: A 100 μF capacitor at 12 V stores Q = 1.2 × 10⁻³ C.
+M: C = Q/V.
+M: Unit: farad.
+M: Energy = ½CV².
+X: Find Q on a 50 μF capacitor at 10 V. >> 5 × 10⁻⁴ C
+X: Find energy stored in 2 μF at 100 V. >> 0.01 J
+X: Give one use of a capacitor. >> Smoothing / camera flash / timing
+Q: The unit of capacitance is the | farad | henry | ohm | coulomb
+@W 16
+C: Semiconductors (silicon) conduct better when doped. A diode lets current pass one way only (forward bias) and blocks reverse current; it is used for rectification (AC to DC): half-wave with one diode, full-wave with a bridge of four. An LED emits light when forward biased and is energy-efficient.
+E: A phone charger uses a bridge rectifier and capacitor to turn AC into smooth DC.
+M: Diode: one-way current.
+M: Rectification: AC → DC.
+M: LED: light when forward biased.
+X: What is rectification? >> Converting AC to DC
+X: How many diodes in a bridge rectifier? >> Four
+X: Give one advantage of LEDs. >> Low energy use / long life
+Q: A diode conducts when | forward biased | reverse biased | heated only | in water
+@W 17
+C: Logic gates process digital signals (1 = high, 0 = low). NOT: output is the opposite of input. AND: output 1 only if both inputs are 1. OR: output 1 if at least one input is 1. NAND and NOR are NOT-AND and NOT-OR. Truth tables list all input combinations.
+E: A car alarm (AND): sounds if the alarm is set AND a door opens.
+M: AND: both 1.
+M: OR: either 1.
+M: NOT: inverts.
+X: What is the output of an AND gate with inputs 1 and 0? >> 0
+X: What is the output of a NOR gate with inputs 0 and 0? >> 1
+X: Which gate gives 1 if either input is 1? >> OR
+Q: A NOT gate with input 1 gives | 0 | 1 | 2 | either
+@W 18
+C: A solar home system: photovoltaic panels convert light to DC electricity; a charge controller protects the battery; the battery stores energy for night; an inverter converts DC to AC for appliances. Size depends on daily energy use (Wh) and sunshine hours. Ideal for off-grid areas of Cameroon.
+E: Two 10 W bulbs for 5 hours need 100 Wh per day.
+M: Panel → controller → battery → inverter.
+M: Inverter: DC to AC.
+M: Size from daily energy use.
+X: What does an inverter do? >> Converts DC to AC
+X: Find daily energy for a 50 W TV used 4 hours. >> 200 Wh
+X: Give one advantage of solar energy. >> Renewable / no fuel cost / works off-grid
+Q: Solar panels produce | direct current | alternating current | heat only | sound
+@W 19
+C: A current produces a magnetic field. Straight wire: circular field lines; direction by the right-hand grip rule (thumb = current, fingers = field). Solenoid: field like a bar magnet; stronger with more turns, more current and an iron core (electromagnet).
+E: Electromagnets in scrap yards lift cars and release them when switched off.
+M: Right-hand grip rule.
+M: Solenoid acts like a bar magnet.
+M: Stronger: more turns, current, iron core.
+X: Give two ways to strengthen an electromagnet. >> More turns and more current (or iron core)
+X: Describe the field around a straight wire. >> Concentric circles
+X: Give one use of an electromagnet. >> Electric bell / relay / crane
+Q: Adding an iron core to a solenoid | strengthens the field | removes the field | reverses current | heats it only
+@W 20
+C: The motor effect: a current-carrying conductor in a magnetic field experiences a force F = BIL (when perpendicular). Fleming's left-hand rule: First finger = Field, seCond finger = Current, thuMb = Motion (force). Reversing current or field reverses the force.
+E: B = 0.5 T, I = 2 A, L = 0.1 m: F = 0.1 N.
+M: F = BIL.
+M: Fleming's left-hand rule.
+M: Reverse current or field → reverse force.
+X: Find F for B = 0.2 T, I = 5 A, L = 0.5 m. >> 0.5 N
+X: In Fleming's left-hand rule, what does the thumb represent? >> Motion (force)
+X: How can the force be reversed? >> Reverse the current or the field
+Q: The force on a current in a field is given by | BIL | IR | mgh | QV
+@W 21
+C: A DC motor has a coil in a magnetic field; forces on opposite sides make a couple that turns it. A split-ring commutator reverses the current every half turn so the coil keeps rotating in one direction. Brushes connect the supply. Speed increases with more current, more turns and a stronger field.
+E: Motors drive fans, blenders and water pumps.
+M: Forces on coil sides form a couple.
+M: Commutator reverses current each half turn.
+M: Brushes connect supply.
+X: What is the function of the split-ring commutator? >> Reverses current every half turn to keep rotation
+X: Give two ways to make a motor turn faster. >> More current, stronger magnet (more turns)
+X: Name one device that uses a motor. >> Fan / pump / blender
+Q: In a DC motor, the current is reversed by the | commutator | brushes | magnet | coil only
+@W 22
+C: Electromagnetic induction: an EMF is induced when a conductor cuts magnetic field lines or the field through a coil changes. Faraday's law: induced EMF ∝ rate of change of flux (faster motion, more turns, stronger field). Lenz's law: the induced current opposes the change causing it.
+E: Pushing a magnet into a coil deflects a galvanometer; pulling it out deflects it the other way.
+M: Changing field → induced EMF.
+M: Faraday: EMF ∝ rate of change.
+M: Lenz: opposes the change.
+X: Give two ways to increase induced EMF. >> Move the magnet faster; more turns
+X: State Lenz's law. >> Induced current opposes the change causing it
+X: Is an EMF induced if the magnet is stationary inside the coil? >> No
+Q: The direction of induced current is given by | Lenz's law | Ohm's law | Hooke's law | Snell's law
+@W 23
+C: A generator (dynamo) rotates a coil in a magnetic field to induce AC (slip rings). A transformer changes AC voltage: Vs/Vp = Ns/Np; ideal transformer VpIp = VsIs. Step-up for transmission (high voltage, low current, less I²R loss); step-down for homes. The national grid links power stations to consumers.
+E: Np = 100, Ns = 2 000, Vp = 220 V → Vs = 4 400 V.
+M: Vs/Vp = Ns/Np.
+M: High-voltage transmission reduces losses.
+M: Transformers work only with AC.
+X: Np = 500, Ns = 50, Vp = 240 V. Find Vs. >> 24 V
+X: Why is electricity transmitted at high voltage? >> Lower current reduces heat losses
+X: Why don't transformers work on DC? >> No changing magnetic field
+Q: A transformer with more secondary turns is | step-up | step-down | a rectifier | a motor
+@W 25
+C: An atom has a tiny dense nucleus of protons (+) and neutrons (neutral) surrounded by electrons (−). Atomic number Z = protons; mass number A = protons + neutrons. Isotopes have the same Z but different numbers of neutrons. Rutherford's alpha-scattering showed the nucleus is small and positive.
+E: Carbon-12 and carbon-14 are isotopes (6 protons; 6 or 8 neutrons).
+M: Z = protons; A = protons + neutrons.
+M: Isotopes: same Z, different neutrons.
+M: Rutherford: small dense nucleus.
+X: How many neutrons in ²³Na (Z = 11)? >> 12
+X: Define isotopes. >> Atoms of the same element with different numbers of neutrons
+X: What did alpha scattering show? >> A small, dense, positive nucleus
+Q: The atomic number is the number of | protons | neutrons | nucleons | electrons and neutrons
+@W 26
+C: Radioactivity is the random, spontaneous decay of unstable nuclei. Alpha (α): helium nucleus, strongly ionising, stopped by paper. Beta (β): fast electron, stopped by a few mm of aluminium. Gamma (γ): electromagnetic wave, weakly ionising, reduced by thick lead. Alpha decay: A − 4, Z − 2; beta decay: Z + 1.
+E: ²²⁶Ra → ²²²Rn + ⁴He (alpha decay).
+M: α: paper; β: aluminium; γ: lead.
+M: α decay: A − 4, Z − 2.
+M: β decay: Z + 1.
+X: Which radiation is most ionising? >> Alpha
+X: What happens to Z in beta decay? >> Increases by 1
+X: What stops gamma radiation best? >> Thick lead / concrete
+Q: Alpha particles are stopped by | paper | lead only | nothing | glass fibre
+@W 27
+C: Half-life is the time for half the radioactive nuclei in a sample (or its activity) to decay. After n half-lives, the fraction remaining = (½)ⁿ. Activity is measured in becquerels (Bq). Half-lives range from fractions of a second to billions of years.
+E: 800 Bq, half-life 2 days: after 6 days (3 half-lives) → 100 Bq.
+M: Half remain after one half-life.
+M: Fraction left = (½)ⁿ.
+M: Activity in Bq.
+X: A sample of 64 g has a half-life of 5 years. Mass left after 15 years? >> 8 g
+X: Activity falls from 400 to 50 Bq in 12 h. Half-life? >> 4 h
+X: What fraction remains after 4 half-lives? >> 1/16
+Q: After two half-lives the fraction left is | 1/4 | 1/2 | 1/8 | 0
+@W 28
+C: Uses: tracers in medicine and pipes (short half-life gamma), radiotherapy (gamma kills cancer cells), sterilising equipment, smoke detectors (alpha), thickness gauges (beta), carbon dating. Dangers: ionising radiation damages cells and DNA, causing burns and cancer. Safety: keep distance, shield, limit time, use tongs, wear film badges.
+E: Doctors use technetium-99m as a tracer because its half-life is about 6 hours.
+M: Uses: tracers, radiotherapy, sterilising.
+M: Ionising radiation damages DNA.
+M: Safety: distance, shielding, time.
+X: Why is a short half-life chosen for a medical tracer? >> It decays quickly, limiting dose
+X: Which radiation is used in smoke detectors? >> Alpha
+X: Give two safety precautions with sources. >> Use tongs and lead shielding (also distance, short time)
+Q: Sterilising medical equipment uses | gamma rays | alpha | infrared | sound
+@W 29
+C: Nuclear fission: a heavy nucleus (uranium-235) absorbs a neutron and splits into smaller nuclei, releasing energy and more neutrons that cause a chain reaction. Reactors control this with control rods (absorb neutrons) and a moderator (slows neutrons). Fusion joins light nuclei (hydrogen) at very high temperatures – the sun's energy source. E = mc².
+E: In a reactor, energy heats water to steam that drives turbines.
+M: Fission: heavy nucleus splits.
+M: Control rods absorb neutrons.
+M: Fusion: light nuclei join (sun).
+X: What is a chain reaction? >> Released neutrons cause further fissions
+X: What is the role of control rods? >> Absorb neutrons to control the rate
+X: Where does fusion happen naturally? >> In the sun/stars
+Q: Joining light nuclei is called | fusion | fission | decay | ionisation
+@W 30
+C: Comparing power stations: hydroelectric (renewable, clean, needs rivers/dams – Cameroon's main source), thermal fossil-fuel (reliable but polluting, CO2), solar (renewable, intermittent), wind, biomass, nuclear (no CO2 but radioactive waste). Efficiency and environmental impact guide choice.
+E: Song Loulou and Nachtigal are hydro stations on the Sanaga.
+M: Hydro: renewable, Cameroon's main source.
+M: Fossil: CO2 emissions.
+M: Solar: intermittent.
+X: Give one advantage and one disadvantage of hydroelectric power. >> Renewable/clean; floods land/affected by drought
+X: Why are fossil-fuel stations harmful? >> They emit CO2 and pollutants
+X: Calculate efficiency: 300 MW out from 1 000 MW in. >> 30%
+Q: Cameroon's main electricity source is | hydroelectric | nuclear | wind | coal
+@W 31
+C: Paper 1 practice: objective questions on mechanics, optics, electricity, magnetism and atomic physics. Use units to check answers, estimate and eliminate options.
+E: Units check: power in W = J/s.
+M: Check units.
+M: Estimate.
+M: Read every option.
+X: Find the resistance if V = 12 V and I = 3 A. >> 4 Ω
+X: Find the KE of 4 kg at 3 m/s. >> 18 J
+X: Name the radiation stopped by paper. >> Alpha
+Q: The unit of energy is the | joule | watt | newton | volt
+@W 32
+C: Paper 2 practice: structured calculations. Write the formula, substitute with units, calculate and give the answer with units and suitable significant figures. Explain answers in physics terms.
+E: P = VI = 230 × 5 = 1 150 W.
+M: Formula → substitute → answer + unit.
+M: Show every step.
+M: Sensible significant figures.
+X: Find the current in a 1 150 W kettle on 230 V. >> 5 A
+X: Find the momentum of 3 kg at 4 m/s. >> 12 kg m/s
+X: Find the wavelength of a 50 Hz wave with speed 340 m/s. >> 6.8 m
+Q: P = VI gives power in | watts | joules | volts | amperes
+@W 33
+C: Practical paper: set up apparatus, take repeated readings, record in tables with units, plot graphs, find gradients and intercepts, and discuss uncertainty and precautions (parallax, zero error, repeat readings).
+E: Simple pendulum: plot T² against l; gradient = 4π²/g.
+M: Repeat readings.
+M: Graphs: gradient and intercept.
+M: State precautions.
+X: Give one precaution when reading a metre rule. >> Avoid parallax by viewing at eye level
+X: Why time 20 oscillations rather than one? >> Reduces timing error
+X: What does the gradient of a V–I graph give (ohmic)? >> Resistance
+Q: Viewing a scale at an angle causes | parallax error | zero error | random luck | calibration
+@W 34
+C: Error analysis: list repeated mistakes – unit errors, wrong formula, rearranging errors, poor graphs – and practise corrections. Keep an error log.
+E: Error: forgetting to convert cm to m in F = ke.
+M: Convert units first.
+M: Rearrange carefully.
+M: Keep an error log.
+X: Convert 250 mA to A. >> 0.25 A
+X: Rearrange V = IR for R. >> R = V/I
+X: Convert 5 cm to m. >> 0.05 m
+Q: 1 kW equals | 1 000 W | 100 W | 10 W | 1 W
+@W 35
+C: Year review and GCE plan: identify weak topics, set targets, learn formulae, practise past papers and practical skills regularly.
+E: Formula card: v = fλ, F = ma, V = IR, P = VI, E = mc².
+M: Learn formulae.
+M: Weekly past papers.
+M: Practise practicals.
+X: Give one Physics target for Form 5. >> Any specific target
+X: Write the transformer equation. >> Vs/Vp = Ns/Np
+X: State Hooke's law. >> Extension is proportional to load within the limit of proportionality
+Q: Revising with past papers helps | build exam skill | waste time | forget formulae | nothing

@@ -1,0 +1,331 @@
+# Form 4 Further Mathematics
+@W 1
+C: A polynomial is an expression with non-negative integer powers, e.g. 2x³ − x + 5 (degree 3). Polynomials can be added, multiplied and divided. Long division of P(x) by (x − a) gives a quotient Q(x) and remainder R: P(x) = (x − a)Q(x) + R.
+E: (x³ − 2x² + 3x − 4) ÷ (x − 1) = x² − x + 2, remainder −2.
+M: Degree = highest power.
+M: P(x) = (divisor)(quotient) + remainder.
+M: Long division like numbers.
+X: State the degree of 4x⁵ − x² + 1. >> 5
+X: Divide x² + 5x + 6 by x + 2. >> x + 3
+X: Expand (x + 1)(x² − x + 1). >> x³ + 1
+Q: The degree of 3x⁴ + 2x is | 4 | 3 | 1 | 5
+@W 2
+C: Remainder theorem: when P(x) is divided by (x − a), the remainder is P(a). Factor theorem: (x − a) is a factor if P(a) = 0. Use these to factorise cubics: find a root by trial, divide, then factorise the quadratic.
+E: P(x) = x³ − 6x² + 11x − 6: P(1) = 0 → (x − 1)(x² − 5x + 6) = (x − 1)(x − 2)(x − 3).
+M: Remainder = P(a).
+M: P(a) = 0 ⇒ (x − a) is a factor.
+M: Try factors of the constant term.
+X: Find the remainder when x³ + 2x − 5 is divided by (x − 2). >> 7
+X: Show that (x + 1) is a factor of x³ + 1. >> P(−1) = −1 + 1 = 0
+X: Factorise x³ − 7x + 6. >> (x − 1)(x − 2)(x + 3)
+Q: If P(3) = 0 then a factor of P(x) is | x − 3 | x + 3 | 3x | x − 1/3
+@W 3
+C: Partial fractions split a rational expression into simpler fractions. For distinct linear factors: (px + q)/((x − a)(x − b)) = A/(x − a) + B/(x − b). Find A and B by substituting x = a and x = b (cover-up) or by comparing coefficients. Repeated factors need A/(x − a) + B/(x − a)².
+E: (5x + 1)/((x + 1)(x − 1)) = 2/(x + 1) + 3/(x − 1).
+M: One fraction per linear factor.
+M: Substitute roots to find constants.
+M: Repeated factor: include squared term.
+X: Express 1/(x(x + 1)) in partial fractions. >> 1/x − 1/(x + 1)
+X: Express (3x + 5)/((x + 1)(x + 3)) in partial fractions. >> 1/(x + 1) + 2/(x + 3)
+X: What form is used for 1/((x − 1)²(x + 2))? >> A/(x − 1) + B/(x − 1)² + C/(x + 2)
+Q: Partial fractions are used to | split a fraction into simpler parts | multiply polynomials | find limits only | solve triangles
+@W 4
+C: Solving quadratic inequalities: find critical values (roots), sketch the parabola, and read off where it is above (> 0) or below (< 0) the axis. Multiplying or dividing by a negative reverses the inequality sign. Linear inequalities in two variables define regions on a graph.
+E: x² − 5x + 4 < 0 → (x − 1)(x − 4) < 0 → 1 < x < 4.
+M: Find critical values.
+M: Sketch and read the region.
+M: Negative multiply: reverse sign.
+X: Solve x² − 9 > 0. >> x < −3 or x > 3
+X: Solve x² + x − 6 ≤ 0. >> −3 ≤ x ≤ 2
+X: Solve −2x > 8. >> x < −4
+Q: The solution of (x − 2)(x − 5) < 0 is | 2 < x < 5 | x < 2 or x > 5 | x > 5 | x < 2
+@W 5
+C: The modulus |x| is the distance of x from 0, always non-negative: |x| = x if x ≥ 0, −x if x < 0. The graph of y = |f(x)| reflects the negative parts of y = f(x) in the x-axis. |x − a| < b means a − b < x < a + b.
+E: |x − 3| < 2 → 1 < x < 5.
+M: |x| ≥ 0 always.
+M: |f(x)|: reflect negative part up.
+M: |x − a| < b ⇔ a − b < x < a + b.
+X: Solve |x + 1| = 4. >> x = 3 or x = −5
+X: Solve |2x − 1| < 5. >> −2 < x < 3
+X: Evaluate |−7| + |3|. >> 10
+Q: |−5| equals | 5 | −5 | 0 | 25
+@W 6
+C: Exponential functions y = aˣ (a > 0) grow or decay; y = eˣ has e ≈ 2.718. The natural logarithm ln x is the inverse of eˣ: ln(eˣ) = x, e^(ln x) = x. Graphs: eˣ passes through (0, 1); ln x through (1, 0) with x > 0 only. Used for growth, decay and compound interest.
+E: Solve eˣ = 5 → x = ln 5 ≈ 1.609.
+M: ln is the inverse of eˣ.
+M: eˣ through (0, 1); ln x through (1, 0).
+M: ln defined only for x > 0.
+X: Solve e^(2x) = 9. >> x = ln 3 ≈ 1.099
+X: Simplify ln(e⁴). >> 4
+X: Solve ln x = 2. >> x = e² ≈ 7.389
+Q: The inverse of y = eˣ is | y = ln x | y = x² | y = 1/x | y = log 10
+@W 7
+C: An arithmetic progression (AP) has a constant common difference d. nth term: uₙ = a + (n − 1)d. Sum of n terms: Sₙ = n/2 [2a + (n − 1)d] = n/2 (a + l).
+E: 3, 7, 11, …: a = 3, d = 4; u₁₀ = 39; S₁₀ = 5(6 + 36) = 210.
+M: uₙ = a + (n − 1)d.
+M: Sₙ = n/2[2a + (n − 1)d].
+M: d = any term − previous term.
+X: Find the 20th term of 5, 8, 11, … >> 62
+X: Find the sum of the first 50 positive integers. >> 1275
+X: An AP has a = 2, d = 3. Which term is 32? >> 11th
+Q: The common difference of 10, 7, 4, … is | −3 | 3 | 7 | −7
+@W 8
+C: A geometric progression (GP) has a constant common ratio r. nth term: uₙ = arⁿ⁻¹. Sum of n terms: Sₙ = a(1 − rⁿ)/(1 − r) (r ≠ 1). Used in compound interest and population growth.
+E: 2, 6, 18, …: a = 2, r = 3; u₅ = 162; S₅ = 2(3⁵ − 1)/2 = 242.
+M: uₙ = arⁿ⁻¹.
+M: Sₙ = a(1 − rⁿ)/(1 − r).
+M: r = term ÷ previous term.
+X: Find the 6th term of 3, 6, 12, … >> 96
+X: Find the sum of the first 5 terms of 1, 2, 4, … >> 31
+X: Find r for 81, 27, 9, … >> 1/3
+Q: The common ratio of 5, 10, 20, … is | 2 | 5 | 10 | 1/2
+@W 9
+C: A GP converges if |r| < 1; its sum to infinity is S∞ = a/(1 − r). If |r| ≥ 1 the series diverges (no finite sum). Recurring decimals can be written as GPs.
+E: 0.333… = 0.3 + 0.03 + … = 0.3/(1 − 0.1) = 1/3.
+M: Converges if |r| < 1.
+M: S∞ = a/(1 − r).
+M: Recurring decimals are GPs.
+X: Find S∞ for 8 + 4 + 2 + … >> 16
+X: Express 0.777… as a fraction. >> 7/9
+X: Does 1 + 2 + 4 + … have a sum to infinity? >> No, r = 2
+Q: A GP converges when | |r| < 1 | r > 1 | r = 1 | r = 2
+@W 10
+C: Sigma notation Σ writes sums compactly: Σ (r = 1 to n) f(r) means f(1) + f(2) + … + f(n). Standard results: Σ r = n(n + 1)/2; Σ r² = n(n + 1)(2n + 1)/6. Σ of a constant c from 1 to n = cn.
+E: Σ (r = 1 to 4) (2r + 1) = 3 + 5 + 7 + 9 = 24.
+M: Σ: sum of terms.
+M: Σ r = n(n + 1)/2.
+M: Σ r² = n(n + 1)(2n + 1)/6.
+X: Evaluate Σ (r = 1 to 5) r². >> 55
+X: Evaluate Σ (r = 1 to 10) 3. >> 30
+X: Write 2 + 4 + 6 + … + 20 in sigma notation. >> Σ (r = 1 to 10) 2r
+Q: Σ (r = 1 to 100) r equals | 5050 | 5000 | 10100 | 100
+@W 11
+C: The binomial expansion: (a + b)ⁿ = Σ nCr aⁿ⁻ʳ bʳ for positive integer n. Coefficients come from Pascal's triangle or nCr = n!/(r!(n − r)!). For (1 + x)ⁿ: 1 + nx + n(n − 1)x²/2! + …
+E: (1 + x)⁴ = 1 + 4x + 6x² + 4x³ + x⁴.
+M: Coefficients: Pascal's triangle / nCr.
+M: Powers of a fall, b rise.
+M: (1 + x)ⁿ ≈ 1 + nx for small x.
+X: Expand (x + 2)³. >> x³ + 6x² + 12x + 8
+X: Find the coefficient of x² in (1 + 3x)⁵. >> 90
+X: Evaluate 6C2. >> 15
+Q: The coefficients of (a + b)³ are | 1, 3, 3, 1 | 1, 2, 1 | 1, 4, 6, 4, 1 | 3, 3
+@W 13
+C: A limit is the value a function approaches as x approaches a value: lim (x→a) f(x). If direct substitution gives 0/0, factorise and cancel first. As x → ∞, 1/x → 0.
+E: lim (x→2) (x² − 4)/(x − 2) = lim (x + 2) = 4.
+M: Substitute if possible.
+M: 0/0: factorise and cancel.
+M: 1/x → 0 as x → ∞.
+X: Find lim (x→3) (x² − 9)/(x − 3). >> 6
+X: Find lim (x→∞) (2x + 1)/x. >> 2
+X: Find lim (x→1) (x² + 1). >> 2
+Q: As x → ∞, 1/x tends to | 0 | ∞ | 1 | −1
+@W 14
+C: The derivative f′(x) is the gradient function: f′(x) = lim (h→0) [f(x + h) − f(x)]/h. Differentiation from first principles uses this definition with small changes in x.
+E: f(x) = x²: [(x + h)² − x²]/h = 2x + h → 2x.
+M: f′(x) = lim [f(x + h) − f(x)]/h.
+M: Derivative = gradient function.
+M: Expand, simplify, let h → 0.
+X: Differentiate f(x) = 3x from first principles. >> 3
+X: Using first principles, find the derivative of x² + x. >> 2x + 1
+X: What does f′(2) represent? >> The gradient of the curve at x = 2
+Q: The derivative gives the | gradient | area | volume | intercept
+@W 15
+C: Rules: d/dx (xⁿ) = nxⁿ⁻¹; d/dx (constant) = 0; d/dx [kf(x)] = kf′(x); differentiate sums term by term. Rewrite roots and fractions as powers first: √x = x^½, 1/x = x⁻¹.
+E: y = 4x³ − 2x + 7 → dy/dx = 12x² − 2.
+M: xⁿ → nxⁿ⁻¹.
+M: Constant → 0.
+M: Write roots/fractions as powers.
+X: Differentiate y = 5x⁴. >> 20x³
+X: Differentiate y = 1/x². >> −2/x³
+X: Differentiate y = √x. >> 1/(2√x)
+Q: The derivative of x³ is | 3x² | x² | 3x³ | x⁴/4
+@W 16
+C: The tangent to y = f(x) at x = a has gradient m = f′(a) and passes through (a, f(a)): y − y₁ = m(x − x₁). The normal is perpendicular to the tangent: gradient −1/m.
+E: y = x² at x = 3: m = 6, point (3, 9) → tangent y = 6x − 9; normal gradient −1/6.
+M: Tangent gradient = f′(a).
+M: y − y₁ = m(x − x₁).
+M: Normal gradient = −1/m.
+X: Find the gradient of y = x³ at x = 2. >> 12
+X: Find the tangent to y = x² + 1 at x = 1. >> y = 2x
+X: The tangent gradient is 4. Find the normal gradient. >> −1/4
+Q: If a tangent has gradient 2, the normal has gradient | −1/2 | 2 | −2 | 1/2
+@W 17
+C: Stationary points occur where dy/dx = 0. Classify using the second derivative: d²y/dx² > 0 → minimum; < 0 → maximum; = 0 → test gradients either side (possible point of inflection).
+E: y = x² − 4x + 1: dy/dx = 2x − 4 = 0 → x = 2; d²y/dx² = 2 > 0 → minimum at (2, −3).
+M: Stationary: dy/dx = 0.
+M: d²y/dx² > 0: minimum.
+M: d²y/dx² < 0: maximum.
+X: Find the stationary point of y = x² + 6x. >> (−3, −9)
+X: Classify the stationary points of y = x³ − 3x. >> Max at (−1, 2), min at (1, −2)
+X: What is d²y/dx² for y = 5x²? >> 10
+Q: If d²y/dx² < 0 at a stationary point, it is a | maximum | minimum | inflection always | root
+@W 18
+C: Optimisation: write the quantity to maximise/minimise as a function of one variable (use a constraint to eliminate others), differentiate, set to zero, solve and check it is a max or min. Interpret in context.
+E: Fence 40 m for a rectangle: A = x(20 − x); dA/dx = 20 − 2x = 0 → x = 10; max area 100 m².
+M: Express in one variable.
+M: Differentiate and set to zero.
+M: Check max/min; answer in context.
+X: Two positive numbers sum to 12. Maximise their product. >> 6 and 6; product 36
+X: A rectangle has perimeter 20 m. Find the maximum area. >> 25 m²
+X: Why use the second derivative in optimisation? >> To confirm maximum or minimum
+Q: In optimisation, the first step is to | write the quantity in one variable | integrate | guess | draw a pie chart
+@W 19
+C: Integration reverses differentiation: ∫ xⁿ dx = xⁿ⁺¹/(n + 1) + c (n ≠ −1). The constant c appears because constants vanish on differentiation; a given point lets you find c.
+E: ∫ (6x² + 2) dx = 2x³ + 2x + c.
+M: Add 1 to the power, divide by new power.
+M: Always add + c.
+M: Use a point to find c.
+X: Find ∫ 4x³ dx. >> x⁴ + c
+X: Find ∫ (3x² − 2x) dx. >> x³ − x² + c
+X: dy/dx = 2x and the curve passes through (1, 5). Find y. >> y = x² + 4
+Q: ∫ x dx equals | x²/2 + c | x² + c | 1 + c | 2x + c
+@W 20
+C: A definite integral ∫ₐᵇ f(x) dx = F(b) − F(a), where F is an antiderivative. No constant is needed. Limits a and b are the bounds.
+E: ∫₁³ 2x dx = [x²]₁³ = 9 − 1 = 8.
+M: [F(x)]ₐᵇ = F(b) − F(a).
+M: No + c.
+M: Upper minus lower.
+X: Evaluate ∫₀² 3x² dx. >> 8
+X: Evaluate ∫₁⁴ 1 dx. >> 3
+X: Evaluate ∫₀¹ (x + 1) dx. >> 1.5
+Q: ∫₀¹ 2x dx equals | 1 | 2 | 0 | 1/2
+@W 21
+C: The area between a curve y = f(x), the x-axis and x = a, x = b is ∫ₐᵇ y dx when the curve is above the axis. Areas below the axis give negative integrals – take the modulus and split at roots.
+E: Area under y = x² from 0 to 3 = [x³/3]₀³ = 9.
+M: Area = ∫ y dx.
+M: Below axis: negative value.
+M: Split at roots.
+X: Find the area under y = 2x + 1 from x = 0 to 2. >> 6
+X: Find the area between y = x² − 4 and the x-axis from −2 to 2. >> 32/3
+X: Why split an integral at the roots? >> Parts below the axis are negative
+Q: The area under y = 4 from x = 0 to 3 is | 12 | 4 | 3 | 7
+@W 22
+C: Kinematics with calculus: velocity v = ds/dt; acceleration a = dv/dt; displacement s = ∫ v dt; velocity v = ∫ a dt (use initial conditions for c). The object is at rest when v = 0.
+E: s = t³ − 6t: v = 3t² − 6; a = 6t; at rest when t = √2 s.
+M: v = ds/dt; a = dv/dt.
+M: s = ∫ v dt.
+M: At rest: v = 0.
+X: s = 4t² + 3t. Find v at t = 2. >> 19
+X: v = 6t − 2. Find a. >> 6
+X: v = 3t², s = 0 at t = 0. Find s at t = 2. >> 8
+Q: Acceleration is the derivative of | velocity | displacement | time | force
+@W 23
+C: Rotating the region under y = f(x) between x = a and x = b about the x-axis through 360° gives a solid of revolution with volume V = π ∫ₐᵇ y² dx.
+E: y = x from 0 to 3 rotated: V = π ∫₀³ x² dx = 9π (a cone).
+M: V = π ∫ y² dx.
+M: Rotation about x-axis.
+M: Square y before integrating.
+X: Find V for y = 2 from 0 to 5 rotated about the x-axis. >> 20π
+X: Find V for y = x from 0 to 1. >> π/3
+X: What solid is formed by rotating y = r (constant)? >> A cylinder
+Q: The volume of revolution formula is | π∫y² dx | ∫y dx | 2π∫y dx | π∫y dx
+@W 25
+C: Forces in equilibrium: the resultant is zero. Resolve forces into components (F cos θ, F sin θ) and set the sums in two perpendicular directions to zero; or use a triangle of forces and Lami's theorem for three forces: P/sin α = Q/sin β = R/sin γ.
+E: A 10 kg mass hangs from two strings at 30° to the vertical: 2T cos 30° = 100 → T ≈ 57.7 N.
+M: Resultant = 0.
+M: Resolve horizontally and vertically.
+M: Lami's theorem for three forces.
+X: Resolve a 20 N force at 60° to the horizontal: horizontal component? >> 10 N
+X: Vertical component of that force? >> 10√3 ≈ 17.3 N
+X: State the condition for equilibrium. >> Resultant force (and moment) zero
+Q: The horizontal component of F at angle θ to the horizontal is | F cos θ | F sin θ | F tan θ | F
+@W 26
+C: Projectiles launched at speed u and angle θ: horizontal u cos θ (constant); vertical u sin θ with acceleration −g. Time of flight T = 2u sin θ/g; maximum height H = u² sin² θ/2g; range R = u² sin 2θ/g (maximum at 45°).
+E: u = 20 m/s, θ = 30°, g = 10: T = 2 s; R = 400 × sin 60°/10 ≈ 34.6 m.
+M: Horizontal u cos θ constant.
+M: T = 2u sin θ/g.
+M: Max range at 45°.
+X: Find T for u = 10 m/s, θ = 90°, g = 10. >> 2 s
+X: Find R for u = 20 m/s, θ = 45°, g = 10. >> 40 m
+X: Find H for u = 20 m/s, θ = 30°, g = 10. >> 5 m
+Q: Maximum range on level ground occurs at | 45° | 30° | 60° | 90°
+@W 27
+C: A permutation is an ordered arrangement. n distinct objects can be arranged in n! ways. Choosing and arranging r from n: nPr = n!/(n − r)!. With repeated items divide by the factorials of repeats.
+E: Arrangements of the letters of ABC: 3! = 6. Arrangements of "BOOK": 4!/2! = 12.
+M: n! arrangements of n objects.
+M: nPr = n!/(n − r)!.
+M: Divide for repeated letters.
+X: How many ways can 5 students stand in a line? >> 120
+X: Evaluate 6P2. >> 30
+X: How many arrangements of the letters of "LEVEL"? >> 30
+Q: 4! equals | 24 | 4 | 16 | 10
+@W 28
+C: A combination is a selection where order does not matter: nCr = n!/(r!(n − r)!). nCr = nC(n − r). Use combinations for committees and teams; multiply for independent choices.
+E: Choose 3 from 5: 5C3 = 10.
+M: nCr = n!/(r!(n − r)!).
+M: Order doesn't matter.
+M: nCr = nC(n − r).
+X: How many ways to choose 2 from 6? >> 15
+X: A committee of 2 boys from 4 and 2 girls from 5. How many ways? >> 60
+X: Evaluate 10C8. >> 45
+Q: 5C2 equals | 10 | 20 | 5 | 2
+@W 29
+C: Probability rules: P(A or B) = P(A) + P(B) − P(A and B); mutually exclusive: P(A and B) = 0. Independent: P(A and B) = P(A)P(B). Conditional: P(A|B) = P(A and B)/P(B). Use tree diagrams and Venn diagrams.
+E: Two fair dice: P(two sixes) = 1/36.
+M: P(A ∪ B) = P(A) + P(B) − P(A ∩ B).
+M: Independent: multiply.
+M: P(A|B) = P(A ∩ B)/P(B).
+X: P(A) = 0.3, P(B) = 0.5, independent. Find P(A and B). >> 0.15
+X: P(A) = 0.4, P(B) = 0.3, mutually exclusive. Find P(A or B). >> 0.7
+X: P(A ∩ B) = 0.12, P(B) = 0.4. Find P(A|B). >> 0.3
+Q: For independent events P(A and B) = | P(A)P(B) | P(A) + P(B) | 0 | P(A)/P(B)
+@W 30
+C: Measures of dispersion show spread. Range = max − min. Variance σ² = Σ(x − x̄)²/n = Σx²/n − x̄². Standard deviation σ = √variance. For frequency data use Σf(x − x̄)²/Σf. Interquartile range = Q3 − Q1.
+E: Data 2, 4, 6: mean 4; variance (4 + 0 + 4)/3 = 8/3; σ ≈ 1.63.
+M: Variance = Σx²/n − x̄².
+M: SD = √variance.
+M: IQR = Q3 − Q1.
+X: Find the range of 3, 9, 4, 12, 7. >> 9
+X: Find the variance of 1, 2, 3, 4, 5. >> 2
+X: Find the SD if the variance is 16. >> 4
+Q: Standard deviation is the square root of the | variance | mean | range | median
+@W 31
+C: Pure review: polynomials, partial fractions, inequalities, modulus, exponentials, sequences and series, binomial expansion, differentiation and integration. Practise mixed questions and show full working.
+E: Mixed: find the coefficient of x³ in (2 + x)⁵ → 5C3 × 2² = 40.
+M: Show full working.
+M: Learn key formulae.
+M: Mixed practice.
+X: Find the coefficient of x³ in (2 + x)⁵. >> 40
+X: Differentiate 3x² − 4x + 1. >> 6x − 4
+X: Find S∞ of 9 + 3 + 1 + … >> 13.5
+Q: The 5th term of the AP 2, 5, 8, … is | 14 | 11 | 17 | 15
+@W 32
+C: Applied review: forces and equilibrium, projectiles, kinematics with calculus, permutations, combinations, probability and dispersion. Draw diagrams and state assumptions (e.g. no air resistance).
+E: Projectile: state "air resistance ignored, g = 10 m/s²".
+M: Draw force and motion diagrams.
+M: State assumptions.
+M: Units in answers.
+X: How many ways to choose 3 from 7? >> 35
+X: Find the range for u = 10 m/s at 45° (g = 10). >> 10 m
+X: P(A) = 0.5, P(B) = 0.2 independent. P(A and B)? >> 0.1
+Q: In mechanics models, air resistance is usually | ignored | doubled | always included | negative mass
+@W 33
+C: Problem-solving strategies: understand the problem, draw a diagram, identify known and unknown, choose a method, carry it out, check the answer is sensible. Proof: direct proof, counter-example and proof by contradiction.
+E: Counter-example: "All primes are odd" is false because 2 is prime.
+M: Understand – plan – solve – check.
+M: Counter-example disproves a claim.
+M: Check answers are sensible.
+X: Give a counter-example to "n² + n + 41 is always prime". >> n = 40 (gives 1681 = 41²)
+X: Prove the sum of two even numbers is even. >> 2a + 2b = 2(a + b), which is even
+X: What is a counter-example? >> A single case that shows a statement is false
+Q: To disprove a general statement you need | one counter-example | many examples | a guess | a graph only
+@W 34
+C: Error analysis: common errors include sign errors, forgetting + c, wrong limits, misusing the binomial coefficients and mixing permutations with combinations. Keep an error log and redo corrected questions.
+E: Error: ∫ 2x dx = x². Correct: x² + c.
+M: Watch signs and + c.
+M: Permutation (order) vs combination (no order).
+M: Redo corrected questions.
+X: Correct: d/dx (5) = 5. >> d/dx (5) = 0
+X: Correct: ∫ 3x² dx = 6x + c. >> x³ + c
+X: Is choosing a 3-person committee a permutation or combination? >> Combination
+Q: d/dx (x⁴) = | 4x³ | x³ | 4x⁴ | x⁵/5
+@W 35
+C: Year review and GCE plan: list strong and weak topics in pure, mechanics and statistics; set targets; practise past papers and keep a formula sheet.
+E: Formula sheet: AP/GP sums, binomial, derivative and integral rules, projectile formulas, nCr.
+M: Formula sheet.
+M: Past papers weekly.
+M: Focus on weak areas.
+X: Give one Further Maths target for Form 5. >> Any specific target
+X: Write the sum to infinity of a GP. >> a/(1 − r)
+X: Write nCr. >> n!/(r!(n − r)!)
+Q: Good preparation for Further Maths GCE is | regular mixed practice | memorising answers | skipping calculus | ignoring mechanics
