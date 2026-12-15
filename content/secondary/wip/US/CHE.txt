@@ -1,0 +1,331 @@
+# Upper Sixth Chemistry
+@W 1
+C: The rate equation: rate = k[A]ᵐ[B]ⁿ, where m and n are the orders with respect to A and B (found by experiment, not from the equation), and m + n is the overall order. k is the rate constant; its units depend on overall order. Orders are found by initial-rates experiments or from concentration–time graphs (constant half-life means first order).
+E: Doubling [A] doubles the rate (first order); doubling [B] quadruples the rate (second order): rate = k[A][B]².
+M: Orders found experimentally.
+M: Constant half-life means first order.
+M: Units of k depend on overall order.
+X: Overall order for rate = k[A][B]²? >> 3
+X: Units of k for a first-order reaction? >> s⁻¹
+X: Effect of tripling [A] in a second-order reaction in A? >> Rate increases nine times
+Q: A constant half-life shows the reaction is | first order | zero order | second order | third order
+@W 2
+C: A reaction mechanism is a series of elementary steps. The slowest step is the rate-determining step; species in it appear in the rate equation. The Arrhenius equation k = Ae^(−Ea/RT) shows that k increases with temperature and decreases with higher activation energy. Catalysts give a route of lower Ea.
+E: For rate = k[(CH₃)₃CBr], the slow step involves only the halogenoalkane (SN1).
+M: Slowest step = rate-determining step.
+M: k = Ae^(−Ea/RT).
+M: Catalysts lower Ea.
+X: What determines the rate equation? >> The rate-determining step
+X: Effect of raising temperature on k? >> k increases
+X: Mechanism for tertiary halogenoalkane hydrolysis? >> SN1
+Q: The slowest step in a mechanism is the | rate-determining step | equilibrium step | fastest step | catalyst step
+@W 3
+C: Acid–base equilibria: Brønsted–Lowry acids donate protons, bases accept them. pH = −log[H⁺]. Kw = [H⁺][OH⁻] = 1.0 × 10⁻¹⁴ mol² dm⁻⁶ at 25 °C. For a weak acid HA: Ka = [H⁺][A⁻]/[HA], and [H⁺] ≈ √(Ka × c). pKa = −log Ka; smaller pKa means a stronger acid.
+E: 0.01 mol dm⁻³ HCl has pH 2.
+M: pH = −log[H⁺].
+M: Kw = 1.0 × 10⁻¹⁴ at 25 °C.
+M: Weak acid: [H⁺] = √(Ka c).
+X: pH of 0.001 mol dm⁻³ HCl? >> 3
+X: [H⁺] of 0.1 mol dm⁻³ acid with Ka = 1 × 10⁻⁵? >> 1 × 10⁻³ mol dm⁻³
+X: pH of 0.01 mol dm⁻³ NaOH at 25 °C? >> 12
+Q: A Brønsted–Lowry acid is a proton | donor | acceptor | neutraliser | catalyst
+@W 4
+C: A buffer resists changes in pH when small amounts of acid or base are added. Acidic buffer: a weak acid and its salt (ethanoic acid/sodium ethanoate). pH = pKa + log([A⁻]/[HA]) (Henderson–Hasselbalch). Blood is buffered by H₂CO₃/HCO₃⁻ near pH 7.4.
+E: Equal concentrations of acid and salt give pH = pKa.
+M: Buffer = weak acid + its salt.
+M: pH = pKa + log([A⁻]/[HA]).
+M: Blood buffer: carbonic acid/hydrogencarbonate.
+X: pH of buffer with pKa 4.76 and equal acid and salt? >> 4.76
+X: pH if [A⁻]/[HA] = 10 and pKa = 4.76? >> 5.76
+X: What does a buffer do? >> Resists pH change
+Q: An acidic buffer contains a weak acid and its | salt | strong base only | water only | strong acid
+@W 5
+C: Lattice energy is the enthalpy change when 1 mol of an ionic solid forms from its gaseous ions (exothermic). It is found indirectly with a Born–Haber cycle using enthalpies of formation, atomisation, ionisation energies and electron affinities. Lattice energy is more exothermic for smaller ions with higher charges.
+E: MgO has a much more exothermic lattice energy than NaCl because of 2+ and 2− charges.
+M: Born–Haber cycle uses Hess's law.
+M: Smaller, higher-charged ions: larger lattice energy.
+M: Lattice formation is exothermic.
+X: Which has larger lattice energy, NaCl or NaF? >> NaF
+X: What law underpins the Born–Haber cycle? >> Hess's law
+X: Is the first electron affinity of Cl exothermic? >> Yes
+Q: Lattice energy is greatest for ions that are | small and highly charged | large and singly charged | neutral | gaseous
+@W 6
+C: Entropy (S) measures disorder; gases have higher entropy than liquids and solids. ΔS = ΣS(products) − ΣS(reactants). Gibbs free energy ΔG = ΔH − TΔS. A reaction is feasible when ΔG ≤ 0. Endothermic reactions can be feasible at high temperature if ΔS is positive.
+E: CaCO₃ → CaO + CO₂ is endothermic but becomes feasible at high T because ΔS > 0.
+M: ΔG = ΔH − TΔS.
+M: Feasible if ΔG ≤ 0.
+M: Gases: high entropy.
+X: ΔG if ΔH = +100 kJ/mol, ΔS = +0.2 kJ/K/mol, T = 600 K? >> −20 kJ/mol
+X: Temperature at which ΔG = 0 for these values? >> 500 K
+X: Does melting ice increase entropy? >> Yes
+Q: A reaction is feasible when ΔG is | zero or negative | positive | infinite | always zero
+@W 7
+C: Electrode potentials: standard electrode potential E° is measured against the standard hydrogen electrode (0.00 V) at 298 K, 1 mol dm⁻³ and 100 kPa. E°cell = E°(right, reduction) − E°(left, oxidation). A positive E°cell means the reaction is feasible. More positive E° = stronger oxidising agent.
+E: Zn/Cu cell: E°cell = +0.34 − (−0.76) = +1.10 V.
+M: Reference: standard hydrogen electrode.
+M: E°cell = E°(reduction) − E°(oxidation).
+M: More positive E° = stronger oxidant.
+X: E°cell for Mg (−2.37 V) and Cu (+0.34 V)? >> +2.71 V
+X: Standard conditions? >> 298 K, 1 mol dm⁻³, 100 kPa
+X: Strongest oxidant: Cl₂ (+1.36 V) or I₂ (+0.54 V)? >> Cl₂
+Q: The reference electrode has a potential of | 0.00 V | 1.00 V | −0.76 V | 1.10 V
+@W 8
+C: Redox titrations: potassium manganate(VII) in acid oxidises Fe²⁺ (MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O); it is self-indicating (pink end-point). Iodine–thiosulfate titrations use starch indicator (2S₂O₃²⁻ + I₂ → S₄O₆²⁻ + 2I⁻). Use mole ratios to calculate concentrations.
+E: 20.0 cm³ of 0.020 mol dm⁻³ MnO₄⁻ reacts with 5 × 4.0 × 10⁻⁴ = 2.0 × 10⁻³ mol Fe²⁺.
+M: MnO₄⁻ : Fe²⁺ = 1 : 5.
+M: KMnO₄ is self-indicating.
+M: Starch for iodine titrations.
+X: Moles of Fe²⁺ reacting with 0.001 mol MnO₄⁻? >> 0.005 mol
+X: Mole ratio S₂O₃²⁻ : I₂? >> 2 : 1
+X: Colour at the KMnO₄ end-point? >> Pale pink
+Q: Manganate(VII) titrations need no indicator because the reagent is | self-indicating | colourless | basic | insoluble
+@W 9
+C: Transition metals (d-block, e.g. Ti to Cu) form at least one ion with a partly filled d subshell. Properties: variable oxidation states, coloured compounds (d–d electron transitions absorb visible light), complex ion formation and catalytic activity. Sc and Zn are not true transition elements.
+E: Iron forms Fe²⁺ (pale green) and Fe³⁺ (yellow-brown) compounds.
+M: Partly filled d subshell.
+M: Variable oxidation states.
+M: Coloured ions; catalysts.
+X: Why is Zn not a transition element? >> Zn²⁺ has a full d subshell
+X: Colour of aqueous Cu²⁺? >> Blue
+X: Give two oxidation states of manganese. >> +2 and +7
+Q: Transition metal ions are coloured because of | d–d electron transitions | nuclear decay | ionic bonding only | full d orbitals
+@W 10
+C: A complex ion has a central metal ion bonded to ligands by dative (coordinate) bonds. Coordination number = number of dative bonds. Shapes: octahedral (6), tetrahedral (4, e.g. [CuCl₄]²⁻), square planar (4, e.g. cisplatin). Ligands may be monodentate (H₂O, NH₃, Cl⁻) or multidentate (EDTA⁴⁻, hexadentate). Ligand exchange can change colour.
+E: [Cu(H₂O)₆]²⁺ (blue) + excess NH₃ → [Cu(NH₃)₄(H₂O)₂]²⁺ (deep blue).
+M: Ligands form dative bonds.
+M: Coordination number 6 → octahedral.
+M: EDTA is hexadentate.
+X: Coordination number of [CoCl₄]²⁻? >> 4
+X: Shape of [Fe(H₂O)₆]³⁺? >> Octahedral
+X: Is NH₃ monodentate? >> Yes
+Q: A ligand forms a bond to the metal by donating | a lone pair | a proton | a neutron | an electron to remove
+@W 11
+C: Transition metals and their compounds are catalysts because they have variable oxidation states and can adsorb reactants on their surfaces. Heterogeneous catalysts are in a different phase (Fe in the Haber process, V₂O₅ in the Contact process); homogeneous catalysts are in the same phase (Fe²⁺ in the iodide–peroxodisulfate reaction).
+E: V₂O₅ catalyses 2SO₂ + O₂ → 2SO₃ in making sulfuric acid.
+M: Heterogeneous: different phase.
+M: Homogeneous: same phase.
+M: Variable oxidation states help catalysis.
+X: Catalyst in the Haber process? >> Iron
+X: Type of catalysis for Fe²⁺ in solution? >> Homogeneous
+X: Why are transition metals good catalysts? >> Variable oxidation states and adsorption
+Q: Iron in the Haber process is a | heterogeneous catalyst | homogeneous catalyst | reactant | product
+@W 13
+C: Alcohols: primary alcohols oxidise to aldehydes then carboxylic acids; secondary to ketones; tertiary resist oxidation (acidified K₂Cr₂O₇ turns from orange to green). Carbonyls (aldehydes and ketones) undergo nucleophilic addition (e.g. with HCN). Tests: 2,4-DNPH gives an orange precipitate with carbonyls; Tollens' gives a silver mirror and Fehling's a red precipitate with aldehydes only.
+E: Ethanol → ethanal → ethanoic acid with acidified dichromate.
+M: Primary → aldehyde → acid.
+M: Secondary → ketone.
+M: Tollens' and Fehling's detect aldehydes.
+X: Product of oxidising propan-2-ol? >> Propanone
+X: Test to distinguish ethanal from propanone? >> Tollens' reagent
+X: Colour change of acidified dichromate on oxidation? >> Orange to green
+Q: A silver mirror with Tollens' shows | an aldehyde | a ketone | an alkane | a tertiary alcohol
+@W 14
+C: Carboxylic acids (–COOH) are weak acids. They react with carbonates (CO₂ fizzing), alcohols (esterification with acid catalyst) and form derivatives: acyl chlorides (very reactive, react with water, alcohols and amines), esters (fruity smells, hydrolysed by acid or alkali), amides and anhydrides.
+E: Ethanoic acid + ethanol ⇌ ethyl ethanoate + water (conc. H₂SO₄ catalyst).
+M: Acids fizz with carbonates.
+M: Acid + alcohol → ester + water.
+M: Acyl chlorides are very reactive.
+X: Name the ester from methanoic acid and ethanol. >> Ethyl methanoate
+X: Product of ethanoyl chloride with water? >> Ethanoic acid and HCl
+X: What is saponification? >> Alkaline hydrolysis of an ester (fat) to soap
+Q: Ester formation from an acid and an alcohol is | esterification | hydrolysis | cracking | polymerisation
+@W 15
+C: Benzene (C₆H₆) has a delocalised ring of six π electrons, making it more stable than expected (Kekulé model fails). It undergoes electrophilic substitution, not addition: nitration (conc. HNO₃ + H₂SO₄ forms NO₂⁺), halogenation (with a halogen carrier such as FeBr₃) and Friedel–Crafts alkylation and acylation (AlCl₃).
+E: Nitration gives nitrobenzene at about 50 °C.
+M: Delocalised π electrons.
+M: Electrophilic substitution.
+M: Nitronium ion NO₂⁺ is the electrophile.
+X: Why doesn't benzene decolorise bromine water easily? >> Its delocalised ring is stable, so it resists addition
+X: Catalyst for bromination of benzene? >> FeBr₃
+X: Electrophile in nitration? >> NO₂⁺
+Q: Benzene mainly undergoes | electrophilic substitution | nucleophilic addition | free radical addition | elimination
+@W 16
+C: Amines are organic bases (lone pair on N). Aliphatic amines are stronger bases than ammonia; phenylamine is weaker because the lone pair is delocalised into the ring. Amino acids contain –NH₂ and –COOH, exist as zwitterions, and join by peptide (amide) bonds to form proteins. Hydrolysis breaks peptides into amino acids.
+E: Glycine H₂NCH₂COOH forms the zwitterion ⁺H₃NCH₂COO⁻.
+M: Amines are bases.
+M: Amino acids form zwitterions.
+M: Peptide bond: –CONH–.
+X: Why is phenylamine a weak base? >> The lone pair is delocalised into the ring
+X: Bond linking amino acids? >> Peptide bond
+X: What is a zwitterion? >> An ion with both + and − charges
+Q: Proteins are built from | amino acids | glucose | fatty acids | nucleotides only
+@W 17
+C: Polymers: addition polymers form from alkenes (poly(ethene), PVC, poly(propene)); condensation polymers form with loss of small molecules such as water (polyesters like Terylene, polyamides like nylon and proteins). Addition polymers are hard to biodegrade; condensation polymers can be hydrolysed. Plastic waste is a growing problem in Cameroonian cities.
+E: Nylon-6,6 forms from hexanedioic acid and 1,6-diaminohexane with loss of water.
+M: Addition: alkenes, no by-product.
+M: Condensation: loses water or HCl.
+M: Polyesters and polyamides can be hydrolysed.
+X: Monomer of PVC? >> Chloroethene
+X: Small molecule lost in nylon formation? >> Water
+X: Why are poly(alkenes) hard to biodegrade? >> Strong non-polar C–C bonds
+Q: Nylon is a | polyamide | polyester | poly(alkene) | carbohydrate
+@W 18
+C: Organic synthesis plans routes from starting material to product using known reactions, often in several steps. Key conversions: alkene → alcohol (steam, H₃PO₄), alcohol → halogenoalkane, halogenoalkane → nitrile (KCN, increases carbon chain), nitrile → acid (hydrolysis) or amine (reduction). Consider yield, conditions and safety.
+E: Bromoethane → propanenitrile (KCN in ethanol) → propanoic acid (acid hydrolysis).
+M: Learn reagents and conditions.
+M: KCN adds one carbon.
+M: Plan backwards from the product.
+X: Reagent to turn an alcohol into a chloroalkane? >> PCl₅ or SOCl₂
+X: How to lengthen a carbon chain by one? >> Substitute with KCN to make a nitrile
+X: Reduction of a nitrile gives? >> An amine
+Q: Reacting a halogenoalkane with KCN | adds one carbon | removes a carbon | forms an alkane | forms an ester
+@W 19
+C: Infrared (IR) spectroscopy identifies functional groups by bond vibrations: broad O–H (alcohol) 3200–3600 cm⁻¹, very broad O–H (acid) 2500–3300 cm⁻¹, C=O 1680–1750 cm⁻¹, N–H 3300–3500 cm⁻¹, C–H about 2850–3000 cm⁻¹. The fingerprint region (below 1500 cm⁻¹) identifies a compound by comparison.
+E: A sharp peak at 1715 cm⁻¹ and no O–H suggests a ketone.
+M: C=O near 1700 cm⁻¹.
+M: Broad O–H 3200–3600 cm⁻¹.
+M: Fingerprint region below 1500 cm⁻¹.
+X: Which group gives a strong peak near 1720 cm⁻¹? >> C=O
+X: What shows a carboxylic acid? >> Very broad O–H and C=O
+X: What is the fingerprint region used for? >> Identifying a specific compound
+Q: A strong peak near 1700 cm⁻¹ indicates | C=O | O–H | C–H | N–H
+@W 20
+C: Mass spectrometry: molecules are ionised and separated by m/z. The molecular ion peak M⁺ gives the relative molecular mass; fragmentation peaks help identify structure (e.g. m/z 15 for CH₃⁺, 29 for C₂H₅⁺ or CHO⁺, 43 for CH₃CO⁺). Chlorine gives M and M+2 peaks in a 3:1 ratio; bromine 1:1.
+E: Propanone has M⁺ at 58 and a large peak at 43 (CH₃CO⁺).
+M: M⁺ gives Mr.
+M: Fragments reveal structure.
+M: Cl: M:M+2 = 3:1; Br: 1:1.
+X: Mr of a compound with M⁺ at 46? >> 46
+X: Fragment at m/z 15? >> CH₃⁺
+X: Ratio of M to M+2 peaks for one Br? >> 1:1
+Q: The molecular ion peak gives the | relative molecular mass | boiling point | pH | colour
+@W 21
+C: Nuclear magnetic resonance (¹H NMR) shows hydrogen environments: number of peaks = number of environments; chemical shift (δ, ppm, relative to TMS) shows the type; peak area ratio = number of H in each; splitting by the n + 1 rule shows neighbouring H. ¹³C NMR shows carbon environments.
+E: Ethanol CH₃CH₂OH: three peaks in ratio 3:2:1; CH₃ is a triplet, CH₂ a quartet.
+M: Peaks = H environments.
+M: n + 1 rule for splitting.
+M: TMS is the reference (δ = 0).
+X: Splitting of a CH₃ next to CH₂? >> Triplet
+X: Number of ¹H environments in propanone? >> 1
+X: Reference compound for NMR? >> TMS (tetramethylsilane)
+Q: A proton with 3 neighbouring H gives a | quartet | triplet | doublet | singlet
+@W 22
+C: Chromatography separates mixtures by distribution between a stationary and a mobile phase. Paper and thin-layer chromatography (TLC) use Rf = distance moved by spot / distance moved by solvent. Gas chromatography uses retention times, often linked to mass spectrometry (GC–MS) for forensic and drug testing. Column chromatography purifies products.
+E: A spot 3.0 cm from the line with the solvent front at 7.5 cm has Rf = 0.40.
+M: Stationary and mobile phases.
+M: Rf = spot distance / solvent distance.
+M: GC uses retention time.
+X: Rf for spot 4 cm, solvent 10 cm? >> 0.4
+X: What does GC–MS combine? >> Gas chromatography and mass spectrometry
+X: Can Rf be greater than 1? >> No
+Q: Rf in chromatography is always | between 0 and 1 | greater than 1 | negative | exactly 1
+@W 23
+C: Mock practical: plan and carry out titrations (concordant titres within 0.10 cm³), rates experiments, qualitative tests for ions and functional groups, and preparations. Record readings to 0.05 cm³ for burettes, calculate means from concordant titres and state observations precisely (colours, precipitates, gases).
+E: Titres 24.15, 24.20 and 24.60 cm³: use the first two (mean 24.18 cm³).
+M: Concordant titres within 0.10 cm³.
+M: Burette readings to 0.05 cm³.
+M: Precise observations.
+X: Which titres are concordant: 22.10, 22.15, 22.50? >> 22.10 and 22.15
+X: Test for an aldehyde in practicals? >> Tollens' reagent (silver mirror)
+X: Test for CO₂ gas? >> Limewater turns milky
+Q: Burette readings are recorded to | 0.05 cm³ | 1 cm³ | 0.5 cm³ | 0.001 cm³
+@W 25
+C: Revision of atomic structure and stoichiometry: protons, neutrons, electrons, isotopes, relative atomic mass, electronic configuration (s, p, d orbitals), ionisation energies; the mole, Avogadro constant (6.02 × 10²³), empirical and molecular formulae, concentrations and gas volumes (24 dm³ at room temperature).
+E: 4.0 g of NaOH (Mr 40) is 0.10 mol.
+M: n = m/Mr.
+M: c = n/V.
+M: 1 mol gas = 24 dm³ at RTP.
+X: Moles in 11 g of CO₂? >> 0.25 mol
+X: Electronic configuration of Na? >> 1s² 2s² 2p⁶ 3s¹
+X: Concentration of 0.2 mol in 500 cm³? >> 0.4 mol dm⁻³
+Q: The Avogadro constant is about | 6.02 × 10²³ | 3.0 × 10⁸ | 9.81 | 1.6 × 10⁻¹⁹
+@W 26
+C: Revision of bonding and structure: ionic, covalent, dative and metallic bonding; shapes from VSEPR (linear, trigonal planar, tetrahedral, pyramidal, bent, octahedral); electronegativity and polarity; intermolecular forces (London, permanent dipole, hydrogen bonding); giant structures (diamond, graphite, NaCl).
+E: H₂O is bent (104.5°) because of two lone pairs.
+M: VSEPR predicts shapes.
+M: Hydrogen bonding: H on N, O or F.
+M: Giant covalent: high melting points.
+X: Shape of NH₃? >> Trigonal pyramidal
+X: Bond angle in CH₄? >> 109.5°
+X: Why does water have a high boiling point? >> Hydrogen bonding
+Q: The shape of CO₂ is | linear | bent | tetrahedral | pyramidal
+@W 27
+C: Revision of energetics and kinetics: exothermic and endothermic reactions, enthalpy of formation and combustion, Hess's law, bond enthalpies (ΔH = bonds broken − bonds formed), collision theory, activation energy, Maxwell–Boltzmann distribution, and catalysts.
+E: q = mcΔT: 100 g water warmed 5 K takes 2100 J.
+M: ΔH = bonds broken − bonds formed.
+M: Hess's law.
+M: Catalysts lower Ea.
+X: Is bond breaking exothermic or endothermic? >> Endothermic
+X: Energy for 50 g water heated by 10 K (c = 4.2 J/g/K)? >> 2100 J
+X: Why does temperature increase rate? >> More particles have energy at least Ea
+Q: Breaking chemical bonds is | endothermic | exothermic | neutral | spontaneous
+@W 28
+C: Revision of equilibria: dynamic equilibrium, Le Chatelier's principle, Kc expressions (products over reactants, raised to coefficients), Kp for gases, and the effect of temperature on K (only temperature changes K). Industrial compromises: Haber process (about 450 °C, 200 atm, Fe catalyst).
+E: N₂ + 3H₂ ⇌ 2NH₃: Kc = [NH₃]²/([N₂][H₂]³).
+M: Kc = products / reactants.
+M: Only temperature changes K.
+M: Le Chatelier: system opposes the change.
+X: Effect of high pressure on the Haber yield? >> Increases it (fewer gas moles)
+X: Does a catalyst change K? >> No
+X: Kc expression for H₂ + I₂ ⇌ 2HI? >> [HI]²/([H₂][I₂])
+Q: The only factor that changes the equilibrium constant is | temperature | pressure | concentration | catalyst
+@W 29
+C: Revision of inorganic and organic foundations: periodic trends, Group 2 and Group 17 chemistry, nitrogen and sulfur compounds; alkanes (free radical substitution), alkenes (electrophilic addition, bromine water test), halogenoalkanes (nucleophilic substitution and elimination), alcohols and isomerism (structural, cis–trans, optical).
+E: Bromine water decolourises with an alkene but not an alkane.
+M: Alkenes: electrophilic addition.
+M: Halogenoalkanes: nucleophilic substitution.
+M: Optical isomers need a chiral carbon.
+X: Test for C=C? >> Bromine water decolourises
+X: Mechanism for alkane + Cl₂ in UV? >> Free radical substitution
+X: Condition for optical isomerism? >> A carbon with four different groups
+Q: Bromine water is decolourised by | alkenes | alkanes | noble gases | water
+@W 30
+C: Revision of this year's Terms 1–2 units: kinetics, acid–base equilibria and buffers, lattice energy, entropy and ΔG, electrode potentials, redox titrations, transition metals, organic functional groups, polymers, synthesis, and spectroscopy. Make summary charts of reactions and practise mixed problems.
+E: An organic reaction map links alkenes, alcohols, carbonyls, acids and esters.
+M: Reaction map for organic chemistry.
+M: Formula sheet for physical chemistry.
+M: Practise mixed questions.
+X: pH of 0.05 mol dm⁻³ HCl? >> 1.3
+X: Product of oxidising a secondary alcohol? >> A ketone
+X: E°cell for Zn/Cu? >> +1.10 V
+Q: A reaction map helps revise | organic conversions | atomic radii | gas laws only | units
+@W 31
+C: Paper 1 (objective questions) in Chemistry: work out answers before reading options, use quick checks (charges balance, mole ratios, trends), and eliminate wrong choices. Keep to time and attempt every item.
+E: If an equation's charges do not balance, that option is wrong.
+M: Work out first.
+M: Check balancing and ratios.
+M: Attempt every item.
+X: What must balance in an ionic equation? >> Atoms and charges
+X: Quick check for trends down a group? >> Atomic radius increases
+X: Why attempt all items? >> There is usually no penalty for wrong answers
+Q: In an ionic equation, both atoms and | charges | colours | states only | names
+@W 32
+C: Papers 2 and 3 (theory and practical): show calculations clearly with units, give answers to suitable significant figures, draw mechanisms with curly arrows and structures clearly, and describe observations exactly. In the practical, record data in tables and analyse errors.
+E: Curly arrows start from a lone pair or bond and point to where the electrons go.
+M: Clear working with units.
+M: Accurate curly arrows.
+M: Exact observations.
+X: Where does a curly arrow start? >> From a lone pair or a bond
+X: Precise observation for Cu²⁺ + NaOH? >> Blue precipitate
+X: How should practical data be recorded? >> In a table with units
+Q: A curly arrow shows the movement of | an electron pair | a proton only | an atom | heat
+@W 33
+C: Mock examination: sit full Chemistry papers (objective, theory and practical) under timed conditions, without notes. Plan time by marks and keep time to check calculations and equations.
+E: A 2.5-hour theory paper of 100 marks allows 1.5 minutes per mark.
+M: Timed, no notes.
+M: Time by marks.
+M: Check equations and units.
+X: Minutes per mark for 150 marks in 3 h 45 min? >> 1.5
+X: Why check equations at the end? >> To find balancing errors
+X: What should you do with a hard question? >> Move on and return later
+Q: A mock examination should be done | under timed conditions | with notes | at home without timing | in groups
+@W 34
+C: Mock feedback and re-teaching: list errors (unbalanced equations, wrong units, missing state symbols, mechanism errors, vague observations), redo questions and re-teach weak topics. Keep an error log for revision.
+E: Error log: "Wrote 'it changes colour' instead of 'orange to green'."
+M: List and classify errors.
+M: Redo questions.
+M: Be precise in observations.
+X: Improve "a precipitate forms" for Fe³⁺ + NaOH. >> A red-brown precipitate forms
+X: Name a common equation error. >> Not balancing charges
+X: Why keep an error log? >> To avoid repeating mistakes
+Q: "Orange to green" is a | precise observation | vague observation | wrong observation | unit
+@W 35
+C: Final revision and exam technique: review reaction maps, definitions and data booklet use; practise past papers; bring a calculator, pencil and ruler; read questions carefully and show working.
+E: Learn exact definitions such as "first ionisation energy".
+M: Learn definitions.
+M: Use the data booklet.
+M: Show working.
+X: Define first ionisation energy. >> Energy to remove 1 mol of electrons from 1 mol of gaseous atoms
+X: Name two items to bring. >> Calculator and pencil
+X: Why practise past papers? >> To learn the question style
+Q: Energy to remove one mole of electrons from gaseous atoms is | first ionisation energy | electron affinity | lattice energy | bond enthalpy
