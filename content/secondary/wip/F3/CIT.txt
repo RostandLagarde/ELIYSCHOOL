@@ -1,0 +1,331 @@
+# Form 3 Citizenship
+@W 1
+C: A constitution is the supreme (highest) law of a country. It sets out how the state is organised, the powers of each institution, how leaders are chosen and the rights and duties of citizens. All other laws must agree with it; a law that contradicts it is unconstitutional.
+E: Cameroon's constitution states that Cameroon is a decentralised unitary state and that English and French are official languages of equal status.
+M: Constitution: supreme law.
+M: Organises the state and protects rights.
+M: Laws against it are unconstitutional.
+X: Define a constitution. >> The supreme law that sets out how a country is governed
+X: Give two things a constitution contains. >> Structure of government and citizens' rights
+X: What is an unconstitutional law? >> A law that goes against the constitution
+Q: The highest law in Cameroon is the | constitution | penal code | school rules | decree
+@W 2
+C: Cameroon has had several constitutions: 1960 (French Cameroun), 1 October 1961 (Federal Republic with two states, East and West Cameroon), 2 June 1972 (unitary state after the 20 May referendum), and 18 January 1996 (decentralised unitary state with a Senate and regions), amended in 2008.
+E: 20 May, National Day, recalls the 1972 referendum creating the unitary state.
+M: 1961: federal constitution.
+M: 1972: unitary state.
+M: 1996: decentralised unitary state (amended 2008).
+X: What type of state did the 1961 constitution create? >> Federal
+X: When is the current constitution dated? >> 18 January 1996
+X: What event does 20 May commemorate? >> The 1972 referendum creating the unitary state
+Q: The federal constitution came into force in | 1961 | 1972 | 1996 | 1884
+@W 3
+C: Fundamental rights are freedoms protected by the constitution's preamble and international treaties: right to life, equality before the law, freedom of expression, religion, association and movement, right to education, fair trial and property. Rights come with duties: obey laws, pay taxes, respect others' rights, defend the nation.
+E: Freedom of expression allows peaceful criticism but not hate speech.
+M: Rights: life, equality, expression, religion, education.
+M: Rights have limits and duties.
+M: Protected by the constitution and courts.
+X: Name three fundamental rights. >> Life, freedom of expression, education
+X: Give one duty of a citizen. >> Obey the law / pay taxes / respect others
+X: Why do rights have limits? >> To protect the rights of others and public order
+Q: Equality before the law means | everyone is treated the same by law | the rich are exempt | leaders are above law | only adults have rights
+@W 4
+C: Separation of powers divides state power among three arms: the legislature (makes laws – Parliament), the executive (implements laws – President and Government) and the judiciary (interprets laws and judges – courts). Checks and balances let each arm limit the others, preventing abuse of power.
+E: Parliament can question ministers; courts can judge government actions.
+M: Legislature makes laws.
+M: Executive carries out laws.
+M: Judiciary interprets laws.
+X: Name the three arms of government. >> Legislature, executive, judiciary
+X: Which arm makes laws? >> Legislature (Parliament)
+X: Why separate powers? >> To prevent abuse of power
+Q: Courts belong to the | judiciary | executive | legislature | press
+@W 5
+C: The rule of law means that everyone, including leaders, is subject to the law; laws are clear, public and applied equally; people are presumed innocent until proven guilty and have the right to a fair trial by independent courts. It protects citizens from arbitrary power.
+E: A minister accused of theft must be tried in court like any citizen.
+M: No one is above the law.
+M: Equality before the law.
+M: Fair trial; presumed innocent.
+X: State one principle of the rule of law. >> No one is above the law
+X: What does "presumed innocent" mean? >> Treated as innocent until proven guilty in court
+X: Give one threat to the rule of law. >> Corruption / arbitrary arrest / interference in courts
+Q: Under the rule of law, leaders are | subject to the law | above the law | outside the law | the law
+@W 6
+C: The constitution can be amended (changed). In Cameroon, the President or Parliament may propose an amendment; it is adopted by an absolute majority of Parliament, or the President may submit it to a referendum. Amendments cannot alter the republican form, unity and territorial integrity or democratic principles.
+E: The 2008 amendment removed the limit on presidential terms.
+M: Amendment: change to the constitution.
+M: Proposed by President or Parliament.
+M: Adopted by Parliament or referendum.
+X: What is a constitutional amendment? >> A formal change to the constitution
+X: Who can propose an amendment in Cameroon? >> The President or members of Parliament
+X: Give one way an amendment can be adopted. >> Vote in Parliament / referendum
+Q: A vote by all citizens on a question is a | referendum | census | budget | decree
+@W 7
+C: The President of the Republic is Head of State, elected by direct universal suffrage for seven years. He embodies national unity, defines national policy, is Head of the Armed Forces, appoints the Prime Minister and ministers, signs laws (promulgation), signs treaties and can dissolve the National Assembly. The Prime Minister is Head of Government.
+E: The President promulgates laws passed by Parliament before they take effect.
+M: Head of State; 7-year term.
+M: Appoints PM and ministers.
+M: Head of the Armed Forces.
+X: How long is the presidential term in Cameroon? >> Seven years
+X: Who is Head of Government? >> The Prime Minister
+X: Give two powers of the President. >> Appoint ministers; promulgate laws (also command armed forces)
+Q: The President of Cameroon is elected for | 7 years | 5 years | 4 years | life
+@W 8
+C: Parliament has two houses: the National Assembly (180 deputies elected for five years) and the Senate (100 senators: 70 elected by regional and municipal councillors, 30 appointed by the President; five-year term). Parliament passes laws, votes the budget and controls government action through questions and commissions of inquiry.
+E: The finance law (budget) is voted each year in the November session.
+M: National Assembly: 180 deputies.
+M: Senate: 100 senators (70 elected, 30 appointed).
+M: Makes laws, votes budget, controls government.
+X: How many deputies sit in the National Assembly? >> 180
+X: How many senators are appointed by the President? >> 30
+X: Give two functions of Parliament. >> Make laws and vote the budget
+Q: Cameroon's Parliament is made up of the National Assembly and the | Senate | Supreme Court | ELECAM | Council of Ministers
+@W 9
+C: The judiciary settles disputes and punishes offenders. Courts include Courts of First Instance, High Courts, Courts of Appeal (one per region) and the Supreme Court (highest court). The Constitutional Council rules on constitutionality and election disputes. Special courts include military tribunals and the Special Criminal Court. Judges must be independent.
+E: A land dispute may go from the Court of First Instance to the Court of Appeal and the Supreme Court.
+M: Supreme Court: highest court.
+M: Constitutional Council: constitution and elections.
+M: Judges must be independent.
+X: Name the highest court in Cameroon. >> Supreme Court
+X: Which body settles presidential election disputes? >> Constitutional Council
+X: Why must judges be independent? >> To judge fairly without pressure
+Q: Appeals go to the | Court of Appeal | Senate | ELECAM | town council
+@W 10
+C: Decentralisation transfers powers and resources to local councils and regions. Cameroon has 10 regions with Regional Councils (first elected in December 2020). The 2019 General Code of Regional and Local Authorities gave the North West and South West Regions a special status: a Regional Assembly with a House of Divisional Representatives and a House of Chiefs, a Public Independent Conciliator, and respect for their English-speaking legal and educational systems.
+E: The South West Regional Assembly includes a House of Chiefs.
+M: 10 regions with Regional Councils.
+M: Special status for NW and SW (2019).
+M: House of Chiefs + House of Divisional Representatives.
+X: Which two regions have special status? >> North West and South West
+X: Name the two houses of the special-status Regional Assembly. >> House of Divisional Representatives and House of Chiefs
+X: What is decentralisation? >> Transfer of power and resources to local and regional authorities
+Q: Special status regions keep their | Anglophone legal and education systems | own currency | army | foreign policy
+@W 11
+C: Independent bodies protect democracy and rights: ELECAM (Elections Cameroon) organises and supervises elections; CONAC (National Anti-Corruption Commission) fights corruption; the Cameroon Human Rights Commission protects rights; the National Commission for the Promotion of Bilingualism and Multiculturalism (2017) promotes English, French and cultural diversity.
+E: ELECAM registers voters and announces provisional results.
+M: ELECAM: elections.
+M: CONAC: anti-corruption.
+M: Human Rights Commission; Bilingualism Commission.
+X: What does ELECAM do? >> Organises and supervises elections
+X: Which body fights corruption? >> CONAC
+X: Why must such bodies be independent? >> To act fairly without government pressure
+Q: Elections in Cameroon are organised by | ELECAM | CONAC | BEAC | CDC
+@W 13
+C: Voting is a civic right and duty. In Cameroon, citizens aged 20 and above who are registered on the electoral list may vote. Steps: register with ELECAM, collect your voter card, check the polling station, vote secretly, respect results. Elections include presidential, legislative, senatorial, regional and municipal.
+E: A 21-year-old registers at the ELECAM office and votes in municipal elections.
+M: Voting age: 20.
+M: Register before voting.
+M: Secret ballot.
+X: What is the voting age in Cameroon? >> 20
+X: Why is the ballot secret? >> To let people vote freely without pressure
+X: Name two types of elections in Cameroon. >> Presidential and municipal (also legislative, regional, senatorial)
+Q: To vote you must first | register | pay a fee | join a party | be 30
+@W 14
+C: Civil society is the space between the state and the family where citizens organise: NGOs, associations, religious groups, trade unions, cooperatives and the media. They provide services, defend rights (advocacy), monitor government and educate citizens.
+E: An NGO trains women in farming and pushes for better land rights.
+M: Civil society: organised citizens outside government.
+M: NGOs, unions, associations.
+M: Advocacy: speaking up for a cause.
+X: What is an NGO? >> Non-governmental organisation
+X: Give one role of civil society. >> Advocacy / service delivery / monitoring government
+X: Give an example of a civil society organisation. >> NGO / trade union / church group
+Q: A trade union is part of | civil society | the judiciary | the executive | ELECAM
+@W 15
+C: Youth participate through school clubs, the National Youth Council, community work, volunteering, youth associations and elections once of age. Participation builds leadership, confidence and responsibility. Youth Day is celebrated on 11 February.
+E: A school environment club organises a tree-planting day.
+M: Clubs, councils, volunteering.
+M: Builds leadership and responsibility.
+M: Youth Day: 11 February.
+X: When is Youth Day in Cameroon? >> 11 February
+X: Give two ways youths can participate. >> School clubs and volunteering
+X: Give one benefit of youth participation. >> Builds leadership/responsibility
+Q: Cameroon celebrates Youth Day on | 11 February | 20 May | 1 October | 1 January
+@W 16
+C: The media (newspapers, radio, TV, internet, social media) inform, educate and entertain, and act as a watchdog on power. Press freedom is guaranteed, but journalists and users must be responsible: tell the truth, avoid hate speech, respect privacy and avoid defamation. Citizens should read and listen critically.
+E: CRTV and community radios broadcast in English and French.
+M: Media inform, educate, entertain, watch.
+M: Freedom with responsibility.
+M: Avoid hate speech and defamation.
+X: Give two roles of the media. >> Inform and educate (also watchdog, entertain)
+X: What is defamation? >> False statements that damage a person's reputation
+X: Give one responsibility of social media users. >> Share only true information / no hate speech
+Q: The media's role of checking leaders is called | watchdog | censorship | propaganda | piracy
+@W 17
+C: Fake news is false or misleading information presented as news. It spreads fast on social media and can cause panic, hatred and violence. Verify before sharing: check the source, date and author, compare with trusted outlets, use fact-checking sites and be suspicious of shocking headlines.
+E: A WhatsApp message claims schools are closed; check the ministry's official page first.
+M: Check source, date, author.
+M: Compare with trusted outlets.
+M: Don't share before verifying.
+X: Give two ways to verify news. >> Check the source and compare with trusted media
+X: Give one danger of fake news. >> Panic / hatred / violence
+X: What is misinformation? >> False information shared without intent to harm
+Q: Before sharing a shocking message you should | verify it | forward it fast | add to it | delete your phone
+@W 18
+C: A community service project: identify a need (dirty market, poor road, lack of water), plan (aim, tasks, materials, people, timeline), get permission, carry out the activity, and evaluate the impact. It builds teamwork and civic responsibility.
+E: A class cleans the village spring and puts up "keep clean" signs.
+M: Identify need → plan → act → evaluate.
+M: Get permission from authorities.
+M: Measure impact.
+X: Give the first step of a community project. >> Identify a need
+X: Why evaluate a project? >> To see its impact and improve
+X: Suggest a community project for your area. >> Clean-up / tree planting / literacy help
+Q: Checking what a project achieved is | evaluation | planning | permission | budgeting
+@W 19
+C: Values are beliefs about what is important (honesty, respect, solidarity, tolerance, hard work). Ethics are principles of right conduct. Good values guide personal choices and public life; Cameroon promotes national values such as unity, peace, bilingualism and patriotism.
+E: Returning extra change to a trader shows honesty.
+M: Values: what we hold important.
+M: Ethics: principles of right conduct.
+M: National values: unity, peace, tolerance.
+X: Name three values of a good citizen. >> Honesty, respect, tolerance
+X: Define ethics. >> Principles of right and wrong conduct
+X: Give an example of tolerance. >> Respecting people of other religions/languages
+Q: Respecting people of other cultures shows | tolerance | corruption | apathy | bias
+@W 20
+C: Corruption is the abuse of entrusted power for private gain: bribery, embezzlement, favouritism (nepotism), fraud and extortion. It wastes public money, weakens services and erodes trust. CONAC, the Special Criminal Court and NAFI fight it; citizens can refuse bribes and report.
+E: Paying an official to skip a queue for a passport is bribery.
+M: Corruption: abuse of power for private gain.
+M: Forms: bribery, embezzlement, nepotism.
+M: CONAC fights corruption.
+X: Give two forms of corruption. >> Bribery and embezzlement
+X: Give one effect of corruption. >> Poor services / loss of public money
+X: What can a citizen do against corruption? >> Refuse bribes and report to CONAC
+Q: Stealing public funds by an official is | embezzlement | taxation | budgeting | auditing
+@W 21
+C: Examination malpractice is cheating in exams: copying, bringing notes, buying leaked papers, impersonation, collusion. It is punished by cancellation of results and bans by the GCE Board. It is unfair, devalues certificates and produces unqualified workers. The solution is honest preparation.
+E: A candidate caught with notes has the paper cancelled.
+M: Malpractice: cheating in exams.
+M: Sanctions: cancellation, bans.
+M: Prepare honestly.
+X: Give two forms of examination malpractice. >> Copying and impersonation
+X: Give one sanction for malpractice. >> Results cancelled / ban
+X: Why is malpractice harmful? >> Unfair and devalues certificates
+Q: Writing an exam for another person is | impersonation | revision | invigilation | registration
+@W 22
+C: A good work ethic means punctuality, diligence (hard, careful work), responsibility, honesty, teamwork and respect for authority. It improves productivity and builds trust. Lateness, absenteeism and laziness harm individuals and the nation.
+E: A student who submits assignments on time shows responsibility.
+M: Punctuality, diligence, responsibility.
+M: Improves productivity and trust.
+M: Avoid lateness and absenteeism.
+X: Define diligence. >> Careful and persistent hard work
+X: Give one effect of lateness at work. >> Lost time / poor service / loss of trust
+X: Name two parts of a good work ethic. >> Punctuality and honesty
+Q: Arriving on time is | punctuality | diligence | absenteeism | nepotism
+@W 23
+C: A leader guides a group towards goals. Qualities: integrity, vision, communication, fairness, courage, responsibility. Leadership styles: autocratic, democratic and laissez-faire. Servant leadership puts the needs of the group first. Good leaders lead by example.
+E: A class prefect who cleans with others leads by example.
+M: Qualities: integrity, vision, fairness.
+M: Styles: autocratic, democratic, laissez-faire.
+M: Servant leader serves the group.
+X: Give three qualities of a good leader. >> Integrity, vision, fairness
+X: What is democratic leadership? >> Leader involves members in decisions
+X: What is servant leadership? >> Leading by serving others' needs first
+Q: A leader who decides alone is | autocratic | democratic | laissez-faire | servant
+@W 25
+C: Cameroon borders Nigeria, Chad, the Central African Republic, Congo, Gabon and Equatorial Guinea, and the Atlantic Ocean. It cooperates through CEMAC, ECCAS and the Lake Chad Basin Commission. Disputes are settled peacefully: the Bakassi peninsula dispute with Nigeria was settled by the International Court of Justice (2002) and the Greentree Agreement (2006).
+E: Bakassi was handed over to Cameroon in 2008.
+M: Six neighbours.
+M: Cooperation: CEMAC, ECCAS, LCBC.
+M: Bakassi settled peacefully (ICJ 2002).
+X: Name four of Cameroon's neighbours. >> Nigeria, Chad, CAR, Gabon (also Congo, Equatorial Guinea)
+X: How was the Bakassi dispute settled? >> ICJ ruling 2002 and Greentree Agreement 2006
+X: Give one benefit of good neighbourly relations. >> Trade / security / peace
+Q: The Bakassi dispute was with | Nigeria | Chad | Gabon | Congo
+@W 26
+C: The African Union (AU) replaced the Organisation of African Unity (OAU, 1963) in 2002. Its headquarters are in Addis Ababa, Ethiopia. Aims: unity and integration, peace and security (Peace and Security Council), democracy and human rights, development (Agenda 2063, AfCFTA).
+E: AU peacekeepers have served in Somalia.
+M: AU founded 2002 (OAU 1963).
+M: HQ Addis Ababa.
+M: Agenda 2063 for development.
+X: Where is the AU headquarters? >> Addis Ababa
+X: Which organisation did the AU replace? >> OAU
+X: Give one aim of the AU. >> Peace and security / unity / development
+Q: The African Union replaced the OAU in | 2002 | 1963 | 1945 | 1990
+@W 27
+C: Cameroon has been a UN member since 1960. UN agencies working in Cameroon include UNICEF (children), WHO (health), UNESCO (education, culture), UNHCR (refugees), WFP (food) and UNDP (development). They support vaccination, schooling, emergency food and development projects.
+E: UNICEF supports vaccination campaigns against polio.
+M: UNICEF: children.
+M: WHO: health.
+M: UNESCO: education, science, culture.
+X: Which UN agency deals with health? >> WHO
+X: What does UNICEF focus on? >> Children's welfare
+X: Give one UN agency helping refugees. >> UNHCR
+Q: The UN agency for children is | UNICEF | WHO | UNESCO | FAO
+@W 28
+C: Cameroon belongs to both the Commonwealth (joined 1995; mostly former British territories, HQ London) and the Francophonie (OIF, French-speaking countries, HQ Paris). These reflect its bilingual heritage and give cooperation in education, culture, trade and democracy.
+E: Cameroonian athletes compete in the Commonwealth Games and the Jeux de la Francophonie.
+M: Commonwealth: joined 1995.
+M: Francophonie: French-speaking states.
+M: Reflects bilingual heritage.
+X: When did Cameroon join the Commonwealth? >> 1995
+X: Why does Cameroon belong to both organisations? >> Its British and French heritage (bilingualism)
+X: Give one benefit of membership. >> Scholarships / cooperation / trade
+Q: The Commonwealth headquarters are in | London | Paris | Geneva | Yaoundé
+@W 29
+C: A global citizen is aware of the wider world and acts responsibly for people and the planet. The UN's 17 Sustainable Development Goals (SDGs, 2015–2030) include ending poverty, zero hunger, quality education, gender equality, clean water and climate action. Individuals help by saving energy, avoiding waste and respecting diversity.
+E: SDG 4 is quality education for all.
+M: Global citizen: acts for people and planet.
+M: 17 SDGs, target 2030.
+M: Act locally, think globally.
+X: How many SDGs are there? >> 17
+X: By what year should the SDGs be achieved? >> 2030
+X: Give one way a student can be a global citizen. >> Save energy / avoid litter / respect diversity
+Q: SDG stands for | Sustainable Development Goals | Social Defence Group | State Development Grant | School Duty Guide
+@W 30
+C: A refugee flees their country because of war or persecution; an internally displaced person (IDP) flees but stays in their own country. The UNHCR protects refugees. Cameroon hosts refugees from CAR and Nigeria (e.g. Minawao camp). Humanitarian aid (food, shelter, health) is given by the UN, Red Cross and NGOs based on humanity and neutrality.
+E: Minawao camp in the Far North hosts Nigerian refugees.
+M: Refugee: crosses a border.
+M: IDP: displaced within own country.
+M: UNHCR protects refugees.
+X: Distinguish a refugee and an IDP. >> Refugee crosses a border; IDP stays inside the country
+X: Name a refugee camp in Cameroon. >> Minawao
+X: Give one form of humanitarian aid. >> Food / shelter / medical care
+Q: The UN agency for refugees is | UNHCR | UNICEF | WHO | UNESCO
+@W 31
+C: Constitution review: the constitution, constitutional history, rights and duties, separation of powers, rule of law, amendment, Presidency, Parliament, judiciary, decentralisation and independent bodies.
+E: Quick quiz: 180 deputies, 100 senators, 7-year presidential term.
+M: Three arms of government.
+M: Key numbers: 180, 100, 7.
+M: Special status for NW and SW.
+X: How many senators are there? >> 100
+X: Which arm interprets the law? >> Judiciary
+X: What is the main role of ELECAM? >> Organise elections
+Q: The Prime Minister is | Head of Government | Head of State | Chief Justice | Speaker
+@W 32
+C: Participation review: voting, civil society, youth participation, media, fake news, values, corruption, malpractice, work ethic and leadership. Link each to how citizens can act responsibly.
+E: Responsible participation: register to vote, check news, refuse bribes.
+M: Participate responsibly.
+M: Verify before sharing.
+M: Reject corruption and cheating.
+X: Give two ways to participate in civic life. >> Voting and joining clubs/associations
+X: Name one body fighting corruption. >> CONAC
+X: Give one quality of a good leader. >> Integrity
+Q: Refusing to give a bribe shows | integrity | corruption | apathy | nepotism
+@W 33
+C: Project presentation: present your community service project – the need identified, plan, actions, results and lessons learned. Use photos, charts and testimony from community members.
+E: "We cleaned the spring; 200 families now have cleaner water."
+M: Need → action → results → lessons.
+M: Use evidence (photos, numbers).
+M: Speak clearly.
+X: Name two parts of a project presentation. >> Actions and results (also need, lessons)
+X: Why include evidence? >> To prove impact
+X: What are "lessons learned"? >> What you would do better next time
+Q: Photos and figures in a presentation are | evidence | opinions | rumours | decorations
+@W 34
+C: A debate is a structured discussion with a proposition (for) and opposition (against) on a motion. Speakers present arguments with evidence, rebut opponents respectfully and keep time. A moderator keeps order. Debates build reasoning and tolerance.
+E: Motion: "Social media does more harm than good to young people."
+M: Motion: the topic debated.
+M: Proposition for; opposition against.
+M: Rebut respectfully with evidence.
+X: What is a motion? >> The statement being debated
+X: What is rebuttal? >> Answering the opponents' arguments
+X: Give one rule of good debating. >> Respect opponents / keep time / use evidence
+Q: The side that supports the motion is the | proposition | opposition | moderator | audience
+@W 35
+C: Year review: list your strengths and weaknesses in the constitution and institutions, citizen participation, values and ethics, and international relations. Set targets for Form 4.
+E: Weak on institutions? Make a chart of each institution and its role.
+M: Identify weak topics.
+M: Use charts and summaries.
+M: Set targets.
+X: Give one topic to improve and a plan. >> Any topic with a plan
+X: Where is the AU headquarters? >> Addis Ababa
+X: What is the voting age in Cameroon? >> 20
+Q: A clear revision target is | specific and achievable | vague | impossible | secret

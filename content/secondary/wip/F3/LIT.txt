@@ -1,0 +1,331 @@
+# Form 3 Literature in English
+@W 1
+C: The GCE O Level Literature in English course studies set texts in three genres: prose (novels), drama (plays) and poetry, plus unseen passages. Papers test context questions on extracts and essays on character, theme and technique. Read each set text several times, keep notes and learn key quotations.
+E: A typical year: one African novel, one play (e.g. Soyinka's The Lion and the Jewel) and a poetry anthology.
+M: Three genres: prose, drama, poetry.
+M: Questions: context extracts and essays.
+M: Read texts more than once; learn quotations.
+X: Name the three genres studied. >> Prose, drama, poetry
+X: What is a set text? >> A book prescribed for the exam
+X: Give one good study habit for Literature. >> Reread texts / keep notes / learn quotations
+Q: A novel belongs to the genre of | prose | drama | poetry | grammar
+@W 2
+C: Close reading means studying a short passage word by word to see what it says and how it says it. Annotate: underline key words, note imagery, tone, sound devices and structure, and write brief comments in the margin. Ask: who speaks, what happens, what mood, which words stand out and why.
+E: In a storm scene, words like "howled" and "lashed" create violence and fear.
+M: Read slowly; annotate.
+M: Note words, imagery, tone.
+M: Ask what and how.
+X: What is annotation? >> Making notes on a text while reading
+X: Name two things to look for in close reading. >> Imagery and tone (also word choice, structure)
+X: Why is word choice important? >> It creates mood and meaning
+Q: Writing notes in the margin of a text is | annotation | summary | translation | dictation
+@W 3
+C: Context questions give an extract and ask: where it occurs in the text, who is speaking and to whom, what happened just before and after, the meaning of words, and the significance of the passage. Answer briefly and precisely, using the extract and your knowledge of the whole text.
+E: "Who says these words, and to whom?" – name both and state the situation.
+M: Place the extract: before and after.
+M: Identify speaker and listener.
+M: Explain significance.
+X: What must you identify first in a context question? >> Speaker, listener and situation
+X: What is "significance"? >> Why the passage matters to the whole text
+X: Should context answers be long essays? >> No, brief and precise
+Q: Context questions are based on | an extract | the author's biography | a film | a dictionary
+@W 4
+C: A literature essay has an introduction with a clear thesis (your answer to the question), body paragraphs each with one point, evidence (quotation or reference) and explanation linked to the question, and a conclusion that restates the argument. Use the present tense to discuss texts.
+E: Thesis: "Okonkwo's fear of weakness drives him to destruction."
+M: Thesis answers the question.
+M: Point – Evidence – Explanation.
+M: Conclusion restates argument.
+X: What is a thesis statement? >> One sentence giving your main argument
+X: What three parts should a body paragraph have? >> Point, evidence, explanation
+X: Which tense is used when writing about texts? >> Present tense
+Q: The main argument of an essay is its | thesis | quotation | title | footnote
+@W 5
+C: Quotations are evidence. Keep them short, accurate and relevant; embed them in your own sentence; then explain what they show. Where you cannot quote, refer closely to an incident. Do not pad essays with long quotations.
+E: The narrator calls him "a man of action", which shows his impatience with talk.
+M: Short and accurate.
+M: Embed in your sentence.
+M: Always explain the quotation.
+X: What does "embed" a quotation mean? >> Blend it into your own sentence
+X: What must follow every quotation? >> An explanation of its meaning/effect
+X: What can you use if you cannot remember a quotation? >> Close reference to an incident
+Q: The best quotations are | short and relevant | very long | unrelated | invented
+@W 6
+C: Critical vocabulary: protagonist (main character), antagonist (opposes the protagonist), foil (character who contrasts with another to highlight qualities), motif (recurring image or idea), setting (time and place), climax (turning point), tone (writer's attitude), irony (contrast between expectation and reality).
+E: In Things Fall Apart, Obierika acts as a foil to Okonkwo.
+M: Protagonist vs antagonist.
+M: Foil: contrasting character.
+M: Motif: recurring element.
+X: Define a foil. >> A character who contrasts with another to highlight qualities
+X: What is a motif? >> A recurring image, idea or symbol
+X: What is the climax of a story? >> The turning point/highest tension
+Q: The main character of a story is the | protagonist | antagonist | narrator always | foil
+@W 7
+C: Knowing the author and background helps understanding: the writer's life, the historical, social and cultural context of the setting and the time of writing. Context explains characters' beliefs and the issues raised, but answers must stay focused on the text.
+E: Achebe wrote Things Fall Apart (1958) to show Igbo society before and during colonialism.
+M: Author's life and time matter.
+M: Context: history, society, culture.
+M: Use context to explain, not replace, the text.
+X: Why study an author's background? >> To understand the ideas and setting of the text
+X: What is social context? >> The society and customs in which a text is set/written
+X: Should an essay be mainly about the author's life? >> No – focus on the text
+Q: The historical period of a novel is part of its | context | plot | rhyme | metre
+@W 8
+C: Plot is the sequence of events: exposition (introduction), rising action (conflict develops), climax, falling action and resolution. Make chapter summaries: key events, characters, setting and one quotation per chapter, to help recall in exams.
+E: A chapter table: Chapter 1 – introduction of hero, his wrestling fame; key quote noted.
+M: Exposition – rising action – climax – falling action – resolution.
+M: Summarise each chapter.
+M: Note one key quotation per chapter.
+X: What is the exposition? >> The opening that introduces characters and setting
+X: Why make chapter summaries? >> To recall events quickly
+X: What comes after the climax? >> Falling action
+Q: The final settling of a story is the | resolution | exposition | rising action | climax
+@W 9
+C: Characters are studied through what they say, do and think, what others say about them and how they change (development). Motive is why a character acts. Characters can be round (complex, change) or flat (simple, unchanging). Always support claims with evidence.
+E: A proud character's refusal to apologise shows his stubbornness.
+M: Words, actions, thoughts, others' views.
+M: Motive: reason for action.
+M: Round vs flat characters.
+X: Name two ways to learn about a character. >> Actions and speech
+X: What is a round character? >> Complex character who changes
+X: Define motive. >> The reason a character acts
+Q: A character who does not change is | flat | round | dynamic | complex
+@W 10
+C: A theme is a central idea a text explores (power, tradition and change, love, justice, identity, colonialism). Trace how a theme develops through events, characters and symbols, and how the writer presents it. A theme is a statement, not one word: "Pride leads to downfall."
+E: Theme of change: the arrival of missionaries divides families.
+M: Theme: central idea.
+M: Trace development through the text.
+M: State it as a sentence.
+X: Define theme. >> A central idea explored in a text
+X: Turn "pride" into a theme statement. >> Pride can lead to downfall
+X: How is a theme shown? >> Through characters, events and symbols
+Q: A central idea of a text is its | theme | plot | setting | genre
+@W 11
+C: Narrative technique is how a story is told. First-person narrator ("I") gives closeness but limited view; third-person omniscient knows all thoughts. Techniques include flashback, foreshadowing, symbolism, imagery, dialogue and proverbs. Style is the writer's characteristic use of language.
+E: Achebe uses Igbo proverbs to show the wisdom of the culture.
+M: First vs third-person narrator.
+M: Flashback goes back in time.
+M: Foreshadowing hints at future events.
+X: What is a flashback? >> A scene from the past inserted into the story
+X: What is foreshadowing? >> Hints of what will happen later
+X: Give one effect of a first-person narrator. >> Closeness to the narrator's feelings
+Q: A narrator who knows all characters' thoughts is | omniscient | first-person | unreliable | absent
+@W 13
+C: A play is written to be performed. Study the playwright's background, the context and the setting (time, place, society). Stage directions and the list of characters give clues. Plays use dialogue rather than narration, so meaning comes through speech and action.
+E: Soyinka's The Lion and the Jewel is set in the village of Ilujinle and explores tradition versus modernity.
+M: Plays are for performance.
+M: Meaning through dialogue and action.
+M: Study setting and context.
+X: What is a playwright? >> A writer of plays
+X: How is a play different from a novel? >> Told through dialogue and action, not narration
+X: What do stage directions show? >> Actions, setting and how lines are spoken
+Q: A writer of plays is a | playwright | novelist | poet | narrator
+@W 14
+C: Act-by-act study: plays are divided into acts and scenes (or sections like Morning, Noon, Night). For each, note what happens, who appears, conflicts and key lines. Track how tension rises to the climax.
+E: Summary table: Act 1 – introduction of conflict; Act 2 – complication; Act 3 – climax and resolution.
+M: Acts divided into scenes.
+M: Summarise each act/scene.
+M: Track rising tension.
+X: What is a scene? >> A subdivision of an act in one place/time
+X: Why summarise each act? >> To remember events and structure
+X: Where is the climax usually found? >> Near the end, before resolution
+Q: The large divisions of a play are | acts | chapters | stanzas | verses
+@W 15
+C: In drama, characters are revealed through dialogue, actions, asides and soliloquies (speaking thoughts alone), and other characters' reactions. Contrasts between characters highlight conflicts. Consider how an actor might perform the role.
+E: A soliloquy reveals a character's secret plans to the audience.
+M: Dialogue and action reveal character.
+M: Soliloquy: speaking thoughts alone.
+M: Aside: words to audience only.
+X: What is a soliloquy? >> A speech in which a character alone speaks thoughts aloud
+X: What is an aside? >> Words spoken to the audience, unheard by other characters
+X: How do contrasts help? >> They highlight differences and conflict
+Q: A character speaking thoughts aloud alone on stage gives a | soliloquy | dialogue | chorus | prologue
+@W 16
+C: Drama is built on conflict: between characters, between a character and society, or within a character. Themes emerge through conflict and its resolution. Identify the main conflict, how it develops and how it ends, and what the ending suggests.
+E: Conflict between tradition (the chief) and modernity (the schoolteacher).
+M: Conflict drives drama.
+M: Types: person vs person, society, self.
+M: Resolution shows the writer's view.
+X: Name two types of conflict. >> Character vs character; character vs society
+X: What is internal conflict? >> A struggle within a character's mind
+X: Why study the resolution? >> It shows how the conflict ends and the writer's message
+Q: A struggle within a character's mind is | internal conflict | external conflict | resolution | setting
+@W 17
+C: Dramatic techniques: dramatic irony (the audience knows what a character does not), suspense, comic relief, song and dance, mime, flashback, and stagecraft (lighting, costume, props, sound). They create tension, humour and meaning.
+E: The audience knows a trick is being played while the victim does not – dramatic irony.
+M: Dramatic irony: audience knows more.
+M: Comic relief eases tension.
+M: Stagecraft: props, lighting, costume.
+X: Define dramatic irony. >> When the audience knows something a character does not
+X: What is comic relief? >> Humour that eases tension
+X: Give two elements of stagecraft. >> Lighting and costume (also props, sound)
+Q: When the audience knows more than a character, it is | dramatic irony | a soliloquy | rhyme | a flashback
+@W 18
+C: Staging the play: read scenes aloud, assign roles, block movements, use simple props and costumes, and follow stage directions. Performing helps you understand characters, tone and how scenes work on stage.
+E: The class performs a key scene and discusses choices of voice and movement.
+M: Read aloud and perform.
+M: Follow stage directions.
+M: Performance reveals meaning.
+X: Why perform scenes in class? >> To understand characters and tone
+X: What is blocking? >> Planning actors' movements on stage
+X: Give one simple prop for a village scene. >> Calabash / stool / walking stick
+Q: Items used by actors on stage are | props | stanzas | footnotes | chapters
+@W 19
+C: Nature poems describe landscapes, seasons, animals or weather and often link them to human feelings. Look for imagery (pictures in words using senses), personification, similes and metaphors, and tone (calm, joyful, sad). Ask what nature represents.
+E: A poem describing the harmattan may use dry, dusty images to show hardship.
+M: Imagery appeals to the senses.
+M: Personification gives human qualities.
+M: Nature often reflects feelings.
+X: Define imagery. >> Descriptive language appealing to the senses
+X: What is personification? >> Giving human qualities to non-human things
+X: What is tone? >> The poet's attitude/mood
+Q: "The wind whispered" is an example of | personification | simile | rhyme | alliteration
+@W 20
+C: Poems about society address issues such as poverty, injustice, colonialism, war and corruption. The poet's voice may be angry, sad, ironic or hopeful. Protest poems call for change. Identify the issue, the speaker's attitude and the techniques used (repetition, rhetorical questions, contrast).
+E: David Diop's "Africa" uses contrast between suffering and hope for the future.
+M: Identify the social issue.
+M: Note the speaker's attitude.
+M: Repetition and rhetorical questions add force.
+X: What is a protest poem? >> A poem that criticises injustice and calls for change
+X: Define a rhetorical question. >> A question asked for effect, not answer
+X: Give one social issue poets write about. >> Poverty / corruption / colonialism
+Q: A question asked for effect without expecting an answer is | rhetorical | literal | factual | closed
+@W 21
+C: Poems about identity explore who we are: culture, race, language, belonging, exile and the clash between tradition and modernity. The voice may be personal ("I") or speak for a group. Notice symbols of culture (drums, masks, ancestors) and contrasts between old and new.
+E: Senghor's poems celebrate African heritage and Black identity (Négritude).
+M: Identity: culture, race, belonging.
+M: Symbols represent culture.
+M: Contrast tradition and modernity.
+X: What is Négritude? >> A movement celebrating Black African identity and culture
+X: Give one symbol of culture in African poetry. >> Drum / mask / ancestors
+X: What contrast is common in identity poems? >> Tradition versus modernity
+Q: A poem's "voice" is its | speaker | rhyme | title | stanza
+@W 22
+C: Comparing poems: identify similarities and differences in theme, tone, form and techniques. Structure an answer point by point (both poems in each paragraph) using linking words: similarly, whereas, however, in contrast.
+E: Both poems explore loss, but one is bitter while the other is accepting.
+M: Compare theme, tone, form, technique.
+M: Discuss both poems in each paragraph.
+M: Use comparison connectives.
+X: Give two connectives for contrast. >> However, whereas (also in contrast)
+X: What four aspects can you compare? >> Theme, tone, form, techniques
+X: Why compare point by point? >> Keeps the comparison balanced and clear
+Q: "Similarly" shows | likeness | contrast | cause | time
+@W 23
+C: Unseen poetry: read the poem twice; identify subject, speaker and situation; note the tone and how it changes; pick out key techniques and explain their effects; consider form (stanzas, rhyme, rhythm); conclude with the overall message. Use SMILE: Structure, Meaning, Imagery, Language, Effect.
+E: First reading for meaning, second for techniques.
+M: Read twice.
+M: SMILE: Structure, Meaning, Imagery, Language, Effect.
+M: Always explain the effect.
+X: What does SMILE stand for? >> Structure, Meaning, Imagery, Language, Effect
+X: What should the first reading focus on? >> General meaning
+X: What must you say about every technique you name? >> Its effect
+Q: The arrangement of lines into groups is the poem's | structure | theme | voice | moral
+@W 25
+C: Character essays: present a clear view of the character, organise points by traits or by stages of development, support each with evidence and link to the question. Consider the character's role and what the writer uses them to show.
+E: "Discuss the role of Sidi" – her beauty, pride, and how she shows the tradition-modernity conflict.
+M: Clear view of the character.
+M: Trait + evidence + link.
+M: Consider the character's function.
+X: How can you organise a character essay? >> By traits or by stages of development
+X: What is a character's function? >> What the writer uses them to show
+X: What supports each trait? >> Evidence (quotation or reference)
+Q: A character essay must be supported with | evidence from the text | personal stories | film scenes | guesses
+@W 26
+C: Theme essays: define the theme as the text presents it, trace its development through events, characters and symbols, show the writer's methods, and conclude with the writer's message. Avoid retelling the story.
+E: "How is the theme of change presented?" – through new religion, new government, characters' reactions.
+M: Define the theme.
+M: Trace through events and characters.
+M: Don't retell the plot.
+X: Give one way a theme is presented. >> Through characters / events / symbols
+X: What mistake should you avoid in a theme essay? >> Retelling the story
+X: What should your conclusion include? >> The writer's message
+Q: Retelling the story instead of analysing earns | fewer marks | full marks | bonus marks | no effect
+@W 27
+C: Technique essays ask how a writer achieves effects. Name the technique, give an example, and explain its effect on the reader and its link to meaning. Techniques: imagery, symbolism, irony, narrative voice, structure, dialogue, setting.
+E: "Achebe's use of proverbs shows the richness of Igbo culture and its wisdom."
+M: Name – example – effect.
+M: Link technique to meaning.
+M: Focus on how, not just what.
+X: What three steps analyse a technique? >> Name it, give example, explain effect
+X: What does "effect" mean here? >> How it affects the reader / meaning
+X: Name two techniques of a novelist. >> Symbolism and flashback (also imagery, irony)
+Q: Technique essays focus on | how the writer creates meaning | the writer's salary | publication date only | reading speed
+@W 28
+C: Timed essays: spend about 5 minutes planning (thesis and 4–5 points), write steadily, keep paragraphs focused, and save 5 minutes to check. Watch the clock and leave enough time for every question.
+E: In a 45-minute essay: 5 min plan, 35 min write, 5 min check.
+M: Plan first.
+M: Keep to time per question.
+M: Check at the end.
+X: Why plan before writing? >> To organise argument and save time
+X: How long should you spend planning a 45-minute essay? >> About 5 minutes
+X: What should the last minutes be used for? >> Checking errors
+Q: The first step in a timed essay is to | plan | write the conclusion | copy the question many times | rest
+@W 29
+C: Peer review: exchange essays and assess against criteria (clear thesis, relevant points, evidence, explanation, structure, accuracy). Give feedback that is specific and kind: one strength, one improvement. Learn from others' approaches.
+E: "Your thesis is clear; add a quotation in paragraph two."
+M: Use clear criteria.
+M: One strength, one improvement.
+M: Be specific and kind.
+X: Give two criteria for a good essay. >> Clear thesis and evidence
+X: What makes feedback useful? >> Being specific
+X: Give one benefit of peer review. >> Learn from others / spot own mistakes
+Q: Good feedback is | specific and helpful | rude | vague | only praise
+@W 30
+C: Improving essays: redraft using feedback – sharpen the thesis, cut retelling, add evidence, explain more deeply, improve linking words and correct grammar and spelling. Clarity matters more than long words.
+E: Replace "this shows he is bad" with "his cruelty to his son reveals his fear of weakness".
+M: Redraft with feedback.
+M: Explain more deeply.
+M: Clarity over complexity.
+X: What is redrafting? >> Rewriting to improve
+X: How can you deepen explanation? >> Say why and how the evidence shows the point
+X: Why check grammar and spelling? >> Clear expression earns marks
+Q: Rewriting an essay to improve it is | redrafting | plagiarism | summarising | annotating
+@W 31
+C: Prose review: revise plot, characters, themes, setting, narrative technique and key quotations of the novel. Practise context questions and one essay plan per theme or character.
+E: Character map with traits and quotations for each main character.
+M: Know plot, characters, themes.
+M: Learn key quotations.
+M: Practise essay plans.
+X: Name two areas of prose revision. >> Characters and themes
+X: How can you remember characters? >> Character map with traits and quotations
+X: What is a context question based on? >> An extract
+Q: A diagram linking characters is a | character map | timeline only | rhyme scheme | stage
+@W 32
+C: Drama review: revise act summaries, characters, conflicts, themes and dramatic techniques. Practise explaining how scenes would work on stage.
+E: Explain the dramatic irony in a key scene.
+M: Know each act.
+M: Revise dramatic techniques.
+M: Think about performance.
+X: Name two dramatic techniques. >> Dramatic irony and soliloquy
+X: What drives drama? >> Conflict
+X: Give one stagecraft element. >> Lighting / costume / props
+Q: Drama is written mainly in | dialogue | stanzas | footnotes | chapters
+@W 33
+C: Poetry review: revise each set poem's subject, speaker, tone, themes and techniques; practise comparisons and unseen analysis using SMILE.
+E: Poem card: title, poet, theme, three techniques with effects.
+M: Poem cards for revision.
+M: Compare poems.
+M: Practise unseen analysis.
+X: What goes on a poem revision card? >> Title, poet, theme, techniques, effects
+X: Define simile. >> Comparison using "like" or "as"
+X: What is tone? >> Speaker's attitude/mood
+Q: "As brave as a lion" is a | simile | metaphor | personification | rhyme
+@W 34
+C: Literature Day celebrates reading: dramatise scenes, recite poems, hold book talks and quizzes, and display creative work. It builds confidence, speaking skills and love of literature.
+E: Recitation of an African poem with gestures and expression.
+M: Perform, recite, present.
+M: Speak clearly with expression.
+M: Celebrate reading.
+X: Give two Literature Day activities. >> Drama and poetry recitation
+X: What makes a good recitation? >> Clear voice, expression, gestures
+X: Give one benefit of Literature Day. >> Confidence / love of reading
+Q: Speaking a poem from memory is | recitation | dictation | translation | annotation
+@W 35
+C: Year review: list strengths and weaknesses in prose, drama, poetry and essay skills. Set reading targets for Form 4: read set texts early and widely beyond them.
+E: Target: read one extra novel each month and keep a reading journal.
+M: Know strengths and weaknesses.
+M: Read widely.
+M: Keep a reading journal.
+X: Give one Literature skill to improve and how. >> Any skill with a plan
+X: What is a reading journal? >> A notebook recording books read and thoughts
+X: Name the three genres of Literature. >> Prose, drama, poetry
+Q: Reading widely helps | vocabulary and understanding | nothing | only Maths | forgetting texts
