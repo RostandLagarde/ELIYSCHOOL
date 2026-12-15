@@ -1,0 +1,331 @@
+# Lower Sixth Biology
+@W 1
+C: Water is a polar molecule (δ− oxygen, δ+ hydrogens) that forms hydrogen bonds. Properties and roles: excellent solvent (transport, reactions), high specific heat capacity (stable temperatures), high latent heat of vaporisation (cooling by sweating and transpiration), cohesion and surface tension (water columns in xylem), maximum density at 4 °C (ice floats and insulates).
+E: Sweat evaporation removes a lot of heat because water has a high latent heat of vaporisation.
+M: Water is polar and forms H-bonds.
+M: High specific heat stabilises temperature.
+M: Cohesion supports xylem transport.
+X: Why is water a good solvent? >> It is polar and attracts ions and polar molecules
+X: Why does ice float? >> It is less dense than liquid water
+X: Which property helps cooling by sweating? >> High latent heat of vaporisation
+Q: Cohesion between water molecules is due to | hydrogen bonds | ionic bonds | peptide bonds | covalent bonds between molecules
+@W 2
+C: Carbohydrates contain C, H and O. Monosaccharides (glucose, α and β; fructose; galactose) join by glycosidic bonds in condensation reactions to form disaccharides (maltose, sucrose, lactose) and polysaccharides; hydrolysis breaks them. Starch (amylose helical, amylopectin branched) and glycogen (highly branched) store energy; cellulose (β-glucose, straight chains with H-bonded microfibrils) gives strength to plant cell walls.
+E: Glucose + glucose → maltose + water (condensation).
+M: Glycosidic bonds form by condensation.
+M: Starch and glycogen store energy.
+M: Cellulose is made of β-glucose.
+X: Monomers of sucrose. >> Glucose and fructose
+X: Why is glycogen good for storage? >> Highly branched, compact, insoluble, rapidly hydrolysed
+X: Test for non-reducing sugars. >> Boil with acid, neutralise, then Benedict's
+Q: Cellulose is a polymer of | β-glucose | α-glucose | fructose | amino acids
+@W 3
+C: Lipids include triglycerides (glycerol + 3 fatty acids joined by ester bonds) used for energy storage, insulation and protection; phospholipids (one fatty acid replaced by a phosphate group) with hydrophilic heads and hydrophobic tails form membranes; steroids such as cholesterol. Saturated fatty acids have no C=C; unsaturated have one or more.
+E: Triglycerides release about twice as much energy per gram as carbohydrates.
+M: Triglyceride: glycerol + 3 fatty acids.
+M: Ester bonds join them.
+M: Phospholipids form bilayers.
+X: Bond joining fatty acids to glycerol. >> Ester bond
+X: Test for lipids. >> Emulsion test with ethanol (milky white)
+X: What makes a fatty acid unsaturated? >> One or more C=C double bonds
+Q: Phospholipid heads are | hydrophilic | hydrophobic | non-polar | lipids only
+@W 4
+C: Proteins are polymers of amino acids (amine group, carboxyl group, R group) joined by peptide bonds. Structure: primary (sequence), secondary (α-helix, β-pleated sheet held by H-bonds), tertiary (3D folding held by H-bonds, ionic bonds, disulphide bridges, hydrophobic interactions), quaternary (more than one chain, e.g. haemoglobin). Globular proteins are soluble (enzymes); fibrous proteins are structural (collagen, keratin).
+E: Collagen: three chains wound into a strong triple helix.
+M: Peptide bonds join amino acids.
+M: Four levels of structure.
+M: Globular vs fibrous.
+X: Test for proteins. >> Biuret gives violet
+X: Bond formed between two cysteine residues. >> Disulphide bridge
+X: Example of a protein with quaternary structure. >> Haemoglobin
+Q: The sequence of amino acids is the protein's | primary structure | secondary structure | tertiary structure | quaternary structure
+@W 5
+C: Enzymes are globular proteins that catalyse reactions by lowering activation energy. The substrate binds to the active site (induced fit) forming an enzyme–substrate complex. Rate depends on temperature (optimum; denaturation above), pH, substrate and enzyme concentration. Competitive inhibitors bind the active site; non-competitive inhibitors bind elsewhere and change its shape.
+E: Raising substrate concentration overcomes a competitive inhibitor but not a non-competitive one.
+M: Enzymes lower activation energy.
+M: Induced fit model.
+M: Competitive vs non-competitive inhibition.
+X: What happens to an enzyme above its optimum temperature? >> It denatures; the active site changes shape
+X: How does a non-competitive inhibitor work? >> Binds elsewhere and changes the active site
+X: What is Vmax? >> The maximum rate when all active sites are occupied
+Q: The region where the substrate binds is the | active site | allosteric site always | peptide bond | membrane
+@W 6
+C: Nucleic acids are polymers of nucleotides (pentose sugar, phosphate, nitrogenous base). DNA: deoxyribose, bases A, T, C, G, double helix with complementary pairing A–T (2 H-bonds) and C–G (3 H-bonds), antiparallel strands. RNA: ribose, uracil instead of thymine, single-stranded (mRNA, tRNA, rRNA).
+E: If one DNA strand reads ATCG, its complement reads TAGC.
+M: Nucleotide: sugar + phosphate + base.
+M: A–T and C–G pairing.
+M: RNA uses uracil.
+X: Complement of AACGT. >> TTGCA
+X: Sugar in RNA. >> Ribose
+X: If 20% of bases in DNA are A, what % are C? >> 30%
+Q: In RNA, adenine pairs with | uracil | thymine | guanine | cytosine
+@W 7
+C: Microscopes: light microscopes (resolution about 200 nm, living specimens, colour), transmission electron microscopes (very high resolution, thin dead specimens, 2D), scanning electron microscopes (3D surface images). Magnification = image size / actual size. Resolution is the ability to distinguish two close points. Use an eyepiece graticule calibrated with a stage micrometer.
+E: An image 20 mm of a 10 μm cell: magnification = 20 000 μm / 10 μm = × 2000.
+M: M = image / actual.
+M: Electron microscopes have higher resolution.
+M: Calibrate the graticule.
+X: Convert 1 mm to μm. >> 1000 μm
+X: Image 5 mm, magnification × 500. Actual size? >> 10 μm
+X: Which microscope gives 3D surface images? >> Scanning electron microscope
+Q: Resolution is the ability to | distinguish two close points | enlarge an image | colour cells | cut sections
+@W 8
+C: Eukaryotic cell organelles: nucleus (DNA, nucleolus makes ribosomes), rough ER (protein synthesis and transport), smooth ER (lipid synthesis), Golgi apparatus (modifies and packages proteins), mitochondria (aerobic respiration, ATP), ribosomes (80S), lysosomes (digestive enzymes), centrioles; in plants chloroplasts, cell wall and a large vacuole.
+E: A secretory cell has much rough ER and Golgi to make and export enzymes.
+M: Rough ER: proteins; smooth ER: lipids.
+M: Golgi packages and modifies.
+M: Mitochondria make ATP.
+X: Organelle where photosynthesis occurs. >> Chloroplast
+X: Function of lysosomes. >> Contain digestive enzymes
+X: Size of eukaryotic ribosomes. >> 80S
+Q: Proteins are modified and packaged in the | Golgi apparatus | nucleus | mitochondria | vacuole
+@W 9
+C: Prokaryotic cells (bacteria) are smaller, have no nucleus (circular DNA in the cytoplasm), plasmids, 70S ribosomes, a cell wall of peptidoglycan (murein), and sometimes a capsule, flagellum and pili. They have no membrane-bound organelles. Viruses are acellular: nucleic acid in a protein coat (capsid).
+E: Antibiotics like penicillin target the peptidoglycan cell wall, which human cells lack.
+M: No nucleus; circular DNA.
+M: 70S ribosomes.
+M: Peptidoglycan wall.
+X: Name a structure for bacterial movement. >> Flagellum
+X: What are plasmids? >> Small circular DNA loops
+X: Why are viruses not cells? >> No cytoplasm, organelles or metabolism of their own
+Q: Bacterial cell walls are made of | peptidoglycan | cellulose | chitin | glycogen
+@W 10
+C: The fluid mosaic model: a phospholipid bilayer with proteins (channel, carrier, glycoproteins) floating in it, plus cholesterol (stability) and glycolipids. Functions: selective barrier, cell recognition, receptors and transport. Temperature and solvents affect permeability.
+E: Beetroot cells leak red pigment faster at high temperature as the membrane is damaged.
+M: Fluid mosaic model.
+M: Proteins for transport and recognition.
+M: Cholesterol regulates fluidity.
+X: Role of glycoproteins. >> Cell recognition and receptors
+X: Why is the model called "fluid"? >> Phospholipids and proteins move
+X: Effect of heat on membrane permeability. >> Increases it
+Q: The basic structure of membranes is a | phospholipid bilayer | protein sheet | cellulose layer | DNA helix
+@W 11
+C: Transport across membranes: diffusion (high to low, passive), facilitated diffusion (via channel or carrier proteins, passive), osmosis (water from high to low water potential through a partially permeable membrane), active transport (against the gradient, uses ATP and carrier proteins), endocytosis and exocytosis (bulk transport). Surface area to volume ratio affects exchange.
+E: Root hair cells take up mineral ions by active transport.
+M: Diffusion and osmosis are passive.
+M: Active transport needs ATP.
+M: Water moves to lower water potential.
+X: Water potential of pure water. >> 0 kPa
+X: Which process needs ATP? >> Active transport
+X: What happens to an animal cell in pure water? >> It swells and may burst
+Q: Movement of water from high to low water potential is | osmosis | active transport | endocytosis | translocation
+@W 13
+C: DNA replication is semi-conservative: each new molecule has one old strand and one new strand (Meselson–Stahl experiment). DNA helicase unwinds and breaks H-bonds; free nucleotides pair complementarily; DNA polymerase joins nucleotides (5′ to 3′); DNA ligase joins fragments on the lagging strand.
+E: After one generation in ¹⁴N, DNA from ¹⁵N bacteria is all intermediate density.
+M: Semi-conservative replication.
+M: Helicase unwinds; polymerase builds.
+M: Complementary base pairing.
+X: Enzyme that unwinds DNA. >> DNA helicase
+X: Enzyme that joins nucleotides. >> DNA polymerase
+X: Which experiment proved semi-conservative replication? >> Meselson and Stahl
+Q: In semi-conservative replication each new DNA has | one old and one new strand | two new strands | two old strands | no strands
+@W 14
+C: Protein synthesis: transcription in the nucleus (RNA polymerase makes mRNA complementary to the template strand); mRNA leaves via nuclear pores; translation at ribosomes (tRNA anticodons pair with mRNA codons, bringing amino acids; peptide bonds form). The genetic code is triplet, non-overlapping, degenerate and universal; start codon AUG.
+E: DNA template TAC → mRNA AUG → tRNA anticodon UAC → methionine.
+M: Transcription: DNA → mRNA.
+M: Translation: mRNA → polypeptide.
+M: Triplet, degenerate, universal code.
+X: mRNA codon for DNA template ATG. >> UAC
+X: Where does translation occur? >> At ribosomes
+X: What does "degenerate" mean for the code? >> Several codons code for the same amino acid
+Q: The enzyme that makes mRNA is | RNA polymerase | DNA ligase | helicase | amylase
+@W 15
+C: The cell cycle: interphase (G1 growth, S DNA replication, G2 preparation), mitosis (prophase, metaphase, anaphase, telophase) and cytokinesis. Mitosis produces two genetically identical diploid cells for growth, repair and asexual reproduction. Uncontrolled division leads to tumours (cancer). Mitotic index = cells in mitosis / total cells.
+E: Root tips are used to observe mitosis because cells divide rapidly there.
+M: Interphase: G1, S, G2.
+M: PMAT stages.
+M: Mitosis gives identical cells.
+X: Stage where chromosomes line up at the equator. >> Metaphase
+X: Stage where chromatids separate. >> Anaphase
+X: 20 cells dividing out of 200. Mitotic index? >> 0.1
+Q: DNA replicates during | the S phase | metaphase | anaphase | cytokinesis
+@W 16
+C: Meiosis has two divisions producing four haploid, genetically different gametes. Variation arises from crossing over (prophase I, exchange between homologous chromosomes) and independent assortment (metaphase I), plus random fertilisation. Variation can be continuous (height; many genes and environment) or discontinuous (blood groups; few genes).
+E: With n = 23 pairs, independent assortment alone gives 2²³ combinations.
+M: Meiosis: 4 haploid cells.
+M: Crossing over and independent assortment.
+M: Continuous vs discontinuous variation.
+X: Number of cells produced by meiosis. >> Four
+X: When does crossing over occur? >> Prophase I
+X: Example of discontinuous variation. >> Blood group
+Q: Meiosis produces cells that are | haploid and genetically different | diploid and identical | haploid and identical | diploid and different
+@W 17
+C: Monohybrid crosses involve one gene; dihybrid crosses two genes. Heterozygous dihybrid cross (AaBb × AaBb) gives 9 : 3 : 3 : 1 if genes are unlinked. Codominance (both alleles expressed), multiple alleles (ABO blood groups), sex linkage (X-linked recessive traits such as haemophilia) and linkage (genes on the same chromosome inherited together) modify ratios.
+E: Roan cattle (codominance): red × white → all roan.
+M: Dihybrid ratio 9 : 3 : 3 : 1.
+M: Codominance: both alleles show.
+M: Sex-linked traits on the X chromosome.
+X: Ratio from AaBb × aabb (unlinked). >> 1 : 1 : 1 : 1
+X: Genotype of a haemophiliac male. >> XʰY
+X: Possible blood groups of children of IᴬIᴼ × IᴮIᴼ. >> A, B, AB, O
+Q: The expected dihybrid ratio for unlinked genes is | 9 : 3 : 3 : 1 | 3 : 1 | 1 : 2 : 1 | 1 : 1
+@W 18
+C: The chi-squared (χ²) test compares observed (O) and expected (E) results: χ² = Σ(O − E)²/E. Degrees of freedom = number of classes − 1. Compare with the critical value at p = 0.05: if χ² is less, the difference is due to chance (accept the null hypothesis); if greater, it is significant.
+E: O = 90, 30; E = 90, 30 → χ² = 0 (perfect fit).
+M: χ² = Σ(O − E)²/E.
+M: df = classes − 1.
+M: Compare with the 0.05 critical value.
+X: O = 55, E = 50. Contribution to χ²? >> 0.5
+X: Degrees of freedom for a 9:3:3:1 cross. >> 3
+X: χ² below critical value means? >> Difference is due to chance
+Q: The probability level usually used in biology is | 0.05 | 0.5 | 0.95 | 0.001
+@W 19
+C: In mammals air passes through the trachea, bronchi and bronchioles to the alveoli. Alveoli are adapted for gas exchange: large surface area, one-cell-thick walls, moist lining, rich capillary network, and ventilation maintaining a steep concentration gradient. Inspiration: diaphragm contracts and flattens, external intercostals contract, volume increases, pressure falls.
+E: Fick's law: rate of diffusion ∝ surface area × concentration difference / thickness.
+M: Alveoli: large area, thin, moist, well supplied.
+M: Inspiration: diaphragm contracts.
+M: Fick's law.
+X: Muscles that raise the ribs in inspiration. >> External intercostal muscles
+X: Why are alveolar walls thin? >> Short diffusion distance
+X: Role of surfactant. >> Reduces surface tension so alveoli do not collapse
+Q: During inspiration the diaphragm | contracts and flattens | relaxes and domes | does not move | lengthens the ribs
+@W 20
+C: Plants exchange gases through stomata (guard cells control opening) and air spaces in the spongy mesophyll; leaves are thin with a large surface area. Insects use a tracheal system: spiracles lead to tracheae and tracheoles that deliver oxygen directly to tissues; spiracles close to reduce water loss. Fish use gills with countercurrent flow.
+E: Countercurrent flow in fish gills keeps a concentration gradient along the whole gill filament.
+M: Stomata controlled by guard cells.
+M: Insects: spiracles, tracheae, tracheoles.
+M: Fish: countercurrent exchange.
+X: Openings in an insect's body for gas exchange. >> Spiracles
+X: Why does countercurrent flow help fish? >> Maintains a gradient along the gill
+X: Cells that open and close stomata. >> Guard cells
+Q: In insects oxygen reaches tissues through | tracheoles | blood capillaries only | lungs | gills
+@W 21
+C: The mammalian heart: right side pumps deoxygenated blood to the lungs; left side oxygenated blood to the body. Cardiac cycle: atrial systole, ventricular systole (AV valves close, semilunar valves open), diastole. The SAN (pacemaker) starts the heartbeat; the AVN delays it; the bundle of His and Purkyne fibres spread it. Cardiac output = stroke volume × heart rate. Arteries, arterioles, capillaries, veins; tissue fluid forms at capillaries.
+E: Stroke volume 70 cm³ × heart rate 72 = 5040 cm³ per minute.
+M: SAN is the pacemaker.
+M: Cardiac output = SV × HR.
+M: Valves prevent backflow.
+X: Which valves close at the start of ventricular systole? >> Atrioventricular valves
+X: Cardiac output for SV 80 cm³, HR 60. >> 4800 cm³ per minute
+X: Why does the AVN delay the impulse? >> So atria empty before ventricles contract
+Q: The heartbeat is initiated by the | sinoatrial node | atrioventricular node | bundle of His | aorta
+@W 22
+C: Haemoglobin (four polypeptide chains, each with a haem group containing Fe²⁺) carries oxygen as oxyhaemoglobin. Its oxygen dissociation curve is S-shaped (cooperative binding). The Bohr effect: higher CO₂ shifts the curve right, releasing more oxygen in respiring tissues. Fetal haemoglobin has a higher affinity (curve to the left). CO₂ is carried mostly as hydrogencarbonate (carbonic anhydrase, chloride shift).
+E: In active muscle, more CO₂ lowers haemoglobin's affinity so oxygen is unloaded.
+M: S-shaped dissociation curve.
+M: Bohr effect: curve shifts right.
+M: Most CO₂ carried as HCO₃⁻.
+X: Why does fetal haemoglobin have higher affinity? >> To take oxygen from the mother's blood
+X: Enzyme in red cells converting CO₂ to carbonic acid. >> Carbonic anhydrase
+X: Effect of high CO₂ on the dissociation curve. >> Shifts it to the right
+Q: The Bohr effect causes haemoglobin to | release more oxygen where CO₂ is high | bind more oxygen in muscles | stop carrying oxygen | carry glucose
+@W 23
+C: In plants, water enters root hairs by osmosis and moves via the apoplast (cell walls) and symplast (cytoplasm) pathways; the Casparian strip forces it through the endodermis cells. Water rises in xylem by cohesion–tension (transpiration pull) with some root pressure. Translocation moves sucrose in phloem from source to sink (mass flow). Transpiration rate is affected by light, temperature, humidity and wind (measured with a potometer).
+E: On a hot, dry, windy day transpiration is fastest.
+M: Apoplast and symplast pathways.
+M: Cohesion–tension moves water up xylem.
+M: Phloem: source to sink.
+X: What blocks the apoplast at the endodermis? >> The Casparian strip
+X: Main sugar transported in phloem. >> Sucrose
+X: Effect of high humidity on transpiration. >> Decreases it
+Q: Translocation occurs in the | phloem | xylem | stomata | root hairs
+@W 25
+C: ATP (adenosine triphosphate) is the universal energy currency: ATP → ADP + Pᵢ releases energy for active transport, muscle contraction and synthesis. It is made by substrate-level phosphorylation and by oxidative and photophosphorylation via ATP synthase driven by a proton gradient (chemiosmosis).
+E: Muscle contraction uses ATP to detach myosin heads from actin.
+M: ATP → ADP + Pᵢ + energy.
+M: ATP synthase uses a proton gradient.
+M: ATP is small and soluble, releases energy in small amounts.
+X: Name the enzyme that makes ATP in mitochondria. >> ATP synthase
+X: Give one use of ATP. >> Active transport or muscle contraction
+X: What is chemiosmosis? >> ATP production driven by a proton gradient
+Q: ATP is hydrolysed to | ADP and phosphate | glucose | AMP and oxygen | NADP
+@W 26
+C: Photosynthesis in chloroplasts: light-dependent reactions on thylakoids (photolysis of water releases O₂; photophosphorylation makes ATP; NADP is reduced) and the light-independent Calvin cycle in the stroma (RuBisCO fixes CO₂ with RuBP to form GP; GP is reduced to TP using ATP and reduced NADP; RuBP regenerated). Limiting factors: light intensity, CO₂ concentration, temperature.
+E: In bright light with low CO₂, CO₂ is the limiting factor.
+M: Light-dependent: thylakoids.
+M: Calvin cycle: stroma.
+M: Limiting factors.
+X: Enzyme that fixes CO₂. >> RuBisCO
+X: Source of oxygen released. >> Water (photolysis)
+X: Products of the light-dependent stage used in the Calvin cycle. >> ATP and reduced NADP
+Q: The Calvin cycle takes place in the | stroma | thylakoid | mitochondria | nucleus
+@W 27
+C: Aerobic respiration: glycolysis (cytoplasm: glucose → 2 pyruvate, net 2 ATP), link reaction (pyruvate → acetyl CoA, CO₂ released), Krebs cycle (mitochondrial matrix: CO₂, reduced NAD and FAD), oxidative phosphorylation (inner membrane: electron transport chain, oxygen final acceptor, most ATP). Anaerobic: lactate in animals, ethanol and CO₂ in yeast. Respiratory quotient RQ = CO₂ produced / O₂ used.
+E: RQ for glucose = 6/6 = 1.0; for lipids about 0.7.
+M: Glycolysis in the cytoplasm.
+M: Krebs in the matrix.
+M: Oxygen is the final electron acceptor.
+X: Where does glycolysis occur? >> Cytoplasm
+X: RQ for carbohydrate. >> 1.0
+X: Product of anaerobic respiration in mammals. >> Lactate
+Q: The final electron acceptor in aerobic respiration is | oxygen | NAD | carbon dioxide | water
+@W 28
+C: Energy flows through ecosystems from producers to consumers. Gross primary productivity (GPP) is total energy fixed; net primary productivity NPP = GPP − respiration. Only about 10% transfers between trophic levels because of respiration, heat, egestion and uneaten parts. Pyramids of numbers, biomass and energy show this. Efficiency = energy transferred / energy received × 100.
+E: GPP 20 000 kJ, respiration 12 000 kJ: NPP = 8000 kJ.
+M: NPP = GPP − R.
+M: About 10% transfer.
+M: Pyramids of energy are never inverted.
+X: Efficiency if 500 kJ of 5000 kJ is transferred. >> 10%
+X: GPP 1000, R 600. NPP? >> 400
+X: Give one reason energy is lost between levels. >> Respiration or heat loss
+Q: Net primary productivity equals | GPP minus respiration | GPP plus respiration | respiration only | biomass only
+@W 29
+C: Nutrient cycles: carbon cycle (photosynthesis, respiration, decomposition, combustion, fossilisation); nitrogen cycle (nitrogen fixation by Rhizobium and Azotobacter, ammonification by decomposers, nitrification by Nitrosomonas and Nitrobacter, denitrification in waterlogged soils). Human activities (deforestation, fertilisers, burning fossil fuels) disrupt cycles.
+E: Nitrosomonas converts ammonium to nitrite; Nitrobacter converts nitrite to nitrate.
+M: Carbon: photosynthesis removes CO₂.
+M: Nitrogen fixation, nitrification, denitrification.
+M: Humans disrupt cycles.
+X: Bacteria that fix nitrogen in legume nodules. >> Rhizobium
+X: What is denitrification? >> Conversion of nitrate to nitrogen gas
+X: Give one human effect on the carbon cycle. >> Burning fossil fuels or deforestation
+Q: Conversion of ammonium to nitrate is | nitrification | denitrification | fixation | ammonification
+@W 30
+C: Ecological sampling: random quadrats (with random number coordinates) for even areas; belt or line transects along gradients; capture–mark–recapture for mobile animals (N = n₁n₂/m); species diversity using Simpson's index D = 1 − Σ(n/N)². Measure abiotic factors (light, pH, moisture) and use statistical tests (correlation) to link distribution to factors.
+E: Simpson's index closer to 1 indicates higher diversity.
+M: Random sampling avoids bias.
+M: Transects for gradients.
+M: Simpson's index for diversity.
+X: Estimate: 50 marked, 40 caught, 10 marked. >> 200
+X: What does a high Simpson's index show? >> High diversity
+X: Why use random coordinates? >> To avoid sampling bias
+Q: Capture–recapture is used for | mobile animals | plants | bacteria | soil
+@W 31
+C: Practical skills review: food tests, microscopy and drawing, calibrating graticules, enzyme experiments, osmosis (potato cylinders), chromatography of pigments, respirometers, potometers, ecological sampling, and statistical tests. Identify variables, control them, repeat, and evaluate.
+E: Chromatography: Rf = distance moved by pigment / distance moved by solvent.
+M: Identify and control variables.
+M: Repeat for reliability.
+M: Rf = pigment distance / solvent distance.
+X: Pigment 3 cm, solvent 6 cm. Rf? >> 0.5
+X: What does a respirometer measure? >> Oxygen uptake (rate of respiration)
+X: How do you find the water potential of potato tissue? >> Find where mass change is zero on a graph
+Q: Rf values are used in | chromatography | microscopy | titration | sampling
+@W 32
+C: Biochemistry and cells review: water, carbohydrates, lipids, proteins, enzymes, nucleic acids, microscopy, cell structure, membranes, transport, DNA replication, protein synthesis, mitosis and meiosis. Practise definitions and data questions.
+E: Data question: interpret an enzyme rate–temperature graph.
+M: Definitions.
+M: Data interpretation.
+M: Link structure to function.
+X: Bond broken by hydrolysis of starch. >> Glycosidic bond
+X: Organelle with its own DNA. >> Mitochondrion (or chloroplast)
+X: Where do tRNA molecules bring amino acids? >> To the ribosome
+Q: Hydrolysis requires the addition of | water | oxygen | ATP only | CO₂
+@W 33
+C: Physiology and ecology review: inheritance and χ², gas exchange, circulation, haemoglobin, plant transport, ATP, photosynthesis, respiration, energy flow, nutrient cycles and sampling. Practise long answers with key terms.
+E: Long answer on the Bohr effect: CO₂, pH, affinity, unloading in tissues.
+M: Key terms in long answers.
+M: Link processes.
+M: Practise calculations.
+X: Cardiac output for SV 75 cm³ and HR 80. >> 6000 cm³ per minute
+X: Where is the electron transport chain? >> Inner mitochondrial membrane
+X: χ² df for 2 classes. >> 1
+Q: Oxygen is released during | photolysis of water | the Calvin cycle | glycolysis | Krebs cycle
+@W 34
+C: Error analysis of common mistakes: confusing osmosis and diffusion terms, stating "enzymes are killed" instead of denatured, mixing transcription and translation, wrong χ² degrees of freedom, and missing units in magnification. Keep an error log.
+E: Error: "Enzymes die at high temperature." Correction: they denature; the active site changes shape.
+M: Use precise terms.
+M: Check units.
+M: Keep an error log.
+X: Correct: "Translation makes mRNA." >> Transcription makes mRNA
+X: Correct: "Meiosis makes identical cells." >> Mitosis makes identical cells
+X: Correct: "Veins carry blood away from the heart." >> Arteries carry blood away from the heart
+Q: Enzymes at high temperature are | denatured | killed | multiplied | activated
+@W 35
+C: Year review: biological molecules, cells, membranes, genetics, gas exchange, transport, energy and ecosystems. Build a glossary, practise past papers and diagrams (cell, heart, leaf, alveolus), and revise practical skills.
+E: Glossary terms: water potential, active site, codon, semi-conservative, NPP.
+M: Glossary.
+M: Past papers.
+M: Practise diagrams.
+X: Define a codon. >> A triplet of bases on mRNA coding for an amino acid
+X: Define water potential. >> Tendency of water to move out of a solution
+X: Define an allele. >> An alternative form of a gene
+Q: A triplet of bases on mRNA is a | codon | anticodon | gene | intron
