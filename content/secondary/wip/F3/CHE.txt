@@ -1,0 +1,331 @@
+# Form 3 Chemistry
+@W 1
+C: Relative atomic mass (Ar) is the average mass of an atom compared with 1/12 of a carbon-12 atom. Relative formula mass (Mr) is the sum of the Ar values of all atoms in a formula.
+E: Mr of H₂O = 2(1) + 16 = 18; Mr of CaCO₃ = 40 + 12 + 3(16) = 100.
+M: Ar compared with 1/12 of C-12.
+M: Mr = sum of Ar values.
+M: No units.
+X: Find Mr of CO₂ (C = 12, O = 16). >> 44
+X: Find Mr of NaOH (Na = 23, O = 16, H = 1). >> 40
+X: Find Mr of H₂SO₄ (S = 32). >> 98
+Q: Mr of NaCl (Na = 23, Cl = 35.5) | 58.5 | 23 | 35.5 | 12.5
+@W 2
+C: The mole is the amount of substance containing 6.02 × 10²³ particles (Avogadro's constant, L). One mole of any substance has a mass equal to its Mr in grams. Number of particles = moles × 6.02 × 10²³.
+E: 1 mole of carbon atoms = 12 g = 6.02 × 10²³ atoms.
+M: 1 mol = 6.02 × 10²³ particles.
+M: Molar mass = Mr in g/mol.
+M: Particles = n × L.
+X: How many molecules in 2 moles of water? >> 1.204 × 10²⁴
+X: What is Avogadro's constant? >> 6.02 × 10²³ per mole
+X: What is the mass of 1 mole of oxygen atoms? >> 16 g
+Q: One mole contains | 6.02 × 10²³ particles | 100 particles | 12 particles | 1 000 particles
+@W 3
+C: Moles = mass ÷ molar mass (n = m/M). Rearrange: mass = n × M; M = m ÷ n. Always use grams and g/mol.
+E: 36 g of water: n = 36 ÷ 18 = 2 mol.
+M: n = m ÷ M.
+M: m = n × M.
+M: Units: g, g/mol, mol.
+X: How many moles in 88 g of CO₂? >> 2 mol
+X: Find the mass of 0.5 mol of NaOH. >> 20 g
+X: 0.25 mol has mass 25 g. Find M. >> 100 g/mol
+Q: Moles in 50 g of CaCO₃ (M = 100) | 0.5 | 2 | 50 | 5 000
+@W 4
+C: Percentage composition by mass of an element = (number of atoms × Ar ÷ Mr) × 100%.
+E: % N in NH₄NO₃ (Mr 80) = (2 × 14 ÷ 80) × 100 = 35%.
+M: % = (atoms × Ar ÷ Mr) × 100.
+M: Percentages add to 100.
+M: Used to compare fertilisers.
+X: Find % C in CO₂. >> 27.3%
+X: Find % O in H₂O. >> 88.9%
+X: Find % Ca in CaCO₃. >> 40%
+Q: % of H in H₂O (Mr 18) is about | 11.1% | 88.9% | 50% | 2%
+@W 5
+C: The empirical formula is the simplest whole-number ratio of atoms; the molecular formula is the actual number of atoms. Steps: mass or % → divide by Ar → divide by smallest → whole numbers. Molecular formula = (empirical formula) × n, where n = Mr ÷ empirical mass.
+E: 40% C, 6.7% H, 53.3% O → CH₂O; Mr 180 → C₆H₁₂O₆.
+M: Divide by Ar, then by smallest.
+M: Empirical = simplest ratio.
+M: Molecular = n × empirical.
+X: Find the empirical formula: 75% C, 25% H. >> CH₄
+X: Empirical formula CH₂, Mr 42. Molecular formula? >> C₃H₆
+X: Give the empirical formula of C₂H₄. >> CH₂
+Q: The empirical formula of H₂O₂ is | HO | H₂O₂ | H₂O | OH₂
+@W 6
+C: Reacting masses use the balanced equation's mole ratio (stoichiometry). Steps: moles of known → ratio → moles of unknown → mass. Percentage yield = actual ÷ theoretical × 100%.
+E: CaCO₃ → CaO + CO₂: 100 g CaCO₃ (1 mol) gives 56 g CaO.
+M: Use the mole ratio.
+M: Mass → moles → ratio → mass.
+M: % yield = actual/theoretical × 100.
+X: What mass of CaO from 50 g CaCO₃? >> 28 g
+X: 2H₂ + O₂ → 2H₂O: moles of water from 3 mol H₂? >> 3 mol
+X: Theoretical 20 g, actual 15 g. % yield? >> 75%
+Q: In N₂ + 3H₂ → 2NH₃, 1 mol N₂ gives | 2 mol NH₃ | 1 mol NH₃ | 3 mol NH₃ | 6 mol NH₃
+@W 7
+C: Acids produce H⁺ ions in water. Properties: sour taste, turn blue litmus red, pH below 7, react with metals (→ salt + hydrogen), carbonates (→ salt + water + CO₂) and bases (→ salt + water). Strong acids (HCl, H₂SO₄, HNO₃) ionise fully; weak acids (ethanoic, citric) partially.
+E: Zn + 2HCl → ZnCl₂ + H₂; lemon juice contains citric acid.
+M: Acids give H⁺ ions.
+M: pH < 7, blue litmus → red.
+M: Strong vs weak acids.
+X: Give the products of acid + carbonate. >> Salt, water and carbon dioxide
+X: Name two strong acids. >> Hydrochloric and sulphuric acid
+X: Name a weak acid in vinegar. >> Ethanoic acid
+Q: Acids turn blue litmus | red | blue | green | colourless
+@W 8
+C: Bases are metal oxides or hydroxides that neutralise acids. Alkalis are soluble bases producing OH⁻ ions in water (NaOH, KOH, Ca(OH)₂, NH₃ solution). Properties: pH above 7, soapy feel, red litmus → blue; react with ammonium salts to release ammonia.
+E: Antacid tablets (magnesium hydroxide) neutralise excess stomach acid.
+M: Alkali = soluble base.
+M: Alkalis give OH⁻ ions.
+M: pH > 7, red litmus → blue.
+X: Define an alkali. >> A soluble base
+X: Give two alkalis. >> Sodium hydroxide and potassium hydroxide
+X: What gas is released when an alkali is warmed with an ammonium salt? >> Ammonia
+Q: Alkalis contain | OH⁻ ions | H⁺ ions | Cl⁻ only | no ions
+@W 9
+C: The pH scale (0–14) measures acidity or alkalinity: below 7 acidic, 7 neutral, above 7 alkaline. Universal indicator shows colours (red strong acid → green neutral → purple strong alkali). pH meters are more precise.
+E: Pure water pH 7; stomach acid pH 2; soap solution pH 9.
+M: pH < 7 acid; 7 neutral; > 7 alkali.
+M: Universal indicator colours.
+M: Lower pH = stronger acid.
+X: What colour is universal indicator in pure water? >> Green
+X: Which is more acidic: pH 3 or pH 5? >> pH 3
+X: Give the approximate pH of household soap. >> 9–10
+Q: A solution of pH 13 is | strongly alkaline | neutral | weakly acidic | strongly acidic
+@W 10
+C: Neutralisation: acid + base → salt + water. Ionic equation: H⁺(aq) + OH⁻(aq) → H₂O(l). Uses: antacids, liming acidic soils, treating bee stings (alkaline paste) and wasp stings (vinegar), toothpaste.
+E: Farmers add lime (CaO) to acidic soils to raise the pH.
+M: Acid + base → salt + water.
+M: H⁺ + OH⁻ → H₂O.
+M: Used in agriculture and medicine.
+X: Write the word equation for HCl + NaOH. >> Hydrochloric acid + sodium hydroxide → sodium chloride + water
+X: Write the ionic equation for neutralisation. >> H⁺ + OH⁻ → H₂O
+X: Why do farmers add lime? >> To neutralise acidic soil
+Q: Acid + alkali gives | salt + water | salt + hydrogen | water only | oxygen
+@W 11
+C: Salt preparation: soluble salts — acid + insoluble base/metal/carbonate (excess, filter, evaporate, crystallise), or acid + alkali (titration); insoluble salts — precipitation (mix two solutions, filter, wash, dry). Solubility rules: all sodium, potassium, ammonium and nitrate salts are soluble; most chlorides soluble except AgCl, PbCl₂; sulphates soluble except BaSO₄, PbSO₄, CaSO₄.
+E: Copper(II) sulphate crystals from excess CuO + H₂SO₄.
+M: Soluble salts: crystallisation.
+M: Insoluble salts: precipitation.
+M: Learn solubility rules.
+X: How is barium sulphate prepared? >> Precipitation (mix barium chloride and sodium sulphate solutions)
+X: Why use excess copper oxide? >> To use up all the acid
+X: Is silver chloride soluble? >> No
+Q: An insoluble salt is made by | precipitation | crystallisation only | distillation | electrolysis
+@W 13
+C: Concentration is the amount of solute per volume of solution: c (mol/dm³) = n ÷ V (dm³); or g/dm³ = mass ÷ volume. 1 dm³ = 1 000 cm³. Moles in solution n = c × V.
+E: 0.2 mol in 500 cm³ (0.5 dm³): c = 0.4 mol/dm³.
+M: c = n ÷ V.
+M: Convert cm³ to dm³ (÷1 000).
+M: g/dm³ = mol/dm³ × M.
+X: 0.5 mol in 250 cm³. Find c. >> 2 mol/dm³
+X: Moles in 25 cm³ of 0.1 mol/dm³? >> 0.0025 mol
+X: Convert 0.1 mol/dm³ NaOH to g/dm³. >> 4 g/dm³
+Q: 1 dm³ equals | 1 000 cm³ | 100 cm³ | 10 cm³ | 1 cm³
+@W 14
+C: A standard solution has an accurately known concentration. Prepare by weighing solute precisely, dissolving, transferring to a volumetric flask with rinsings and making up to the mark. Dilution: c₁V₁ = c₂V₂.
+E: To make 250 cm³ of 0.1 mol/dm³ Na₂CO₃ (M 106): 0.025 mol = 2.65 g.
+M: Use a volumetric flask.
+M: Rinse all solute in.
+M: c₁V₁ = c₂V₂.
+X: Mass of NaOH for 1 dm³ of 0.5 mol/dm³? >> 20 g
+X: Dilute 50 cm³ of 2 mol/dm³ to 200 cm³. New c? >> 0.5 mol/dm³
+X: Why rinse the beaker into the flask? >> To transfer all solute
+Q: A solution of accurately known concentration is | standard | saturated | dilute | impure
+@W 15
+C: Titration finds the volume of one solution that exactly reacts with another. Apparatus: burette, pipette, conical flask, indicator (phenolphthalein, methyl orange). End point: indicator colour change. Repeat to get concordant titres (within 0.10 cm³).
+E: Phenolphthalein turns from pink to colourless when acid neutralises the alkali.
+M: Pipette measures fixed volume.
+M: Burette adds titrant.
+M: Concordant titres within 0.10 cm³.
+X: Name the apparatus to deliver 25.0 cm³ accurately. >> Pipette
+X: Colour of methyl orange in acid? >> Red
+X: What are concordant titres? >> Results agreeing within 0.10 cm³
+Q: The point where an indicator changes colour is the | end point | start point | boiling point | melting point
+@W 16
+C: Titration calculations: moles of known = c × V; use the mole ratio from the equation; concentration of unknown = moles ÷ volume. Convert volumes to dm³.
+E: 25.0 cm³ NaOH needs 20.0 cm³ 0.1 mol/dm³ HCl: n(HCl) = 0.002, n(NaOH) = 0.002, c(NaOH) = 0.08 mol/dm³.
+M: n = c × V.
+M: Use the mole ratio.
+M: c = n ÷ V.
+X: 20 cm³ of 0.2 mol/dm³ HCl neutralises 25 cm³ NaOH. c(NaOH)? >> 0.16 mol/dm³
+X: H₂SO₄ + 2NaOH: 0.001 mol acid reacts with how much NaOH? >> 0.002 mol
+X: Average titre of 24.10, 24.00, 24.05? >> 24.05 cm³
+Q: In H₂SO₄ + 2NaOH, the mole ratio acid : alkali is | 1 : 2 | 2 : 1 | 1 : 1 | 1 : 3
+@W 17
+C: One mole of any gas occupies 24 dm³ at room temperature and pressure (r.t.p.) or 22.4 dm³ at s.t.p. Volume = moles × 24. Gas volumes in reactions follow mole ratios.
+E: 2 mol of CO₂ at r.t.p. occupy 48 dm³.
+M: Molar volume 24 dm³ at r.t.p.
+M: V = n × 24.
+M: n = V ÷ 24.
+X: Volume of 0.5 mol O₂ at r.t.p.? >> 12 dm³
+X: Moles in 6 dm³ of a gas at r.t.p.? >> 0.25 mol
+X: Volume of CO₂ from 10 g CaCO₃ at r.t.p.? >> 2.4 dm³
+Q: At r.t.p. one mole of gas occupies | 24 dm³ | 22.4 cm³ | 1 dm³ | 100 dm³
+@W 18
+C: Practical skills: read burettes to 0.05 cm³ at eye level (bottom of meniscus), rinse apparatus correctly (burette with titrant, pipette with solution, flask with water), use a white tile, add dropwise near the end point, repeat for concordance.
+E: Rinsing the burette with water only would dilute the acid and give a wrong titre.
+M: Read meniscus at eye level.
+M: Rinse with the correct solution.
+M: Repeat for concordant results.
+X: With what is the burette rinsed? >> The solution it will contain
+X: Why use a white tile? >> To see the colour change clearly
+X: Distinguish accuracy and precision. >> Accuracy: close to true value; precision: results close to each other
+Q: Burette readings are recorded to | 0.05 cm³ | 1 cm³ | 0.5 cm³ | 10 cm³
+@W 19
+C: Oxidation is gain of oxygen, loss of hydrogen or loss of electrons; reduction is loss of oxygen, gain of hydrogen or gain of electrons (OIL RIG). Redox reactions involve both. An oxidising agent is reduced; a reducing agent is oxidised.
+E: CuO + H₂ → Cu + H₂O: CuO reduced, H₂ oxidised.
+M: OIL RIG.
+M: Redox = oxidation + reduction.
+M: Oxidising agent gets reduced.
+X: What does OIL RIG mean? >> Oxidation Is Loss, Reduction Is Gain (of electrons)
+X: In Mg + Cu²⁺ → Mg²⁺ + Cu, what is oxidised? >> Magnesium
+X: Identify the reducing agent in CuO + H₂ → Cu + H₂O. >> Hydrogen
+Q: Gain of electrons is | reduction | oxidation | neutralisation | combustion
+@W 20
+C: Oxidation numbers track electron changes. Rules: elements = 0; simple ions = charge; O = −2 (usually); H = +1 (usually); sum in a compound = 0; in an ion = charge. Increase = oxidation; decrease = reduction.
+E: In KMnO₄: K +1, O −2 × 4 = −8, so Mn = +7.
+M: Elements are 0.
+M: Sum = 0 in compounds.
+M: Increase = oxidation.
+X: Find the oxidation number of S in H₂SO₄. >> +6
+X: Find the oxidation number of N in NO₃⁻. >> +5
+X: Fe²⁺ → Fe³⁺: oxidation or reduction? >> Oxidation
+Q: The oxidation number of an uncombined element is | 0 | +1 | −1 | +2
+@W 21
+C: Reactivity series (most to least): K, Na, Ca, Mg, Al, (C), Zn, Fe, Pb, (H), Cu, Ag, Au. A more reactive metal displaces a less reactive one from its compounds. Metals above hydrogen react with dilute acids.
+E: Zinc in copper sulphate solution becomes coated with copper; the blue colour fades.
+M: K Na Ca Mg Al Zn Fe Pb Cu Ag Au.
+M: More reactive displaces less reactive.
+M: Above H reacts with acids.
+X: Will iron displace copper from CuSO₄? >> Yes
+X: Will copper react with dilute HCl? >> No
+X: Which is more reactive: Mg or Zn? >> Mg
+Q: The least reactive of these is | gold | iron | zinc | sodium
+@W 22
+C: Electrolysis is decomposition of an electrolyte (molten or aqueous ionic compound) by electric current. Cations go to the cathode (−, reduction); anions go to the anode (+, oxidation). Molten PbBr₂ → lead at cathode, bromine at anode.
+E: Electrolysis of brine gives hydrogen (cathode), chlorine (anode) and sodium hydroxide.
+M: Cathode −: reduction.
+M: Anode +: oxidation.
+M: Electrolyte must be molten or dissolved.
+X: Define electrolysis. >> Decomposition of an electrolyte by electric current
+X: What forms at the cathode in molten NaCl? >> Sodium
+X: Why must the electrolyte be molten or aqueous? >> Ions must be free to move
+Q: Positive ions move to the | cathode | anode | salt bridge | battery
+@W 23
+C: Applications: extracting reactive metals (aluminium from bauxite in molten cryolite — ALUCAM, Edea), electroplating (coating objects with silver, chromium, nickel), purifying copper (impure anode, pure cathode), making chlorine and sodium hydroxide from brine.
+E: Aluminium extraction at Edea uses large amounts of hydroelectricity.
+M: Aluminium by electrolysis.
+M: Electroplating protects and decorates.
+M: Copper purification.
+X: Why is aluminium extracted by electrolysis? >> It is too reactive to be reduced by carbon
+X: In electroplating, where is the object placed? >> At the cathode
+X: Why is ALUCAM located at Edea? >> Cheap hydroelectric power
+Q: In copper purification the pure copper is the | cathode | anode | electrolyte | catalyst
+@W 25
+C: Rate of reaction is how fast reactants are used up or products formed: rate = change in amount ÷ time. Measure by gas volume (gas syringe), mass loss, colour change or precipitate formation (disappearing cross).
+E: Marble chips + HCl: measure CO₂ volume every 30 s.
+M: Rate = change ÷ time.
+M: Measure gas, mass or colour.
+M: Rate is fastest at the start.
+X: Name two ways to measure rate. >> Gas volume and mass loss
+X: Why does rate slow down over time? >> Reactants are used up
+X: 40 cm³ of gas in 20 s. Average rate? >> 2 cm³/s
+Q: A gas syringe measures | volume of gas | temperature | pH | mass
+@W 26
+C: Collision theory: particles must collide with enough energy (activation energy). Rate increases with higher temperature (faster particles, more energetic collisions), higher concentration or pressure, larger surface area (smaller pieces) and catalysts.
+E: Powdered marble reacts faster than lumps because of larger surface area.
+M: Collisions with enough energy.
+M: Temperature, concentration, surface area.
+M: Catalysts lower activation energy.
+X: Why does powder react faster than lumps? >> Larger surface area, more collisions
+X: Why does heating increase rate? >> Particles move faster and collide with more energy
+X: Give the effect of concentration on rate. >> Higher concentration, faster rate
+Q: Increasing temperature | increases rate | decreases rate | stops reaction | has no effect
+@W 27
+C: A catalyst speeds up a reaction without being used up, by providing a pathway with lower activation energy. Examples: MnO₂ (decomposing H₂O₂), iron (Haber process), vanadium(V) oxide (Contact process), enzymes (biological catalysts).
+E: Catalytic converters in cars reduce pollution.
+M: Catalyst: not used up.
+M: Lowers activation energy.
+M: Enzymes are biological catalysts.
+X: Define a catalyst. >> A substance that speeds up a reaction without being used up
+X: Name the catalyst in the Haber process. >> Iron
+X: How does a catalyst work? >> Provides a lower activation energy pathway
+Q: The catalyst for decomposing hydrogen peroxide is | manganese(IV) oxide | iron | platinum only | yeast only
+@W 28
+C: Exothermic reactions release heat (ΔH negative): combustion, neutralisation, respiration. Endothermic reactions absorb heat (ΔH positive): photosynthesis, thermal decomposition, dissolving ammonium nitrate. Bond breaking absorbs energy; bond making releases energy.
+E: A cold pack uses an endothermic reaction; a hand warmer uses an exothermic one.
+M: Exothermic: releases heat, ΔH −.
+M: Endothermic: absorbs heat, ΔH +.
+M: Breaking bonds absorbs energy.
+X: Classify combustion. >> Exothermic
+X: Classify photosynthesis. >> Endothermic
+X: What is the sign of ΔH for exothermic reactions? >> Negative
+Q: A reaction that makes the surroundings colder is | endothermic | exothermic | neutral | catalysed
+@W 29
+C: Energy profile diagrams show reactant and product energy levels, activation energy (the hump) and ΔH. Exothermic: products lower than reactants. Endothermic: products higher. Catalysts lower the hump.
+E: An exothermic profile: reactants at 100 kJ, products at 40 kJ, ΔH = −60 kJ.
+M: Hump = activation energy.
+M: ΔH = products − reactants.
+M: Catalyst lowers the hump.
+X: Reactants 50 kJ, products 80 kJ. ΔH? >> +30 kJ (endothermic)
+X: What does the peak represent? >> Activation energy (transition state)
+X: How does a catalyst change the diagram? >> Lowers the activation energy peak
+Q: In an exothermic profile, products are | lower than reactants | higher than reactants | equal | absent
+@W 30
+C: Fuels release energy when burned. Fossil fuels (coal, petroleum, natural gas) are non-renewable and produce CO₂. Biofuels (wood, biogas, ethanol) are renewable. Good fuels: high energy value, easy to store, cheap, few pollutants. Hydrogen produces only water.
+E: Biogas from animal waste is used for cooking in some farms.
+M: Fossil fuels: non-renewable.
+M: Biofuels: renewable.
+M: Hydrogen: clean fuel.
+X: Name three fossil fuels. >> Coal, petroleum, natural gas
+X: Give one advantage of hydrogen as a fuel. >> Only water is produced
+X: Give one disadvantage of firewood. >> Deforestation / smoke
+Q: A renewable fuel is | biogas | coal | crude oil | natural gas
+@W 31
+C: Calculations review: Mr, moles, percentage composition, empirical and molecular formulae, reacting masses, concentration, titrations and gas volumes.
+E: Mass of CO₂ from burning 6 g of carbon: 0.5 mol C → 0.5 mol CO₂ = 22 g.
+M: n = m/M; n = cV; n = V/24.
+M: Use mole ratios.
+M: Show working with units.
+X: Moles in 4 g NaOH? >> 0.1 mol
+X: Volume of 3.2 g O₂ at r.t.p.? >> 2.4 dm³
+X: c of 0.02 mol in 200 cm³? >> 0.1 mol/dm³
+Q: n = cV requires V in | dm³ | cm³ | m³ | litres of gas only
+@W 32
+C: Practical review: titrations, salt preparation, rate experiments, electrolysis, identifying gases and ions, recording and evaluating results.
+E: Practical: titrate NaOH with HCl using phenolphthalein; record three titres.
+M: Follow safety rules.
+M: Record precise readings.
+M: Evaluate errors.
+X: Colour of phenolphthalein in alkali? >> Pink
+X: Test for chlorine gas? >> Bleaches damp litmus paper
+X: Give one source of error in titration. >> Misreading the meniscus / overshooting the end point
+Q: Chlorine bleaches | damp litmus paper | limewater | a glowing splint | copper
+@W 33
+C: Theory review: moles, acids, bases, salts, pH, titration, redox, reactivity series, electrolysis, rates, catalysts, energy changes and fuels.
+E: Explain why aluminium can't be extracted with carbon (it is above carbon in reactivity).
+M: Link theory to examples.
+M: Use correct terms.
+M: Practise explanations.
+X: What is formed at the anode in electrolysis of brine? >> Chlorine
+X: Give the effect of a catalyst on ΔH. >> No effect
+X: What is a weak acid? >> An acid that only partially ionises
+Q: The pH of a neutral solution is | 7 | 0 | 14 | 1
+@W 34
+C: Chemistry project: e.g. measuring the pH of local soils, making soap from palm oil (saponification), testing the vitamin C in fruits, or electroplating a key. Present aim, method, results and conclusion.
+E: Making soap: palm oil + sodium hydroxide → soap + glycerol.
+M: Safe, testable project.
+M: Record results.
+M: Present conclusions.
+X: Name the reaction used to make soap. >> Saponification
+X: How could you test soil pH? >> Universal indicator or a pH meter
+X: Give one safety precaution with NaOH. >> Wear gloves and goggles
+Q: Soap is made from oil and | an alkali | an acid | water only | salt
+@W 35
+C: Year review: the mole and calculations, acids, bases and salts, volumetric analysis, redox and electrolysis, rates and energetics.
+E: Self-check: solve one question from each topic without notes.
+M: Revise formulas.
+M: Practise titration calculations.
+M: Revise definitions.
+X: Define the mole. >> Amount containing 6.02 × 10²³ particles
+X: State OIL RIG. >> Oxidation is loss, reduction is gain of electrons
+X: Give two factors that increase rate. >> Temperature and concentration
+Q: Electroplating uses | electrolysis | distillation | filtration | titration

@@ -1,0 +1,331 @@
+# Form 3 Biology
+@W 1
+C: Cell organelles: nucleus (controls the cell, contains DNA), cell membrane (controls entry and exit), cytoplasm (reactions), mitochondria (aerobic respiration), ribosomes (protein synthesis). Plant cells also have a cellulose cell wall, chloroplasts and a large permanent vacuole.
+E: Root hair cells lack chloroplasts because they are underground.
+M: Mitochondria: respiration.
+M: Ribosomes: make proteins.
+M: Plant cells: wall, chloroplasts, vacuole.
+X: Give the function of ribosomes. >> Protein synthesis
+X: Name three structures only in plant cells. >> Cell wall, chloroplasts, large vacuole
+X: Which organelle releases energy? >> Mitochondrion
+Q: The organelle containing DNA is the | nucleus | ribosome | vacuole | cell wall
+@W 2
+C: Diffusion is the net movement of particles from a region of higher concentration to lower concentration, down a concentration gradient. It is passive (no energy). Faster with steeper gradient, higher temperature, larger surface area and shorter distance.
+E: Oxygen diffuses from alveoli into blood; perfume spreads across a room.
+M: High → low concentration.
+M: Passive process.
+M: Faster with steep gradient and large surface.
+X: Define diffusion. >> Net movement of particles from high to low concentration
+X: Give two factors that increase diffusion rate. >> Higher temperature and larger surface area
+X: Give an example of diffusion in the body. >> Oxygen into blood in the lungs
+Q: Diffusion requires | no energy | ATP | light | enzymes
+@W 3
+C: Osmosis is the net movement of water molecules from a dilute solution (high water potential) to a concentrated solution (low water potential) through a partially permeable membrane. Plant cells in water become turgid; in strong solution they become flaccid and plasmolysed. Animal cells may burst or shrink.
+E: Raisins swell in water; salt on a slug draws water out of it.
+M: Water moves dilute → concentrated.
+M: Through a partially permeable membrane.
+M: Turgid vs plasmolysed.
+X: Define osmosis. >> Movement of water through a partially permeable membrane from dilute to concentrated solution
+X: What happens to a plant cell in pure water? >> It becomes turgid
+X: What is plasmolysis? >> Cell membrane pulling away from the wall due to water loss
+Q: In concentrated salt solution, a red blood cell | shrinks | bursts | stays the same | divides
+@W 4
+C: Active transport moves substances against a concentration gradient (low → high) using energy from respiration and carrier proteins in the membrane. Examples: root hairs absorbing mineral ions; glucose absorption in the gut.
+E: Root hair cells have many mitochondria to provide energy for absorbing nitrates.
+M: Low → high concentration.
+M: Needs energy (respiration).
+M: Uses carrier proteins.
+X: Define active transport. >> Movement of substances against a concentration gradient using energy
+X: Give one example in plants. >> Uptake of mineral ions by root hairs
+X: Why do root hair cells have many mitochondria? >> To release energy for active transport
+Q: Active transport requires | energy | light only | osmosis | no carriers
+@W 5
+C: Mitosis is cell division producing two genetically identical daughter cells with the same number of chromosomes. It is used for growth, repair and asexual reproduction. Meiosis (in sex organs) produces gametes with half the chromosome number.
+E: Skin cells divide by mitosis to heal a cut.
+M: Mitosis: two identical cells.
+M: For growth and repair.
+M: Meiosis makes gametes.
+X: Give two uses of mitosis. >> Growth and repair
+X: How many daughter cells does mitosis produce? >> Two
+X: Where does meiosis occur? >> In the sex organs (testes, ovaries)
+Q: Mitosis produces cells that are | genetically identical | different | haploid gametes | dead
+@W 6
+C: Enzymes are biological catalysts. The active site fits a specific substrate (lock and key). Rate rises with temperature to an optimum (about 37 °C), then falls as the enzyme is denatured. Each enzyme has an optimum pH (pepsin pH 2; amylase about pH 7).
+E: Pepsin works in the acidic stomach; it stops working in the alkaline small intestine.
+M: Specific active site.
+M: Optimum temperature and pH.
+M: Denatured by high heat or wrong pH.
+X: What is the active site? >> The part of an enzyme where the substrate binds
+X: What is the optimum pH of pepsin? >> About 2
+X: Why does enzyme activity drop above 40 °C? >> The enzyme is denatured
+Q: An enzyme that works in the stomach is | pepsin | amylase only | lipase in saliva | insulin
+@W 7
+C: Leaf structure: waxy cuticle, upper epidermis (transparent), palisade mesophyll (many chloroplasts — main photosynthesis), spongy mesophyll (air spaces for gas exchange), veins (xylem and phloem), lower epidermis with stomata controlled by guard cells.
+E: Palisade cells are tall and packed near the top to absorb maximum light.
+M: Palisade: most photosynthesis.
+M: Spongy layer: air spaces.
+M: Stomata for gas exchange.
+X: Why is the upper epidermis transparent? >> To let light reach the palisade cells
+X: What controls the opening of stomata? >> Guard cells
+X: Give the function of the spongy mesophyll air spaces. >> Gas exchange
+Q: Most photosynthesis occurs in the | palisade mesophyll | cuticle | lower epidermis | xylem
+@W 8
+C: Photosynthesis: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (light, chlorophyll). Limiting factors are things in short supply that limit the rate: light intensity, carbon dioxide concentration and temperature.
+E: In a greenhouse, farmers add CO₂ and lighting to increase crop yield.
+M: Balanced equation with 6CO₂.
+M: Limiting factors: light, CO₂, temperature.
+M: Rate rises until another factor limits.
+X: Write the balanced equation for photosynthesis. >> 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂
+X: Name three limiting factors. >> Light, carbon dioxide, temperature
+X: How can greenhouses increase yield? >> Add CO₂, light and warmth
+Q: A factor in short supply that limits rate is a | limiting factor | catalyst | product | hormone
+@W 9
+C: Plants need mineral ions from the soil: nitrates (to make proteins; deficiency → stunted growth, yellow older leaves), magnesium (for chlorophyll; deficiency → yellowing between veins), phosphates (roots), potassium (flowers, fruits). Fertilisers supply NPK.
+E: Maize on nitrate-poor soil is short with yellow leaves.
+M: Nitrate → proteins.
+M: Magnesium → chlorophyll.
+M: NPK fertilisers.
+X: Why do plants need nitrates? >> To make proteins
+X: Give the symptom of magnesium deficiency. >> Yellowing leaves (chlorosis)
+X: What does NPK stand for? >> Nitrogen, phosphorus, potassium
+Q: Magnesium is needed to make | chlorophyll | starch | cellulose | wax
+@W 10
+C: Transpiration is water loss by evaporation from leaves through stomata. Rate increases with high temperature, low humidity, wind and high light intensity. Measured with a potometer (measures water uptake). Excess loss causes wilting.
+E: Plants wilt on hot afternoons in the dry season.
+M: Loss through stomata.
+M: Faster: heat, wind, low humidity.
+M: Potometer measures it.
+X: Name the instrument used to measure transpiration. >> Potometer
+X: Give two factors that increase transpiration. >> High temperature and wind
+X: Give one adaptation to reduce water loss. >> Thick cuticle / fewer stomata / rolled leaves
+Q: Transpiration is slowest when air is | humid | dry | windy | hot
+@W 11
+C: Translocation is the movement of sucrose and amino acids in the phloem from sources (leaves) to sinks (roots, fruits, growing tips, storage organs). It can go up or down.
+E: Sugar made in cassava leaves is moved to the roots for storage as starch.
+M: Phloem transports sugars.
+M: Source → sink.
+M: Two-way movement.
+X: Define translocation. >> Transport of food substances in the phloem
+X: Give an example of a sink. >> Roots / fruits / storage organs
+X: In what form is sugar transported? >> Sucrose
+Q: Translocation occurs in the | phloem | xylem | stomata | root hairs
+@W 13
+C: The nervous system has the central nervous system (brain and spinal cord) and peripheral nerves. Neurones carry electrical impulses: sensory (from receptors), relay (in CNS), motor (to effectors). Synapses pass impulses chemically between neurones.
+E: Touching a hot pot: receptors in the skin send impulses via sensory neurones.
+M: CNS = brain + spinal cord.
+M: Sensory, relay, motor neurones.
+M: Synapses use chemicals.
+X: Name the three types of neurones. >> Sensory, relay, motor
+X: What is a synapse? >> A gap between neurones
+X: What makes up the CNS? >> Brain and spinal cord
+Q: Neurones carrying impulses to muscles are | motor neurones | sensory neurones | relay only | synapses
+@W 14
+C: A reflex action is a rapid, automatic response to a stimulus that protects the body. Reflex arc: stimulus → receptor → sensory neurone → relay neurone (spinal cord) → motor neurone → effector → response.
+E: Pulling your hand away from a hot iron; blinking when dust approaches.
+M: Reflex = fast, automatic.
+M: Arc goes through spinal cord.
+M: Protects the body.
+X: Define a reflex action. >> A rapid automatic response to a stimulus
+X: Give two examples. >> Knee jerk and blinking
+X: List the reflex arc in order. >> Receptor, sensory neurone, relay neurone, motor neurone, effector
+Q: The knee-jerk is a | reflex action | voluntary action | hormone | disease
+@W 15
+C: The eye: cornea (refracts light), iris (controls pupil size), lens (focuses), retina (light-sensitive rods and cones), optic nerve (to brain). Accommodation: ciliary muscles change lens shape. Short sight corrected by concave lenses; long sight by convex lenses.
+E: In bright light the pupil constricts; in dim light it dilates.
+M: Retina detects light.
+M: Iris controls pupil.
+M: Lens focuses (accommodation).
+X: Name the light-sensitive layer. >> Retina
+X: What happens to the pupil in bright light? >> It becomes smaller
+X: Which lens corrects short sight? >> Concave (diverging)
+Q: The coloured part of the eye is the | iris | retina | cornea | lens
+@W 16
+C: Hormones are chemical messengers made by endocrine glands and carried in the blood to target organs. Examples: insulin (pancreas, lowers blood glucose), adrenaline (adrenal glands, fight or flight), thyroxine (thyroid), testosterone, oestrogen. Diabetes results from lack of insulin.
+E: Adrenaline makes your heart race before a big match.
+M: Hormones travel in blood.
+M: Insulin lowers blood sugar.
+M: Adrenaline: fight or flight.
+X: Which gland makes insulin? >> Pancreas
+X: Give two effects of adrenaline. >> Faster heart rate and breathing
+X: Compare nerves and hormones in speed. >> Nerves are faster
+Q: Diabetes is linked to lack of | insulin | adrenaline | thyroxine | oestrogen
+@W 17
+C: Homeostasis is keeping the internal environment constant (temperature, blood glucose, water). It uses negative feedback. Temperature control: sweating and vasodilation when hot; shivering and vasoconstriction when cold.
+E: After running, you sweat; evaporation of sweat cools the skin.
+M: Homeostasis = constant internal conditions.
+M: Negative feedback.
+M: Sweating cools; shivering warms.
+X: Define homeostasis. >> Maintaining a constant internal environment
+X: Give two responses to overheating. >> Sweating and vasodilation
+X: What is negative feedback? >> A change triggers a response that reverses it
+Q: Normal human body temperature is about | 37 °C | 30 °C | 42 °C | 25 °C
+@W 18
+C: Plants respond to stimuli by tropisms (growth responses): phototropism (light — shoots grow towards), geotropism (gravity — roots grow down), hydrotropism (water). Auxin, a plant hormone, causes uneven growth.
+E: A seedling on a windowsill bends towards the light.
+M: Tropism = directional growth.
+M: Shoots: positive phototropism.
+M: Auxin controls growth.
+X: Define phototropism. >> Growth response to light
+X: How do roots respond to gravity? >> They grow downwards (positive geotropism)
+X: Name the plant hormone involved. >> Auxin
+Q: Shoots bending towards light show | phototropism | geotropism | hydrotropism | osmosis
+@W 19
+C: Excretion is the removal of metabolic waste from the body: CO₂ (lungs), urea (kidneys), sweat (skin), bile pigments (liver). It differs from egestion (removal of undigested food as faeces).
+E: Urea forms in the liver from excess amino acids (deamination).
+M: Excretion removes metabolic waste.
+M: Lungs, kidneys, skin, liver.
+M: Egestion ≠ excretion.
+X: Define excretion. >> Removal of waste products of metabolism
+X: Name two excretory organs and their products. >> Lungs: CO₂; kidneys: urea
+X: Distinguish excretion and egestion. >> Excretion removes metabolic waste; egestion removes undigested food
+Q: Urea is made in the | liver | kidney | lungs | stomach
+@W 20
+C: The kidney filters blood. Each nephron: ultrafiltration in the glomerulus/Bowman's capsule, selective reabsorption (glucose, water, salts) in tubules, then urine (water, urea, salts) flows to the ureter, bladder and urethra. Kidney failure needs dialysis or transplant.
+E: Glucose is completely reabsorbed, so healthy urine contains no glucose.
+M: Nephron = kidney unit.
+M: Filtration then reabsorption.
+M: Urine: water, urea, salts.
+X: Name the functional unit of the kidney. >> Nephron
+X: Name two substances reabsorbed. >> Glucose and water
+X: Give one treatment for kidney failure. >> Dialysis / transplant
+Q: Urine is stored in the | bladder | ureter | kidney | urethra only
+@W 21
+C: The skin protects, regulates temperature, excretes sweat, senses (touch, heat, pain) and makes vitamin D. Layers: epidermis (outer, dead cells), dermis (sweat glands, blood vessels, nerve endings, hair follicles) and fatty layer (insulation).
+E: Sweat glands produce sweat which cools the body when it evaporates.
+M: Epidermis protects.
+M: Dermis has glands and receptors.
+M: Fat insulates.
+X: Give three functions of the skin. >> Protection, temperature control, sensation
+X: Where are sweat glands found? >> In the dermis
+X: What does the fatty layer do? >> Insulates and stores energy
+Q: The outer layer of skin is the | epidermis | dermis | fat layer | muscle
+@W 22
+C: The skeleton supports, protects (skull–brain, ribs–heart and lungs), allows movement, makes blood cells (bone marrow) and stores calcium. Joints: immovable (skull), slightly movable (vertebrae), synovial (hinge — elbow, knee; ball and socket — hip, shoulder). Cartilage reduces friction.
+E: The ball and socket joint at the shoulder allows rotation.
+M: Support, protection, movement.
+M: Hinge and ball-and-socket joints.
+M: Cartilage and synovial fluid reduce friction.
+X: Give three functions of the skeleton. >> Support, protection, movement
+X: Give an example of a ball and socket joint. >> Hip / shoulder
+X: What reduces friction in joints? >> Cartilage and synovial fluid
+Q: The knee is a | hinge joint | ball and socket joint | fixed joint | gliding joint
+@W 23
+C: Muscles move bones by contracting (pulling); they cannot push. They work in antagonistic pairs: biceps contracts to bend the arm (flexion), triceps contracts to straighten it (extension). Tendons attach muscle to bone; ligaments attach bone to bone.
+E: Lifting a bucket: biceps contracts, triceps relaxes.
+M: Muscles only pull.
+M: Antagonistic pairs.
+M: Tendons: muscle–bone; ligaments: bone–bone.
+X: What happens when the arm bends? >> Biceps contracts, triceps relaxes
+X: What joins muscle to bone? >> Tendon
+X: Why do muscles work in pairs? >> Muscles can only pull
+Q: Bone is joined to bone by | ligaments | tendons | cartilage | nerves
+@W 25
+C: Pathogens are disease-causing microorganisms: bacteria (cholera, typhoid, TB), viruses (HIV, measles, COVID-19), fungi (ringworm, athlete's foot), protoctists (Plasmodium — malaria). They spread by water, food, air, contact, vectors (mosquitoes) and body fluids.
+E: Cholera spreads through water contaminated with faeces.
+M: Pathogens: bacteria, viruses, fungi, protoctists.
+M: Spread: water, air, contact, vectors.
+M: Hygiene reduces spread.
+X: Define a pathogen. >> A microorganism that causes disease
+X: Give a disease caused by a virus. >> Measles / HIV
+X: How is cholera spread? >> Contaminated water/food
+Q: Malaria is caused by a | protoctist | virus | bacterium | fungus
+@W 26
+C: Immunity: the body's defences — skin, mucus, stomach acid (barriers); phagocytes engulf pathogens; lymphocytes produce antibodies that bind antigens on pathogens. Memory cells give long-term immunity.
+E: After measles, memory cells protect against reinfection.
+M: Barriers stop entry.
+M: Phagocytes engulf.
+M: Lymphocytes make antibodies.
+X: What is an antigen? >> A molecule on a pathogen that triggers an immune response
+X: What do lymphocytes produce? >> Antibodies
+X: What do phagocytes do? >> Engulf and digest pathogens
+Q: Antibodies are made by | lymphocytes | red blood cells | platelets | phagocytes
+@W 27
+C: Vaccination introduces weakened or dead pathogens (or their antigens) to stimulate antibody and memory cell production without disease (active immunity). Cameroon's Expanded Programme on Immunisation (EPI) vaccinates children against polio, measles, TB, diphtheria, tetanus, hepatitis B and more.
+E: Polio vaccination campaigns reach children in all regions.
+M: Vaccines stimulate memory cells.
+M: EPI protects children.
+M: Herd immunity protects communities.
+X: How does a vaccine work? >> It triggers antibodies and memory cells without causing disease
+X: Name three diseases in EPI. >> Polio, measles, tuberculosis
+X: What is herd immunity? >> Protection when most people are vaccinated
+Q: Vaccines give | active immunity | no immunity | passive immunity only | disease
+@W 28
+C: Malaria: caused by Plasmodium, spread by female Anopheles mosquitoes. Symptoms: fever, chills, headache. Prevention: treated bed nets, clearing stagnant water, insecticides, prompt treatment. HIV: virus attacking lymphocytes (leading to AIDS), spread through sexual contact, blood, mother to child. Prevention: abstinence, faithfulness, condoms, screened blood; treatment with antiretrovirals.
+E: Sleeping under a treated mosquito net every night reduces malaria.
+M: Malaria: Anopheles mosquito.
+M: Bed nets and clean surroundings.
+M: HIV attacks immune cells.
+X: Which mosquito spreads malaria? >> Female Anopheles
+X: Give three ways to prevent malaria. >> Bed nets, clear stagnant water, insecticides
+X: Give two ways HIV spreads. >> Sexual contact and contaminated blood
+Q: HIV is treated with | antiretrovirals | antibiotics | vaccines | vitamins
+@W 29
+C: Antibiotics (e.g. penicillin, discovered by Fleming) kill bacteria or stop their growth. They do not work on viruses. Misuse (not finishing doses, self-medication) leads to antibiotic resistance.
+E: Taking antibiotics for a cold (a virus) is useless and promotes resistance.
+M: Antibiotics kill bacteria.
+M: Not effective on viruses.
+M: Finish the full dose.
+X: Who discovered penicillin? >> Alexander Fleming
+X: Why don't antibiotics cure flu? >> Flu is caused by a virus
+X: How does resistance develop? >> Misuse lets resistant bacteria survive and multiply
+Q: Antibiotics are used against | bacteria | viruses | fungi only | parasites like worms only
+@W 30
+C: Public health in Cameroon: vaccination campaigns, distribution of mosquito nets, health education, clean water and sanitation, health centres and hospitals, screening (HIV, TB), and community health workers.
+E: Free bed net campaigns reach millions of homes.
+M: Prevention is better than cure.
+M: Clean water and sanitation.
+M: Health education.
+X: Give three public health measures. >> Vaccination, bed nets, clean water
+X: Why is sanitation important? >> Prevents spread of diseases like cholera
+X: Who are community health workers? >> Local people trained to provide basic health care
+Q: Distributing bed nets prevents | malaria | cholera | measles | diabetes
+@W 31
+C: Practical review: osmosis with potato strips, enzyme experiments, testing leaves for starch, measuring transpiration, reaction time tests, observing cells under a microscope.
+E: Potato strips in salt solution become shorter and softer (water lost by osmosis).
+M: Control variables.
+M: Record results in tables.
+M: Draw conclusions.
+X: What happens to potato in distilled water? >> It gains mass and becomes firm
+X: Why use a control? >> For comparison
+X: Give one precaution with a microscope. >> Focus with the coarse knob before fine; never touch the lens
+Q: Potato in concentrated sugar solution | loses mass | gains mass | stays same | dissolves
+@W 32
+C: Data analysis: draw graphs (independent variable on x-axis), describe trends (increase, decrease, peak), calculate rates and percentages, explain results using biology, and identify anomalies.
+E: A graph of enzyme activity rises to a peak at 37 °C then falls.
+M: Describe the trend.
+M: Quote figures.
+M: Explain with biology.
+X: Which axis shows the independent variable? >> x-axis
+X: What is an anomaly? >> A result that doesn't fit the pattern
+X: Calculate % change from 20 to 25. >> 25%
+Q: A result that doesn't fit the pattern is | an anomaly | a control | a hypothesis | a variable
+@W 33
+C: Theory review: transport across membranes, mitosis, enzymes, plant nutrition and transport, coordination (nerves, hormones, eye, tropisms), excretion, skin, support and movement, disease and immunity.
+E: Compare nervous and hormonal coordination (speed, transmission, duration).
+M: Learn definitions.
+M: Compare processes.
+M: Use correct terms.
+X: Distinguish diffusion and active transport. >> Diffusion is passive down a gradient; active uses energy against it
+X: What does auxin do? >> Controls plant growth responses
+X: What is the function of the nephron? >> Filters blood to form urine
+Q: Insulin is produced in the | pancreas | liver | kidney | brain
+@W 34
+C: Drawing review: plant and animal cells, leaf section, eye, nephron, reflex arc, joints. Draw large, clear, labelled diagrams with ruled lines and a title.
+E: Label the eye: cornea, iris, pupil, lens, retina, optic nerve.
+M: Large, clear outline.
+M: Ruled label lines.
+M: Title and magnification.
+X: Label four parts of a leaf section. >> Cuticle, palisade, spongy mesophyll, stomata
+X: Give the magnification formula. >> Image size ÷ actual size
+X: Why must label lines not cross? >> To avoid confusion
+Q: Biological drawings should use | a sharp pencil | coloured pens | shading | ink only
+@W 35
+C: Year review: cells and transport, mitosis, enzymes, plant nutrition, transport in plants, nerves, hormones and homeostasis, excretion, skin and skeleton, pathogens, immunity and public health.
+E: Self-check: explain how vaccination works in five steps.
+M: Revise diagrams.
+M: Revise processes and equations.
+M: Practise past questions.
+X: Define osmosis. >> Water movement through a partially permeable membrane from dilute to concentrated
+X: Name the vector of malaria. >> Female Anopheles mosquito
+X: Name the muscle that straightens the arm. >> Triceps
+Q: Memory cells provide | long-term immunity | energy | hormones | sweat
