@@ -1,0 +1,331 @@
+# Form 4 Literature in English
+@W 1
+C: Begin each set novel by studying its context: the author's life, when and where it was written, the historical and social setting (colonialism, independence, urban life, tradition) and the audience. Context explains why characters think and act as they do, but every point must be tied back to the text.
+E: Oyono's Houseboy, set in colonial French Cameroon, exposes the hypocrisy of colonial masters through Toundi's diary.
+M: Author, time, place, audience.
+M: Context explains attitudes.
+M: Link context to the text.
+X: Why study a novel's context? >> To understand its ideas, characters and setting
+X: Name two aspects of context. >> Historical and social setting (also author's life)
+X: Should context dominate an essay? >> No – it supports analysis of the text
+Q: The time and place in which a novel is set is its | setting | theme | style | plot only
+@W 2
+C: Plot and structure: how events are ordered (chronological, flashback, diary, multiple parts), the exposition, rising action, turning points, climax and resolution. Note how the structure creates suspense or contrast, and what each part contributes.
+E: Things Fall Apart is in three parts: life in Umuofia, exile in Mbanta, the coming of colonial rule.
+M: Order of events and parts.
+M: Turning points change direction.
+M: Structure creates effects.
+X: What is a turning point? >> An event that changes the direction of the story
+X: Give one effect of a diary structure. >> Closeness to the narrator / dramatic irony
+X: Why might a writer use flashback? >> To reveal past events that explain the present
+Q: The arrangement of a novel's events is its | structure | theme | tone | diction
+@W 3
+C: Major characters drive the story. Study their traits, motives, relationships, conflicts and development across the novel, and what the author uses them to explore. Support every claim with quotations or close references.
+E: Okonkwo's fear of being weak like his father drives his harsh actions and his downfall.
+M: Traits, motives, development.
+M: Relationships and conflicts.
+M: Evidence for every claim.
+X: Define motive. >> The reason behind a character's action
+X: What is character development? >> How a character changes through the story
+X: Name three ways to analyse a major character. >> Actions, speech, relationships
+Q: The main character of a novel is the | protagonist | minor character | narrator always | antagonist always
+@W 4
+C: Minor characters have functions: they act as foils (contrast with major characters), advance the plot, represent groups or ideas, provide humour, or reveal the protagonist's qualities. Questions often ask "What is the role/importance of…?"
+E: Nwoye, Okonkwo's gentle son, contrasts with his father and shows the appeal of the new religion.
+M: Minor characters have functions.
+M: Foil: highlights by contrast.
+M: Answer "role" with functions + evidence.
+X: Give two functions of minor characters. >> Act as foils and advance the plot
+X: What is a foil? >> A character who contrasts with another
+X: How should you answer "the importance of X"? >> Explain X's functions with evidence
+Q: A character who highlights another by contrast is a | foil | narrator | protagonist | chorus
+@W 5
+C: Themes are central ideas explored through events, characters and symbols. Motifs are recurring elements that reinforce themes (fire, yams, drums). Trace each theme across the novel with key quotations.
+E: In Things Fall Apart, yams symbolise wealth and masculinity, reinforcing the theme of manhood.
+M: Theme: central idea.
+M: Motif: recurring element.
+M: Trace through the text.
+X: Distinguish theme and motif. >> Theme is an idea; motif is a recurring element that supports it
+X: Give a theme common in African novels. >> Clash of cultures / colonialism / tradition and change
+X: How should you present a theme in an essay? >> As a statement with evidence from across the text
+Q: A recurring symbol in a novel is a | motif | plot | setting | genre
+@W 6
+C: Language and style: diction (word choice), imagery, symbolism, proverbs, dialogue, irony, humour, narrative voice and sentence structure. Explain how style creates meaning and effect – not just list devices.
+E: Achebe's use of Igbo proverbs shows the wisdom and richness of the culture.
+M: Diction, imagery, symbolism.
+M: Dialogue reveals character.
+M: Explain effect, not just name.
+X: What is diction? >> The writer's choice of words
+X: Give one effect of irony. >> Exposes contrasts / criticises / humour
+X: Why do African novelists use proverbs? >> To reflect oral tradition and wisdom
+Q: Using words to create pictures in the mind is | imagery | dialogue | plot | setting
+@W 7
+C: For the set play, study the playwright's background and context, the genre (comedy, tragedy, satire, tragicomedy), setting and the issues addressed. Plays are written for performance, so consider audience and staging.
+E: Soyinka's The Lion and the Jewel is a comedy about tradition and modernity in a Yoruba village.
+M: Playwright, context, genre.
+M: Written for performance.
+M: Issues addressed.
+X: Name four dramatic genres. >> Comedy, tragedy, satire, tragicomedy
+X: What is satire? >> Use of humour and irony to criticise
+X: Why consider the audience? >> Plays are written to be performed for them
+Q: A play that ends happily with humour is usually a | comedy | tragedy | epic | elegy
+@W 8
+C: Structure and plot of the play: divisions into acts and scenes (or movements), exposition, complications, climax and resolution. Note how each scene builds conflict and how the ending resolves (or fails to resolve) it.
+E: The climax comes when the hidden plan is revealed and the main conflict is decided.
+M: Acts and scenes.
+M: Rising conflict to climax.
+M: Resolution and its meaning.
+X: What is the exposition of a play? >> The opening that introduces setting, characters, situation
+X: Where is the climax? >> At the point of greatest tension
+X: Why study each scene's purpose? >> To understand how the play builds its effects
+Q: The part of a play that introduces characters is the | exposition | climax | resolution | epilogue
+@W 9
+C: Characters in drama are revealed through dialogue, actions, stage directions, soliloquies, asides and others' reactions. Study relationships and conflicts between characters and how they change.
+E: A boastful character's speech and actions are contrasted with a quieter, wiser rival.
+M: Dialogue and actions reveal.
+M: Relationships and conflict.
+M: Use stage directions.
+X: Name two ways characters are revealed in drama. >> Dialogue and actions (also soliloquies)
+X: What is a soliloquy? >> A speech revealing thoughts when alone on stage
+X: Why study relationships? >> They create conflict and reveal character
+Q: Words spoken to the audience that others don't hear are | an aside | a dialogue | a chorus | a prologue
+@W 10
+C: Themes in drama emerge through conflict and resolution. Identify the playwright's message and how it is presented through characters, events, symbols and the ending.
+E: Theme: the conflict between tradition and modernity, shown through the rivalry of chief and teacher.
+M: Themes through conflict.
+M: Message in the ending.
+M: Evidence from scenes.
+X: How do themes emerge in drama? >> Through conflict, characters and ending
+X: What is a playwright's message? >> The main idea the writer wants the audience to understand
+X: Give one way a symbol can support a theme. >> It represents the idea concretely
+Q: The playwright's main idea is the | message | stage direction | prop | cast
+@W 11
+C: Dramatic techniques: dramatic irony, suspense, comic relief, symbolism, song and dance, mime, flashback, play-within-a-play, and stagecraft (lighting, costume, props, set). Explain how each affects the audience.
+E: Mime and dance in African drama bring traditional performance into the play.
+M: Dramatic irony, suspense, comic relief.
+M: Stagecraft: lighting, costume, props.
+M: Effect on the audience.
+X: Define dramatic irony. >> Audience knows something a character does not
+X: What is comic relief? >> Humour that relieves tension
+X: Give one effect of song in a play. >> Creates mood / reflects culture
+Q: A play performed inside a play is a | play-within-a-play | monologue | farce | sonnet
+@W 13
+C: Set poems group 1: for each poem note the poet, subject, speaker, theme, tone, imagery and form (stanzas, rhyme, free verse). Make a revision card with three key techniques and their effects.
+E: A nature poem may use personification of rain to show renewal.
+M: Subject, speaker, theme.
+M: Tone and imagery.
+M: Form and structure.
+X: What goes on a poem revision card? >> Poet, theme, tone, techniques with effects
+X: What is free verse? >> Poetry without regular rhyme or metre
+X: Define tone. >> The poet's attitude or mood
+Q: A group of lines in a poem is a | stanza | paragraph | chapter | scene
+@W 14
+C: Set poems group 2: focus on tone and structure – how tone shifts (e.g. hopeful to bitter), how line length, enjambment, caesura, repetition and stanza breaks create effects.
+E: Enjambment carries a sentence over a line break, creating flow or surprise.
+M: Tone shifts.
+M: Enjambment and caesura.
+M: Repetition emphasises.
+X: Define enjambment. >> Sentence continuing past the end of a line
+X: What is caesura? >> A pause within a line
+X: Give one effect of repetition. >> Emphasis / rhythm
+Q: A pause in the middle of a line is | caesura | enjambment | rhyme | refrain
+@W 15
+C: Set poems group 3: focus on voice and devices – who speaks (persona), to whom (addressee), and devices such as apostrophe (addressing an absent person or thing), alliteration, assonance, onomatopoeia, metaphor and symbol.
+E: Apostrophe: "O Africa…" addresses the continent directly.
+M: Persona and addressee.
+M: Sound devices: alliteration, assonance.
+M: Apostrophe addresses the absent.
+X: Define alliteration. >> Repetition of initial consonant sounds
+X: What is a persona? >> The speaker created by the poet
+X: Give an example of onomatopoeia. >> Buzz / bang / splash
+Q: Addressing an absent person or object is | apostrophe | assonance | simile | irony
+@W 16
+C: Comparing set poems: choose poems linked by theme; compare subject, tone, techniques and form; use comparative connectives; reach a conclusion about how each poet presents the theme.
+E: Two poems on colonialism: one angry and direct, one ironic and subtle.
+M: Link by theme.
+M: Compare techniques and tone.
+M: Balanced conclusion.
+X: Give two comparison connectives. >> Similarly, whereas
+X: What should you compare besides theme? >> Tone, techniques and form
+X: How should a comparison essay end? >> With a judgement on how each presents the theme
+Q: "In contrast" introduces | a difference | a similarity | an example | a quotation
+@W 17
+C: Unseen poetry skills: read twice, identify subject and speaker, trace tone, select key techniques and explain effects, comment on form, and conclude with the poem's message. Use the SMILE or SWIFT method.
+E: SWIFT: Structure, Writer's techniques, Ideas, Feelings, Tone.
+M: Read twice.
+M: Techniques + effects.
+M: Overall message.
+X: What does SWIFT stand for? >> Structure, Writer's techniques, Ideas, Feelings, Tone
+X: Why read an unseen poem twice? >> First for meaning, then for techniques
+X: What must follow naming a technique? >> Explaining its effect
+Q: In unseen poetry you should always | explain effects of techniques | only list devices | ignore tone | rewrite the poem
+@W 18
+C: Poetry essay: answer the question, introduce poem(s) and thesis, analyse with short quotations, explain effects and link to the question, conclude with an evaluation. Avoid paraphrasing the whole poem.
+E: "How does the poet present loss?" – imagery of emptiness, sad tone, slow rhythm.
+M: Thesis answers the question.
+M: Short quotations + analysis.
+M: Avoid paraphrasing.
+X: What is paraphrasing a poem? >> Retelling its content in your own words
+X: Why avoid too much paraphrasing? >> It does not analyse techniques
+X: Give one thing to include in the conclusion. >> Evaluation of the poet's success/effect
+Q: The best poetry essays focus on | how meaning is created | retelling only | the poet's salary | spelling
+@W 19
+C: Second prose text: read it fully, note context (author, period, setting) and compare with the first novel. Keep chapter summaries and a quotation list.
+E: A novel about post-independence corruption reflects disillusionment after colonial rule.
+M: Read fully; summarise chapters.
+M: Context of the second text.
+M: Quotation list.
+X: Why keep chapter summaries? >> To recall plot quickly
+X: Give a common context of post-independence novels. >> Disillusionment / corruption
+X: Why compare with the first novel? >> To see shared themes and different techniques
+Q: Writing a short account of each chapter is | summarising | annotating | comparing | quoting
+@W 20
+C: Characters in the second text: analyse traits, motives and development; consider which characters represent ideas or groups, and how the author shapes our sympathy.
+E: A corrupt official may represent the betrayal of independence ideals.
+M: Traits, motives, development.
+M: Characters as symbols.
+M: How sympathy is shaped.
+X: How can a character represent an idea? >> Their actions embody a group or value
+X: How does an author shape sympathy? >> Narrative voice, actions, others' reactions
+X: What is a round character? >> Complex, changing character
+Q: A character who stands for a larger idea is | symbolic | flat | minor only | a narrator
+@W 21
+C: Themes in the second text: identify major themes, find evidence, and compare treatment with the first novel (e.g. power, tradition, gender, corruption, identity).
+E: Both novels treat power, but one through colonial domination, the other through new elites.
+M: Identify themes with evidence.
+M: Compare across texts.
+M: Note different treatment.
+X: Name a theme shared by many African novels. >> Power / colonialism / tradition and change
+X: How can two texts treat the same theme differently? >> Different settings, characters, tone or outcomes
+X: What should you use to support themes? >> Quotations and references
+Q: A theme appearing in two novels should be | compared for similarities and differences | ignored | copied | summarised only
+@W 22
+C: Narrative technique: point of view (first person, third person limited, omniscient), reliability of narrator, time (chronological, flashback, foreshadowing), pace, and structure. Explain how these shape the reader's understanding.
+E: A naive first-person narrator creates irony – readers understand more than he does.
+M: Point of view.
+M: Reliable vs unreliable narrator.
+M: Time and pace.
+X: What is an unreliable narrator? >> One whose account cannot be fully trusted
+X: Give one effect of third-person omniscient narration. >> Access to many characters' thoughts
+X: What is foreshadowing? >> Hints of future events
+Q: A narrator who knows all thoughts is | omniscient | limited | unreliable | absent
+@W 23
+C: Comparing prose texts: organise by points (theme, character, technique), discuss both texts in each paragraph, use connectives, and conclude with a judgement about which presents an issue more powerfully and why.
+E: "Compare the presentation of women in two novels."
+M: Point-by-point comparison.
+M: Both texts in each paragraph.
+M: Judgement in conclusion.
+X: Why compare point by point? >> Keeps comparison balanced
+X: Give a contrast connective. >> Whereas / however
+X: What does the conclusion of a comparison include? >> A judgement
+Q: A comparison essay should discuss | both texts throughout | one text only | the authors' families | nothing specific
+@W 25
+C: Context questions: locate the extract, identify speaker/listener/situation, explain meanings of words and phrases, explain significance and what happens before and after. Answer concisely and accurately.
+E: "What has just happened before this extract?" – one or two precise sentences.
+M: Locate the extract.
+M: Speaker, listener, situation.
+M: Concise, accurate answers.
+X: What is the first thing to identify in a context extract? >> Where it occurs and who speaks
+X: How long should context answers be? >> Brief and precise
+X: What does "significance" mean? >> Why the moment matters to the text
+Q: Context questions require | brief precise answers | long essays | quotations from other books | drawings
+@W 26
+C: Essay questions: decode the question (key words: "discuss", "how", "to what extent"), plan a thesis and 4–5 points, write with PEE paragraphs and quotations, and conclude. Stay relevant throughout.
+E: "To what extent is X a victim?" – argue both sides, reach a judgement.
+M: Decode the question.
+M: Thesis + PEE paragraphs.
+M: Stay relevant.
+X: What does "to what extent" require? >> A balanced argument and judgement
+X: What does PEE stand for? >> Point, Evidence, Explanation
+X: How many main points for a typical essay? >> About 4–5
+Q: "Discuss" asks you to | examine different aspects | list facts only | copy the text | write a poem
+@W 27
+C: Planning under time: spend 5 minutes on a quick outline – thesis, points in order, one quotation per point, conclusion idea. A plan keeps essays focused and saves time.
+E: Outline: Thesis; P1 pride + quote; P2 fear + quote; P3 tradition + quote; P4 fate; Conclusion.
+M: 5-minute outline.
+M: Thesis + ordered points.
+M: Quotation per point.
+X: How long should planning take? >> About 5 minutes
+X: What does a plan contain? >> Thesis, points, quotations, conclusion idea
+X: Give one benefit of planning. >> Focus / saves time / logical order
+Q: A plan should come | before writing | after finishing | never | during checking only
+@W 28
+C: Quotation banks: for each text, list short quotations by theme and character; memorise them through flash cards and regular testing. Short quotations are easier to remember and embed.
+E: Card: Theme – pride; quotations 1–3 with chapter references.
+M: Organise by theme/character.
+M: Short quotations.
+M: Test regularly.
+X: Why organise quotations by theme? >> Easy to use in theme essays
+X: Why choose short quotations? >> Easier to memorise and embed
+X: Give one way to memorise quotations. >> Flash cards / repeated testing
+Q: Quotations are easiest to use when they are | short and relevant | very long | invented | from other books
+@W 29
+C: Marking practice: use mark bands (e.g. knowledge, analysis, response to question, expression) to assess sample essays. Identify what separates high bands: precise analysis, relevance, well-integrated evidence, coherent argument.
+E: A high-band answer explains how a technique creates meaning; a low-band one only retells.
+M: Know the mark bands.
+M: Analysis beats retelling.
+M: Relevance throughout.
+X: What distinguishes a high-band essay? >> Analysis, relevance and integrated evidence
+X: Why mark sample essays? >> To understand criteria and improve own writing
+X: What weakens an essay most? >> Retelling the story / irrelevance
+Q: Higher marks go to essays that | analyse | retell | are longest | have no quotations
+@W 30
+C: Timed essay: practise a full essay in exam time (about 45 minutes): 5 minutes plan, 35 writing, 5 checking. Review afterwards against the mark bands.
+E: Self-review: Is my thesis clear? Is every paragraph relevant?
+M: 5 – 35 – 5 minutes.
+M: Review against criteria.
+M: Repeat regularly.
+X: How should 45 minutes be divided? >> 5 plan, 35 write, 5 check
+X: What should you check at the end? >> Relevance, spelling, quotations
+X: Why practise timed essays? >> Build speed and confidence
+Q: Timed essay practice builds | exam speed | laziness | confusion | nothing
+@W 31
+C: Prose review: revise both novels – plot, characters, themes, techniques and quotations; practise context and essay questions.
+E: Mind map for each novel linking characters to themes.
+M: Mind maps.
+M: Context and essay practice.
+M: Quotation banks.
+X: What is a mind map? >> A diagram linking ideas around a central topic
+X: Name two areas of prose revision. >> Characters and themes
+X: What is a context question based on? >> An extract
+Q: A diagram linking characters to themes is a | mind map | timetable | map key | table of contents
+@W 32
+C: Drama review: revise the play's acts, characters, themes and dramatic techniques; practise extract and essay questions.
+E: Act-by-act summary chart with key quotations.
+M: Act summaries.
+M: Dramatic techniques.
+M: Practice questions.
+X: Name two dramatic techniques. >> Dramatic irony and soliloquy
+X: What is a stage direction? >> Instruction for actors/setting in the script
+X: Why revise act by act? >> To know the structure and events
+Q: Instructions in a script about movement are | stage directions | footnotes | chorus | epilogue
+@W 33
+C: Poetry review: revise all set poems with revision cards; practise comparison and unseen questions.
+E: Pair poems by theme for comparison practice.
+M: Revision cards.
+M: Pair poems by theme.
+M: Unseen practice.
+X: Define metaphor. >> A direct comparison without "like" or "as"
+X: What is the effect of a sad tone? >> Creates sympathy / sorrowful mood
+X: How should you prepare for comparison questions? >> Pair poems by theme and note differences
+Q: "The sun is a golden coin" is a | metaphor | simile | hyperbole | onomatopoeia
+@W 34
+C: Error analysis: review common faults – retelling, weak thesis, missing evidence, wrong terminology, poor time management – and set corrections.
+E: Fault: naming "alliteration" for a vowel sound; correct term: assonance.
+M: Avoid retelling.
+M: Correct terminology.
+M: Manage time.
+X: What is assonance? >> Repetition of vowel sounds
+X: Correct the error: "The poem is written in chapters." >> The poem is written in stanzas
+X: Give one fix for running out of time. >> Plan and keep to time per question
+Q: Repetition of vowel sounds is | assonance | alliteration | rhyme | metaphor
+@W 35
+C: Year review and GCE plan: reread set texts, update quotation banks, practise timed essays and context questions, and set targets for Form 5.
+E: Target: reread one set text each month and do one timed essay per week.
+M: Reread set texts.
+M: Weekly timed essays.
+M: Update quotation banks.
+X: Give one Literature target for Form 5. >> Any specific target
+X: Name the three genres in the exam. >> Prose, drama, poetry
+X: Why reread set texts? >> To know details and quotations well
+Q: The best preparation for Literature GCE is | rereading texts and practising essays | watching films only | memorising summaries only | skipping poetry

@@ -1,0 +1,331 @@
+# Form 4 Citizenship Education
+@W 1
+C: The O Level Citizenship course covers the citizen and the state, institutions and law, public health and safety, the economy and work, and national and international relations. Papers test knowledge (objective questions) and understanding through structured and essay questions; projects build practical civic skills.
+E: A typical question: "Explain three duties of a Cameroonian citizen."
+M: Know the syllabus areas.
+M: Objective + structured/essay papers.
+M: Use Cameroon examples.
+X: Name two areas of the Citizenship syllabus. >> Institutions and law; public health
+X: Why use Cameroon examples in answers? >> They show applied understanding
+X: Give one civic skill developed by projects. >> Teamwork / problem solving / leadership
+Q: Citizenship Education helps students become | responsible citizens | only lawyers | tourists | spectators
+@W 2
+C: Citizenship is legal membership of a state, with rights and duties. Cameroonian nationality is acquired by birth (a Cameroonian parent, or birth in Cameroon in certain cases), by marriage, or by naturalisation (after years of residence and conditions set by law). The 1968 nationality law does not allow dual nationality: a Cameroonian adult who voluntarily takes another nationality loses Cameroonian nationality.
+E: A child born to a Cameroonian mother abroad is Cameroonian by birth.
+M: Nationality by birth, marriage, naturalisation.
+M: Citizenship brings rights and duties.
+M: Dual nationality not permitted by the 1968 law.
+X: Give two ways to acquire Cameroonian nationality. >> Birth and naturalisation (also marriage)
+X: What is naturalisation? >> Acquiring nationality by legal application after residence
+X: Name two duties of a citizen. >> Obey laws and pay taxes
+Q: Acquiring nationality by legal application is | naturalisation | registration of birth | deportation | exile
+@W 3
+C: Identity documents prove who you are and your nationality. A birth certificate should be declared at the civil status centre within 90 days of birth. The National Identity Card (CNI) is required from age 18. Passports allow international travel. Documents are needed for school exams, jobs, voting and banking.
+E: Without a birth certificate a child may be unable to register for the FSLC or GCE.
+M: Birth certificate: declare within 90 days.
+M: National ID card from 18.
+M: Needed for exams, jobs, voting.
+X: Within how many days should a birth be declared? >> 90 days
+X: At what age is a National Identity Card required? >> 18
+X: Give two uses of identity documents. >> Exam registration and voting
+Q: The document for international travel is a | passport | birth certificate | school ID | voter card
+@W 4
+C: Patriotism is love of and loyalty to one's country, shown by respecting national symbols (flag, anthem, motto "Peace – Work – Fatherland", coat of arms), obeying laws, paying taxes, protecting public property, voting, serving the community and defending the nation. It differs from blind nationalism; true patriots also work to improve the country.
+E: Standing respectfully for the national anthem shows patriotism.
+M: Love and loyalty to the nation.
+M: Respect national symbols.
+M: Motto: Peace – Work – Fatherland.
+X: Give Cameroon's national motto. >> Peace – Work – Fatherland
+X: Give two ways a student shows patriotism. >> Respect the flag and protect public property
+X: Name two national symbols. >> Flag and anthem (also coat of arms, motto)
+Q: Damaging public property shows | lack of patriotism | patriotism | loyalty | service
+@W 5
+C: Cameroon is officially bilingual (English and French of equal status) and multicultural (over 250 ethnic groups and languages). The National Commission for the Promotion of Bilingualism and Multiculturalism (2017) promotes both languages and cultural diversity. Bilingual schools, the national bilingualism week and translation of documents support this.
+E: Official documents and road signs are written in English and French.
+M: English and French equal.
+M: Over 250 ethnic groups.
+M: Commission created 2017.
+X: Name Cameroon's official languages. >> English and French
+X: What is multiculturalism? >> Many cultures living together with respect
+X: Give one way to promote bilingualism. >> Learn both languages / bilingual schools
+Q: The bilingualism commission was created in | 2017 | 1961 | 1972 | 1996
+@W 6
+C: Living together (vivre ensemble) means peaceful coexistence among people of different languages, ethnic groups, religions and regions through tolerance, dialogue, respect and integration. Threats: tribalism, hate speech, discrimination, conflict. Solutions: inter-community dialogue, education, fair treatment, cultural exchange.
+E: Schools with students from all regions promote friendship across cultures.
+M: Tolerance and dialogue.
+M: Reject tribalism and hate speech.
+M: Integration and fairness.
+X: Define tribalism. >> Favouring one's ethnic group over others
+X: Give two threats to living together. >> Hate speech and discrimination
+X: Suggest one way to promote living together in school. >> Cultural days / mixing in groups
+Q: Insulting people because of their ethnic group is | hate speech | dialogue | integration | tolerance
+@W 7
+C: Administrative units: 10 regions headed by Governors; 58 divisions headed by Senior Divisional Officers (SDOs/préfets); 360 subdivisions headed by Divisional Officers (DOs/sous-préfets). They represent the state, maintain order and coordinate public services. Appointed by the President.
+E: The Governor of the South West Region is based in Buea.
+M: Regions → Governor.
+M: Divisions → SDO.
+M: Subdivisions → DO.
+X: Who heads a division? >> Senior Divisional Officer (SDO)
+X: How many regions does Cameroon have? >> 10
+X: Give one duty of a DO. >> Maintain order / coordinate services
+Q: A region is headed by a | Governor | Mayor | Fon | SDO
+@W 8
+C: Local government: councils are elected by citizens every five years; councillors elect the mayor. City councils (in large cities) group several councils, with a mayor. Councils provide markets, roads, water points, sanitation, civil status registration, local development; they are funded by local taxes, fees and state transfers, and adopt a budget.
+E: A council collects market fees and builds a new market shed.
+M: Councillors elected; mayor elected by councillors.
+M: Services: markets, sanitation, civil status.
+M: Funded by local taxes and transfers.
+X: Who elects the mayor? >> Municipal councillors
+X: Give two services of councils. >> Markets and sanitation
+X: Name one source of council revenue. >> Market fees / local taxes / state transfers
+Q: Birth certificates are issued by | civil status centres (councils) | the army | churches | banks
+@W 9
+C: Traditional rulers (Fons in the North West, Lamibe in the north, chiefs elsewhere) are custodians of culture, settle minor disputes, mobilise communities for development and serve as auxiliaries of the administration. Chiefdoms are first, second or third class. Traditional rulers sit in the House of Chiefs (NW and SW) and some in the Senate.
+E: The Fon of Bafut presides over cultural festivals and community projects.
+M: Custodians of tradition.
+M: Auxiliaries of administration.
+M: First, second, third-class chiefdoms.
+X: Give two roles of traditional rulers. >> Preserve culture and settle disputes
+X: What is a Lamido? >> A traditional ruler in northern Cameroon
+X: Name the institution where chiefs sit in NW/SW regions. >> House of Chiefs
+Q: In the North West, a traditional ruler is called a | Fon | Lamido | Mayor | Governor
+@W 10
+C: The public service carries out government policy through ministries and agencies. Civil servants are recruited by competitive exams, have duties (neutrality, integrity, punctuality, confidentiality) and rights (salary, promotion, leave). Contract staff and state employees also serve. Citizens deserve courteous, honest service.
+E: Teachers, nurses and tax officers are public servants.
+M: Ministries implement policy.
+M: Recruitment by competitive exams.
+M: Duties: neutrality, integrity.
+X: Give two duties of a civil servant. >> Integrity and punctuality
+X: How are civil servants recruited? >> Through competitive examinations
+X: Name one ministry. >> Ministry of Secondary Education / Public Health
+Q: Public servants should serve citizens with | integrity and courtesy | bribes | delay | favouritism
+@W 11
+C: Public finance and citizens: the state collects taxes and spends through the annual budget (finance law). Citizens should pay taxes and demand accountability – transparency in how money is spent, audits (Supreme State Audit, Audit Bench of the Supreme Court), anti-corruption bodies and participation in council budget meetings.
+E: Citizens can attend council budget sessions to follow local spending.
+M: Taxes fund public services.
+M: Accountability and transparency.
+M: Audit bodies check spending.
+X: Why should citizens pay taxes? >> To fund public services
+X: What is accountability? >> Officials answering for their use of public resources
+X: Name one body that audits public funds. >> Supreme State Audit / Audit Bench
+Q: Openness about public spending is | transparency | secrecy | corruption | inflation
+@W 13
+C: Sources of law in Cameroon: the constitution (supreme), statutes (laws passed by Parliament), regulations (decrees and orders by the executive), customary law (traditional rules applied in customary courts), case law/judicial precedent (especially in the common law tradition of NW and SW), and international treaties ratified by Cameroon.
+E: The Penal Code is a statute passed by Parliament.
+M: Constitution is supreme.
+M: Statutes, regulations, customs.
+M: Case law and treaties.
+X: Name three sources of law. >> Constitution, statutes, customary law
+X: What is a statute? >> A law passed by Parliament
+X: What is judicial precedent? >> Earlier court decisions guiding later ones
+Q: A law passed by Parliament is a | statute | decree | custom | precedent
+@W 14
+C: Civil law deals with disputes between private persons (contracts, land, marriage, debts, inheritance); the remedy is usually compensation. Criminal law deals with offences against society (theft, assault, murder); the state prosecutes and punishes (fines, prison). Offences are classed as felonies (serious), misdemeanours and simple offences.
+E: A landlord suing a tenant for unpaid rent is a civil case; armed robbery is a criminal case.
+M: Civil: private disputes, compensation.
+M: Criminal: offences, punishment.
+M: Felony, misdemeanour, simple offence.
+X: Classify a land boundary dispute. >> Civil case
+X: Who prosecutes criminal cases? >> The state (Legal Department/prosecutor)
+X: Give an example of a felony. >> Murder / armed robbery
+Q: Theft is a matter of | criminal law | civil law | customary law only | contract law
+@W 15
+C: Courts in Cameroon: customary courts and Courts of First Instance (minor matters, misdemeanours), High Courts (serious crimes, major civil cases), Courts of Appeal (one per region), Supreme Court (highest), administrative courts, military tribunals, the Special Criminal Court (embezzlement over 50 million FCFA) and the Constitutional Council.
+E: An appeal from a High Court in Buea goes to the South West Court of Appeal.
+M: First Instance → High Court → Appeal → Supreme Court.
+M: Special Criminal Court: large embezzlement.
+M: Constitutional Council: constitution and elections.
+X: Which court handles felonies? >> High Court
+X: Where is the Special Criminal Court's focus? >> Large-scale embezzlement of public funds
+X: What is the highest court? >> Supreme Court
+Q: The court that hears appeals in each region is the | Court of Appeal | Court of First Instance | Customary Court | Council
+@W 16
+C: Rights of the accused: presumption of innocence; to be told the charges; to remain silent; to a lawyer; to an interpreter; not to be tortured; to be brought before a court within the legal time limit of police custody; to a fair public trial before an independent judge; to appeal.
+E: A suspect who does not speak French must be given an interpreter.
+M: Presumed innocent until proven guilty.
+M: Right to a lawyer and interpreter.
+M: No torture; fair trial; appeal.
+X: Name three rights of an accused person. >> Presumption of innocence, lawyer, fair trial
+X: Why is an interpreter important? >> To understand charges and defend oneself
+X: What can a convicted person do if dissatisfied? >> Appeal
+Q: Being treated as innocent until proven guilty is | presumption of innocence | bail | appeal | sentence
+@W 17
+C: Juvenile justice treats offenders under 18 differently, aiming at protection, education and rehabilitation rather than punishment. Children under 10 are not criminally responsible. Minors are tried in closed hearings with parents present; alternatives include warnings, supervision and placement in rehabilitation centres such as the Borstal Institute in Buea.
+E: The Borstal Institute in Buea trains young offenders in skills for reintegration.
+M: Under 18: juvenile.
+M: Aim: rehabilitation.
+M: Closed hearings; parents involved.
+X: What is the aim of juvenile justice? >> Rehabilitation and protection
+X: Name a juvenile rehabilitation centre in Cameroon. >> Borstal Institute, Buea
+X: Why are juvenile hearings closed? >> To protect the child's privacy
+Q: Juvenile justice focuses mainly on | rehabilitation | harsh punishment | fines only | deportation
+@W 18
+C: Access to justice means everyone can seek remedies in fair courts. Barriers: cost of lawyers, distance, language, ignorance of rights, delays, corruption. Legal aid (Legal Aid Commissions at courts) helps poor litigants; NGOs, bar associations and human rights bodies offer free advice.
+E: A poor widow can apply to the Legal Aid Commission for help in an inheritance case.
+M: Legal aid for those who cannot pay.
+M: Barriers: cost, distance, ignorance.
+M: NGOs and Bar give free advice.
+X: What is legal aid? >> Free or subsidised legal help for the poor
+X: Give two barriers to justice. >> Cost and delays
+X: Where can a poor person seek legal help? >> Legal Aid Commission / NGOs
+Q: Free legal help for the poor is | legal aid | bail | a fine | a sentence
+@W 19
+C: Public health protects the health of communities: vaccination (Expanded Programme on Immunisation), hygiene and sanitation, clean water, malaria control (nets, clearing stagnant water), epidemic response (cholera, COVID-19), health education. Citizens' duties: get vaccinated, keep surroundings clean, follow health guidelines.
+E: Sleeping under treated mosquito nets reduces malaria.
+M: Vaccination, hygiene, clean water.
+M: Malaria: nets and no stagnant water.
+M: Citizens share responsibility.
+X: Give two public health measures. >> Vaccination and sanitation
+X: How can malaria be prevented? >> Treated nets / remove stagnant water
+X: Give one citizen's duty in public health. >> Keep surroundings clean / get vaccinated
+Q: Washing hands with soap prevents | spread of disease | vaccination | taxes | floods
+@W 20
+C: HIV stigma is negative attitudes towards people living with HIV; discrimination is unfair treatment (exclusion from school, work, family). Stigma discourages testing and treatment. People living with HIV have the same rights; HIV is not spread by casual contact (handshakes, sharing meals). Support includes counselling, treatment (ARVs) and inclusion.
+E: Sharing a classroom or meal with someone living with HIV carries no risk.
+M: Stigma discourages testing.
+M: HIV not spread by casual contact.
+M: Equal rights and support.
+X: Define stigma. >> Negative attitudes towards a group
+X: Name two ways HIV is NOT spread. >> Handshakes and sharing meals
+X: Why is stigma harmful? >> People avoid testing and treatment
+Q: People living with HIV should be | treated equally | excluded | expelled | ignored
+@W 21
+C: Gender-based violence (GBV) is harm directed at someone because of their gender: physical, sexual, emotional, economic violence, early/forced marriage, harmful practices. It is a crime and human rights violation. Victims should be supported and can report to police, social affairs, health centres, trusted adults or helplines; bystanders should speak up.
+E: Forcing a girl to leave school for early marriage is a form of GBV.
+M: GBV: harm based on gender.
+M: Forms: physical, sexual, emotional, economic.
+M: Report and support survivors.
+X: Give two forms of GBV. >> Physical and sexual violence (also early marriage)
+X: Where can a survivor seek help? >> Police / social welfare / health centre / trusted adult
+X: Give one effect of GBV. >> Trauma / injury / school dropout
+Q: Forcing a child into marriage is | gender-based violence | tradition to encourage | legal everywhere | a right
+@W 22
+C: Substance abuse is harmful use of drugs, alcohol, tobacco, tramadol, cannabis, glue or other substances. Effects: addiction, health damage, school failure, crime, accidents. Prevention: information, life skills, refusing peer pressure, healthy activities, positive role models; seek help from counsellors and health workers.
+E: Tramadol misuse among youths causes addiction and dangerous behaviour.
+M: Substance abuse harms health and future.
+M: Resist peer pressure.
+M: Seek help from counsellors.
+X: Give two effects of drug abuse. >> Addiction and poor school performance
+X: Give one way to resist peer pressure. >> Say no firmly / choose good friends
+X: Where can someone get help for addiction? >> Guidance counsellor / health centre
+Q: Saying no firmly to friends offering drugs resists | peer pressure | education | sport | health
+@W 23
+C: Road accidents kill many in Cameroon. Causes: speeding, drunk driving, overloading, poor vehicle maintenance, poor roads, fatigue, phone use, not wearing helmets or seatbelts. Prevention: obey traffic rules, wear helmets and seatbelts, avoid alcohol before driving, road maintenance, pedestrian safety (zebra crossings), enforcement.
+E: Motorbike riders and passengers without helmets suffer severe head injuries.
+M: Causes: speed, alcohol, overloading.
+M: Helmets and seatbelts save lives.
+M: Pedestrians use crossings.
+X: Give three causes of road accidents. >> Speeding, drunk driving, overloading
+X: Give two prevention measures. >> Wearing helmets and obeying traffic rules
+X: How should a pedestrian cross a road safely? >> At a zebra crossing after looking both ways
+Q: A motorbike rider should always wear a | helmet | cap | scarf | headphone
+@W 25
+C: Work and employment: the formal sector (registered firms and public service with contracts, taxes and social security) and the informal sector (unregistered small activities: hawking, bike taxis, artisans). Self-employment and wage employment are options. Work provides income, dignity and national development.
+E: A trained mechanic opening a registered garage moves from informal to formal work.
+M: Formal: registered, contracts, social security.
+M: Informal: unregistered, small-scale.
+M: Self-employment vs wage employment.
+X: Distinguish formal and informal sectors. >> Formal is registered with contracts; informal is unregistered
+X: Give one example of informal work. >> Hawking / bike taxi
+X: Give one benefit of formal employment. >> Social security / stable income
+Q: Unregistered petty trading is part of the | informal sector | formal sector | public service | army
+@W 26
+C: Workers' rights under the Labour Code (1992): a contract of employment, a fair wage not below the minimum wage (SMIG), limits on working hours (generally 40 per week), weekly rest, paid annual leave, safe working conditions, social security (CNPS) and freedom to join trade unions. Workers' duties: punctuality, diligence, honesty and following lawful instructions.
+E: Employers must register workers with the CNPS for pensions and accident cover.
+M: Labour Code 1992.
+M: Rights: contract, minimum wage, leave, CNPS.
+M: Trade unions defend workers.
+X: Name three workers' rights. >> Contract, minimum wage, paid leave
+X: What is the CNPS? >> National Social Insurance Fund
+X: What is the role of trade unions? >> Defend workers' rights and interests
+Q: The minimum legal wage is called the | SMIG | VAT | CNPS | budget
+@W 27
+C: Entrepreneurship is starting and managing a business, taking risks for profit. Steps: identify an opportunity, do market research, write a business plan (product, market, costs, prices, funding, marketing), raise capital (savings, njangi, microfinance), register the business and keep records.
+E: A student starts a small poultry farm after surveying demand for eggs in the neighbourhood.
+M: Identify an opportunity.
+M: Business plan and capital.
+M: Register and keep records.
+X: Name three parts of a business plan. >> Product, market, costs/funding
+X: Give two sources of start-up capital. >> Savings and microfinance (also njangi)
+X: Why keep business records? >> Track profit/loss and plan
+Q: A document describing how a business will operate is a | business plan | receipt | invoice | ledger only
+@W 28
+C: Consumer protection: the 2011 consumer protection law gives consumers rights to safety, information (labels, prices, expiry dates), choice, redress (complaints and compensation) and education. Consumers should check expiry dates, keep receipts, report fraud to the Ministry of Commerce or consumer associations.
+E: Selling expired medicine is illegal and should be reported.
+M: Rights: safety, information, choice, redress.
+M: Check labels and expiry dates.
+M: Keep receipts; complain.
+X: Name three consumer rights. >> Safety, information, redress
+X: Why keep receipts? >> Proof of purchase for complaints
+X: Where can a consumer complain? >> Ministry of Commerce / consumer association
+Q: Checking the expiry date protects your right to | safety | vote | tax | travel
+@W 29
+C: Saving is keeping part of income for future use; investment is using money to earn more (business, shares, land, education). Ways to save: bank or credit union accounts, mobile money savings, njangi. Interest is the reward for saving; compound interest grows faster. Budgeting helps save.
+E: Saving 1 000 FCFA weekly for a year gives 52 000 FCFA.
+M: Saving: keeping for the future.
+M: Investment: money to earn more.
+M: Budget to save regularly.
+X: Distinguish saving and investment. >> Saving keeps money; investment uses it to earn more
+X: Give two places to save money. >> Bank and credit union
+X: What is interest? >> Payment for saving/lending money
+Q: A rotating savings group is a | njangi | bank loan | tax | shareholder meeting
+@W 30
+C: The digital economy uses digital technology for economic activity: mobile money, online shopping, e-government, online work (freelancing, content creation), digital agriculture platforms. Opportunities: jobs, access to markets; risks: fraud, cybercrime, data misuse, digital divide. Skills: digital literacy, online safety.
+E: A tailor takes orders and payments through WhatsApp and mobile money.
+M: Mobile money, e-commerce, online work.
+M: Opportunities and risks.
+M: Digital literacy and safety.
+X: Give two examples of the digital economy. >> Mobile money and online shopping
+X: Give one risk of digital transactions. >> Fraud / scams
+X: Give one way to stay safe online. >> Never share PINs/passwords
+Q: Paying with your phone is | mobile money | barter | cheque | cash only
+@W 31
+C: Paper 1 practice: objective questions on citizenship, institutions, law, health, safety and economy. Know names, numbers and roles; read stems carefully.
+E: "Which officer heads a division?" – SDO.
+M: Learn names and roles.
+M: Read stems.
+M: Eliminate options.
+X: Who heads a subdivision? >> Divisional Officer (DO)
+X: Name the court for large embezzlement cases. >> Special Criminal Court
+X: Name the law protecting workers. >> Labour Code
+Q: The supreme law is the | constitution | Penal Code | Labour Code | decree
+@W 32
+C: Paper 2 practice: structured and essay questions. Define key terms, explain with examples, suggest solutions and conclude. Match points to marks.
+E: "Explain four causes of road accidents and suggest solutions."
+M: Define and explain.
+M: Examples and solutions.
+M: Points = marks.
+X: Explain one cause of youth unemployment. >> Skills mismatch with jobs available
+X: Suggest two solutions to substance abuse. >> Education and counselling
+X: Explain one right of the accused. >> Right to a lawyer to ensure a fair defence
+Q: A 4-mark "explain" question needs about | four developed points or two well explained | one word | a drawing | nothing
+@W 33
+C: Project presentation: present a civic project (e.g. road safety campaign, clean-up, awareness on GBV or drugs) – the problem, actions, results, challenges and lessons. Use evidence and invite questions.
+E: "Our road safety campaign reached 300 bike riders; helmet use rose."
+M: Problem – action – results.
+M: Challenges and lessons.
+M: Evidence and Q&A.
+X: Name three parts of a project presentation. >> Problem, actions, results
+X: Why mention challenges? >> To show learning and improvement
+X: Suggest a civic project for your school. >> Clean-up / anti-drug campaign
+Q: Evidence in a presentation includes | photos and figures | rumours | opinions only | gossip
+@W 34
+C: Error analysis: common errors – confusing officials (SDO vs DO), civil vs criminal law, vague answers without examples. Keep an error log and revise weak areas.
+E: Error: "The Mayor heads the region." Correction: the Governor heads the region.
+M: Distinguish officials.
+M: Civil vs criminal.
+M: Give examples.
+X: Correct: "Councillors are appointed by the President." >> Councillors are elected by citizens
+X: Correct: "Theft is a civil case." >> Theft is a criminal case
+X: Correct: "ID cards are required at 15." >> Required from 18
+Q: The officer heading a division is the | SDO | DO | Governor | Mayor
+@W 35
+C: Year review and GCE plan: list weak topics, set targets, revise with charts of institutions and laws, practise past papers, and follow civic news.
+E: Chart: region – Governor; division – SDO; subdivision – DO; council – Mayor.
+M: Charts of institutions.
+M: Past papers.
+M: Follow civic news.
+X: Give one Citizenship target for Form 5. >> Any specific target
+X: Name the motto of Cameroon. >> Peace – Work – Fatherland
+X: What is the voting age in Cameroon? >> 20
+Q: Following civic news helps you | give current examples | waste time | forget | avoid exams
