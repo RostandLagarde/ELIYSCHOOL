@@ -1,0 +1,331 @@
+# Form 3 Geography
+@W 1
+C: Scale shows the relationship between distance on a map and on the ground. It is written as a representative fraction (RF, e.g. 1:50 000), a statement (1 cm represents 0.5 km) or a linear scale. To find area, convert each side to ground distance first, then multiply; area scale is the square of the linear scale.
+E: On a 1:50 000 map, 4 cm = 4 × 50 000 cm = 200 000 cm = 2 km.
+M: RF 1:50 000 → 1 cm = 0.5 km.
+M: Convert cm to km: divide by 100 000.
+M: Area: convert sides first, then multiply.
+X: On a 1:50 000 map, what ground distance is 6 cm? >> 3 km
+X: A square measures 2 cm × 2 cm on a 1:50 000 map. Find its area. >> 1 km²
+X: Write "1 cm represents 1 km" as an RF. >> 1:100 000
+Q: On a 1:100 000 map, 1 cm represents | 1 km | 10 km | 100 m | 0.5 km
+@W 2
+C: Relief is shown by contours (lines joining equal heights), spot heights and trigonometrical stations. Close contours mean steep slopes; wide ones gentle slopes. A spur is a tongue of high land projecting into lower land (contours point downhill); a valley has contours pointing uphill (V's pointing upstream); a ridge is a long narrow high area.
+E: Contour V's pointing towards higher ground with a river inside show a valley.
+M: Close contours = steep; wide = gentle.
+M: Spur: V's point downhill.
+M: Valley: V's point uphill.
+X: What do closely spaced contours show? >> Steep slope
+X: Distinguish a spur from a valley on a map. >> Spur contours point downhill; valley contours point uphill
+X: What is a spot height? >> A dot with a figure giving exact height
+Q: Lines joining places of equal height are | contours | isobars | isotherms | grid lines
+@W 3
+C: Intervisibility asks whether one point can be seen from another. Draw a cross-section between them: mark contour crossings on paper, plot heights on a graph, and draw a straight line of sight. If land rises above the line, the view is blocked; hidden areas are dead ground. Convex slopes block views; concave slopes allow them.
+E: A hill of 600 m between points at 400 m and 450 m blocks the view.
+M: Draw a cross-section, then a line of sight.
+M: Dead ground: area hidden from view.
+M: Convex slope hides; concave slope reveals.
+X: What is dead ground? >> Land hidden from view by higher ground
+X: Which slope shape allows intervisibility from top to bottom? >> Concave
+X: What do you plot on the vertical axis of a cross-section? >> Height
+Q: To test intervisibility you draw a | cross-section | flow chart | climograph | pie chart
+@W 4
+C: Drainage patterns show how rivers are arranged. Dendritic: tree-like, on uniform rock. Radial: rivers flow outwards from a central high point (e.g. a volcano like Mt Cameroon). Trellis: tributaries join at right angles on alternating hard and soft rock. Centripetal: rivers flow into a central basin.
+E: Streams flowing out in all directions from Mount Cameroon form a radial pattern.
+M: Dendritic: tree-like, uniform rock.
+M: Radial: out from a central peak.
+M: Trellis: right-angle junctions, folded rock.
+X: Which pattern forms on a volcano? >> Radial
+X: Which pattern looks like the branches of a tree? >> Dendritic
+X: What rock structure gives a trellis pattern? >> Alternating hard and soft rock (folds)
+Q: Rivers flowing into a central depression form a | centripetal pattern | radial pattern | dendritic pattern | trellis pattern
+@W 5
+C: Settlement patterns on maps: nucleated (buildings clustered, e.g. at crossroads or water points), linear (along a road, river or coast), dispersed (scattered, e.g. farms). Sites are chosen for water, flat dry land, defence, fertile soil and route centres; avoid flood plains and steep slopes.
+E: Houses lined along the Bamenda–Bafoussam road form a linear pattern.
+M: Nucleated: clustered.
+M: Linear: along a line feature.
+M: Dispersed: scattered.
+X: Name the pattern of houses along a road. >> Linear
+X: Give two factors that attract settlement. >> Water supply, flat land (also fertile soil, routes)
+X: Why do few people settle on steep slopes? >> Hard to build, farm and travel
+Q: Scattered farmhouses show a | dispersed pattern | nucleated pattern | linear pattern | radial pattern
+@W 6
+C: Communications on maps include roads (main, secondary, tracks), railways, footpaths, airstrips and bridges. Their routes are influenced by relief (follow valleys, avoid steep land), rivers (bridges at narrow points), settlements and economic activities. A network links many places.
+E: A railway following a valley floor avoids steep gradients.
+M: Routes avoid steep slopes and swamps.
+M: Bridges built at narrow river points.
+M: Routes link settlements and resources.
+X: Why do roads often follow valleys? >> Gentle gradient, easier construction
+X: Name two forms of communication shown on maps. >> Roads and railways
+X: What is a route network? >> Connected system of routes
+Q: Roads tend to avoid | steep slopes | flat land | settlements | valleys
+@W 7
+C: The Earth's crust is broken into plates that move on the mantle due to convection currents. At divergent (constructive) boundaries plates move apart; at convergent (destructive) boundaries they collide and one may sink beneath the other (subduction), causing volcanoes, fold mountains and earthquakes; at transform boundaries they slide past.
+E: The Andes formed where the Nazca plate subducts under the South American plate.
+M: Plates move due to convection currents.
+M: Divergent: apart; convergent: together.
+M: Subduction: one plate sinks under another.
+X: What drives plate movement? >> Convection currents in the mantle
+X: Name a landform at a convergent boundary. >> Fold mountains / volcanoes / ocean trench
+X: What is subduction? >> One plate sinking beneath another
+Q: Plates moving apart form a | divergent boundary | convergent boundary | transform boundary | subduction zone
+@W 8
+C: A rift valley forms when parallel faults develop as the crust is stretched (tension) and the block between them sinks (graben); raised blocks are horsts. The East African Rift Valley stretches from the Red Sea to Mozambique and contains lakes like Tanganyika and Malawi.
+E: Lake Tanganyika lies in the floor of the Western Rift Valley.
+M: Rift valley: block sinks between faults.
+M: Graben = sunken block; horst = raised block.
+M: East African Rift: Red Sea to Mozambique.
+X: What force forms a rift valley? >> Tension
+X: Name a lake in the East African Rift Valley. >> Tanganyika / Malawi / Turkana
+X: What is a horst? >> A block raised between faults
+Q: A sunken block between two faults is a | graben | horst | spur | delta
+@W 9
+C: Weathering breaks rocks in place: mechanical (exfoliation from heating/cooling), chemical (carbonation, oxidation, hydrolysis – strongest in hot wet climates) and biological (roots, animals). Mass movement is the downhill movement of material under gravity: soil creep (slow), landslides (fast), mudflows. Heavy rain and deforestation increase risk.
+E: The 2019 Bafoussam landslide followed heavy rain on a steep, settled slope.
+M: Weathering happens in place; erosion moves material.
+M: Chemical weathering strongest in hot, wet areas.
+M: Mass movement: material moves downhill by gravity.
+X: Name a slow type of mass movement. >> Soil creep
+X: Give one human cause of landslides. >> Deforestation / building on slopes
+X: Which weathering type dominates in the rainforest? >> Chemical
+Q: Movement of soil downhill under gravity is | mass movement | deposition | weathering only | transpiration
+@W 10
+C: In its upper course a river flows over steep land and erodes vertically, forming V-shaped valleys, interlocking spurs, rapids, waterfalls and gorges. A waterfall forms where hard rock lies over soft rock; the soft rock is undercut, the overhang collapses and the waterfall retreats, leaving a gorge.
+E: The Ekom-Nkam falls in the Littoral Region.
+M: Upper course: vertical erosion.
+M: Waterfall: hard rock over soft rock.
+M: Retreating waterfall leaves a gorge.
+X: Name the valley shape in the upper course. >> V-shaped
+X: Why does a waterfall retreat? >> Soft rock undercut, overhang collapses
+X: Name a waterfall in Cameroon. >> Ekom-Nkam / Lobé / Menchum
+Q: A steep-sided valley left by a retreating waterfall is a | gorge | delta | levée | flood plain
+@W 11
+C: In the lower course the river is wide and deep, erodes sideways and deposits. Meanders are bends with erosion on the outer bank (river cliff) and deposition on the inner bank (slip-off slope). An ox-bow lake forms when a meander neck is cut through. Deltas form at the mouth when sediment is deposited faster than it is removed.
+E: The Niger Delta; the Wouri estuary at Douala.
+M: Lower course: lateral erosion and deposition.
+M: Outer bank eroded; inner bank deposited.
+M: Ox-bow lake: cut-off meander.
+X: How does an ox-bow lake form? >> Meander neck is cut through and the old bend sealed off
+X: Where is deposition in a meander? >> Inner bank
+X: Give one condition for delta formation. >> Large sediment load / weak tides
+Q: A cut-off meander becomes an | ox-bow lake | waterfall | gorge | spur
+@W 13
+C: The atmosphere is a layer of gases (78% nitrogen, 21% oxygen, plus CO2, water vapour) held by gravity. Layers: troposphere (weather happens; temperature falls with height), stratosphere (ozone layer absorbs UV), mesosphere, thermosphere. It protects life and keeps Earth warm.
+E: Clouds and rain form in the troposphere.
+M: Nitrogen 78%, oxygen 21%.
+M: Troposphere: weather layer.
+M: Stratosphere: ozone layer.
+X: In which layer does weather occur? >> Troposphere
+X: What does the ozone layer do? >> Absorbs harmful UV radiation
+X: Which gas makes up most of the air? >> Nitrogen
+Q: The ozone layer lies in the | stratosphere | troposphere | mesosphere | thermosphere
+@W 14
+C: Air pressure varies with temperature: hot air rises (low pressure), cool air sinks (high pressure). Pressure belts: equatorial low, subtropical highs (~30°), subpolar lows, polar highs. Winds blow from high to low pressure; the Coriolis force deflects them right in the north and left in the south, giving trade winds blowing towards the equator.
+E: North-east trade winds blow from the Sahara towards West Africa.
+M: Winds blow from high to low pressure.
+M: Trade winds blow towards the equator.
+M: Coriolis: right in north, left in south.
+X: Where is the equatorial low? >> Around the equator
+X: Which way are winds deflected in the northern hemisphere? >> To the right
+X: Name the winds blowing from the subtropical highs to the equator. >> Trade winds
+Q: Winds blow from | high to low pressure | low to high pressure | east only | poles only
+@W 15
+C: The ITCZ (Inter-Tropical Convergence Zone) is where trade winds meet near the equator; air rises giving heavy rain. It moves north in June–August, bringing the moist south-west monsoon to Cameroon (rainy season), and south in December–February, letting the dry, dusty north-east harmattan blow across the north (dry season).
+E: Maroua is dry and dusty in January under the harmattan.
+M: ITCZ: meeting of trade winds; rain.
+M: SW monsoon: wet season.
+M: Harmattan: dry, dusty NE wind.
+X: What does ITCZ stand for? >> Inter-Tropical Convergence Zone
+X: Which wind brings rain to Cameroon? >> South-west monsoon
+X: In which months is the harmattan strongest? >> December–February
+Q: The dry, dusty wind from the Sahara is the | harmattan | monsoon | trade wind of the south | sea breeze
+@W 16
+C: Humidity is the amount of water vapour in air; relative humidity is the percentage of the maximum it can hold at that temperature. When air cools to its dew point it is saturated and condensation forms clouds. Clouds: cumulus (heaped, fair or showers), cumulonimbus (thunderstorms), stratus (layers, drizzle), cirrus (high, wispy).
+E: A hygrometer (wet and dry bulb thermometer) measures humidity.
+M: Dew point: temperature of saturation.
+M: Cumulonimbus: thunderstorm cloud.
+M: Hygrometer measures humidity.
+X: What is relative humidity? >> Water vapour present as a percentage of the maximum air can hold
+X: Which cloud brings thunderstorms? >> Cumulonimbus
+X: What happens when air cools to its dew point? >> Condensation (clouds/dew form)
+Q: The instrument for humidity is a | hygrometer | barometer | rain gauge | anemometer
+@W 17
+C: Climate hazards: floods (heavy rain, blocked drains, building on flood plains – e.g. Douala, Limbe), droughts (lack of rain in the Sahel and Far North), storms and heat waves. Effects include crop loss, disease, displacement and death. Responses: early warnings, drainage, dykes, drought-resistant crops, water storage.
+E: Floods in Limbe in 2001 killed many people and destroyed homes.
+M: Floods: heavy rain + poor drainage.
+M: Drought: long period without enough rain.
+M: Responses: warnings, drainage, storage.
+X: Give one human cause of urban flooding. >> Blocked drains / building on flood plains
+X: Which region of Cameroon is most drought-prone? >> Far North
+X: Give one way to reduce drought effects. >> Water storage / drought-resistant crops / irrigation
+Q: A long period with too little rain is a | drought | flood | storm | monsoon
+@W 18
+C: Climate change is long-term warming caused mainly by greenhouse gases from burning fossil fuels and deforestation. Responses: mitigation (reduce emissions – renewable energy, reforestation, efficient stoves) and adaptation (cope with changes – drought-resistant crops, flood defences). Lake Chad's shrinking shows its effects.
+E: Planting trees in the Sahel ("Great Green Wall") absorbs carbon and holds soil.
+M: Greenhouse gases trap heat.
+M: Mitigation: cut emissions.
+M: Adaptation: cope with change.
+X: Give one mitigation measure. >> Use renewable energy / plant trees
+X: Give one adaptation measure. >> Drought-resistant crops / flood defences
+X: Name a main greenhouse gas. >> Carbon dioxide
+Q: Planting drought-resistant crops is | adaptation | mitigation | weathering | subduction
+@W 19
+C: Physical Africa is largely a plateau with narrow coastal plains. Highlands include the Ethiopian Highlands, Atlas Mountains and Mt Kilimanjaro (highest, 5 895 m). Major rivers: Nile (longest), Congo (largest volume), Niger, Zambezi. Deserts: Sahara, Kalahari, Namib.
+E: The Congo river drains the central African basin into the Atlantic.
+M: Africa is mainly a plateau.
+M: Nile longest; Congo largest volume.
+M: Kilimanjaro: highest peak.
+X: Name Africa's highest mountain. >> Kilimanjaro
+X: Name Africa's longest river. >> Nile
+X: Name two deserts in Africa. >> Sahara and Kalahari
+Q: Africa's largest desert is the | Sahara | Kalahari | Namib | Gobi
+@W 20
+C: Africa's population is over 1.4 billion and growing fast (high birth rates, falling death rates). It is unevenly distributed: dense along the Nile valley, West African coast, Great Lakes and highlands; sparse in deserts and dense forests. Urbanisation is rapid (Lagos, Kinshasa, Cairo), causing slums, unemployment and traffic.
+E: Lagos has grown from about 1 million in 1960 to over 15 million today.
+M: Fast growth: high births, falling deaths.
+M: Dense: river valleys, coasts, highlands.
+M: Sparse: deserts and dense forests.
+X: Give one reason for dense population in the Nile valley. >> Water and fertile soil
+X: Name one problem of rapid urbanisation. >> Slums / unemployment / congestion
+X: Why is the Sahara sparsely populated? >> Too dry
+Q: The movement of people to towns is | urbanisation | migration abroad | emigration | ruralisation
+@W 21
+C: Agriculture in Africa: shifting cultivation (clear, farm, move – low input), sedentary subsistence farming, plantation agriculture (large estates, one cash crop, e.g. CDC bananas, Ghana cocoa), and pastoral nomadism (moving herds, e.g. Fulani in the Sahel). Problems: poor soils, drought, pests, low prices, poor transport.
+E: Fulani herders move cattle south in the dry season.
+M: Shifting cultivation: farm, move on.
+M: Plantation: large, one cash crop.
+M: Nomadic pastoralism: herds move for pasture.
+X: Name one plantation crop in Cameroon. >> Bananas / tea / rubber / oil palm
+X: Why do pastoralists move? >> To find water and pasture
+X: Give one problem of African agriculture. >> Drought / poor soils / pests / low prices
+Q: Farming one cash crop on a large estate is | plantation agriculture | shifting cultivation | nomadism | market gardening
+@W 22
+C: Africa is rich in minerals: copper (Zambia, DR Congo Copperbelt), gold (South Africa, Ghana), diamonds (Botswana), oil (Nigeria, Angola, Cameroon), bauxite (Guinea). Mining earns exports and jobs but causes land damage, pollution and dependence on world prices.
+E: Zambia earns most of its export income from copper.
+M: Copperbelt: Zambia & DR Congo.
+M: Oil: Nigeria, Angola.
+M: Mining brings income but damages land.
+X: Name a country known for copper. >> Zambia (or DR Congo)
+X: Give one advantage of mining. >> Export earnings / jobs
+X: Give one environmental problem of mining. >> Land degradation / water pollution
+Q: The Copperbelt is shared by Zambia and | DR Congo | Nigeria | Ghana | Egypt
+@W 23
+C: Regional integration means countries cooperating to grow trade and development. CEMAC (Cameroon, Chad, CAR, Congo, Gabon, Equatorial Guinea) shares the CFA franc and a central bank (BEAC). ECOWAS links 15 West African states. The African Continental Free Trade Area (AfCFTA) aims at one African market. Benefits: larger markets, free movement; problems: poor roads, unequal gains.
+E: Goods from Douala port travel by road to Chad and CAR.
+M: CEMAC: six states, CFA franc, BEAC.
+M: ECOWAS: West Africa.
+M: AfCFTA: Africa-wide free trade.
+X: Name the currency used in CEMAC. >> CFA franc
+X: Give one benefit of regional integration. >> Larger market / free movement
+X: Name one CEMAC member other than Cameroon. >> Chad / Gabon / CAR / Congo / Equatorial Guinea
+Q: Cameroon belongs to | CEMAC | ECOWAS | SADC | EAC
+@W 25
+C: Economic activities: primary (taking natural resources – farming, fishing, mining, forestry), secondary (manufacturing and processing – factories, construction), tertiary (services – teaching, transport, banking), quaternary (information and research). Developing countries have many primary workers; developed countries mostly tertiary.
+E: Cocoa farming (primary) → chocolate factory (secondary) → shop (tertiary).
+M: Primary: extract resources.
+M: Secondary: manufacture.
+M: Tertiary: provide services.
+X: Classify fishing. >> Primary
+X: Classify a teacher's work. >> Tertiary
+X: Classify a cement factory. >> Secondary
+Q: Banking is a | tertiary activity | primary activity | secondary activity | mining activity
+@W 26
+C: Agriculture employs most Cameroonians. Smallholders grow food crops (cassava, maize, plantain) and cash crops (cocoa, coffee). The CDC (Cameroon Development Corporation) runs plantations of bananas, rubber and oil palm in the South West. Problems: ageing farmers, poor roads, price swings, insecurity; solutions: credit, cooperatives, research (IRAD).
+E: Cocoa from Meme division is exported via Douala port.
+M: Smallholders grow food and cash crops.
+M: CDC: bananas, rubber, oil palm.
+M: Cocoa and coffee: main cash crops.
+X: What does CDC stand for? >> Cameroon Development Corporation
+X: Name two cash crops of Cameroon. >> Cocoa and coffee
+X: Give one problem facing farmers. >> Poor roads / low prices / lack of credit
+Q: The CDC is mainly located in the | South West | Far North | East | Adamawa
+@W 27
+C: Industry in Cameroon is concentrated in Douala (port, power, market, labour, banks) and Yaoundé. Examples: ALUCAM aluminium at Edéa (cheap HEP), SONARA oil refinery at Limbe, breweries, cement (CIMENCAM), agro-processing. Location factors: raw materials, power, transport, market, labour, government policy.
+E: ALUCAM is at Edéa because of cheap hydroelectric power.
+M: Douala: main industrial centre.
+M: ALUCAM at Edéa – cheap HEP.
+M: Location factors: raw materials, power, transport, market, labour.
+X: Why is Douala the main industrial town? >> Port, market, labour, power
+X: Where is the SONARA refinery? >> Limbe
+X: Give two industrial location factors. >> Raw materials and power (also market, labour, transport)
+Q: Aluminium is smelted at | Edéa | Maroua | Bertoua | Kribi
+@W 28
+C: Cameroon's energy comes mostly from hydroelectric power (HEP): Edéa, Song Loulou, Lagdo, Memve'ele, Nachtigal, with the Lom Pangar dam regulating the Sanaga's flow. Thermal plants (Kribi gas, Limbani) add power. Wood fuel is still used by most households. Problems: power cuts, high cost, rural areas off-grid; solar is growing.
+E: Lom Pangar stores water in the rainy season to keep Sanaga stations running in the dry season.
+M: HEP is the main source of electricity.
+M: Lom Pangar regulates the Sanaga.
+M: Most households still use wood fuel.
+X: Name two HEP stations in Cameroon. >> Edéa and Song Loulou (also Lagdo, Memve'ele, Nachtigal)
+X: What is the role of Lom Pangar dam? >> Regulates the Sanaga's flow (water storage)
+X: Give one renewable energy source suitable for the north. >> Solar
+Q: Most of Cameroon's electricity comes from | hydroelectric power | nuclear power | wind power | coal
+@W 29
+C: Tourism brings foreign exchange and jobs. Cameroon's attractions: beaches (Limbe, Kribi), Mount Cameroon, Waza and Korup national parks, Lobé falls, cultural festivals (Ngondo, Nyem Nyem) and chiefdoms (Foumban, Bafut). Ecotourism protects nature while earning income. Problems: poor roads, insecurity, little promotion.
+E: The Mount Cameroon Race of Hope attracts visitors every February.
+M: Tourism: income and jobs.
+M: Ecotourism protects nature.
+M: Attractions: beaches, parks, culture.
+X: Name one national park in Cameroon. >> Waza / Korup / Benoué
+X: What is ecotourism? >> Tourism that protects the environment and benefits locals
+X: Give one problem of tourism in Cameroon. >> Poor roads / insecurity / little advertising
+Q: The Lobé falls are near | Kribi | Garoua | Bamenda | Bertoua
+@W 30
+C: Trade is the buying and selling of goods and services. Cameroon exports crude oil, cocoa, coffee, timber, bananas, cotton and aluminium; it imports machinery, vehicles, fuel products, rice and fish. Main partners: China, EU (France, Netherlands), CEMAC neighbours. Most trade passes through Douala and Kribi ports. A trade deficit occurs when imports exceed exports.
+E: Cocoa exported to the Netherlands; rice imported from Asia.
+M: Exports: oil, cocoa, timber, bananas.
+M: Imports: machinery, vehicles, rice.
+M: Main ports: Douala and Kribi.
+X: Name two exports of Cameroon. >> Cocoa and crude oil
+X: What is a trade deficit? >> When imports exceed exports
+X: Name Cameroon's deep-sea port. >> Kribi
+Q: When exports exceed imports there is a | trade surplus | trade deficit | balance of zero | tariff
+@W 31
+C: Map work review: scale and distance (straight and curved), area, grid references (four and six figure), bearings, relief features, cross-sections, drainage, settlement and communications. Always show units and working.
+E: A six-figure reference 345 678: eastings 34.5, northings 67.8.
+M: Eastings first, then northings.
+M: Bearing measured clockwise from north.
+M: Show units in every answer.
+X: What is read first in a grid reference? >> Eastings
+X: Give the bearing of due east. >> 090°
+X: On 1:50 000, a curved road measures 8 cm. Distance? >> 4 km
+Q: A bearing of 180° points | south | north | east | west
+@W 32
+C: Physical review: plate tectonics, rift valleys, weathering and mass movement, river landforms, atmosphere, pressure and winds, ITCZ, humidity and hazards. Answer with labelled diagrams, definitions and examples from Cameroon and Africa.
+E: Labelled diagram: waterfall with hard rock, soft rock, plunge pool, overhang.
+M: Use labelled diagrams.
+M: Give named examples.
+M: Explain processes step by step.
+X: Name the process that forms a plunge pool. >> Hydraulic action and abrasion
+X: Which wind brings rain to Cameroon? >> South-west monsoon
+X: Give one cause of landslides. >> Heavy rain / steep slopes / deforestation
+Q: Fold mountains form at | convergent boundaries | divergent boundaries | river mouths | deserts
+@W 33
+C: Human review: population of Africa, agriculture, mining, regional integration, economic activities, Cameroon's agriculture, industry, energy, tourism and trade. Use facts and examples; explain causes, effects and solutions.
+E: Example question: explain three factors for industry in Douala.
+M: Causes – effects – solutions.
+M: Use Cameroon examples.
+M: Learn key statistics.
+X: Classify mining. >> Primary activity
+X: Give one benefit of CEMAC. >> Larger market / common currency
+X: Name a thermal power station in Cameroon. >> Kribi gas plant / Limbani
+Q: Cocoa processing into chocolate is | secondary | primary | tertiary | quaternary
+@W 34
+C: Fieldwork follows steps: choose a question/hypothesis, plan methods (questionnaires, counts, measurements), collect data, present it (tables, graphs, maps), analyse and conclude, then evaluate. Stay safe and get permission.
+E: Hypothesis: "Traffic increases nearer the town centre" – do traffic counts at five points.
+M: Hypothesis: statement to test.
+M: Collect → present → analyse → conclude.
+M: Evaluate methods and safety.
+X: What is a hypothesis? >> A statement that can be tested
+X: Name one data collection method. >> Questionnaire / traffic count / measurement
+X: Give one way to present fieldwork data. >> Bar graph / table / map
+Q: The first step of fieldwork is to | choose a question or hypothesis | write the conclusion | draw graphs | evaluate
+@W 35
+C: Year review: list your strengths and weaknesses in map work, physical and human geography. Set targets and revise using past questions, diagrams and maps.
+E: Weak in cross-sections? Draw one each week.
+M: Know your weak areas.
+M: Practise with past questions.
+M: Learn with diagrams.
+X: Give one Form 3 topic you find hard and how you will improve. >> Any topic with a plan
+X: Name the zone where trade winds meet. >> ITCZ
+X: Give the RF for 2 cm to 1 km. >> 1:50 000
+Q: Revising with past questions helps you | practise exam skills | avoid study | forget content | skip topics

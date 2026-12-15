@@ -1,0 +1,331 @@
+# Form 3 Computer Science
+@W 1
+C: Binary addition follows four rules: 0+0=0, 0+1=1, 1+1=10 (write 0 carry 1), 1+1+1=11 (write 1 carry 1). When a result needs more bits than are available (e.g. more than 8 bits in a byte) an overflow error occurs.
+E: 0101 + 0011: 1+1=0 carry 1; 0+1+1=0 carry 1; 1+0+1=0 carry 1; 0+0+1=1 → 1000 (5 + 3 = 8).
+M: 1 + 1 = 10 in binary (0 carry 1).
+M: 1 + 1 + 1 = 11 (1 carry 1).
+M: Overflow: result too big for the bits available.
+X: Add 0110 + 0011 in binary. >> 1001
+X: What is 1 + 1 + 1 in binary? >> 11
+X: What error occurs when 11111111 + 1 is stored in 8 bits? >> Overflow
+Q: In binary, 1 + 1 equals | 10 | 2 | 11 | 01
+@W 2
+C: Hexadecimal is base 16 using digits 0–9 and A–F (A=10 … F=15). One hex digit stands for exactly 4 bits (a nibble), so a byte is two hex digits. Programmers use hex because it is shorter and easier to read than binary (colour codes, memory addresses, MAC addresses).
+E: 1011 0110 → 1011 = B, 0110 = 6 → B6. Hex 2F = 2×16 + 15 = 47.
+M: Hex digits: 0–9 then A(10)–F(15).
+M: 1 hex digit = 4 bits = 1 nibble.
+M: Split binary into nibbles to convert.
+X: Convert hex 1A to denary. >> 26
+X: Convert binary 1111 0000 to hex. >> F0
+X: How many bits does one hex digit represent? >> 4
+Q: Hex F in denary is | 15 | 16 | 14 | 10
+@W 3
+C: Computers store text as numbers. Each character has a code in a character set. ASCII uses 7 bits (128 characters, English only); extended ASCII uses 8 bits. Unicode uses up to 32 bits and covers every language and emoji, so French accents and other scripts can be stored.
+E: In ASCII 'A' = 65 and 'a' = 97; the word "CAT" is stored as 67 65 84.
+M: Character set: list of characters and their codes.
+M: ASCII 7-bit = 128 characters; 'A' = 65.
+M: Unicode covers all languages but uses more bits.
+X: How many characters can 7-bit ASCII represent? >> 128
+X: If 'A' = 65, what is the code for 'C'? >> 67
+X: Why is Unicode needed for French text like "élève"? >> ASCII has no accented letters; Unicode does
+Q: Which character set can represent all world languages? | Unicode | ASCII | BCD | Hex
+@W 4
+C: A bitmap image is a grid of pixels. Resolution is the number of pixels (width × height). Colour depth is the number of bits per pixel: 1 bit gives 2 colours, 8 bits give 256 colours, 24 bits give about 16.7 million. File size (bits) = width × height × colour depth.
+E: A 100 × 50 image with 8-bit colour = 100 × 50 × 8 = 40 000 bits = 5 000 bytes.
+M: Pixel = smallest element of an image.
+M: Colours = 2^(colour depth).
+M: Size = width × height × colour depth.
+X: How many colours does a 4-bit colour depth give? >> 16
+X: Size in bytes of a 20 × 10 image with 8-bit colour? >> 200 bytes
+X: What happens to file size if resolution increases? >> It increases
+Q: A 1-bit image can show how many colours? | 2 | 1 | 4 | 8
+@W 5
+C: Sound is analogue; to store it the computer samples the wave many times per second. Sample rate is samples per second (Hz); bit depth is bits per sample. Higher sample rate and bit depth give better quality but bigger files. Size = sample rate × bit depth × seconds (× channels).
+E: CD quality: 44 100 samples per second, 16-bit, stereo.
+M: Sampling turns analogue sound into digital.
+M: Sample rate = samples per second.
+M: Higher rate/bit depth → better quality, bigger file.
+X: What is the unit of sample rate? >> Hertz (samples per second)
+X: Size in bits of 10 s mono sound at 1 000 Hz, 8-bit? >> 80 000 bits
+X: Give one effect of increasing bit depth. >> Better quality / larger file
+Q: The number of samples taken per second is the | sample rate | bit depth | bit rate | resolution
+@W 6
+C: Compression makes files smaller so they use less storage and send faster. Lossy compression removes data permanently (JPEG, MP3, MP4) – good for photos and music. Lossless compression lets the original be rebuilt exactly (ZIP, PNG) – needed for text and programs. Run-length encoding stores repeated values as count + value.
+E: RLE: WWWWWBBB → 5W3B.
+M: Lossy: data lost forever (JPEG, MP3).
+M: Lossless: exact original restored (ZIP, PNG).
+M: Text and programs need lossless.
+X: Compress AAAABBC using run-length encoding. >> 4A2B1C
+X: Which type of compression suits a program file? >> Lossless
+X: Give one reason for compressing files. >> Less storage / faster transmission
+Q: MP3 is an example of | lossy compression | lossless compression | encryption | a database
+@W 7
+C: A network is two or more computers connected to share resources. A LAN covers a small area (school, office) and is owned by one organisation. A WAN covers a large area (country, world) and uses leased lines or satellites; the internet is the biggest WAN. PAN connects devices around one person (Bluetooth).
+E: The computer lab is a LAN; a bank linking branches in Bamenda, Buea and Yaoundé uses a WAN.
+M: LAN: small area, one owner.
+M: WAN: large area; internet is a WAN.
+M: Networks share files, printers and internet.
+X: Name the network type in a school lab. >> LAN
+X: Give two advantages of networking. >> Share files/printers, communicate
+X: What is the largest WAN? >> The internet
+Q: A network covering many towns is a | WAN | LAN | PAN | bus
+@W 8
+C: Network hardware: a NIC (network interface card) connects a computer to a network and has a unique MAC address. A switch connects devices in a LAN and sends data only to the right device. A router joins different networks (e.g. LAN to internet) and directs packets using IP addresses. A WAP gives wireless access.
+E: A school's switch links all lab PCs; the router connects the switch to the internet box.
+M: NIC: connects a device; has MAC address.
+M: Switch: links devices in a LAN.
+M: Router: links networks using IP addresses.
+X: Which device connects a LAN to the internet? >> Router
+X: What address is built into a NIC? >> MAC address
+X: What does a switch do? >> Sends data to the correct device on a LAN
+Q: A device that joins two different networks is a | router | switch | NIC | hub
+@W 9
+C: Topology is the layout of a network. Bus: all devices on one cable – cheap, but a cable break stops all. Star: each device to a central switch – reliable, easy to add devices, but switch failure stops all. Ring: devices in a loop. Mesh: many links – very reliable but expensive.
+E: Most school labs use a star topology with a switch in the middle.
+M: Bus: one backbone cable.
+M: Star: central switch; most common.
+M: Mesh: many links, reliable, costly.
+X: Name the topology with a central switch. >> Star
+X: Give one disadvantage of a bus topology. >> Cable break stops whole network
+X: Which topology is most reliable but most expensive? >> Mesh
+Q: In a star topology, devices connect to a | central switch | single cable | loop | modem only
+@W 10
+C: The internet is the global network of networks (hardware). The World Wide Web is the collection of web pages accessed over the internet using a browser. Protocols are rules for communication: HTTP/HTTPS for web pages, TCP/IP for sending packets, SMTP for email, FTP for files. A URL locates a web page; DNS turns names into IP addresses.
+E: Typing www.example.cm: DNS finds the IP address, then HTTPS fetches the page securely.
+M: Internet = network; WWW = pages on it.
+M: Protocol = set of rules for communication.
+M: DNS converts domain names to IP addresses.
+X: Which protocol sends web pages securely? >> HTTPS
+X: What does DNS do? >> Converts domain names to IP addresses
+X: Is email part of the WWW? >> No – it uses the internet but not the WWW
+Q: The rules computers follow to communicate are | protocols | browsers | URLs | topologies
+@W 11
+C: Mobile networks give internet through cell towers. Generations: 2G (calls, SMS), 3G (basic data), 4G (fast data, video), 5G (very fast, low delay). In Cameroon, operators such as MTN, Orange, Camtel and Nexttel sell data bundles; mobile money is used for payment. Coverage is weaker in rural areas.
+E: A student uses a 4G data bundle to download a lesson, then studies offline.
+M: 4G/5G: fast mobile data.
+M: Operators sell data in MB/GB bundles.
+M: Rural coverage is often weaker.
+X: Name two mobile operators in Cameroon. >> MTN and Orange
+X: Which generation first allowed fast video streaming? >> 4G
+X: Give one use of mobile money. >> Paying bills/fees, sending money
+Q: Mobile data is usually measured in | megabytes/gigabytes | hertz | pixels | volts
+@W 13
+C: A database is an organised collection of related data stored so it can be searched and updated easily. A DBMS (e.g. Microsoft Access, MySQL) manages the data. Databases reduce duplication, keep data consistent and allow fast searches. Data are stored in tables made of records (rows) and fields (columns).
+E: A school database holds all students' names, classes and marks.
+M: Database: organised collection of related data.
+M: DBMS: software that manages a database.
+M: Record = row; field = column.
+X: Give one example of a DBMS. >> Microsoft Access / MySQL
+X: What is a record? >> All data about one item (one row)
+X: Give one advantage of a database over paper files. >> Faster search / less duplication
+Q: A row in a database table is a | record | field | key | query
+@W 14
+C: A table stores data about one kind of thing (e.g. Students). Each field has a name and a data type: text, number (integer/real), date/time, Boolean (yes/no), currency. Choosing the right type saves space and allows validation (e.g. you cannot type letters in a number field).
+E: Table Students: StudentID (text), Name (text), DateOfBirth (date), Fees Paid (Boolean).
+M: Each field has a data type.
+M: Types: text, number, date, Boolean, currency.
+M: Right type allows validation.
+X: Best data type for "Date of birth"? >> Date/time
+X: Best data type for "Has paid fees?" >> Boolean (yes/no)
+X: Why choose correct data types? >> Saves space and allows validation
+Q: A field holding Yes/No should be | Boolean | text | integer | date
+@W 15
+C: A primary key is a field that uniquely identifies each record; no two records can have the same value and it cannot be empty. Names are poor keys because people can share names, so IDs are used. A foreign key is a primary key from one table placed in another to link the tables.
+E: StudentID "F3-021" identifies one student; it appears in a Marks table as a foreign key.
+M: Primary key: unique, never empty.
+M: Use IDs, not names, as keys.
+M: Foreign key links two tables.
+X: Why is Surname a bad primary key? >> Many people can share a surname
+X: Suggest a primary key for a Books table. >> BookID / ISBN
+X: What is a foreign key? >> A primary key of another table used to link tables
+Q: A field that uniquely identifies a record is a | primary key | foreign key | query | form
+@W 16
+C: A query searches a database for records that meet criteria. Criteria use comparison operators (=, <, >, <=, >=, <>) and AND/OR. A query can also sort results and show only chosen fields. In SQL: SELECT Name FROM Students WHERE Class = 'F3' ORDER BY Name;
+E: Find students with marks over 15: criteria Mark > 15.
+M: Query = search with criteria.
+M: AND: both true; OR: either true.
+M: SQL: SELECT … FROM … WHERE …
+X: Write criteria for marks from 10 to 20. >> Mark >= 10 AND Mark <= 20
+X: Which SQL word names the table? >> FROM
+X: What does ORDER BY do? >> Sorts the results
+Q: Which operator means "not equal to"? | <> | = | >= | ><
+@W 17
+C: A form is an on-screen layout for entering and viewing data one record at a time; good forms are clear, use drop-down lists and validation to reduce errors. A report presents data (often from a query) in a printable, formatted layout with headings, groups and totals.
+E: A data-entry form for new students; a report listing each class with average marks.
+M: Form: enter/view data.
+M: Report: present/print data.
+M: Drop-downs and validation reduce entry errors.
+X: Which object would you use to print class lists? >> Report
+X: Give one feature of a good form. >> Clear labels / drop-down lists / validation
+X: What is the main purpose of a form? >> Entering and viewing data
+Q: A printed summary of data with totals is a | report | form | table | field
+@W 18
+C: Project: design a library database. Steps: identify entities (Books, Members, Loans), choose fields and data types, set primary keys (BookID, MemberID, LoanID), link with foreign keys, enter test data, write queries (books overdue, books by author) and make a report.
+E: Loans table: LoanID, BookID (FK), MemberID (FK), DateOut, DateDue.
+M: Plan tables before building.
+M: Each table needs a primary key.
+M: Test with sample data and queries.
+X: Name three tables for a library database. >> Books, Members, Loans
+X: Which fields link Loans to Books and Members? >> BookID and MemberID
+X: Write criteria to find overdue loans. >> DateDue < today's date (and not returned)
+Q: In the Loans table, BookID is a | foreign key | primary key | report | form
+@W 19
+C: Python is a high-level programming language that is easy to read. print() displays output; input() reads text from the user. Syntax is the set of rules for writing code; Python uses indentation and is case sensitive. Comments start with #. Syntax errors stop the program running.
+E: name = input("Your name: ")
+M: print() shows output.
+M: input() reads from the keyboard as text.
+M: # starts a comment; Python is case sensitive.
+X: Write a line that displays Hello. >> print("Hello")
+X: What symbol starts a comment in Python? >> #
+X: What type of value does input() return? >> String (text)
+Q: Which function displays output in Python? | print() | input() | show() | write()
+@W 20
+C: A variable is a named store for a value that can change. Data types: int (whole numbers), float (decimals), str (text in quotes), bool (True/False). Use int() or float() to convert input into numbers. Variable names cannot start with a digit or contain spaces.
+E: age = int(input("Age: ")); price = 250.5; town = "Kumba"; passed = True
+M: int, float, str, bool.
+M: Convert input with int() or float().
+M: Names: no spaces, not starting with a digit.
+X: What is the type of 3.14? >> float
+X: Why is int() used with input()? >> input() gives text; int() turns it into a number
+X: Is "2nd_mark" a valid variable name? >> No – it starts with a digit
+Q: The data type of "Buea" is | str | int | float | bool
+@W 21
+C: Operators: arithmetic + − * / // (integer division) % (remainder) ** (power); comparison == != < > <= >=; logical and, or, not. An expression combines values and operators. = assigns, == compares.
+E: 17 // 5 = 3; 17 % 5 = 2; 2 ** 3 = 8.
+M: // integer division; % remainder.
+M: = assigns; == compares.
+M: ** means power.
+X: What is 20 % 6? >> 2
+X: What is 20 // 6? >> 3
+X: What does 3 ** 2 give? >> 9
+Q: Which operator gives the remainder? | % | // | / | **
+@W 22
+C: Selection lets a program choose a path. if checks a condition; elif checks another; else runs if none are true. The condition ends with a colon and the block is indented.
+E: if mark >= 50: print("Pass") else: print("Fail")
+M: if / elif / else.
+M: Colon after condition; indent the block.
+M: Only the first true branch runs.
+X: Which keyword runs when no condition is true? >> else
+X: What must follow an if condition? >> A colon (:)
+X: Output if mark = 70 and the test is mark >= 50 → "Pass" else "Fail"? >> Pass
+Q: Python checks another condition with | elif | elseif | else if | then
+@W 23
+C: Iteration repeats code. A for loop repeats a known number of times: for i in range(5) runs with i = 0 to 4. A while loop repeats while a condition is true; make sure the condition will become false or the loop never ends (infinite loop).
+E: total = 0; for n in range(1, 11): total = total + n → total = 55.
+M: for: known number of repeats.
+M: while: repeat while condition true.
+M: range(5) gives 0,1,2,3,4.
+X: How many times does for i in range(3) run? >> 3
+X: Which loop suits "repeat until password correct"? >> while
+X: What is an infinite loop? >> A loop whose condition never becomes false
+Q: range(4) produces | 0,1,2,3 | 1,2,3,4 | 0,1,2,3,4 | 4
+@W 25
+C: Cybersecurity threats: malware (viruses, worms, trojans, ransomware, spyware) damages or steals; phishing uses fake emails/SMS to trick users into giving passwords or mobile money PINs; hacking is unauthorised access; social engineering tricks people rather than machines.
+E: An SMS says "You won 500 000 FCFA, send your PIN to claim" – this is phishing.
+M: Malware: viruses, worms, trojans, ransomware.
+M: Phishing: fake messages to steal details.
+M: Never share PINs or passwords.
+X: What does ransomware do? >> Locks/encrypts files and demands payment
+X: Give one sign of a phishing message. >> Urgent request for PIN/password, unknown sender, spelling errors
+X: What is hacking? >> Unauthorised access to a computer system
+Q: A fake message asking for your PIN is | phishing | a firewall | encryption | a worm
+@W 26
+C: Protecting systems: strong passwords (long, mixed characters) and two-factor authentication; anti-virus software kept updated; firewalls that block unauthorised traffic; regular software updates; backups; encryption, which scrambles data so only someone with the key can read it.
+E: HTTPS encrypts data between your phone and a bank's website.
+M: Strong password + two-factor authentication.
+M: Firewall blocks unauthorised traffic.
+M: Encryption scrambles data; key needed to read.
+X: What does a firewall do? >> Blocks unauthorised network traffic
+X: Give one rule for a strong password. >> At least 8 characters mixing letters, numbers and symbols
+X: Why make backups? >> To recover data after loss or attack
+Q: Scrambling data so only key holders can read it is | encryption | compression | phishing | backup
+@W 27
+C: Data protection laws protect personal data. Organisations must collect only data they need, keep it accurate and secure, use it only for the stated purpose, get consent and not keep it longer than necessary. In Cameroon the 2024 law on personal data protection sets these rules. Users should guard their own privacy online.
+E: A school should not share pupils' phone numbers with a company without consent.
+M: Collect only what is needed; keep it secure.
+M: Get consent; use for stated purpose only.
+M: Protect your own personal data online.
+X: Give one duty of an organisation holding personal data. >> Keep it secure / accurate / use only for stated purpose
+X: What is consent? >> Permission given by the person
+X: Give one way to protect your privacy online. >> Do not overshare personal details / use privacy settings
+Q: Personal data should be used | only for the stated purpose | for anything | by anyone | forever
+@W 28
+C: Intellectual property is creative work owned by its creator. Copyright protects software, music, books and films. A software licence states how you may use a program: proprietary (paid, closed), freeware (free, closed), open source (free, code can be changed). Software piracy is copying or using software illegally.
+E: Installing a cracked copy of a paid program is piracy.
+M: Copyright protects creators' work.
+M: Licence: rules for using software.
+M: Piracy is illegal copying.
+X: What is open-source software? >> Software whose source code is free to view and change
+X: Give one effect of piracy. >> Developers lose income
+X: What protects a musician's song from copying? >> Copyright
+Q: Illegal copying of software is | piracy | phishing | licensing | backup
+@W 29
+C: Computers change society. Automation replaces some jobs but creates new ones (programmers, technicians). E-commerce, e-learning and mobile money improve services. The digital divide is the gap between people who have access to ICT and those who do not (rural vs urban, rich vs poor). Ways to reduce it include cheap devices, solar power and community centres.
+E: A village without electricity or network cannot use e-learning – an example of the digital divide.
+M: Automation: machines do human tasks.
+M: Digital divide: gap in access to ICT.
+M: ICT creates new jobs and services.
+X: Define digital divide. >> Gap between those with and without access to ICT
+X: Give one job created by computers. >> Programmer / technician / web designer
+X: Suggest one way to reduce the digital divide. >> Community ICT centres / cheaper devices / better network
+Q: The gap between those with and without ICT access is the | digital divide | firewall | automation | bandwidth
+@W 30
+C: Health and safety with computers: repetitive strain injury (RSI) from typing – take breaks, use wrist rests; eye strain – adjust brightness, look away regularly; back pain – good posture and adjustable chairs (ergonomics). Safety: no food or drink near equipment, no overloaded sockets, tidy cables to avoid trips.
+E: Follow the 20-20-20 rule: every 20 minutes look 20 feet away for 20 seconds.
+M: RSI: take breaks, wrist rests.
+M: Eye strain: adjust screen, look away.
+M: Tidy cables, no drinks, no overloaded sockets.
+X: What is RSI? >> Repetitive strain injury
+X: Give one way to reduce eye strain. >> Take breaks / reduce glare / adjust brightness
+X: Give one electrical safety rule in a lab. >> Do not overload sockets / no liquids near equipment
+Q: Ergonomics is about | designing equipment for comfort and health | networks | coding | compression
+@W 31
+C: Theory review: data representation (binary, hex, text, images, sound, compression), networks (LAN/WAN, hardware, topologies, protocols) and security/ethics. Answer questions by defining terms, giving examples and showing working for calculations.
+E: Convert 45 to binary: 45 = 32 + 8 + 4 + 1 → 101101.
+M: Show working in conversions.
+M: Define then give an example.
+M: Learn key terms with meanings.
+X: Convert 45 to binary. >> 101101
+X: Convert hex 3C to denary. >> 60
+X: Name the device that connects a LAN to the internet. >> Router
+Q: 8 bits make a | byte | nibble | kilobyte | word
+@W 32
+C: Programming review: plan with pseudocode or flowcharts, then code with input, variables, selection and loops. Debug by reading error messages, tracing variables in a trace table and testing with normal, boundary and erroneous data.
+E: Test a mark program (0–20) with 12 (normal), 20 (boundary) and 25 (erroneous).
+M: Trace tables follow variable values.
+M: Test normal, boundary, erroneous data.
+M: Read error messages carefully.
+X: Name the three types of test data. >> Normal, boundary, erroneous
+X: Output of: for i in range(1,4): print(i*2)? >> 2, 4, 6
+X: What is a trace table used for? >> Tracking variable values to find errors
+Q: For marks 0–20, the value 20 is | boundary data | erroneous data | normal data | invalid
+@W 33
+C: Database review: tables, fields, data types, primary and foreign keys, queries with criteria, forms and reports. Practise designing tables and writing criteria and simple SQL.
+E: SELECT Title FROM Books WHERE Author = 'Achebe';
+M: Primary key unique; foreign key links.
+M: Query criteria with AND/OR.
+M: Report presents, form enters.
+X: Write SQL to show all fields of Students in Form 3. >> SELECT * FROM Students WHERE Class = 'F3';
+X: Suggest a data type for Price. >> Currency / real
+X: What links two tables? >> A foreign key matching a primary key
+Q: SELECT * means | all fields | all tables | no fields | first record
+@W 34
+C: Project presentation: show the problem, your design (tables or flowchart), a live demo of the working product, testing evidence and what you would improve. Speak clearly, explain choices and answer questions.
+E: Demo: enter a new library loan and run the overdue query.
+M: Problem → design → demo → testing → improvements.
+M: Explain why you made choices.
+M: Show evidence of testing.
+X: Name two parts of a project presentation. >> Design and live demo (also testing, evaluation)
+X: Why include testing evidence? >> To prove the product works
+X: What goes in an evaluation? >> Strengths and possible improvements
+Q: A live demonstration shows | the product working | only the plan | the code licence | the network
+@W 35
+C: Year review: list your strong and weak topics in data representation, networks, databases, Python and security. Set targets for Form 4 and practise regularly on past questions and small programs.
+E: Weak in hex? Do ten conversions daily for a week.
+M: Know your strengths and weaknesses.
+M: Set specific targets.
+M: Practise little and often.
+X: Give one Form 3 topic you found hard and a plan to improve. >> Any topic with a practice plan
+X: Convert binary 1100 to hex. >> C
+X: What does a while loop do? >> Repeats while a condition is true
+Q: A good target is | specific and measurable | vague | for someone else | not written
