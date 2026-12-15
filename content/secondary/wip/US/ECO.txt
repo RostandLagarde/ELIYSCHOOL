@@ -1,0 +1,331 @@
+# Upper Sixth Economics
+@W 1
+C: The circular flow of income shows money moving between households and firms: households supply factors and receive income; firms sell goods and receive spending. Injections (investment I, government spending G, exports X) add to the flow; withdrawals or leakages (savings S, taxes T, imports M) remove it. National income can be measured by output, income or expenditure methods; GDP = C + I + G + (X − M).
+E: If injections exceed withdrawals, national income rises.
+M: Injections: I, G, X.
+M: Withdrawals: S, T, M.
+M: GDP = C + I + G + (X − M).
+X: GDP if C = 600, I = 150, G = 200, X = 100, M = 120? >> 930
+X: Name two withdrawals. >> Savings and taxes
+X: Three methods of measuring national income? >> Output, income and expenditure
+Q: Which is an injection into the circular flow | exports | imports | taxes | savings
+@W 2
+C: Aggregate demand (AD) is total planned spending on an economy's output at each price level: AD = C + I + G + (X − M). It slopes downward because of wealth, interest-rate and international trade effects. AD shifts with changes in consumer confidence, interest rates, government spending, taxes, exchange rates and world income.
+E: A rise in world cocoa prices raises Cameroon's export earnings and shifts AD right.
+M: AD = C + I + G + (X − M).
+M: Downward sloping.
+M: Shifts with confidence, rates, policy.
+X: Effect of a cut in income tax on AD? >> AD shifts right
+X: Give one reason AD slopes downward. >> Higher prices reduce real wealth
+X: Effect of higher interest rates on AD? >> AD shifts left
+Q: A rise in government spending shifts AD | to the right | to the left | not at all | vertically only
+@W 3
+C: Aggregate supply (AS) is total output firms plan to supply at each price level. Short-run AS slopes upward and shifts with costs (wages, oil prices, taxes). Long-run AS (LRAS) depends on productive capacity: quantity and quality of factors and technology. Classical LRAS is vertical at full employment; Keynesian AS is flat at low output and vertical at full capacity.
+E: A rise in fuel prices shifts short-run AS left.
+M: SRAS shifts with costs.
+M: LRAS depends on productive capacity.
+M: Classical LRAS is vertical.
+X: Effect of better education on LRAS? >> Shifts right
+X: Effect of higher wages on SRAS? >> Shifts left
+X: Shape of Keynesian AS at low output? >> Horizontal
+Q: Long-run aggregate supply depends on | productive capacity | interest rates only | consumer confidence | the price level
+@W 4
+C: Macroeconomic equilibrium occurs where AD = AS, setting the price level and real output. An increase in AD raises output and prices (more output if spare capacity exists). A fall in SRAS causes stagflation (higher prices and lower output). Output gaps: positive (above potential, inflationary) and negative (below potential, unemployment).
+E: A drought reducing harvests cuts SRAS: prices rise and output falls.
+M: Equilibrium where AD = AS.
+M: SRAS fall → stagflation.
+M: Negative output gap → unemployment.
+X: What is stagflation? >> Rising prices with falling output
+X: Effect of AD rising near full capacity? >> Mainly higher prices
+X: What does a negative output gap mean? >> Output below potential
+Q: Rising inflation with falling output is | stagflation | deflation | growth | recovery
+@W 5
+C: The multiplier shows that a change in an injection causes a larger change in national income. k = 1/(1 − MPC) = 1/MPW, where MPW = MPS + MPT + MPM. The accelerator links investment to the rate of change of output. The multiplier is smaller in open economies with high imports.
+E: MPC = 0.8: k = 1/0.2 = 5; an extra 10 billion FCFA of investment raises income by 50 billion.
+M: k = 1/(1 − MPC).
+M: k = 1/MPW.
+M: Higher imports reduce the multiplier.
+X: Multiplier if MPC = 0.75? >> 4
+X: Change in income from G up 20 with k = 2.5? >> 50
+X: Multiplier if MPS = 0.1, MPT = 0.2, MPM = 0.2? >> 2
+Q: If MPC is 0.9, the multiplier is | 10 | 9 | 0.1 | 1.1
+@W 6
+C: Classical economists believe markets clear: wages and prices are flexible, the economy returns to full employment, and government intervention is unnecessary (Say's law). Keynesians argue wages are sticky, demand deficiency can cause long-term unemployment, and governments should manage demand. Monetarists (Friedman) stress control of the money supply to control inflation.
+E: Keynes recommended public works spending during the Great Depression.
+M: Classical: markets self-correct.
+M: Keynesian: demand management.
+M: Monetarist: control money supply.
+X: Who wrote the General Theory (1936)? >> John Maynard Keynes
+X: What is Say's law? >> Supply creates its own demand
+X: Monetarists link inflation to? >> Growth of the money supply
+Q: The view that governments should manage demand is | Keynesian | classical | monetarist | mercantilist
+@W 7
+C: Fiscal policy uses government spending and taxation to influence the economy. Expansionary fiscal policy (more spending, lower taxes) raises AD; contractionary policy reduces it. A budget deficit occurs when spending exceeds revenue. Automatic stabilisers (taxes and benefits) work without new decisions. Problems: time lags, crowding out, debt.
+E: Cameroon's budget relies on oil, customs and VAT revenues, so oil prices affect its deficit.
+M: Expansionary: raise G, cut T.
+M: Budget deficit: spending > revenue.
+M: Problems: lags, crowding out.
+X: What is crowding out? >> Government borrowing reduces private investment
+X: Give an automatic stabiliser. >> Progressive income tax
+X: Policy to reduce inflation using taxes? >> Raise taxes (contractionary fiscal policy)
+Q: Spending more than tax revenue creates a | budget deficit | budget surplus | trade surplus | balanced budget
+@W 8
+C: Monetary policy in the CEMAC zone is set by the Bank of Central African States (BEAC), not by Cameroon alone. The CFA franc (XAF) is pegged to the euro (655.957 XAF = 1 €). BEAC uses its policy interest rate, reserve requirements and liquidity operations to control inflation (target below 3%) and protect the peg. Member states cannot set their own interest rates.
+E: When inflation rose in 2022–23, BEAC raised its policy rate.
+M: BEAC sets monetary policy for CEMAC.
+M: CFA franc pegged to the euro.
+M: Inflation target below 3%.
+X: Name the central bank of CEMAC. >> BEAC (Bank of Central African States)
+X: XAF per euro? >> 655.957
+X: Effect of raising the policy rate on inflation? >> It reduces inflation
+Q: Monetary policy for Cameroon is set by | BEAC | the Ministry of Finance only | the IMF | the World Bank
+@W 9
+C: Supply-side policies aim to increase LRAS: education and training, infrastructure (roads, ports, energy), privatisation and deregulation, tax incentives for investment, labour market reform and support for innovation. They raise growth without inflation but take time and may increase inequality.
+E: The Kribi deep-sea port and Lom Pangar dam are supply-side investments.
+M: Aim: shift LRAS right.
+M: Examples: education, infrastructure.
+M: Slow to take effect.
+X: Give one supply-side policy. >> Investing in education
+X: Main drawback of supply-side policies? >> They take a long time
+X: Effect on inflation? >> Growth without inflationary pressure
+Q: Supply-side policies mainly shift | LRAS | AD | the money supply | exchange rates
+@W 10
+C: Inflation is a sustained rise in the general price level, measured by the consumer price index (CPI). Causes: demand-pull (excess AD), cost-push (rising costs) and monetary growth. The short-run Phillips curve shows an inverse relationship between inflation and unemployment; the long-run curve (Friedman) is vertical at the natural rate of unemployment.
+E: CPI rises from 120 to 126: inflation = 5%.
+M: Demand-pull and cost-push.
+M: Short-run Phillips curve: inverse trade-off.
+M: Long-run Phillips curve vertical.
+X: Inflation if CPI goes from 200 to 210? >> 5%
+X: Cause of inflation from rising fuel costs? >> Cost-push
+X: Shape of the long-run Phillips curve? >> Vertical
+Q: The short-run Phillips curve shows an inverse link between inflation and | unemployment | growth | exports | interest rates
+@W 11
+C: Macroeconomic objectives: economic growth, low unemployment, stable prices, balance-of-payments equilibrium and fair income distribution. Conflicts arise: growth may raise inflation and imports; reducing inflation may raise unemployment. Governments prioritise objectives and combine policies.
+E: Raising interest rates to fight inflation may slow growth and raise unemployment.
+M: Five main objectives.
+M: Growth vs inflation conflict.
+M: Policy mix needed.
+X: Give one conflict between objectives. >> Growth versus low inflation
+X: Why might growth worsen the current account? >> Rising incomes increase imports
+X: Name two macro objectives. >> Low unemployment and stable prices
+Q: Faster growth often conflicts with | low inflation | higher output | job creation | rising incomes
+@W 13
+C: International trade is based on specialisation. Absolute advantage: producing more with the same resources. Comparative advantage (Ricardo): lower opportunity cost; both countries gain by specialising and trading even if one has absolute advantage in both goods. Terms of trade = (index of export prices / index of import prices) × 100.
+E: Cameroon has comparative advantage in cocoa and timber.
+M: Comparative advantage: lower opportunity cost.
+M: Specialisation raises total output.
+M: Terms of trade formula.
+X: Terms of trade if export index 110, import index 100? >> 110
+X: Who developed comparative advantage? >> David Ricardo
+X: What does an improvement in terms of trade mean? >> Each export buys more imports
+Q: Trade gains come from specialising where a country has | comparative advantage | absolute disadvantage | high costs | low quality
+@W 14
+C: Trade policy: free trade or protectionism. Protection methods: tariffs, quotas, subsidies, embargoes, administrative barriers. Arguments for protection: infant industries, jobs, strategic industries, anti-dumping, revenue. Against: higher prices, inefficiency, retaliation. The WTO promotes freer trade; AfCFTA aims to cut tariffs across Africa.
+E: A tariff on imported rice raises its price and protects local producers in Ndop.
+M: Tariffs, quotas, subsidies.
+M: Infant-industry argument.
+M: Protection may cause retaliation.
+X: What is a quota? >> A limit on the quantity of imports
+X: Give one argument for protection. >> Protecting infant industries
+X: What is dumping? >> Selling exports below cost
+Q: A tax on imports is a | tariff | quota | subsidy | embargo
+@W 15
+C: The balance of payments records a country's transactions with the rest of the world: current account (trade in goods and services, primary income, secondary income/transfers), capital account and financial account (FDI, portfolio investment, reserves). It always balances overall; a current account deficit is financed by financial inflows.
+E: Remittances from Cameroonians abroad are secondary income credits.
+M: Current, capital, financial accounts.
+M: Current account includes trade and income.
+M: Overall it balances.
+X: Where are remittances recorded? >> Secondary income in the current account
+X: Where is foreign direct investment recorded? >> The financial account
+X: Visible trade balance if exports 500, imports 650? >> −150 (deficit)
+Q: Trade in goods is recorded in the | current account | capital account | financial account | reserves only
+@W 16
+C: Exchange rate regimes: floating (set by market supply and demand), fixed or pegged (set by government or central bank, e.g. XAF to euro), and managed float. A depreciation makes exports cheaper and imports dearer. The Marshall–Lerner condition: depreciation improves the current account if the sum of export and import price elasticities exceeds 1. The J-curve shows an initial worsening.
+E: Because XAF is pegged to the euro, it moves against the US dollar as the euro does.
+M: Floating, fixed, managed.
+M: Depreciation: exports cheaper.
+M: Marshall–Lerner: elasticities sum > 1.
+X: Effect of a depreciation on import prices? >> They rise
+X: What does the J-curve show? >> The current account worsens before improving
+X: Which regime is the CFA franc? >> Fixed (pegged to the euro)
+Q: The CFA franc of CEMAC is | pegged to the euro | freely floating | pegged to gold | pegged to the naira
+@W 17
+C: Regional integration: free trade area (no internal tariffs), customs union (plus a common external tariff), common market (plus free movement of labour and capital), economic and monetary union (plus a common currency). Examples: CEMAC (customs and monetary union), ECCAS, ECOWAS and AfCFTA. Benefits: bigger markets, economies of scale; costs: trade diversion, loss of policy independence.
+E: CEMAC members share the CFA franc and a common external tariff.
+M: FTA → customs union → common market → monetary union.
+M: CEMAC is a monetary union.
+M: Trade creation vs trade diversion.
+X: Name CEMAC's six members. >> Cameroon, Chad, CAR, Congo, Gabon, Equatorial Guinea
+X: What is a common external tariff? >> The same tariff on imports from non-members
+X: What is trade diversion? >> Shifting imports from cheaper non-members to dearer members
+Q: A customs union adds to a free trade area a | common external tariff | common currency | free labour movement | single parliament
+@W 18
+C: Globalisation is the increasing integration of economies through trade, investment, technology, migration and communication. Multinational corporations (MNCs) play a big role. Benefits: wider markets, investment, technology transfer, cheaper goods. Costs: inequality, loss of local industries, environmental damage and vulnerability to global shocks.
+E: Mobile money spread quickly in Cameroon through MNC telecom firms.
+M: Integration through trade, capital, technology.
+M: MNCs drive globalisation.
+M: Benefits and costs.
+X: Give one benefit of globalisation. >> Technology transfer
+X: Give one cost of globalisation. >> Local industries may close
+X: What is an MNC? >> A firm operating in several countries
+Q: A firm producing in several countries is a | multinational corporation | sole trader | cooperative | parastatal only
+@W 19
+C: Theories of development: Rostow's stages of growth (traditional society, preconditions, take-off, drive to maturity, mass consumption); Harrod–Domar model (growth depends on savings and capital efficiency); dependency theory (poor countries exploited by rich); structural change (Lewis: labour moves from agriculture to industry); and neoliberal market-based approaches.
+E: Harrod–Domar: growth = savings ratio / capital–output ratio; 20%/4 = 5%.
+M: Rostow: five stages.
+M: Harrod–Domar: g = s/k.
+M: Lewis: labour moves to industry.
+X: Growth if s = 24% and k = 3? >> 8%
+X: Name Rostow's third stage. >> Take-off
+X: What does dependency theory argue? >> Poor countries are held back by rich ones
+Q: The Harrod–Domar model links growth to savings and the | capital–output ratio | exchange rate | population only | tariff level
+@W 20
+C: Development indicators: GDP per capita (PPP), the Human Development Index (HDI: life expectancy, education, income), poverty rates, Gini coefficient (inequality, 0 = equal, 1 = unequal), access to water and electricity, literacy and infant mortality. Single indicators can mislead; composite measures give a fuller picture.
+E: Two countries with similar GDP per capita can have very different HDI.
+M: HDI: health, education, income.
+M: Gini: 0 equal, 1 unequal.
+M: Use several indicators.
+X: Three components of HDI? >> Life expectancy, education and income
+X: What does a Gini of 0 mean? >> Perfect equality
+X: Why use PPP? >> To adjust for different price levels
+Q: The HDI combines health, education and | income | military power | land area | population size
+@W 21
+C: Financing development: foreign aid (bilateral, multilateral; grants or loans), external debt (servicing costs can limit spending; HIPC initiative cancelled much of Cameroon's debt in 2006), foreign direct investment (jobs and technology but profit repatriation) and remittances. Domestic savings and tax revenue are also crucial.
+E: Cameroon reached the HIPC completion point in 2006, gaining large debt relief.
+M: Aid: bilateral or multilateral.
+M: Debt servicing limits spending.
+M: FDI brings jobs and technology.
+X: What is multilateral aid? >> Aid through international organisations
+X: Give one drawback of FDI. >> Profits are sent abroad
+X: When did Cameroon reach the HIPC completion point? >> 2006
+Q: Aid given through the World Bank is | multilateral | bilateral | private | tied only
+@W 22
+C: Cameroon's development strategy: the National Development Strategy 2020–2030 (SND30) aims at structural transformation, import substitution, industrialisation (agro-processing), infrastructure, human capital and governance. Challenges: dependence on primary exports (oil, cocoa, coffee, timber), insecurity, corruption, youth unemployment and infrastructure gaps.
+E: SND30 promotes local processing of cocoa instead of exporting raw beans.
+M: SND30: 2020–2030.
+M: Import substitution and industrialisation.
+M: Challenges: primary dependence, insecurity.
+X: What does SND30 stand for? >> National Development Strategy 2020–2030
+X: Give one challenge to Cameroon's development. >> Dependence on primary exports
+X: What is import substitution? >> Producing locally what was imported
+Q: Processing cocoa locally rather than exporting raw beans adds | value | tariffs | debt | inflation
+@W 23
+C: Timed essay practice: define key terms, use diagrams (AD/AS, trade, Phillips curve), apply to Cameroon and CEMAC, analyse chains of reasoning, evaluate (short run vs long run, size of effects, assumptions) and reach a judgement.
+E: "Evaluate fiscal policy in Cameroon" should discuss the CFA peg limiting monetary policy.
+M: Define, diagram, apply.
+M: Analyse chains of reasoning.
+M: Evaluate and conclude.
+X: Why include a diagram? >> It supports analysis and earns marks
+X: Give one evaluation point. >> Effects differ in the short and long run
+X: What should a conclusion contain? >> A justified judgement
+Q: Weighing arguments and reaching a judgement is | evaluation | definition | description | narration
+@W 25
+C: Revision of the economic problem and methodology: scarcity, choice and opportunity cost; production possibility curves; positive and normative statements; economic systems (market, command, mixed); factors of production and their rewards.
+E: "Minimum wage should rise" is normative; "inflation is 4%" is positive.
+M: Scarcity forces choice.
+M: Opportunity cost: next best alternative.
+M: Positive vs normative.
+X: What is opportunity cost? >> The next best alternative forgone
+X: Is "taxes are too high" positive or normative? >> Normative
+X: Reward to land? >> Rent
+Q: A point outside the PPC is | unattainable | inefficient | efficient | unemployment
+@W 26
+C: Revision of demand, supply and elasticity: determinants of demand and supply, equilibrium, PED = %ΔQd/%ΔP, YED (normal and inferior goods), XED (substitutes and complements), PES, and applications (tax incidence, revenue).
+E: Price up 10%, quantity down 20%: PED = −2 (elastic).
+M: PED = %ΔQd/%ΔP.
+M: YED negative: inferior good.
+M: XED positive: substitutes.
+X: PED if price rises 5% and quantity falls 2%? >> −0.4 (inelastic)
+X: XED sign for complements? >> Negative
+X: Effect of a price rise on revenue when demand is elastic? >> Revenue falls
+Q: A good with negative income elasticity is | inferior | normal | luxury | complementary
+@W 27
+C: Revision of the theory of the firm: costs (fixed, variable, marginal, average), revenue, profit maximisation where MC = MR, market structures (perfect competition, monopoly, monopolistic competition, oligopoly), barriers to entry and efficiency.
+E: A monopoly sets output where MC = MR and charges the price on the demand curve.
+M: Profit max: MC = MR.
+M: Perfect competition: price takers.
+M: Monopoly: barriers to entry.
+X: Market with few large firms? >> Oligopoly
+X: Shut-down condition in the short run? >> Price below average variable cost
+X: What is normal profit? >> The minimum profit to keep a firm in the industry
+Q: Profit is maximised where | MC = MR | AC = AR | MC = AC | TR = TC
+@W 28
+C: Revision of market failure and government: externalities (negative and positive), public goods (non-rival, non-excludable), merit and demerit goods, information failure, monopoly power; government responses: taxes, subsidies, regulation, state provision, and government failure.
+E: Pollution from a factory is a negative production externality.
+M: Externalities: costs or benefits to third parties.
+M: Public goods: non-rival, non-excludable.
+M: Government failure possible.
+X: Give an example of a public good. >> Street lighting
+X: Policy for a negative externality? >> A tax
+X: Give an example of a merit good. >> Education
+Q: A good that is non-rival and non-excludable is a | public good | private good | demerit good | inferior good
+@W 29
+C: Revision of factor markets and distribution: derived demand for labour, marginal revenue product, wage determination, trade unions, minimum wage, monopsony, causes of inequality, the Lorenz curve and Gini coefficient, and policies to redistribute income.
+E: A minimum wage above equilibrium may cause unemployment in a competitive market.
+M: Labour demand is derived.
+M: Wage set by MRP and supply.
+M: Lorenz curve shows inequality.
+X: Why is labour demand derived? >> It depends on demand for the product
+X: Effect of a minimum wage above equilibrium? >> Possible unemployment
+X: What does a Lorenz curve show? >> Income distribution
+Q: Demand for labour is | derived demand | joint supply | composite demand | perfectly elastic always
+@W 30
+C: Revision of this year's Terms 1–2 units: national income, AD/AS, multiplier, schools of thought, fiscal, monetary and supply-side policy, inflation, trade, balance of payments, exchange rates, integration, globalisation and development. Make summary diagrams and practise data-response questions.
+E: Draw AD/AS showing the effect of expansionary fiscal policy.
+M: Summary diagrams.
+M: Practise data response.
+M: Apply to Cameroon.
+X: Multiplier if MPW = 0.25? >> 4
+X: Who sets monetary policy for Cameroon? >> BEAC
+X: Effect of a tariff on import prices? >> They rise
+Q: Data-response questions test | application of theory to data | memory of dates | drawing skill only | spelling
+@W 31
+C: Paper 1 (objective questions) in Economics: read carefully, sketch quick diagrams, calculate values (elasticities, multipliers) before looking at options, and eliminate wrong choices. Attempt every item.
+E: Sketch AD shifting right to check effects on price and output before answering.
+M: Sketch diagrams.
+M: Calculate first.
+M: Eliminate wrong options.
+X: Multiplier if MPC = 0.6? >> 2.5
+X: PED if Qd falls 30% after price rises 15%? >> −2
+X: Why sketch diagrams? >> To see effects clearly
+Q: A quick diagram helps you | see the effect of a change | waste time | avoid thinking | memorise dates
+@W 32
+C: Paper 2 (structured / essay): use the KAAE approach (knowledge, application, analysis, evaluation). Define terms, draw labelled diagrams, apply to real examples (Cameroon, CEMAC), develop chains of analysis and evaluate before concluding.
+E: Label axes, curves and equilibrium points on every diagram.
+M: Knowledge, application, analysis, evaluation.
+M: Labelled diagrams.
+M: Real examples.
+X: What does KAAE stand for? >> Knowledge, application, analysis, evaluation
+X: What must a diagram include? >> Labelled axes and curves
+X: Give a real CEMAC example. >> The CFA franc peg
+Q: The highest essay marks usually reward | evaluation | description | length | neat writing only
+@W 33
+C: Mock examination: sit both Economics papers in timed conditions without notes. Time by marks, plan essays briefly, draw diagrams and keep time for conclusions.
+E: A 25-mark essay deserves about 40 minutes including a 5-minute plan.
+M: Timed conditions.
+M: Plan essays briefly.
+M: Keep time for conclusions.
+X: Minutes for a 25-mark essay at 1.6 min per mark? >> 40
+X: Why plan an essay? >> To organise arguments logically
+X: What should not be skipped at the end? >> The conclusion
+Q: In an essay exam you should begin by | planning briefly | writing immediately without thought | drawing pictures only | copying the question many times
+@W 34
+C: Mock feedback and re-teaching: identify weaknesses (unlabelled diagrams, no evaluation, weak application, calculation errors), re-learn and rewrite paragraphs, and keep an error log.
+E: Error log: "Diagram had no axis labels — lost marks."
+M: Identify weaknesses.
+M: Rewrite weak paragraphs.
+M: Keep an error log.
+X: Common diagram error? >> Missing labels
+X: How to improve weak application? >> Use Cameroon examples
+X: Why keep an error log? >> To avoid repeating mistakes
+Q: An essay without judgement lacks | evaluation | knowledge | spelling | length
+@W 35
+C: Final revision and exam technique: revise definitions, key diagrams and formulas (multiplier, elasticities, terms of trade), practise past papers, read questions carefully, plan answers and manage time.
+E: List of diagrams to master: AD/AS, Phillips curve, PPC, tariffs, monopoly, externalities.
+M: Revise diagrams and formulas.
+M: Practise past papers.
+M: Manage time.
+X: Name three key diagrams. >> AD/AS, PPC and Phillips curve
+X: Terms of trade formula? >> Export price index / import price index × 100
+X: Why read questions carefully? >> To answer exactly what is asked
+Q: The terms of trade compare | export and import prices | GDP and population | savings and investment | taxes and spending
