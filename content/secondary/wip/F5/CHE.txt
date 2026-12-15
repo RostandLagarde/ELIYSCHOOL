@@ -1,0 +1,331 @@
+# Form 5 Chemistry
+@W 1
+C: The mole is the amount of substance containing 6.02 × 10²³ particles (Avogadro's constant). Moles = mass ÷ molar mass; moles of gas = volume ÷ 24 dm³ at room temperature (22.4 dm³ at s.t.p.); concentration (mol/dm³) = moles ÷ volume in dm³. Use the balanced equation's mole ratio to find reacting masses.
+E: 2H₂ + O₂ → 2H₂O. 4 g H₂ = 2 mol → 2 mol H₂O = 36 g.
+M: n = m ÷ M.
+M: Gas: n = V ÷ 24 dm³ (r.t.p.).
+M: c = n ÷ V (dm³).
+X: Moles in 88 g of CO₂ (M = 44). >> 2 mol
+X: Volume of 0.5 mol of gas at r.t.p. >> 12 dm³
+X: Moles of NaOH in 250 cm³ of 2 mol/dm³ solution. >> 0.5 mol
+Q: The molar mass of water is | 18 g/mol | 16 g/mol | 10 g/mol | 20 g/mol
+@W 2
+C: Exothermic reactions release heat (ΔH negative), e.g. combustion and neutralisation. Endothermic reactions absorb heat (ΔH positive), e.g. thermal decomposition and photosynthesis. Bond breaking absorbs energy; bond making releases energy. ΔH = energy to break bonds − energy released making bonds. Heat change = mass × specific heat capacity × temperature change.
+E: 50 g water rises 10 °C: q = 50 × 4.2 × 10 = 2100 J.
+M: Exothermic: ΔH negative.
+M: Breaking bonds absorbs energy.
+M: q = mcΔT.
+X: Is combustion exothermic or endothermic? >> Exothermic
+X: Bonds broken 1000 kJ, bonds made 1200 kJ. ΔH? >> −200 kJ
+X: Heat for 100 g water, ΔT = 5 °C (c = 4.2 J/g°C). >> 2100 J
+Q: In an endothermic reaction ΔH is | positive | negative | zero | always 100
+@W 3
+C: Rate increases with higher concentration, higher temperature, larger surface area (smaller pieces) and a catalyst, because particles collide more often or with more energy (collision theory). In a reversible reaction at equilibrium the forward and backward rates are equal. Le Chatelier: the position shifts to oppose any change in concentration, pressure or temperature.
+E: Powdered marble reacts faster with acid than marble chips.
+M: Collision theory explains rates.
+M: Catalysts speed up reactions without being used up.
+M: Equilibrium shifts to oppose change.
+X: Why does heat increase rate? >> Particles move faster and collide more with enough energy
+X: What happens to a catalyst in a reaction? >> It is unchanged at the end
+X: In N₂ + 3H₂ ⇌ 2NH₃, raising pressure shifts the equilibrium which way? >> To the right (fewer gas molecules)
+Q: A catalyst works by | lowering activation energy | raising temperature | adding product | removing reactants
+@W 4
+C: Faraday's laws: the mass of substance discharged is proportional to the charge passed. Charge Q = I × t (coulombs). One faraday = 96 500 C = charge on one mole of electrons. Moles of electrons = Q ÷ 96 500; then use the ion charge: Cu²⁺ needs 2 mol of electrons per mole of copper.
+E: 2 A for 9650 s → Q = 19 300 C = 0.2 F → 0.1 mol Cu = 6.35 g.
+M: Q = It.
+M: 1 F = 96 500 C.
+M: Moles of metal = moles of e⁻ ÷ ion charge.
+X: Charge from 3 A for 100 s. >> 300 C
+X: Moles of electrons in 48 250 C. >> 0.5 mol
+X: Moles of Ag deposited by 1 F (Ag⁺). >> 1 mol
+Q: One faraday is | 96 500 C | 6.02 × 10²³ C | 1 C | 9650 C
+@W 5
+C: Boyle's law: at constant temperature, P1V1 = P2V2. Charles's law: at constant pressure, V1/T1 = V2/T2 with T in kelvin (K = °C + 273). Combined gas law: P1V1/T1 = P2V2/T2. Gay-Lussac: gases react in simple volume ratios. Avogadro: equal volumes of gases at the same conditions contain equal numbers of molecules.
+E: 200 cm³ at 300 K heated to 600 K at constant pressure → 400 cm³.
+M: P1V1 = P2V2.
+M: V1/T1 = V2/T2 (kelvin).
+M: K = °C + 273.
+X: Convert 27 °C to kelvin. >> 300 K
+X: 100 cm³ at 1 atm compressed to 2 atm. New volume? >> 50 cm³
+X: Volume of O₂ to burn 20 cm³ of H₂ (2H₂ + O₂ → 2H₂O). >> 10 cm³
+Q: In gas-law calculations temperature must be in | kelvin | degrees Celsius | Fahrenheit | joules
+@W 6
+C: Percentage yield = (actual yield ÷ theoretical yield) × 100. Yield is less than 100% because of incomplete reactions, losses during transfer and filtration, and side reactions. Percentage purity = (mass of pure substance ÷ mass of sample) × 100.
+E: Theoretical 20 g, obtained 15 g: yield = 75%.
+M: % yield = actual ÷ theoretical × 100.
+M: % purity = pure mass ÷ sample mass × 100.
+M: Losses reduce the yield.
+X: Theoretical 50 g, actual 40 g. % yield? >> 80%
+X: 8 g pure in a 10 g sample. % purity? >> 80%
+X: Give one reason for low yield. >> Loss during filtration or transfer
+Q: Percentage yield is always | 100% or less | over 100% | exactly 50% | negative
+@W 7
+C: Group I (alkali metals) are soft and react with water to form alkaline hydroxides and hydrogen; reactivity increases down the group. Group VII (halogens) are diatomic non-metals; reactivity decreases down the group, and a more reactive halogen displaces a less reactive one from its salt. Group 0 (noble gases) are unreactive because their outer shells are full.
+E: Chlorine displaces bromine: Cl₂ + 2KBr → 2KCl + Br₂.
+M: Group I reactivity increases down.
+M: Group VII reactivity decreases down.
+M: Noble gases have full outer shells.
+X: Products of sodium with water? >> Sodium hydroxide and hydrogen
+X: Does iodine displace chlorine from KCl? >> No
+X: Why is argon unreactive? >> Its outer shell is full
+Q: The most reactive halogen is | fluorine | chlorine | bromine | iodine
+@W 8
+C: Haber process: N₂ + 3H₂ ⇌ 2NH₃, iron catalyst, about 450 °C and 200 atm. Contact process: 2SO₂ + O₂ ⇌ 2SO₃ with vanadium(V) oxide catalyst, 450 °C, then SO₃ → oleum → sulphuric acid. Conditions are a compromise between yield, rate and cost. Ammonia makes fertilisers; sulphuric acid makes fertilisers, detergents and paints.
+E: A lower temperature would give more ammonia but too slowly, so 450 °C is a compromise.
+M: Haber: iron catalyst, 450 °C, 200 atm.
+M: Contact: V₂O₅ catalyst.
+M: Conditions balance yield and rate.
+X: Catalyst in the Haber process? >> Iron
+X: Main use of ammonia? >> Making fertilisers
+X: Why is SO₃ not dissolved directly in water? >> It forms a dangerous acid mist
+Q: The catalyst in the Contact process is | vanadium(V) oxide | iron | nickel | platinum only
+@W 9
+C: The reactivity series (K, Na, Ca, Mg, Al, Zn, Fe, Pb, H, Cu, Ag, Au) predicts reactions. Metals above carbon are extracted by electrolysis (aluminium from bauxite); those below by reduction with carbon (iron in the blast furnace). Rusting needs water and oxygen; prevent it by painting, oiling, galvanising and sacrificial protection. Alloys (steel, brass, bronze) are stronger or more useful than pure metals.
+E: Zinc on galvanised roofing sheets corrodes instead of the iron.
+M: Above carbon: electrolysis.
+M: Rusting needs water and oxygen.
+M: Alloys improve properties.
+X: How is aluminium extracted? >> Electrolysis of molten bauxite (alumina)
+X: What two things cause rusting? >> Water and oxygen
+X: Brass is an alloy of which metals? >> Copper and zinc
+Q: Iron is extracted in the | blast furnace | electrolytic cell | fractionating column | kiln
+@W 10
+C: Air is about 78% nitrogen, 21% oxygen, 0.9% argon and 0.04% carbon dioxide. Pollutants: carbon monoxide (incomplete combustion), sulphur dioxide and nitrogen oxides (acid rain), and excess CO₂ (global warming). Water treatment: sedimentation, filtration and chlorination. Hard water contains Ca²⁺ and Mg²⁺; temporary hardness is removed by boiling, permanent by washing soda or ion exchange.
+E: Boiling removes temporary hardness by precipitating calcium carbonate (scale in kettles).
+M: Air: 78% N₂, 21% O₂.
+M: SO₂ and NO₂ cause acid rain.
+M: Chlorine kills germs in water.
+X: Test for water. >> Turns anhydrous copper(II) sulphate blue
+X: Gas from incomplete combustion that is poisonous? >> Carbon monoxide
+X: How is permanent hardness removed? >> Washing soda or ion exchange
+Q: The gas mainly responsible for acid rain is | sulphur dioxide | oxygen | nitrogen | argon
+@W 11
+C: Chemical industries in Cameroon include aluminium smelting at Edéa (ALUCAM, electrolysis with hydroelectric power), oil refining at Limbe (SONARA), cement at Figuil and Douala (CIMENCAM), soap and palm-oil processing, brewing (fermentation) and fertiliser blending. Industries need raw materials, energy, water, transport and labour, and must control pollution.
+E: ALUCAM at Edéa uses cheap hydroelectric power because electrolysis of alumina needs a lot of electricity.
+M: Edéa: aluminium by electrolysis.
+M: Limbe: oil refining.
+M: Industries must control pollution.
+X: Why is aluminium smelted near Edéa dam? >> Cheap hydroelectric electricity
+X: What does SONARA do? >> Refines crude oil
+X: Which process makes beer? >> Fermentation
+Q: Soap is made by heating oils with | sodium hydroxide | sulphuric acid | chlorine | iron
+@W 13
+C: A homologous series has the same general formula, similar chemical properties, a gradual change in physical properties and the same functional group. Alkanes CnH2n+2 (saturated, substitution); alkenes CnH2n (C=C, addition, decolourise bromine water); alcohols CnH2n+1OH; carboxylic acids CnH2n+1COOH (weak acids, form esters with alcohols).
+E: Ethene decolourises bromine water; ethane does not.
+M: Alkanes CnH2n+2; alkenes CnH2n.
+M: Bromine water tests for C=C.
+M: Acid + alcohol → ester + water.
+X: Formula of propane. >> C₃H₈
+X: Functional group of alcohols. >> −OH (hydroxyl)
+X: Product of ethanoic acid + ethanol. >> Ethyl ethanoate (an ester) and water
+Q: Alkenes decolourise | bromine water | limewater | iodine | copper sulphate
+@W 14
+C: Isomers have the same molecular formula but different structural formulae. Butane C₄H₁₀ has two isomers: butane (straight chain) and methylpropane (branched). Isomers have different physical properties such as boiling point. Name by the longest chain, then number branches from the nearest end.
+E: C₄H₁₀: CH₃CH₂CH₂CH₃ (butane) and CH₃CH(CH₃)CH₃ (2-methylpropane).
+M: Same molecular formula, different structure.
+M: Name from the longest chain.
+M: Branched isomers boil lower.
+X: How many isomers does C₄H₁₀ have? >> 2
+X: Molecular formula of methylpropane. >> C₄H₁₀
+X: Which boils lower, butane or methylpropane? >> Methylpropane
+Q: Isomers have the same | molecular formula | structure | boiling point | shape
+@W 15
+C: Polymers are long chains made from small monomers. Addition polymers form from alkenes: ethene → poly(ethene), chloroethene → PVC. Condensation polymers form with loss of a small molecule such as water: nylon (polyamide), terylene (polyester), and natural ones like proteins and starch.
+E: n CH₂=CH₂ → (–CH₂–CH₂–)n, poly(ethene), used for plastic bags.
+M: Addition polymers come from alkenes.
+M: Condensation polymers lose water.
+M: Proteins and starch are natural polymers.
+X: Monomer of poly(ethene)? >> Ethene
+X: Type of polymer nylon is? >> Condensation polymer (polyamide)
+X: Use of PVC? >> Pipes or cable insulation
+Q: Poly(ethene) is made by | addition polymerisation | condensation | fermentation | cracking
+@W 16
+C: Natural products include carbohydrates (glucose, starch, cellulose), proteins (made of amino acids joined by peptide links), fats and oils (esters of glycerol and fatty acids) and natural rubber. Starch is hydrolysed to glucose; fermentation of glucose by yeast gives ethanol. Oils + sodium hydroxide → soap + glycerol (saponification).
+E: Palm oil boiled with caustic soda gives soap.
+M: Starch hydrolyses to glucose.
+M: Fermentation: glucose → ethanol + CO₂.
+M: Saponification makes soap.
+X: Monomers of proteins? >> Amino acids
+X: What is saponification? >> Making soap by boiling fat with alkali
+X: Gas from fermentation? >> Carbon dioxide
+Q: Starch is a polymer of | glucose | amino acids | ethene | fatty acids
+@W 17
+C: Most plastics are non-biodegradable and persist for hundreds of years, blocking drains, harming animals and polluting soil and water. Burning some plastics releases toxic gases. Solutions: reduce use, reuse, recycle, use biodegradable materials, and proper collection and disposal. Cameroon banned non-biodegradable thin plastic bags in 2014.
+E: Plastic bags in Douala gutters block drains and cause flooding.
+M: Most plastics are non-biodegradable.
+M: Burning plastics gives toxic gases.
+M: Reduce, reuse, recycle.
+X: What does non-biodegradable mean? >> Cannot be broken down by microorganisms
+X: Give one effect of plastic pollution. >> Blocked drains, flooding or harm to animals
+X: Give one solution. >> Recycle or use biodegradable bags
+Q: The best way to deal with plastic waste is to | reduce, reuse and recycle | burn it in the open | throw it in rivers | bury it everywhere
+@W 18
+C: Organic review: fractional distillation of crude oil separates fractions by boiling point; cracking breaks long alkanes into shorter alkanes and alkenes; combustion of hydrocarbons; addition reactions of alkenes (hydrogen, bromine, steam); alcohols by fermentation or hydration of ethene; oxidation of ethanol to ethanoic acid; esters and polymers.
+E: Cracking decane can give octane and ethene.
+M: Fractional distillation separates crude oil.
+M: Cracking makes smaller molecules and alkenes.
+M: Ethene + steam → ethanol.
+X: What is cracking? >> Breaking long hydrocarbons into smaller ones
+X: Product of ethene + hydrogen. >> Ethane
+X: What does oxidation of ethanol give? >> Ethanoic acid
+Q: Crude oil is separated by | fractional distillation | filtration | crystallisation | chromatography
+@W 19
+C: In a titration, measure a fixed volume with a pipette, add an indicator, and run in the other solution from a burette until the colour changes. Repeat until two titres agree within 0.10 cm³ and average them. Read the burette at eye level, bottom of the meniscus, to 2 decimal places. Use c1V1/n1 = c2V2/n2 from the equation.
+E: 25.0 cm³ of 0.1 mol/dm³ NaOH needs 20.0 cm³ HCl → c(HCl) = 0.125 mol/dm³.
+M: Concordant titres within 0.10 cm³.
+M: Read at the bottom of the meniscus.
+M: Use the mole ratio.
+X: Titres 24.10, 24.30, 24.15. Mean of concordant? >> 24.125 cm³ (24.10 and 24.15)
+X: Moles of HCl in 20.0 cm³ of 0.1 mol/dm³. >> 0.002 mol
+X: Colour of methyl orange in acid? >> Red
+Q: A burette is read at the | bottom of the meniscus | top of the meniscus | side | tap
+@W 20
+C: Salt analysis identifies ions. Cations with NaOH(aq): Cu²⁺ blue precipitate; Fe²⁺ green; Fe³⁺ red-brown; Zn²⁺ white, dissolves in excess; NH₄⁺ gives ammonia on warming. Anions: carbonate fizzes with acid (CO₂ turns limewater milky); chloride + acidified silver nitrate → white precipitate; sulphate + acidified barium chloride → white precipitate.
+E: A blue solution gives a blue precipitate with NaOH: Cu²⁺ is present.
+M: Cu²⁺ blue, Fe²⁺ green, Fe³⁺ red-brown.
+M: Cl⁻: white with silver nitrate.
+M: SO₄²⁻: white with barium chloride.
+X: Colour of iron(III) hydroxide precipitate. >> Red-brown
+X: Test for carbonate. >> Add acid; gas turns limewater milky
+X: Which cation's precipitate dissolves in excess NaOH: Zn²⁺ or Cu²⁺? >> Zn²⁺
+Q: Chloride ions give a white precipitate with | silver nitrate | barium chloride | sodium hydroxide | limewater
+@W 21
+C: A rates practical measures how fast a reaction goes, e.g. gas volume with a syringe every 30 seconds, mass loss on a balance, or time for a cross to disappear (sodium thiosulphate + acid). Plot results against time; the steepest part shows the fastest rate. Rate ≈ 1/time.
+E: Thiosulphate at 50 °C hides the cross in 20 s; at 30 °C in 60 s: higher temperature is faster.
+M: Measure gas, mass or time.
+M: Steeper graph = faster rate.
+M: Rate ≈ 1/time.
+X: Why does mass fall when marble reacts with acid? >> Carbon dioxide escapes
+X: Time 25 s. Relative rate (1/t)? >> 0.04 s⁻¹
+X: Why does the graph level off? >> A reactant is used up
+Q: In a gas–time graph the reaction is fastest where the graph is | steepest | flat | lowest | straight horizontal
+@W 22
+C: Planning questions ask you to design an experiment: state the aim, variables (independent, dependent, controlled), apparatus, method in numbered steps, measurements to take, safety precautions and how results will be processed. Write clearly so another student could follow it.
+E: Plan: effect of concentration on rate — vary acid concentration, measure gas volume per minute, keep temperature and mass of magnesium constant.
+M: State the variables.
+M: Number the method steps.
+M: Include safety.
+X: In a temperature-rate experiment, what is the independent variable? >> Temperature
+X: Give one safety precaution with acids. >> Wear goggles
+X: Why repeat readings? >> To check reliability
+Q: The variable kept the same is called the | controlled variable | independent variable | dependent variable | result
+@W 23
+C: The mock practical covers titration, salt analysis and a rates or planning task under timed conditions. Record all readings in tables, use correct units and decimal places, write observations (not just conclusions), and work safely.
+E: Observation: "white precipitate, soluble in excess"; conclusion: "Zn²⁺ or Al³⁺ possibly present".
+M: Observations before conclusions.
+M: Burette readings to 2 decimal places.
+M: Work safely.
+X: Test for ammonia gas. >> Turns damp red litmus blue
+X: Test for hydrogen. >> Burns with a squeaky pop
+X: Test for oxygen. >> Relights a glowing splint
+Q: Carbon dioxide turns limewater | milky | blue | red | green
+@W 25
+C: Periodicity and bonding revision: atomic structure (protons, neutrons, electrons), electron configuration, periodic trends across periods and down groups; ionic bonding (transfer of electrons, high melting points, conduct when molten), covalent bonding (sharing, simple molecules with low melting points, or giant structures like diamond), and metallic bonding.
+E: NaCl is ionic: Na gives one electron to Cl to form Na⁺ and Cl⁻.
+M: Ionic: transfer; covalent: sharing.
+M: Ionic compounds conduct when molten or dissolved.
+M: Diamond is giant covalent.
+X: Electron configuration of magnesium (Z = 12). >> 2,8,2
+X: Bond type in H₂O. >> Covalent
+X: Why does graphite conduct? >> It has delocalised electrons
+Q: Ionic bonding involves | transfer of electrons | sharing electrons | sharing protons | neutrons
+@W 26
+C: Metals revision: physical properties, reactivity series, reactions with water, acids and oxygen, displacement, extraction (electrolysis or carbon reduction), uses, rusting and its prevention, and alloys.
+E: Zinc displaces copper: Zn + CuSO₄ → ZnSO₄ + Cu.
+M: A more reactive metal displaces a less reactive one.
+M: Metal + acid → salt + hydrogen.
+M: Know extraction methods.
+X: Products of magnesium + hydrochloric acid. >> Magnesium chloride and hydrogen
+X: Does copper react with dilute acid? >> No
+X: Metal used for galvanising. >> Zinc
+Q: Which metal is most reactive | potassium | iron | copper | gold
+@W 27
+C: Non-metals revision: hydrogen, oxygen, nitrogen and ammonia, sulphur and sulphuric acid, chlorine, carbon and its oxides, and their lab preparations, tests and uses.
+E: Ammonia is prepared by heating an ammonium salt with an alkali and collected by upward delivery.
+M: Know the test for each gas.
+M: Ammonia is collected by upward delivery.
+M: Chlorine bleaches damp litmus.
+X: Test for chlorine. >> Bleaches damp litmus paper
+X: Drying agent for ammonia. >> Calcium oxide
+X: Which oxide of carbon is poisonous? >> Carbon monoxide
+Q: Ammonia is collected by | upward delivery | downward delivery | over water | in a burette
+@W 28
+C: Organic chemistry revision: homologous series, naming, isomers, reactions of alkanes (substitution, combustion), alkenes (addition), alcohols (combustion, oxidation, esterification), carboxylic acids, polymers and crude oil.
+E: Methane + chlorine in UV light gives chloromethane (substitution).
+M: Alkanes: substitution; alkenes: addition.
+M: Bromine water tests for C=C.
+M: Esters smell fruity.
+X: Name CH₃OH. >> Methanol
+X: Reaction of alkanes with chlorine in light. >> Substitution
+X: Smell of esters. >> Fruity
+Q: The general formula of alkanes is | CnH2n+2 | CnH2n | CnH2n−2 | CnHn
+@W 29
+C: Qualitative analysis revision: flame tests (Na yellow, K lilac, Ca brick-red, Cu blue-green), tests for cations with NaOH and NH₃, anion tests, and gas tests. Write observations precisely: colour, precipitate, solubility in excess, gas evolved and its test.
+E: A yellow flame indicates sodium ions.
+M: Na yellow, K lilac, Ca brick-red.
+M: Note solubility in excess.
+M: Test every gas evolved.
+X: Flame colour of potassium. >> Lilac
+X: Flame colour of copper. >> Blue-green
+X: Test for sulphate ion. >> Acidified barium chloride gives a white precipitate
+Q: Sodium compounds give a flame colour of | yellow | lilac | red | green
+@W 30
+C: Revision of this year's Terms 1–2 units: moles, energetics, rates and equilibrium, electrolysis calculations, gas laws, yield, group chemistry, industrial processes, metals, water and air, industries in Cameroon, organic chemistry, isomerism, polymers, and practicals. Make a formula sheet and practise past questions.
+E: Formula sheet: n = m/M, c = n/V, Q = It, P1V1 = P2V2, % yield.
+M: Keep a formula sheet.
+M: Practise calculations daily.
+M: Use mark schemes.
+X: Moles in 10 g CaCO₃ (M = 100). >> 0.1 mol
+X: Charge from 5 A for 60 s. >> 300 C
+X: 40 °C in kelvin. >> 313 K
+Q: Q = It gives charge in | coulombs | amperes | volts | ohms
+@W 31
+C: Paper 1 is objective questions across the syllabus. Read carefully, eliminate wrong options, do quick calculations on rough paper, and answer every question. About one minute per question.
+E: Which has the most atoms: 1 mol of He, H₂, H₂O or CH₄? CH₄ (5 atoms per molecule).
+M: Eliminate wrong options.
+M: Use rough work for calculations.
+M: Answer every question.
+X: Number of atoms in one molecule of NH₃. >> 4
+X: pH of a neutral solution. >> 7
+X: Charge on an electron. >> Negative (−1)
+Q: A solution with pH 2 is | strongly acidic | neutral | weakly alkaline | strongly alkaline
+@W 32
+C: Paper 2 needs balanced equations with state symbols, clear explanations and calculations showing working and units. Paper 3 (practical) tests titration accuracy, observations and inferences, and planning. Match the number of points to the marks.
+E: Balanced: Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g).
+M: Balance equations and add state symbols.
+M: Show working and units.
+M: Observations then inferences.
+X: Balance: H₂ + O₂ → H₂O. >> 2H₂ + O₂ → 2H₂O
+X: State symbol for a solution in water. >> (aq)
+X: Balance: Na + Cl₂ → NaCl. >> 2Na + Cl₂ → 2NaCl
+Q: The state symbol (g) means | gas | solid | liquid | aqueous
+@W 33
+C: The mock examination is done under real conditions for all papers. It shows weak topics and builds timing. Plan time, read instructions, and check equations and units at the end.
+E: For a 2-hour paper with 4 long questions, allow about 27 minutes each and 12 minutes to check.
+M: Exam conditions.
+M: Plan time.
+M: Check equations and units.
+X: 100 minutes, 4 questions, 8 minutes check. Minutes per question? >> 23
+X: Why sit a mock? >> To find weak topics and practise timing
+X: Moles of O₂ in 64 g (M = 32). >> 2 mol
+Q: In the mock you should | work under timed conditions | use notes | skip calculations | ignore instructions
+@W 34
+C: After the mock, classify mistakes: unbalanced equations, wrong units, wrong mole ratio, forgotten tests, misreading. Re-learn weak areas, redo the wrong questions, and keep an error log.
+E: Error: moles = M ÷ m. Correction: moles = m ÷ M.
+M: Classify mistakes.
+M: Redo wrong questions.
+M: Keep an error log.
+X: Correct: "Alkanes decolourise bromine water." >> Alkenes decolourise bromine water
+X: Correct: "Exothermic reactions take in heat." >> Exothermic reactions give out heat
+X: Correct: "Cu²⁺ gives a green precipitate." >> Cu²⁺ gives a blue precipitate
+Q: An error log helps you | avoid repeating mistakes | memorise wrong answers | skip revision | finish early
+@W 35
+C: Final revision: review your formula sheet, gas and ion tests, key equations and error log; practise mixed questions; rest well; prepare calculator, pens, pencil and ruler. In the exam read carefully, balance equations, show working, and check units.
+E: Gas tests: H₂ pop, O₂ relights splint, CO₂ limewater milky, NH₃ red litmus blue, Cl₂ bleaches litmus.
+M: Revise gas and ion tests.
+M: Balance every equation.
+M: Show working and units.
+X: Test for hydrogen. >> Squeaky pop with a lighted splint
+X: Moles in 5.85 g NaCl (M = 58.5). >> 0.1 mol
+X: Formula of sulphuric acid. >> H₂SO₄
+Q: The test for oxygen is that it | relights a glowing splint | turns limewater milky | gives a pop | bleaches litmus

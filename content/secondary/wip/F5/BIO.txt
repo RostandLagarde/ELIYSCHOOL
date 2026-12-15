@@ -1,0 +1,331 @@
+# Form 5 Biology
+@W 1
+C: Holozoic nutrition has five stages: ingestion, digestion, absorption, assimilation and egestion. Digestion breaks large insoluble molecules into small soluble ones. Amylase (mouth, pancreas) turns starch into maltose; pepsin (stomach, acid) turns proteins into polypeptides; trypsin and peptidases finish protein digestion; lipase turns fats into fatty acids and glycerol, helped by bile which emulsifies fats. Villi in the ileum absorb the products.
+E: Bile from the liver is stored in the gall bladder and emulsifies fat into droplets, increasing the surface area for lipase.
+M: Ingestion, digestion, absorption, assimilation, egestion.
+M: Amylase: starch → maltose; lipase: fats → fatty acids + glycerol.
+M: Villi absorb digested food in the ileum.
+X: Which enzyme works in the acid of the stomach? >> Pepsin
+X: What does bile do? >> Emulsifies fats
+X: Where is most digested food absorbed? >> The ileum (small intestine)
+Q: Fats are digested into | fatty acids and glycerol | amino acids | glucose | maltose
+@W 2
+C: Respiration releases energy from food in every living cell. Aerobic: glucose + oxygen → carbon dioxide + water + much energy (in mitochondria). Anaerobic in muscles: glucose → lactic acid + little energy, causing an oxygen debt. In yeast: glucose → ethanol + carbon dioxide. Gas exchange happens across moist, thin surfaces with a large area and good blood supply, such as alveoli.
+E: During a sprint, muscles respire anaerobically and lactic acid builds up, causing cramp.
+M: Aerobic respiration happens in mitochondria.
+M: Anaerobic in muscles gives lactic acid.
+M: Gas exchange surfaces are thin, moist, large and well supplied with blood.
+X: Products of anaerobic respiration in yeast? >> Ethanol and carbon dioxide
+X: Where does gas exchange happen in humans? >> In the alveoli
+X: What is oxygen debt? >> Oxygen needed to break down lactic acid after exercise
+Q: Aerobic respiration takes place in the | mitochondria | nucleus | ribosomes | vacuole
+@W 3
+C: In mammals blood circulates in a double circulation: the right side of the heart pumps blood to the lungs, the left side to the body. Arteries carry blood away from the heart under high pressure (thick muscular walls); veins return it (valves, thin walls); capillaries exchange substances with tissues. In plants, xylem carries water and minerals up by transpiration pull; phloem carries sugars (translocation).
+E: The left ventricle has a thicker wall than the right because it pumps blood all round the body.
+M: Arteries away, veins towards the heart.
+M: Xylem carries water; phloem carries food.
+M: Double circulation: heart → lungs → heart → body.
+X: Which vessels have valves? >> Veins
+X: What carries sugar in a plant? >> Phloem
+X: Which chamber has the thickest wall? >> The left ventricle
+Q: Blood leaves the heart to the body through the | aorta | vena cava | pulmonary vein | pulmonary artery
+@W 4
+C: The nervous system gives fast, short-lived responses through neurones; a reflex arc is receptor → sensory neurone → relay neurone → motor neurone → effector. Hormones from endocrine glands travel in blood and give slower, longer effects: insulin lowers blood glucose; adrenaline prepares for "fight or flight". Homeostasis keeps the internal environment constant by negative feedback, such as temperature control by sweating and vasodilation.
+E: Touching a hot pan: the hand pulls away before you feel the pain, by a reflex.
+M: Reflex arc: receptor, sensory, relay, motor, effector.
+M: Insulin lowers blood glucose.
+M: Homeostasis uses negative feedback.
+X: Which hormone lowers blood sugar? >> Insulin
+X: Name the neurone in the spinal cord linking sensory and motor neurones. >> Relay neurone
+X: How does the body lose heat when hot? >> Sweating and vasodilation
+Q: Hormones are carried by the | blood | nerves | lymph only | bones
+@W 5
+C: Excretion removes waste made by metabolism: carbon dioxide (lungs), urea (kidneys), and excess water and salts. The nephron filters blood in the glomerulus under pressure (ultrafiltration); useful substances like glucose are reabsorbed in the tubule; water is reabsorbed under the control of ADH. Osmoregulation keeps the water balance of body fluids.
+E: On a hot day, more ADH is released, so less, more concentrated urine is produced.
+M: Kidneys excrete urea in urine.
+M: Ultrafiltration happens in the glomerulus.
+M: ADH increases water reabsorption.
+X: Which organ excretes carbon dioxide? >> The lungs
+X: What is the functional unit of the kidney? >> The nephron
+X: Which substance is fully reabsorbed in a healthy kidney? >> Glucose
+Q: Urea is made in the | liver | kidney | bladder | lungs
+@W 6
+C: The skeleton supports the body, protects organs, allows movement and makes blood cells. Joints include hinge (elbow, knee) and ball-and-socket (hip, shoulder). Muscles work in antagonistic pairs: when the biceps contracts the arm bends; the triceps contracts to straighten it. Tendons join muscle to bone; ligaments join bone to bone. Plants are supported by turgor and lignified xylem.
+E: Synovial fluid lubricates the hip joint and cartilage reduces friction.
+M: Muscles work in antagonistic pairs.
+M: Tendons: muscle to bone; ligaments: bone to bone.
+M: Plants are supported by turgor and lignin.
+X: Which muscle bends the arm? >> Biceps
+X: Name a ball-and-socket joint. >> Hip or shoulder
+X: What reduces friction in a joint? >> Cartilage and synovial fluid
+Q: Ligaments join | bone to bone | muscle to bone | muscle to muscle | skin to bone
+@W 7
+C: Genetic problems use alleles: dominant (capital letter) and recessive (small letter). Genotype is the allele pair; phenotype is the appearance. Homozygous = two identical alleles; heterozygous = two different. Use a Punnett square: crossing two heterozygotes (Tt × Tt) gives a 3 : 1 ratio of dominant to recessive phenotypes; a test cross (with homozygous recessive) shows an unknown genotype.
+E: Tt × tt → Tt, Tt, tt, tt: ratio 1 tall : 1 short.
+M: Tt × Tt gives 3 : 1.
+M: Test cross uses the homozygous recessive.
+M: Genotype = alleles; phenotype = appearance.
+X: Genotypes from Tt × Tt? >> TT, Tt, Tt, tt
+X: Ratio from Tt × tt? >> 1 : 1
+X: What is heterozygous? >> Two different alleles of a gene
+Q: Crossing two heterozygotes gives a phenotype ratio of | 3 : 1 | 1 : 1 | 1 : 2 : 1 | all dominant
+@W 8
+C: A pedigree (family tree) shows inheritance: squares are males, circles are females, shaded shapes are affected. If two unaffected parents have an affected child, the trait is recessive and both parents are carriers. Sex-linked recessive traits such as haemophilia and colour blindness are carried on the X chromosome and appear more in males (XY).
+E: A carrier mother (XᴴXʰ) and normal father (XᴴY): half the sons may be haemophiliac.
+M: Square = male; circle = female; shaded = affected.
+M: Unaffected parents with an affected child → recessive.
+M: Sex-linked traits are more common in males.
+X: Symbol for a female in a pedigree? >> A circle
+X: Why is colour blindness more common in boys? >> Boys have one X, so one recessive allele shows
+X: Genotype of a carrier female for haemophilia? >> XᴴXʰ
+Q: Haemophilia is carried on the | X chromosome | Y chromosome | chromosome 21 | mitochondria
+@W 9
+C: A mutation is a change in the DNA of a gene or in chromosome number or structure. Gene mutation can produce a new allele, e.g. sickle-cell anaemia. Chromosome mutation: Down's syndrome has an extra chromosome 21. Mutations are caused by radiation (X-rays, UV), some chemicals and errors in copying. Most are harmful or neutral; some are useful and provide variation for evolution.
+E: Sickle-cell carriers (HbAHbS) are more resistant to malaria, which is why the allele is common in malaria areas.
+M: Mutation = change in DNA or chromosomes.
+M: Causes: radiation, chemicals, copying errors.
+M: Down's syndrome: extra chromosome 21.
+X: Name a gene mutation disease. >> Sickle-cell anaemia
+X: Name one cause of mutation. >> Radiation or certain chemicals
+X: How many chromosomes in a Down's syndrome cell? >> 47
+Q: Mutations provide | new variation | energy | food | hormones
+@W 10
+C: Evolution is the gradual change of species over many generations. Darwin's natural selection: organisms vary, more are born than survive, those best adapted survive and reproduce, passing on useful alleles. Evidence: fossils, comparative anatomy (homologous structures), and modern examples such as antibiotic-resistant bacteria and insecticide-resistant mosquitoes.
+E: When an antibiotic is used wrongly, resistant bacteria survive and multiply.
+M: Variation + competition + survival of the fittest.
+M: Survivors pass on useful alleles.
+M: Evidence: fossils and homologous structures.
+X: Who proposed natural selection? >> Charles Darwin
+X: Give a modern example of natural selection. >> Antibiotic resistance in bacteria
+X: What are fossils? >> Preserved remains or traces of ancient organisms
+Q: Natural selection acts on | variation | identical organisms | non-living things | rocks
+@W 11
+C: Applied genetics uses inheritance to benefit people. Selective breeding chooses parents with desired traits (high-yield maize, disease-resistant cassava). Genetic engineering transfers a gene to another organism, e.g. the human insulin gene into bacteria. Genetic counselling advises families about inherited diseases such as sickle-cell before marriage.
+E: IRAD in Cameroon develops improved crop varieties by selective breeding.
+M: Selective breeding chooses the best parents.
+M: Genetic engineering transfers genes.
+M: Genetic counselling helps couples plan.
+X: Name a product made by genetically engineered bacteria. >> Human insulin
+X: What is selective breeding? >> Choosing parents with useful traits to breed
+X: Why is a sickle-cell test advised before marriage? >> To know the risk of children having the disease
+Q: Human insulin is now made by | genetically engineered bacteria | grinding pancreas only | plants only | fungi only
+@W 13
+C: Ecology fieldwork studies organisms in their habitat. Quadrats estimate the population and percentage cover of plants; transects show how distribution changes across a habitat; pitfall traps, sweep nets and pooters collect small animals. Capture–recapture estimates animal populations: N = (first catch × second catch) ÷ marked recaptured. Measure abiotic factors such as light, temperature and pH.
+E: 40 snails marked, 50 caught later of which 10 marked: N = 40 × 50 ÷ 10 = 200.
+M: Quadrats for plants; transects for change across an area.
+M: N = (n1 × n2) ÷ m.
+M: Measure abiotic factors as well.
+X: Estimate N: 30 marked, 40 caught, 6 marked. >> 200
+X: Which tool collects insects from grass? >> Sweep net
+X: What does a transect show? >> How organisms change along a line across a habitat
+Q: A quadrat is used to study | plant distribution | bird flight | soil depth only | rainfall
+@W 14
+C: Biology improves agriculture: soil fertility through manure, crop rotation and legumes that fix nitrogen; pest control by chemical, biological (natural predators) and cultural methods; irrigation; improved varieties; and animal husbandry with good feeding and disease control. Overuse of fertilisers can cause eutrophication of rivers.
+E: Planting groundnuts (a legume) adds nitrogen to the soil for the next maize crop.
+M: Legumes fix nitrogen.
+M: Biological control uses natural enemies.
+M: Excess fertiliser causes eutrophication.
+X: Why rotate crops? >> To keep soil fertile and break pest cycles
+X: Give an example of biological pest control. >> Using ladybirds to eat aphids
+X: What is eutrophication? >> Excess nutrients in water causing algal growth and oxygen loss
+Q: Nitrogen-fixing bacteria live in the root nodules of | legumes | maize | cassava | grass
+@W 15
+C: Microorganisms include bacteria, viruses, fungi and protoctists. Some cause disease: cholera and typhoid (bacteria, dirty water), HIV and measles (viruses), ringworm (fungus), malaria (Plasmodium, spread by Anopheles mosquitoes). Diseases spread by water, air, contact, vectors and body fluids. Immunity comes from white blood cells (phagocytes and antibodies) and vaccination.
+E: Vaccination with measles vaccine makes the body produce antibodies and memory cells.
+M: Malaria: Plasmodium carried by Anopheles mosquito.
+M: Antibiotics kill bacteria, not viruses.
+M: Vaccines give active immunity.
+X: What causes malaria? >> Plasmodium (a protoctist)
+X: Name a waterborne disease. >> Cholera or typhoid
+X: Do antibiotics cure viral infections? >> No
+Q: HIV is caused by a | virus | bacterium | fungus | worm
+@W 16
+C: Food spoils when microorganisms grow on it. Preservation removes conditions they need: drying and salting (remove water), smoking, refrigeration and freezing (low temperature), boiling, pasteurisation and canning (heat kills), and adding sugar, vinegar or chemical preservatives. Some microorganisms are useful in food: yeast for bread, bacteria for yoghurt.
+E: Fish is smoked and dried in Cameroon so bacteria cannot grow.
+M: Microbes need water, warmth and food.
+M: Drying, salting and cold stop their growth.
+M: Heat kills microbes.
+X: Why does salting preserve fish? >> It removes water by osmosis
+X: What is pasteurisation? >> Heating milk briefly to kill harmful bacteria
+X: Which microbe makes bread rise? >> Yeast
+Q: Refrigeration preserves food by | slowing microbial growth | killing all microbes | adding water | adding oxygen
+@W 17
+C: Human population growth raises demand for food, water, land and energy. Effects: deforestation, soil erosion, desertification, pollution of air and water, loss of biodiversity and climate change. Conservation methods: reforestation, national parks (e.g. Korup, Waza), sustainable farming, waste recycling and family planning.
+E: Clearing forest for farms causes soil erosion when rain washes the topsoil away.
+M: More people → more pressure on resources.
+M: Deforestation causes erosion and biodiversity loss.
+M: Conserve through reforestation and parks.
+X: Name a national park in Cameroon. >> Korup or Waza
+X: Give one effect of deforestation. >> Soil erosion or loss of habitats
+X: How does recycling help? >> It reduces waste and saves resources
+Q: Planting trees on cleared land is called | reforestation | deforestation | erosion | desertification
+@W 18
+C: Public health protects the community: safe drinking water, proper waste and sewage disposal, food hygiene, vaccination programmes, vector control (draining stagnant water, treated mosquito nets) and health education. Personal hygiene includes hand washing and clean food handling. Good public health reduces diseases such as cholera, malaria and typhoid.
+E: Sleeping under a treated mosquito net reduces malaria.
+M: Clean water and sanitation prevent waterborne disease.
+M: Control vectors to control disease.
+M: Vaccination protects communities.
+X: How can malaria be reduced? >> Treated nets and draining stagnant water
+X: Why wash hands before eating? >> To remove germs
+X: Name a disease prevented by clean water. >> Cholera
+Q: Draining stagnant water helps control | mosquitoes | cholera bacteria in food | measles | ringworm
+@W 19
+C: Food tests: starch + iodine solution → blue-black; reducing sugar + Benedict's solution, heated → brick-red precipitate; protein + Biuret (sodium hydroxide and copper sulphate) → violet; fat: emulsion test with ethanol then water → milky white, or translucent spot on paper. Record the test, observation and conclusion in a table.
+E: Glucose solution with Benedict's turns green, then orange, then brick-red on heating.
+M: Iodine: blue-black for starch.
+M: Benedict's: brick-red for reducing sugar.
+M: Biuret: violet for protein.
+X: Which test needs heating? >> Benedict's test
+X: Colour for protein with Biuret? >> Violet or purple
+X: Result of the emulsion test for fat? >> Milky white emulsion
+Q: Iodine solution turns blue-black with | starch | protein | fat | glucose
+@W 20
+C: Physiology practicals investigate life processes: enzyme activity at different temperatures or pH, osmosis in potato strips, photosynthesis rate with pondweed bubbles, transpiration with a potometer, and pulse rate after exercise. Control variables, repeat readings, calculate means and draw conclusions from results.
+E: Potato strips in strong salt solution get shorter as they lose water by osmosis.
+M: Change one variable; keep others constant.
+M: Repeat and take a mean.
+M: Conclude from the trend.
+X: What does a potometer measure? >> The rate of water uptake (transpiration)
+X: Why do potato strips in pure water get longer? >> They gain water by osmosis
+X: What happens to enzymes at very high temperature? >> They are denatured
+Q: In an experiment the factor you change is the | independent variable | dependent variable | control | constant
+@W 21
+C: Specimen practicals ask you to observe, draw and compare preserved or fresh specimens: flowers, fruits, seeds, insects, bones and leaves. Biological drawings use sharp pencil, clear single lines, no shading, large size, labels with ruled lines and a magnification (drawing size ÷ actual size). Comparisons are best set out in a table.
+E: A 6 cm drawing of a 2 cm seed has magnification × 3.
+M: Clear lines, no shading.
+M: Label with ruled lines.
+M: Magnification = drawing size ÷ actual size.
+X: Drawing 12 cm, actual 3 cm. Magnification? >> × 4
+X: Should biological drawings be shaded? >> No
+X: How are differences best shown? >> In a table
+Q: Labels in a biological drawing should be joined with | ruled lines | arrows of any shape | shading | colour
+@W 22
+C: Data handling: present results in tables with headings and units, plot line graphs for continuous data and bar charts for categories, choose sensible scales, and describe trends with figures. Calculate percentages, rates and means. Identify anomalous results and suggest improvements to the experiment.
+E: Rate of oxygen production: 30 bubbles in 5 minutes = 6 bubbles per minute.
+M: Units go in column headings.
+M: Describe trends using figures.
+M: Spot anomalies and explain them.
+X: 45 bubbles in 3 minutes. Rate? >> 15 per minute
+X: Which graph suits categories? >> A bar chart
+X: What is an anomalous result? >> A result that does not fit the pattern
+Q: Continuous data are best shown on a | line graph | pie chart | pictogram | table only
+@W 23
+C: The mock practical combines food tests, physiology experiments, specimen drawings and data questions under timed conditions. Read instructions, organise your bench, record observations immediately, and answer each part. Practise safe handling of chemicals and scalpels.
+E: Before starting, label test tubes so samples do not get mixed.
+M: Read all instructions first.
+M: Record results immediately.
+M: Work safely.
+X: Reagent for reducing sugar? >> Benedict's solution
+X: Why label test tubes? >> To avoid mixing samples
+X: Formula for magnification? >> Drawing size ÷ actual size
+Q: In a practical exam you should record observations | immediately | at the end | only if asked | from memory
+@W 25
+C: Genetics revision: DNA, genes and chromosomes; mitosis (growth, identical cells) and meiosis (gametes, halves chromosome number, variation); monohybrid crosses, sex determination (XX female, XY male), codominance (blood groups AB), sex linkage, and mutation. Practise drawing Punnett squares neatly.
+E: Blood group: IᴬIᴮ gives group AB because both alleles are expressed (codominance).
+M: Mitosis: identical cells; meiosis: gametes.
+M: XX female, XY male.
+M: Codominance: both alleles show.
+X: How many chromosomes in a human gamete? >> 23
+X: Which parent decides the sex of a child? >> The father
+X: Genotypes for blood group O? >> IᴼIᴼ (ii)
+Q: Meiosis produces | gametes | identical body cells | bones | enzymes
+@W 26
+C: Evolution and biotechnology revision: natural selection, evidence of evolution, adaptation, artificial selection; biotechnology uses organisms in industry: yeast (bread, alcohol), bacteria (yoghurt, insulin), fermenters, enzymes in washing powders, and biogas from organic waste.
+E: Biogas digesters turn animal dung into methane for cooking.
+M: Natural selection: survival of the best adapted.
+M: Yeast makes bread and alcohol.
+M: Biogas is mainly methane.
+X: Main gas in biogas? >> Methane
+X: Which microbe makes yoghurt? >> Bacteria (Lactobacillus)
+X: What is artificial selection? >> Humans choosing which organisms breed
+Q: Bread rises because yeast produces | carbon dioxide | oxygen | nitrogen | lactic acid
+@W 27
+C: Human reproduction revision: male and female systems, gametes, menstrual cycle (ovulation about day 14), fertilisation in the oviduct, implantation, placenta (exchange of food, oxygen, wastes), birth, and contraception methods. Sexually transmitted infections (HIV, gonorrhoea, syphilis) and their prevention.
+E: The placenta lets oxygen and glucose pass to the foetus but keeps the blood supplies separate.
+M: Fertilisation happens in the oviduct.
+M: Placenta exchanges materials.
+M: Condoms protect against STIs.
+X: Where are sperm made? >> In the testes
+X: About which day of the cycle is ovulation? >> Day 14
+X: Name one STI. >> HIV or gonorrhoea or syphilis
+Q: Fertilisation in humans normally occurs in the | oviduct | uterus | vagina | ovary
+@W 28
+C: Ecology and environment revision: food chains and webs, pyramids of numbers and biomass, energy flow (only about 10% passes to the next level), carbon and nitrogen cycles, population factors, pollution and conservation.
+E: Grass → grasshopper → lizard → hawk: energy is lost at each level as heat.
+M: Energy flows; nutrients cycle.
+M: About 10% of energy passes on.
+M: Decomposers recycle nutrients.
+X: Which organisms start food chains? >> Producers (green plants)
+X: How is carbon removed from the air? >> Photosynthesis
+X: Role of decomposers? >> Break down dead matter and release nutrients
+Q: The original source of energy in most food chains is | the sun | soil | water | animals
+@W 29
+C: Practical biology revision: food tests, enzyme and osmosis experiments, drawing and labelling, magnification, fair testing (variables), tables and graphs, and evaluating experiments. Know reagents, colour changes and safety precautions.
+E: A fair test of enzyme activity keeps volume, concentration and pH constant while temperature changes.
+M: Know each reagent and colour change.
+M: Control variables for a fair test.
+M: Label graphs with units.
+X: Variable measured in an experiment? >> The dependent variable
+X: Benedict's positive colour? >> Brick-red
+X: Why repeat experiments? >> To improve reliability
+Q: A fair test changes | only one variable | all variables | no variables | two variables
+@W 30
+C: Revision of this year's Terms 1–2 units: nutrition, respiration, transport, coordination, excretion, support, genetics problems, pedigrees, mutation, evolution, applied genetics, ecology fieldwork, agriculture, disease, food preservation, population and public health. Make one summary page per unit and practise past questions.
+E: Summary page: excretion – lungs (CO₂), kidneys (urea), skin (sweat).
+M: One summary page per unit.
+M: Practise past questions.
+M: Test yourself without notes.
+X: Organ that excretes urea? >> The kidney
+X: Hormone that raises blood glucose in emergencies? >> Adrenaline
+X: Vector of malaria? >> Female Anopheles mosquito
+Q: The best way to check what you know is to | test yourself without notes | reread notes only | skip topics | sleep less
+@W 31
+C: Paper 1 is objective questions across the whole syllabus. Read every option, eliminate wrong ones, watch for words like "not" and "except", and answer all questions. Keep about one minute per question.
+E: "Which is NOT a function of the skeleton?" Look for the one wrong function.
+M: Watch for NOT and EXCEPT.
+M: Eliminate wrong options.
+M: Answer every question.
+X: Which is not excreted by the kidney: urea, water, salts, carbon dioxide? >> Carbon dioxide
+X: Which blood vessel has the highest pressure? >> Artery (aorta)
+X: Which nutrient gives a violet Biuret test? >> Protein
+Q: In objective questions, the word NOT means you look for the | wrong statement | correct statement | longest option | first option
+@W 32
+C: Paper 2 (theory) needs clear, specific answers matched to the marks; use biological terms and labelled diagrams. Paper 3 (practical) tests observation, drawing, tests and data. Explain with "because"; describe with figures; compare with a table.
+E: "Explain why villi increase absorption (2 marks)": large surface area; thin walls and good blood supply.
+M: One point per mark.
+M: Use correct biological terms.
+M: Compare in a table.
+X: Explain why alveoli are thin (1 mark). >> For fast diffusion of gases
+X: How many points for a 3-mark question? >> Three
+X: What should a diagram have? >> Clear lines, labels and a title
+Q: A 4-mark question usually needs | four points | one word | a diagram only | no answer
+@W 33
+C: The mock examination is done under real conditions across all papers. It shows weak topics and practises timing. Plan time per question, read instructions, and leave time to check.
+E: 2-hour theory paper with 6 questions: about 18 minutes each plus 12 minutes checking.
+M: Timed, no notes.
+M: Plan time per question.
+M: Check at the end.
+X: 90 minutes, 5 questions, 10 minutes check. Minutes per question? >> 16
+X: Why sit a mock? >> To find weak topics and practise timing
+X: What process forms gametes? >> Meiosis
+Q: A mock exam should be done | under exam conditions | with notes open | in groups | without time limits
+@W 34
+C: After the mock, classify mistakes (unknown fact, misread question, poor explanation, timing). Re-learn weak topics, rewrite weak answers using the mark scheme, and keep an error log.
+E: Error: "Plants respire only at night." Correction: plants respire all the time.
+M: Classify mistakes.
+M: Rewrite weak answers.
+M: Keep an error log.
+X: Correct: "Veins carry blood away from the heart." >> Veins carry blood to the heart
+X: Correct: "Antibiotics kill viruses." >> Antibiotics kill bacteria, not viruses
+X: Correct: "Pepsin digests starch." >> Pepsin digests protein
+Q: Rewriting weak answers with a mark scheme helps you | learn what examiners want | waste time | memorise wrong answers | skip topics
+@W 35
+C: Final revision: review summary pages and error log, practise mixed questions, revise diagrams (heart, kidney, flower, eye), rest well and prepare equipment (pens, pencil, ruler, eraser). In the exam read carefully, answer what is asked and check.
+E: Practise labelling the heart: right atrium, right ventricle, left atrium, left ventricle, aorta, vena cava.
+M: Revise key diagrams.
+M: Answer what is asked.
+M: Rest before the exam.
+X: Which side of the heart has oxygenated blood? >> The left side
+X: Part of the eye that controls light entering? >> The iris
+X: Male part of a flower? >> The stamen
+Q: The pigment that traps light in leaves is | chlorophyll | haemoglobin | melanin | keratin
