@@ -1,0 +1,331 @@
+# Form 5 Physics
+@W 1
+C: Equations of uniformly accelerated motion: v = u + at, s = ut + ½at², v² = u² + 2as, s = ½(u + v)t. List the known quantities (s, u, v, a, t) and choose the equation without the unknown you do not need. Free fall near the earth has a = g ≈ 10 m/s². Projectiles: horizontal velocity stays constant while vertical motion has acceleration g.
+E: A car from rest accelerates at 2 m/s² for 5 s: v = 0 + 2 × 5 = 10 m/s; s = ½ × 2 × 25 = 25 m.
+M: v = u + at; s = ut + ½at².
+M: v² = u² + 2as.
+M: Free fall: a = g ≈ 10 m/s².
+X: u = 4 m/s, a = 3 m/s², t = 2 s. Find v. >> 10 m/s
+X: A stone falls from rest for 3 s (g = 10). Distance? >> 45 m
+X: u = 0, a = 5 m/s², s = 10 m. Find v. >> 10 m/s
+Q: For a body starting from rest, u equals | 0 | g | 1 | v
+@W 2
+C: Newton's laws: (1) a body stays at rest or in uniform motion unless a resultant force acts; (2) F = ma (resultant force = rate of change of momentum); (3) every action has an equal and opposite reaction. Momentum p = mv (kg m/s). In a collision with no external force, total momentum is conserved. Impulse = Ft = change in momentum.
+E: 2 kg at 3 m/s hits and sticks to a 1 kg ball at rest: 6 = 3v, v = 2 m/s.
+M: F = ma.
+M: Momentum = mv, conserved in collisions.
+M: Impulse Ft = change in momentum.
+X: Force to accelerate 5 kg at 4 m/s². >> 20 N
+X: Momentum of 1000 kg at 20 m/s. >> 20 000 kg m/s
+X: A 10 N force acts for 3 s. Impulse? >> 30 N s
+Q: The unit of momentum is | kg m/s | N/m | J/s | kg/m²
+@W 3
+C: Work done W = Fd (joules). Kinetic energy = ½mv²; gravitational potential energy = mgh. Energy is conserved: a falling object changes PE into KE. Power P = W/t = energy/time (watts). Efficiency = (useful output ÷ total input) × 100%.
+E: A 2 kg ball falls 5 m: PE lost = 2 × 10 × 5 = 100 J = KE gained, so v = 10 m/s.
+M: W = Fd.
+M: KE = ½mv²; PE = mgh.
+M: P = W/t.
+X: KE of 4 kg at 5 m/s. >> 50 J
+X: A 600 W motor runs for 10 s. Energy? >> 6000 J
+X: Output 300 J, input 400 J. Efficiency? >> 75%
+Q: The unit of power is the | watt | joule | newton | pascal
+@W 4
+C: Pressure = force ÷ area (Pa). In a liquid, p = ρgh, acting equally in all directions and increasing with depth. Atmospheric pressure is measured with a barometer; gas pressure with a manometer. Hydraulic machines transmit pressure: F1/A1 = F2/A2. Archimedes' principle: upthrust equals the weight of fluid displaced; a body floats when upthrust equals its weight.
+E: Water depth 10 m: p = 1000 × 10 × 10 = 100 000 Pa.
+M: p = F/A.
+M: Liquid pressure = ρgh.
+M: Upthrust = weight of fluid displaced.
+X: 200 N on 0.5 m². Pressure? >> 400 Pa
+X: Pressure 5 m deep in water (ρ = 1000, g = 10). >> 50 000 Pa
+X: Hydraulic: 10 N on 1 cm², output piston 50 cm². Output force? >> 500 N
+Q: Pressure in a liquid increases with | depth | area | volume of container | shape
+@W 5
+C: A body moving in a circle at constant speed is accelerating because its direction changes; the centripetal force F = mv²/r acts towards the centre. Gravity provides the centripetal force for satellites and the moon. Newton's law of gravitation: F = Gm1m2/r², so force falls with the square of distance. A geostationary satellite orbits once every 24 hours above the equator.
+E: 2 kg at 4 m/s on a 2 m radius: F = 2 × 16 ÷ 2 = 16 N.
+M: Centripetal force acts towards the centre.
+M: F = mv²/r.
+M: Gravitational force ∝ 1/r².
+X: 1 kg at 6 m/s on radius 3 m. Centripetal force? >> 12 N
+X: If distance doubles, gravitational force becomes? >> One quarter
+X: Period of a geostationary satellite? >> 24 hours
+Q: Centripetal force acts | towards the centre | away from the centre | along the tangent | upwards
+@W 6
+C: Mechanics practicals: simple pendulum (T = 2π√(l/g); plot T² against l to find g), principle of moments with a metre rule (clockwise = anticlockwise moments), Hooke's law (extension ∝ load up to the limit of proportionality), and density by displacement. Take repeat readings, time many oscillations, and avoid parallax.
+E: 20 oscillations in 40 s → T = 2 s.
+M: Time many oscillations and divide.
+M: Moments: F × perpendicular distance.
+M: Avoid parallax: read at eye level.
+X: 10 oscillations take 15 s. Period? >> 1.5 s
+X: 2 N at 30 cm balances a weight at 20 cm. Weight? >> 3 N
+X: Spring stretches 2 cm per newton. Extension for 5 N? >> 10 cm
+Q: In the pendulum experiment, the graph used to find g is | T² against l | T against m | l against m | T against g
+@W 7
+C: Heat energy Q = mcΔθ (c = specific heat capacity). Latent heat Q = mL is absorbed or released during a change of state without temperature change. Mixtures: heat lost by hot body = heat gained by cold body. Specific latent heat of fusion of ice ≈ 336 000 J/kg; of vaporisation of water ≈ 2 260 000 J/kg.
+E: 2 kg water heated 10 °C (c = 4200): Q = 2 × 4200 × 10 = 84 000 J.
+M: Q = mcΔθ.
+M: Q = mL during a change of state.
+M: Heat lost = heat gained.
+X: 0.5 kg water, ΔT = 20 °C (c = 4200). Q? >> 42 000 J
+X: Heat to melt 2 kg ice (L = 336 000 J/kg). >> 672 000 J
+X: Does temperature change while ice melts? >> No
+Q: Energy absorbed during a change of state is | latent heat | specific heat | work | power
+@W 8
+C: Boyle's law: pV = constant at constant temperature. Charles's law: V/T = constant at constant pressure. Pressure law: p/T = constant at constant volume. Temperatures must be in kelvin (T = θ + 273). Kinetic theory explains these: gas molecules move randomly and pressure comes from their collisions with the walls.
+E: p = 100 kPa, V = 2 L compressed to 1 L at constant T → p = 200 kPa.
+M: pV = constant.
+M: V/T and p/T constant.
+M: Use kelvin.
+X: 4 L at 1 atm compressed to 2 L. New pressure? >> 2 atm
+X: Convert −73 °C to kelvin. >> 200 K
+X: 300 K to 600 K at constant volume, p was 100 kPa. New p? >> 200 kPa
+Q: Absolute zero is | 0 K | 0 °C | 273 K | 100 K
+@W 9
+C: Wave equation v = fλ. Period T = 1/f. Transverse waves (light, water waves) vibrate at right angles to travel; longitudinal waves (sound) vibrate along the direction of travel. Waves reflect, refract (change speed and direction), diffract (spread through gaps) and interfere. Electromagnetic waves all travel at 3 × 10⁸ m/s in a vacuum.
+E: f = 50 Hz, λ = 2 m: v = 100 m/s.
+M: v = fλ.
+M: T = 1/f.
+M: EM waves travel at 3 × 10⁸ m/s.
+X: v = 340 m/s, f = 170 Hz. Find λ. >> 2 m
+X: f = 4 Hz. Period? >> 0.25 s
+X: Is sound transverse or longitudinal? >> Longitudinal
+Q: The speed of light in a vacuum is | 3 × 10⁸ m/s | 340 m/s | 3 × 10⁵ m/s | 1500 m/s
+@W 10
+C: Plane mirrors: angle of incidence = angle of reflection; image is virtual, upright, same size, as far behind. Refraction: n = sin i / sin r = real depth / apparent depth; critical angle sin c = 1/n, beyond which total internal reflection occurs (optical fibres, prisms). Lenses: 1/f = 1/u + 1/v (real-is-positive) and magnification m = v/u.
+E: Glass n = 1.5: sin c = 1/1.5 → c ≈ 42°.
+M: n = sin i / sin r.
+M: sin c = 1/n.
+M: 1/f = 1/u + 1/v; m = v/u.
+X: Real depth 12 cm, n = 1.5. Apparent depth? >> 8 cm
+X: Object 30 cm from a lens of f = 10 cm. Image distance? >> 15 cm
+X: u = 20 cm, v = 60 cm. Magnification? >> 3
+Q: Total internal reflection happens when the angle of incidence is | greater than the critical angle | less than the critical angle | zero | 90° only
+@W 11
+C: Sound is a longitudinal wave needing a medium; it travels faster in solids than in air (about 340 m/s in air). Echo: distance = speed × time ÷ 2. Pitch depends on frequency; loudness on amplitude; quality on overtones. Resonance occurs when a body is forced to vibrate at its natural frequency; in a closed tube the first resonance length is λ/4.
+E: Echo heard 2 s after a shout at a cliff: distance = 340 × 2 ÷ 2 = 340 m.
+M: Echo distance = vt/2.
+M: Pitch ↔ frequency; loudness ↔ amplitude.
+M: Closed tube first resonance: λ/4.
+X: Echo after 3 s, v = 330 m/s. Distance to wall? >> 495 m
+X: First resonance length 0.25 m. Wavelength? >> 1 m
+X: Can sound travel in a vacuum? >> No
+Q: The pitch of a note depends on its | frequency | amplitude | speed | medium only
+@W 13
+C: V = IR (Ohm's law). Series: R = R1 + R2; same current; voltages add. Parallel: 1/R = 1/R1 + 1/R2; same voltage; currents add. E.m.f. E = I(R + r) where r is internal resistance. Resistance R = ρl/A depends on length, area and material.
+E: 6 Ω and 3 Ω in parallel: 1/R = 1/6 + 1/3 = 1/2, R = 2 Ω.
+M: V = IR.
+M: Series add; parallel use reciprocals.
+M: E = I(R + r).
+X: 4 Ω and 6 Ω in series. Total? >> 10 Ω
+X: 12 V across 4 Ω. Current? >> 3 A
+X: Two 10 Ω in parallel. Total? >> 5 Ω
+Q: In a parallel circuit each branch has the same | voltage | current | resistance | charge
+@W 14
+C: Electrical power P = IV = I²R = V²/R. Energy E = Pt (joules) or in kilowatt-hours (kW × hours). Cost = units (kWh) × price per unit. Fuses protect circuits; choose a fuse rating slightly above the normal current. Earthing protects users from shocks.
+E: A 2 kW heater for 3 h uses 6 kWh; at 80 FCFA per kWh costs 480 FCFA.
+M: P = IV.
+M: kWh = kW × hours.
+M: Fuse rating just above normal current.
+X: 240 V, 5 A. Power? >> 1200 W
+X: 100 W bulb for 10 h. Energy in kWh? >> 1 kWh
+X: 2300 W kettle on 230 V. Suitable fuse: 3 A, 5 A or 13 A? >> 13 A
+Q: One kilowatt-hour is a unit of | energy | power | current | charge
+@W 15
+C: A current-carrying wire has a magnetic field (right-hand grip rule). A solenoid behaves like a bar magnet; with an iron core it is an electromagnet (bells, relays). A wire in a magnetic field feels a force (Fleming's left-hand rule), the basis of the motor. Moving a conductor in a field induces an e.m.f. (Faraday's law; Lenz's law gives direction), the basis of the generator.
+E: Increasing current, turns or adding an iron core makes an electromagnet stronger.
+M: Left-hand rule: motors.
+M: Right-hand rule: generators.
+M: Induced e.m.f. opposes the change (Lenz).
+X: Name a device using the motor effect. >> Electric motor or loudspeaker
+X: How do you increase the strength of an electromagnet? >> More turns, more current or an iron core
+X: What does a generator produce? >> Induced e.m.f. (electricity)
+Q: Fleming's left-hand rule applies to | motors | generators | transformers | batteries
+@W 16
+C: A transformer changes a.c. voltage: Vs/Vp = Ns/Np. Step-up has more secondary turns; step-down fewer. For an ideal transformer VpIp = VsIs. Power is transmitted at high voltage so the current is small and I²R power loss in cables is reduced. Transformers do not work with d.c.
+E: 240 V to 12 V with 1000 primary turns: Ns = 1000 × 12/240 = 50.
+M: Vs/Vp = Ns/Np.
+M: VpIp = VsIs (ideal).
+M: High voltage transmission reduces losses.
+X: Np = 200, Ns = 1000, Vp = 20 V. Vs? >> 100 V
+X: 240 V, 1 A primary; 12 V secondary. Is (ideal)? >> 20 A
+X: Why don't transformers work on d.c.? >> No changing magnetic field
+Q: A step-down transformer has | fewer secondary turns | more secondary turns | equal turns | no core
+@W 17
+C: A diode lets current pass one way only and is used in rectification (a.c. → d.c.). LDR resistance falls in bright light; thermistor resistance falls when hot; they are used as sensors in potential dividers. Transistors act as switches. Logic gates: AND (output 1 only if both inputs 1), OR (1 if any input 1), NOT (inverts), NAND and NOR.
+E: A street light uses an LDR: at night its resistance rises and switches the lamp on.
+M: Diode: one-way current.
+M: LDR resistance falls in light.
+M: AND, OR, NOT truth tables.
+X: Output of AND with inputs 1 and 0. >> 0
+X: Output of NOT with input 1. >> 0
+X: What converts a.c. to d.c.? >> A rectifier (diodes)
+Q: An OR gate gives output 1 when | at least one input is 1 | both inputs are 0 | only both are 1 | never
+@W 18
+C: Electricity practicals: verify Ohm's law by plotting V against I (gradient = R), find internal resistance, compare resistances in series and parallel, and measure resistivity with a wire of varying length. Connect ammeters in series and voltmeters in parallel; check zero errors; switch off between readings to avoid heating.
+E: V–I graph straight through the origin with gradient 5 → R = 5 Ω.
+M: Ammeter in series; voltmeter in parallel.
+M: Gradient of V–I graph = R.
+M: Switch off between readings.
+X: How is an ammeter connected? >> In series
+X: V = 6 V, I = 0.5 A. R? >> 12 Ω
+X: Why switch off between readings? >> To stop the wire heating
+Q: A voltmeter is connected | in parallel | in series | anywhere | to the battery only
+@W 19
+C: Radioactive nuclei emit alpha (helium nucleus, stopped by paper), beta (fast electron, stopped by aluminium) or gamma (EM wave, reduced by lead). Half-life is the time for half the nuclei to decay. Alpha decay: mass number −4, atomic number −2; beta decay: mass number same, atomic number +1. Uses: tracers, sterilising, cancer treatment, carbon dating; handle sources with tongs and store in lead.
+E: 80 g, half-life 5 days: after 15 days, 80 → 40 → 20 → 10 g.
+M: Alpha: −4 mass, −2 atomic number.
+M: Beta: atomic number +1.
+M: Half-life halves the activity.
+X: 64 g with half-life 2 h. Left after 6 h? >> 8 g
+X: Which radiation is stopped by paper? >> Alpha
+X: Uranium-238 (Z = 92) emits alpha. New Z? >> 90
+Q: The most penetrating radiation is | gamma | alpha | beta | infrared
+@W 20
+C: Thermionic emission: heated metals emit electrons, used in cathode-ray tubes. Cathode rays are streams of electrons deflected by electric and magnetic fields. The photoelectric effect shows light behaves as particles (photons, E = hf). The atom has a small dense positive nucleus (Rutherford's alpha scattering) with electrons around it in energy levels.
+E: In the gold-foil experiment most alpha particles passed straight through, showing the atom is mostly empty space.
+M: Heated filament emits electrons.
+M: Cathode rays are electrons.
+M: Nucleus is small, dense and positive.
+X: What is thermionic emission? >> Emission of electrons from a hot metal
+X: Which experiment showed the nucleus? >> Rutherford's alpha scattering
+X: Charge of cathode rays? >> Negative
+Q: Most alpha particles in Rutherford's experiment | passed straight through | bounced back | stopped | turned to gamma
+@W 21
+C: Practical skills review: read instruments to the correct precision (metre rule 0.1 cm, vernier calipers 0.01 cm, micrometer 0.001 cm), avoid parallax, repeat readings, record in tables with units, identify random and systematic errors, and suggest improvements and precautions.
+E: A micrometer reading 2.35 mm with zero error +0.02 mm → corrected 2.33 mm.
+M: Know the precision of each instrument.
+M: Correct zero errors.
+M: State precautions.
+X: Precision of a metre rule? >> 0.1 cm (1 mm)
+X: What error comes from reading at an angle? >> Parallax error
+X: Reading 5.40 mm, zero error −0.03 mm. Correct reading? >> 5.43 mm
+Q: The most precise instrument for a wire's diameter is a | micrometer screw gauge | metre rule | tape measure | protractor
+@W 22
+C: Graph skills: label axes with quantity and unit, choose scales using more than half the grid, plot points accurately, draw a best-fit straight line or smooth curve, and find the gradient using a large triangle. The intercept and gradient often give physical constants.
+E: Gradient from (2, 4) to (10, 20): (20 − 4)/(10 − 2) = 2.
+M: Use more than half the grid.
+M: Best-fit line, not dot-to-dot.
+M: Large triangle for the gradient.
+X: Gradient from (0, 1) to (4, 9). >> 2
+X: What goes on the axis label? >> Quantity and unit
+X: Why use a large triangle? >> To reduce error in the gradient
+Q: A best-fit line should | pass close to most points | join every point | start at the corner | be curved always
+@W 23
+C: The mock practical combines a mechanics, optics or electricity experiment with data analysis under timed conditions. Read the instructions, set up carefully, take and record readings with units and precision, plot the graph, calculate the result and state precautions.
+E: Precaution in a lens experiment: ensure the object, lens and screen centres are in a straight line.
+M: Record readings with units.
+M: Plot and analyse a graph.
+M: State real precautions.
+X: Precaution when using a pendulum. >> Small angle of swing
+X: Why repeat readings? >> To reduce random errors
+X: Precaution with a voltmeter? >> Check zero error
+Q: Random errors are reduced by | repeating readings and averaging | using one reading | ignoring units | guessing
+@W 25
+C: Mechanics revision: scalars and vectors, equations of motion, graphs, Newton's laws, momentum, work, energy, power, moments and equilibrium, pressure, density and circular motion. Practise multi-step problems and always give units.
+E: Resultant of 3 N east and 4 N north = 5 N.
+M: Vectors have direction.
+M: Give units.
+M: Draw free-body diagrams.
+X: Density of 200 g with volume 50 cm³. >> 4 g/cm³
+X: Moment of 20 N at 0.5 m. >> 10 N m
+X: Resultant of 6 N and 8 N at right angles. >> 10 N
+Q: Which is a vector | velocity | speed | mass | energy
+@W 26
+C: Optics revision: reflection, refraction, critical angle and total internal reflection, lenses and ray diagrams, the eye (short and long sight correction), the camera and the electromagnetic spectrum (radio, microwave, infrared, visible, ultraviolet, X-ray, gamma).
+E: Short sight is corrected with a diverging (concave) lens.
+M: Short sight: diverging lens.
+M: Long sight: converging lens.
+M: Know the EM spectrum order.
+X: Lens to correct long sight? >> Converging (convex)
+X: Which EM wave is used in TV remotes? >> Infrared
+X: Which EM wave has the shortest wavelength? >> Gamma rays
+Q: A converging lens is also called a | convex lens | concave lens | plane lens | prism
+@W 27
+C: Electricity revision: charge, current (Q = It), potential difference, resistance, series and parallel circuits, e.m.f. and internal resistance, power, energy costs, house wiring and safety, and electrostatics (charging by friction and induction).
+E: 2 A for 30 s carries Q = 60 C.
+M: Q = It.
+M: P = IV.
+M: Live, neutral and earth wires.
+X: Charge from 0.5 A for 60 s. >> 30 C
+X: Which wire is the fuse connected to? >> The live wire
+X: Like charges do what? >> Repel
+Q: The earth wire is a safety wire that | carries fault current to the ground | supplies power | carries neutral current | has no purpose
+@W 28
+C: Electromagnetism revision: magnetic fields, electromagnets, motor effect and the d.c. motor, electromagnetic induction, a.c. generators, transformers and power transmission.
+E: A split-ring commutator keeps a d.c. motor turning in one direction.
+M: Commutator reverses current each half turn.
+M: Induced e.m.f. needs changing flux.
+M: Transformers need a.c.
+X: Part that reverses current in a d.c. motor? >> Split-ring commutator
+X: What does an a.c. generator use instead? >> Slip rings
+X: Vp = 240 V, Np = 480, Ns = 24. Vs? >> 12 V
+Q: Electromagnetic induction requires a | changing magnetic field | steady current | battery only | vacuum
+@W 29
+C: Atomic physics revision: structure of the atom, isotopes, radioactivity (α, β, γ), half-life, nuclear equations, fission and fusion, safety, thermionic emission and cathode rays.
+E: Isotopes of carbon: carbon-12 and carbon-14 have 6 protons but different neutrons.
+M: Isotopes: same protons, different neutrons.
+M: Fission splits heavy nuclei; fusion joins light ones.
+M: Half-life calculations.
+X: Neutrons in carbon-14 (Z = 6). >> 8
+X: Process powering the sun? >> Nuclear fusion
+X: Activity 400 counts/min, half-life 1 h. After 2 h? >> 100 counts/min
+Q: Isotopes have the same number of | protons | neutrons | nucleons | mass
+@W 30
+C: Revision of this year's Terms 1–2 units: motion problems, forces and momentum, energy and power, pressure, circular motion, heat, gas laws, waves, light, sound, circuits, electrical energy, electromagnetism, transformers, electronics, radioactivity and atomic physics. Keep a formula sheet and practise mixed problems.
+E: Formula sheet: v = u + at, F = ma, p = mv, P = IV, v = fλ, Q = mcΔθ.
+M: Keep a formula sheet.
+M: Units with every answer.
+M: Practise mixed problems.
+X: F = 30 N, m = 6 kg. a? >> 5 m/s²
+X: f = 500 Hz, λ = 0.68 m. v? >> 340 m/s
+X: P = 60 W, V = 12 V. I? >> 5 A
+Q: The SI unit of force is the | newton | joule | watt | pascal
+@W 31
+C: Paper 1 is objective questions. Use quick calculation, unit checks and elimination; answer every question; about one minute each. Check whether an answer is reasonable in size.
+E: A bus's speed cannot be 3000 m/s: eliminate unreasonable options.
+M: Check units and size.
+M: Eliminate options.
+M: Answer every question.
+X: Weight of 5 kg (g = 10). >> 50 N
+X: Unit of frequency? >> Hertz
+X: Period of 50 Hz a.c.? >> 0.02 s
+Q: The unit of resistance is the | ohm | volt | ampere | coulomb
+@W 32
+C: Paper 2 (theory) needs definitions, explanations and calculations with formula, substitution, answer and unit. Paper 3 (practical) needs accurate readings, tables, graphs and precautions. Diagrams must be labelled and drawn with a ruler.
+E: "Define momentum (1 mark)": the product of mass and velocity.
+M: Formula, substitution, answer, unit.
+M: Learn definitions exactly.
+M: Ruled, labelled diagrams.
+X: Define power. >> Rate of doing work (energy per unit time)
+X: Define half-life. >> Time for half the radioactive nuclei to decay
+X: Define pressure. >> Force per unit area
+Q: In calculations, marks are given for | formula, substitution, answer and unit | answer only | neat writing only | diagrams only
+@W 33
+C: The mock examination covers all papers under exam conditions. Plan time, answer all required parts, and check units and significant figures.
+E: 2½-hour paper with 5 questions: 27 minutes each plus 15 minutes to check.
+M: Timed conditions.
+M: Plan time per question.
+M: Check units.
+X: 135 minutes, 6 questions, 15 minutes check. Minutes per question? >> 20
+X: Why check significant figures? >> To match the accuracy of the data
+X: KE of 2 kg at 10 m/s. >> 100 J
+Q: A mock exam helps you | practise timing and find weak topics | avoid the GCE | memorise answers | skip revision
+@W 34
+C: After the mock, classify mistakes: wrong formula, unit errors, wrong conversions (cm to m, g to kg), weak definitions, poor graphs. Re-learn and redo the wrong questions and keep an error log.
+E: Error: used 50 g as 50 kg. Correction: 50 g = 0.05 kg.
+M: Convert units first.
+M: Redo wrong questions.
+M: Keep an error log.
+X: Convert 250 g to kg. >> 0.25 kg
+X: Convert 30 cm to m. >> 0.3 m
+X: Correct: "Weight is measured in kilograms." >> Weight is measured in newtons
+Q: Converting 2 km to metres gives | 2000 m | 200 m | 20 m | 0.002 m
+@W 35
+C: Final revision: formula sheet, definitions, key diagrams (ray diagrams, circuits, motor, transformer), error log and mixed past questions. Prepare calculator, ruler, pencil and protractor. In the exam: read carefully, show working, give units and check answers.
+E: Ray diagram checklist: ruled lines, arrows, principal axis, focal points marked.
+M: Learn definitions.
+M: Practise key diagrams.
+M: Show working and units.
+X: Unit of energy? >> Joule
+X: Unit of pressure? >> Pascal (N/m²)
+X: Formula linking speed, frequency and wavelength? >> v = fλ
+Q: The correct unit of acceleration is | m/s² | m/s | N | kg
