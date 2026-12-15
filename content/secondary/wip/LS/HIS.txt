@@ -1,0 +1,331 @@
+# Lower Sixth History
+@W 1
+C: Historiography of Africa is the study of how African history has been written. Early European writers claimed Africa had no history before colonial rule; African historians (K. O. Dike, J. Ki-Zerbo, Cheikh Anta Diop, B. A. Ogot) proved otherwise using varied sources: oral traditions, archaeology, linguistics, Arabic and European written records, art and ethnography. Each source has strengths and weaknesses that historians cross-check.
+E: Oral traditions of the Bamum and Nso preserve royal genealogies, but can be shaped to legitimise rulers.
+M: Africa has a long history before colonialism.
+M: Sources: oral, archaeological, linguistic, written.
+M: Cross-check sources for reliability.
+X: Name one African historian. >> K. O. Dike or Joseph Ki-Zerbo
+X: Give one weakness of oral tradition. >> It can change or be biased over time
+X: What does archaeology provide? >> Material evidence of past societies
+Q: The study of how history is written is | historiography | archaeology | ethnography | linguistics
+@W 2
+C: State formation in Africa came from many factors: trade (control of routes and markets), agriculture and population growth, iron technology, religion and ideology (divine kingship, Islam), military power and conquest, and able leadership. States ranged from centralised kingdoms and empires to decentralised (segmentary) societies governed by councils of elders and lineages.
+E: Control of the trans-Saharan trade helped Kanem-Bornu grow powerful around Lake Chad.
+M: Trade, agriculture and iron aided state formation.
+M: Religion legitimised rulers.
+M: Centralised vs segmentary societies.
+X: Give one factor in state formation. >> Trade or military power
+X: Define a segmentary society. >> A society without a central ruler, organised by lineages
+X: How did Islam aid state formation? >> It provided law, literacy and unity
+Q: Societies governed by elders and lineages without a king are | segmentary (acephalous) | empires | caliphates | kingdoms
+@W 3
+C: The Sokoto Caliphate grew from the jihad led by Usman dan Fodio from 1804 against the Hausa rulers, whom he accused of corruption and un-Islamic practices. It became one of Africa's largest states, divided into emirates under the Sultan (Caliph) at Sokoto and Gwandu, with Islamic law, scholarship and trade. It fell to British conquest in 1903.
+E: Usman dan Fodio's flag-bearers founded emirates, including Adamawa.
+M: Jihad began in 1804.
+M: Emirates under the Caliph at Sokoto.
+M: Conquered by Britain in 1903.
+X: Who led the Sokoto jihad? >> Usman dan Fodio
+X: Give one cause of the jihad. >> Corruption and un-Islamic practices of Hausa rulers
+X: When did the British conquer Sokoto? >> 1903
+Q: The Sokoto jihad began in | 1804 | 1884 | 1903 | 1750
+@W 4
+C: Modibo Adama received a flag from Usman dan Fodio (1806) and founded the Adamawa Emirate with its capital at Yola. Fulani lamidates such as Garoua, Ngaoundéré, Rey Bouba, Maroua and Tibati spread Islam and Fulani rule over northern Cameroon, using cavalry warfare and tribute; some peoples (Kirdi) resisted in the hills. The emirate was later divided between Britain and Germany.
+E: Ngaoundéré became an important lamidate controlling trade routes on the Adamawa Plateau.
+M: Modibo Adama founded Adamawa.
+M: Capital at Yola.
+M: Lamidates spread across northern Cameroon.
+X: Capital of the Adamawa Emirate. >> Yola
+X: Name a lamidate in northern Cameroon. >> Garoua, Ngaoundéré or Rey Bouba
+X: Who resisted Fulani rule in the hills? >> The Kirdi (non-Muslim peoples)
+Q: The founder of the Adamawa Emirate was | Modibo Adama | Usman dan Fodio | Njoya | Rabih
+@W 5
+C: The Grassfields (Western Highlands) had centralised kingdoms (Fondoms) such as Bamum, Nso, Bafut, Kom, Mankon and Bali-Nyonga. Rulers (Fons, Mfons) had sacred authority, supported by councils and regulatory societies (Kwifon, Ngumba). Economy: farming, crafts (bronze, carving, weaving) and trade in kola, palm oil and slaves. Bamum's King Njoya created a script and a palace school; Bali-Nyonga allied with the Germans against Mankon (1891).
+E: Kwifon acted as the executive and police arm of the Fon in Nso and Kom.
+M: Fons ruled with regulatory societies.
+M: Njoya of Bamum: script and innovation.
+M: Bali allied with the Germans.
+X: Name the regulatory society in many Grassfields kingdoms. >> Kwifon
+X: Which kingdom allied with Zintgraff? >> Bali-Nyonga
+X: Name a Grassfields craft. >> Bronze casting, wood carving or weaving
+Q: King Njoya is known for creating a | script | railway | constitution | currency
+@W 6
+C: Coastal Cameroon societies (Duala, Bakweri, Isubu, Batanga) traded with Europeans from the 15th century. The Duala became middlemen between inland producers and European ships, controlling trade in slaves, then ivory and palm oil. Kings Bell, Akwa and Deido signed trade treaties. Trade brought wealth, rivalry between chiefs, and missionaries (Baptists from 1841, Alfred Saker).
+E: Duala middlemen gave goods on credit ("trust") to inland traders in return for produce.
+M: Duala were middlemen.
+M: Trade shifted from slaves to palm oil.
+M: Missionaries followed traders.
+X: Name a Duala king of the 19th century. >> King Bell or King Akwa
+X: What did the coast export after the slave trade? >> Palm oil and ivory
+X: Who founded the Baptist mission at Bimbia and Victoria? >> Alfred Saker (with Joseph Merrick at Bimbia)
+Q: The Duala acted as | middlemen in trade | colonial governors | Fulani rulers | missionaries only
+@W 7
+C: The Atlantic slave trade began in the 15th century with the Portuguese and grew with plantation economies in the Americas (sugar, cotton, tobacco). Causes: labour demand in the Americas, profits, earlier existence of slavery in Africa, African rulers' and traders' participation, European ships and guns.
+E: The decline of Native American populations created demand for African labour on Caribbean plantations.
+M: Began with the Portuguese.
+M: Driven by plantation labour demand.
+M: African and European participants.
+X: Give one cause of the Atlantic slave trade. >> Demand for plantation labour in the Americas
+X: Which European nation started the trade? >> Portugal
+X: Name a crop grown by enslaved Africans. >> Sugar, cotton or tobacco
+Q: The Atlantic slave trade mainly supplied labour for | plantations in the Americas | European factories | African mines | Asian ports
+@W 8
+C: The trade was organised as a triangular trade: manufactured goods (guns, cloth, alcohol) from Europe to Africa; enslaved Africans across the Atlantic (the Middle Passage) to the Americas; plantation products back to Europe. African suppliers captured people through wars and raids; coastal middlemen sold them at forts and markets. Conditions on the Middle Passage were brutal.
+E: Bimbia and the Cameroon estuary were among the coastal points of the trade.
+M: Triangular trade.
+M: Middle Passage across the Atlantic.
+M: African and European middlemen.
+X: What was the Middle Passage? >> Voyage of enslaved Africans across the Atlantic
+X: What did Europe send to Africa? >> Guns, cloth, alcohol and manufactured goods
+X: Name a slave-trade site on the Cameroon coast. >> Bimbia
+Q: The second leg of the triangular trade carried | enslaved Africans to the Americas | sugar to Africa | guns to the Americas | cotton to Africa
+@W 9
+C: Impact on Africa: depopulation and loss of young workers, insecurity and wars, decline of crafts and agriculture, rise of some coastal states and middlemen, introduction of guns, and long-term underdevelopment. The diaspora spread African culture to the Americas. Historians debate the scale and long-term effects.
+E: Raiding for captives encouraged fortified villages and insecurity inland.
+M: Depopulation and insecurity.
+M: Economic damage and underdevelopment.
+M: Some states grew rich from trade.
+X: Give one economic effect. >> Decline of local industries
+X: Give one political effect. >> Wars and rise of slave-raiding states
+X: What is the African diaspora? >> Descendants of Africans living outside Africa
+Q: A major demographic effect of the slave trade was | depopulation | overpopulation | urbanisation | migration to Europe
+@W 10
+C: Abolition resulted from humanitarian and religious campaigns (Quakers, William Wilberforce, Thomas Clarkson, Olaudah Equiano), economic changes (industrial revolution, slave trade less profitable), slave revolts (Haiti 1791–1804) and Enlightenment ideas. Britain abolished the trade in 1807 and slavery in its colonies in 1833; the Royal Navy's West Africa Squadron intercepted slave ships.
+E: Freed captives were resettled in Freetown, Sierra Leone.
+M: Britain abolished the trade in 1807.
+M: Humanitarian and economic causes.
+M: Naval patrols enforced abolition.
+X: Name a British abolitionist. >> William Wilberforce
+X: Year slavery was abolished in British colonies. >> 1833
+X: Which revolt inspired abolition? >> Haitian Revolution
+Q: Britain abolished the slave trade in | 1807 | 1884 | 1833 | 1919
+@W 11
+C: Legitimate trade replaced the slave trade: palm oil, palm kernels, ivory, rubber and timber were exported for European industries. It brought new wealth to coastal traders, increased European interest and consular authority (consuls in the Bights of Benin and Biafra), and helped prepare the way for colonial rule.
+E: Palm oil was used in Europe for soap, candles and machine lubrication.
+M: Palm oil was the main product.
+M: Consuls increased European influence.
+M: Prepared the way for colonisation.
+X: Give one use of palm oil in Europe. >> Soap or lubricants
+X: Who benefited most on the coast? >> Middlemen traders
+X: How did legitimate trade lead to colonisation? >> It increased European commercial and political interest
+Q: Trade in produce after the slave trade was called | legitimate trade | triangular trade | silent trade | trans-Saharan trade
+@W 13
+C: Theories of imperialism: economic (need for raw materials, markets and investment: Hobson, Lenin), political (national prestige, balance of power), strategic (control of routes like the Suez Canal), social Darwinism and racism, humanitarian and missionary motives ("civilising mission"), and the role of men on the spot (explorers, traders). Technology (steamships, quinine, machine guns) made conquest possible.
+E: Lenin saw imperialism as "the highest stage of capitalism".
+M: Economic, political, strategic, social motives.
+M: Technology enabled conquest.
+M: Historians debate the main cause.
+X: Who wrote that imperialism was the highest stage of capitalism? >> Lenin
+X: How did quinine help imperialism? >> It protected Europeans from malaria
+X: Give a political motive. >> National prestige
+Q: The idea of a "civilising mission" was used to justify | imperialism | abolition | independence | trade unions
+@W 14
+C: The Berlin West Africa Conference (November 1884 – February 1885), called by Bismarck, set rules for claiming African territory: effective occupation and notification of other powers; free navigation of the Niger and Congo; recognition of the Congo Free State under Leopold II. No Africans were present. It accelerated the "Scramble for Africa".
+E: Germany notified its protectorate over Kamerun, signed in July 1884.
+M: Called by Bismarck, 1884–85.
+M: Effective occupation principle.
+M: No Africans attended.
+X: Who hosted the Berlin Conference? >> Otto von Bismarck
+X: What was "effective occupation"? >> Real control needed to claim territory
+X: Which rivers were declared free for navigation? >> Niger and Congo
+Q: The Berlin Conference took place in | 1884–1885 | 1914–1918 | 1807 | 1960
+@W 15
+C: Methods of conquest: treaties with local rulers (often misunderstood), military expeditions using superior weapons, divide-and-rule alliances with African rivals, chartered companies (Royal Niger Company), and economic pressure. Conquest was often violent and drawn out.
+E: The Maxim gun gave European forces a decisive advantage in battles.
+M: Treaties, force, alliances, companies.
+M: Divide and rule.
+M: Superior weapons.
+X: Name a chartered company. >> Royal Niger Company
+X: What is divide and rule? >> Using rivalries between Africans to conquer them
+X: Give one reason treaties were misunderstood. >> Language differences and different ideas of land ownership
+Q: The weapon that gave Europeans a decisive advantage was the | Maxim gun | spear | bow | sword
+@W 16
+C: African responses ranged from armed resistance (Samori Touré in West Africa, the Ashanti, Menelik II's victory at Adwa in 1896), to diplomacy and collaboration (some rulers allied with Europeans for advantage), to passive resistance and religious movements. Outcomes depended on military strength, unity, leadership and European resources.
+E: Ethiopia defeated Italy at Adwa (1896) and kept its independence.
+M: Resistance, collaboration, diplomacy.
+M: Adwa 1896: Ethiopian victory.
+M: Outcomes varied.
+X: Who led Ethiopia at Adwa? >> Menelik II
+X: Name a West African resistance leader. >> Samori Touré
+X: Why did some rulers collaborate? >> To gain advantage over rivals
+Q: The African state that defeated Italy in 1896 was | Ethiopia | Ghana | Nigeria | Kenya
+@W 17
+C: German Kamerun (1884–1916): administration under governors (von Soden, von Puttkamer, who moved the capital to Buea in 1901); expansion inland through expeditions (Zintgraff, Morgen); economic exploitation through plantations on Mount Cameroon, forced labour, taxes, roads, railways (Douala–Nkongsamba, Douala–Edéa) and the port of Douala. Mission schools and German education spread.
+E: Bakweri land was seized for plantations, and the people were moved to reserves.
+M: German rule 1884–1916.
+M: Plantations and forced labour.
+M: Railways and ports built.
+X: Governor who moved the capital to Buea. >> Jesko von Puttkamer
+X: Name a German railway in Cameroon. >> Douala–Nkongsamba (Northern line)
+X: Give one negative effect of German rule. >> Land seizure or forced labour
+Q: German rule in Cameroon ended in | 1916 | 1884 | 1922 | 1961
+@W 18
+C: Resistance in Kamerun: the Bakweri under Kuva Likenye (1891–1894), the Bulu revolt (1899–1901), the Mankon and Bafut against Zintgraff's expeditions, the Nso, Kom and Bangwa, and later the Duala protest against expropriation led by Rudolf Duala Manga Bell (hanged in 1914) and Martin-Paul Samba (executed 1914). Resistance failed due to German weapons and disunity, but inspired later nationalists.
+E: Duala Manga Bell petitioned the Reichstag against the seizure of Duala lands before he was hanged.
+M: Kuva Likenye led the Bakweri.
+M: Duala Manga Bell hanged in 1914.
+M: Resistance inspired nationalism.
+X: Leader of Bakweri resistance. >> Kuva Likenye
+X: Why did Duala Manga Bell protest? >> Against the seizure of Duala land
+X: Give one reason resistance failed. >> Superior German weapons
+Q: Martin-Paul Samba was executed by the Germans in | 1914 | 1884 | 1922 | 1955
+@W 19
+C: Britain governed British Cameroons by indirect rule, as part of Nigeria: through Native Authorities (chiefs and Fons) supervised by British officers, Native Treasuries and Native Courts. Southern Cameroons was neglected and administered from Lagos and Enugu, which caused grievances. In 1954 it gained a quasi-federal status with its own House of Assembly in Buea.
+E: Fons in the Bamenda area collected taxes and judged cases under British district officers.
+M: Indirect rule through Native Authorities.
+M: Administered as part of Nigeria.
+M: Southern Cameroons got its own assembly in 1954.
+X: Who developed indirect rule? >> Lord Lugard
+X: Give one grievance of Southern Cameroonians. >> Neglect by the Nigerian administration
+X: Year Southern Cameroons got a regional assembly. >> 1954
+Q: Indirect rule used | traditional rulers under British supervision | French officials | German governors | elected presidents
+@W 20
+C: France governed French Cameroun with direct rule, first aiming at assimilation (making Africans French citizens through education and culture), then association (cooperation while keeping differences). The indigénat code allowed punishment without trial; forced labour (prestation) built roads and railways. Only a few évolués gained rights. After the Brazzaville Conference (1944) reforms followed.
+E: The indigénat was abolished in 1946 after the Brazzaville Conference.
+M: Assimilation then association.
+M: Indigénat and forced labour.
+M: Brazzaville Conference 1944.
+X: What was the indigénat? >> A code allowing punishment of Africans without trial
+X: Who were the évolués? >> Africans educated in French culture
+X: What changed after the Brazzaville Conference? >> Reforms like ending forced labour and the indigénat
+Q: The French policy of making Africans culturally French was | assimilation | indirect rule | apartheid | paternalism
+@W 21
+C: After World War I, Britain and France governed their parts of Cameroon as League of Nations Class B mandates (1922), supervised by the Permanent Mandates Commission through annual reports and petitions. The mandate obliged them to promote the well-being of the people. In 1946 the territories became UN Trust Territories with a stronger duty to lead them to self-government or independence; UN visiting missions and petitions encouraged nationalism.
+E: UPC leaders sent petitions to the UN Trusteeship Council in New York.
+M: Class B mandates, 1922.
+M: Trusteeship, 1946.
+M: Duty to lead to self-government.
+X: Body that supervised mandates. >> Permanent Mandates Commission
+X: Class of Cameroon's mandate. >> Class B
+X: How could Cameroonians appeal to the UN? >> By petitions and visiting missions
+Q: The trusteeship system was supervised by the | UN Trusteeship Council | League Council | OAU | Commonwealth
+@W 22
+C: Colonial economies served European needs: export cash crops (cocoa, coffee, bananas, rubber, cotton), plantations (German plantations bought back by Germans in 1924–25, then taken over by the CDC in 1947), mining and timber. Infrastructure (ports, railways) linked producing areas to the coast. Taxes and forced labour pushed Africans into the cash economy. Effects: dependence on primary exports and uneven development.
+E: The Cameroon Development Corporation was created in 1947 to run the former German plantations.
+M: Economy served Europe.
+M: Cash crops and plantations.
+M: Dependence on primary exports.
+X: Year the CDC was formed. >> 1947
+X: Give one colonial cash crop. >> Cocoa, coffee or bananas
+X: Give one long-term economic effect. >> Dependence on primary exports
+Q: Colonial railways mainly linked | producing areas to ports | villages to villages | Africa to Asia | schools to churches
+@W 23
+C: Missions (Baptist, Basel, Catholic Pallottines and Mill Hill, American Presbyterian) spread Christianity and Western education. Mission schools produced clerks, teachers and later nationalist leaders. Effects included literacy, health care, new elites, but also erosion of some traditions and cultural conflict. Government schools increased after World War II; St Joseph's College Sasse (1939) became a leading secondary school.
+E: Many early Southern Cameroons politicians were educated at mission schools.
+M: Missions led early education.
+M: Education created new elites.
+M: Positive and negative cultural effects.
+X: Name a mission active in Cameroon. >> Basel Mission or Baptists
+X: Name an early secondary school in Southern Cameroons. >> St Joseph's College Sasse
+X: Give one negative effect of missions. >> Erosion of traditional culture
+Q: Mission education produced | an educated elite who later led nationalism | only farmers | colonial governors | no change
+@W 25
+C: African nationalism grew from colonial grievances (forced labour, land loss, racism), educated elites, Pan-Africanism (Manchester Congress 1945), World War II (African soldiers, Atlantic Charter), the UN Charter and the example of Asian independence (India 1947). Political parties, trade unions, newspapers and students' movements spread nationalist ideas.
+E: The Fifth Pan-African Congress in Manchester (1945) demanded independence.
+M: Grievances and elites.
+M: Pan-Africanism and WWII.
+M: Parties, unions, press.
+X: Where was the 1945 Pan-African Congress? >> Manchester
+X: Give one effect of WWII on nationalism. >> Ex-soldiers' awareness or Atlantic Charter ideals
+X: Which Asian independence inspired Africans? >> India (1947)
+Q: The Atlantic Charter (1941) promised | the right of peoples to choose their government | colonial expansion | slavery | apartheid
+@W 26
+C: Nationalism in British Cameroons: the Cameroons Youth League (1940; P. M. Kale, E. M. L. Endeley), the Cameroons National Federation, the KNC (1953, Endeley), the KNDP (1955, J. N. Foncha, for secession from Nigeria and reunification), the One Kamerun party (1957, Ndeh Ntumazah, linked to the UPC) and the CPNC (1960, Endeley and Mbile, for integration with Nigeria). The 1953 Eastern Region crisis led Southern Cameroons members to break with Nigerian politics.
+E: Foncha's KNDP won the 1959 elections, making him Premier of Southern Cameroons.
+M: CYL 1940.
+M: KNDP (Foncha) for reunification.
+M: CPNC (Endeley) for Nigeria.
+X: Founder of the KNDP. >> John Ngu Foncha
+X: Leader of One Kamerun. >> Ndeh Ntumazah
+X: Who won the 1959 Southern Cameroons election? >> KNDP (Foncha)
+Q: The party that favoured integration with Nigeria in 1960–61 was the | CPNC | KNDP | UPC | OK
+@W 27
+C: In French Cameroun the UPC (1948; Ruben Um Nyobè, Félix Moumié, Ernest Ouandié, Abel Kingué) demanded immediate independence and reunification and petitioned the UN. After the May 1955 riots it was banned and began an armed struggle (maquis) in the Sanaga-Maritime and Bamileke regions. France granted internal autonomy (1957, André-Marie Mbida, then Ahmadou Ahidjo from 1958) and independence on 1 January 1960. Um Nyobè was killed in 1958, Moumié poisoned in Geneva in 1960, and Ouandié executed in 1971.
+E: Ahidjo's Union Camerounaise government led French Cameroun to independence.
+M: UPC banned 1955.
+M: Independence 1 January 1960.
+M: Um Nyobè killed 1958.
+X: First Prime Minister of autonomous French Cameroun. >> André-Marie Mbida
+X: Where was Moumié poisoned? >> Geneva
+X: Give one UPC demand. >> Independence and reunification
+Q: Ruben Um Nyobè was killed in | 1958 | 1955 | 1960 | 1971
+@W 28
+C: The UN plebiscite of 11 February 1961 asked British Cameroons to choose independence by joining Nigeria or the Republic of Cameroon; full independence alone was not offered. Southern Cameroons voted 233,571 for Cameroon to 97,741 for Nigeria; Northern Cameroons voted 146,296 for Nigeria to 97,659. The Foumban Conference (July 1961) created a federation effective 1 October 1961.
+E: The exclusion of a third option (independence) is still debated by historians.
+M: 11 February 1961.
+M: South joined Cameroon; North joined Nigeria.
+M: Federation from 1 October 1961.
+X: What two options did the plebiscite offer? >> Join Nigeria or join the Republic of Cameroon
+X: Result in Northern Cameroons. >> Joined Nigeria
+X: Why is the plebiscite debated? >> Independence was not offered as a separate option
+Q: Southern Cameroons voted in 1961 to | join the Republic of Cameroon | join Nigeria | remain British | become independent alone
+@W 29
+C: Decolonisation in West Africa: Ghana (1957, Nkrumah's CPP, "positive action"), Guinea (1958, voted "No" in de Gaulle's referendum under Sékou Touré), Nigeria (1960, after constitutional conferences), and most French territories in 1960 after the loi-cadre (1956) and the French Community. Methods were mainly constitutional and peaceful.
+E: Guinea's "No" vote led France to withdraw abruptly in 1958.
+M: Ghana first, 1957.
+M: Guinea's 1958 "No".
+M: Most francophone states in 1960.
+X: Who led Guinea to independence? >> Sékou Touré
+X: Year of Nigeria's independence. >> 1960
+X: What was the loi-cadre? >> 1956 French reform giving colonies more self-government
+Q: The first sub-Saharan colony to gain independence was | Ghana | Nigeria | Guinea | Senegal
+@W 30
+C: Decolonisation in Southern Africa was slower and often violent because of white settler minorities: Zimbabwe (Ian Smith's UDI 1965, liberation war, independence 1980), Angola and Mozambique (wars against Portugal, independence 1975), Namibia (SWAPO, independence 1990) and South Africa (apartheid from 1948, ANC struggle, Mandela freed 1990, majority rule 1994).
+E: Nelson Mandela became South Africa's first black president in 1994.
+M: Settler minorities resisted.
+M: Armed struggles.
+M: South Africa majority rule 1994.
+X: Year of Zimbabwe's independence. >> 1980
+X: Liberation movement in Namibia. >> SWAPO
+X: Year apartheid policy began. >> 1948
+Q: Angola and Mozambique gained independence from Portugal in | 1975 | 1960 | 1980 | 1994
+@W 31
+C: Essay technique: analyse the question (command word, key terms, dates), plan an argument, write an introduction with a thesis, paragraphs that each make a point supported by evidence and analysis, and a conclusion with a judgement. Show awareness of different interpretations (historiography).
+E: "To what extent was the Berlin Conference responsible for the partition of Africa?" – weigh it against earlier factors and men on the spot.
+M: Thesis in the introduction.
+M: Point, evidence, analysis.
+M: Judgement and interpretations.
+X: What is a thesis? >> Your main argument
+X: Why mention historians' interpretations? >> To show depth and debate
+X: What does "to what extent" require? >> A balanced argument and judgement
+Q: A strong history essay includes | a clear argument with evidence and judgement | a list of dates | no conclusion | only narrative
+@W 32
+C: Source technique: identify provenance (author, date, purpose, audience), content and tone; assess reliability and usefulness; compare sources for agreement and disagreement; and use own knowledge to test claims.
+E: A 1955 French report on UPC "agitators" is useful for official attitudes but likely biased against the UPC.
+M: Provenance and purpose.
+M: Reliability and usefulness.
+M: Compare with own knowledge.
+X: What is provenance? >> The origin of a source: who, when, why
+X: Can a biased source be useful? >> Yes, for showing attitudes
+X: How do you test a source's claims? >> Compare with other sources and own knowledge
+Q: Asking who wrote a source and why examines its | provenance | content only | length | language only
+@W 33
+C: Mixed practice: timed essays and source questions across the year's topics (African states, slave trade, imperialism, colonial rule, nationalism, decolonisation). Mark answers using mark schemes and improve weak paragraphs.
+E: Practise one 45-minute essay and one source question each week.
+M: Timed practice.
+M: Mark schemes.
+M: Improve weak areas.
+X: Year of the Berlin Conference's end. >> 1885
+X: Year of the Cameroon plebiscite. >> 1961
+X: Year Britain abolished the slave trade. >> 1807
+Q: The Adwa victory was in | 1896 | 1884 | 1914 | 1957
+@W 34
+C: Error analysis of common mistakes: narrative without analysis, wrong dates, mixing British and French policies, ignoring the question's time limits, and conclusions without judgement. Keep an error log.
+E: Error: "France used indirect rule in Cameroun." Correction: France used direct rule and assimilation.
+M: Analyse, don't narrate.
+M: Check dates.
+M: Stay within the question's limits.
+X: Correct: "The Berlin Conference was in 1914." >> 1884–1885
+X: Correct: "Northern Cameroons joined the Republic of Cameroon." >> It joined Nigeria
+X: Correct: "Usman dan Fodio founded Adamawa." >> Modibo Adama founded Adamawa
+Q: The commonest weakness in history essays is | narrative without analysis | too much evaluation | using evidence | planning
+@W 35
+C: Year review: historiography, precolonial states in Cameroon and West Africa, the slave trade and abolition, imperialism and conquest, colonial rule in Cameroon, and nationalism and decolonisation. Build a timeline and key-people list; practise past papers.
+E: Timeline: 1804 jihad, 1807 abolition, 1884 annexation, 1922 mandate, 1946 trusteeship, 1960 independence, 1961 plebiscite.
+M: Timeline.
+M: Key people.
+M: Past papers.
+X: Who was Kamerun's German annexation treaty signed with? >> Duala kings Bell and Akwa
+X: Year of the UPC's founding. >> 1948
+X: Year of the Brazzaville Conference. >> 1944
+Q: The UPC was founded in | 1948 | 1955 | 1960 | 1940
