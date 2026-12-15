@@ -1,5 +1,7 @@
 package com.eliyschool.ui.screens
 
+import com.eliyschool.ui.components.CompactTopBar
+
 import android.content.Intent
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -46,7 +48,6 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
-import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -99,28 +100,31 @@ class StudyGroupActions(
 fun StudyGroupScreen(
     state: GroupsUiState,
     subjects: List<SubjectEntity>,
+    unread: Map<String, Int> = emptyMap(),
     messagesFor: (String) -> Flow<List<StudyGroupMessageEntity>>,
     actions: StudyGroupActions
 ) {
     LaunchedEffect(Unit) { actions.onRefresh() }
     val open = state.groups.find { it.id == state.openGroupId }
     if (open != null) {
+        androidx.activity.compose.BackHandler { actions.onClose() }
         GroupRoom(open, state, subjects, messagesFor(open.id), actions)
     } else {
-        GroupList(state, actions)
+        GroupList(state, unread, actions)
     }
 }
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-private fun GroupList(state: GroupsUiState, actions: StudyGroupActions) {
+private fun GroupList(state: GroupsUiState, unread: Map<String, Int>, actions: StudyGroupActions) {
     var showCreate by remember { mutableStateOf(false) }
     var showJoin by remember { mutableStateOf(false) }
 
     Scaffold(
+        contentWindowInsets = androidx.compose.foundation.layout.WindowInsets(0, 0, 0, 0),
         containerColor = MaterialTheme.colorScheme.background,
         topBar = {
-            TopAppBar(
+            CompactTopBar(
                 title = { Text("Study Hub") },
                 actions = {
                     IconButton(onClick = actions.onRefresh) { Icon(Icons.Rounded.Refresh, contentDescription = "Refresh") }
@@ -189,6 +193,18 @@ private fun GroupList(state: GroupsUiState, actions: StudyGroupActions) {
                                     color = MaterialTheme.colorScheme.onSurfaceVariant
                                 )
                             }
+                            val n = unread[g.id] ?: 0
+                            if (n > 0) {
+                                Text(
+                                    "$n new",
+                                    style = MaterialTheme.typography.labelMedium,
+                                    fontWeight = androidx.compose.ui.text.font.FontWeight.Bold,
+                                    color = androidx.compose.ui.graphics.Color.White,
+                                    modifier = Modifier
+                                        .background(androidx.compose.ui.graphics.Color(0xFFDC2626), androidx.compose.foundation.shape.RoundedCornerShape(50))
+                                        .padding(horizontal = 8.dp, vertical = 2.dp)
+                                )
+                            }
                         }
                     }
                 }
@@ -239,9 +255,10 @@ private fun GroupRoom(
     }
 
     Scaffold(
+        contentWindowInsets = androidx.compose.foundation.layout.WindowInsets(0, 0, 0, 0),
         containerColor = MaterialTheme.colorScheme.background,
         topBar = {
-            TopAppBar(
+            CompactTopBar(
                 title = { Text(group.name, maxLines = 1) },
                 navigationIcon = {
                     IconButton(onClick = actions.onClose) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, contentDescription = "Back") }

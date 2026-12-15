@@ -133,4 +133,7 @@ interface StudyGroupDao {
 
     @Query("DELETE FROM study_group_messages WHERE roomCode = :roomCode")
     suspend fun clearRoomMessages(roomCode: String)
+
+    @Query("SELECT * FROM study_group_messages WHERE roomCode = :roomCode AND id > :afterId AND senderId != 'me' ORDER BY id ASC")
+    suspend fun messagesFromOthersAfter(roomCode: String, afterId: Long): List<StudyGroupMessageEntity>
 }

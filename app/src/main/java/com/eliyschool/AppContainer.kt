@@ -9,7 +9,7 @@ import com.eliyschool.data.repository.CurriculumRepository
 import com.eliyschool.data.seed.CurriculumSeeder
 
 class AppContainer(context: Context) {
-    private val appContext: Context = context.applicationContext
+    val appContext: Context = context.applicationContext
     val database: AppDatabase = AppDatabase.getInstance(context)
     val prefsRepository: UserPreferencesRepository = UserPreferencesRepository(context)
     private val api = ApiClient()

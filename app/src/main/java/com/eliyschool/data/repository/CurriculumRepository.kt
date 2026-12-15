@@ -119,7 +119,7 @@ class CurriculumRepository(
 
     fun getEarnedBadges(): Flow<List<EarnedBadgeEntity>> = progressDao.getEarnedBadges()
 
-    suspend fun completeLesson(lesson: LessonEntity, practiceSolved: Boolean) {
+    suspend fun completeLesson(lesson: LessonEntity, practiceSolved: Boolean): Int {
         progressDao.upsertLessonProgress(
             LessonProgressEntity(
                 lessonId = lesson.id,
@@ -131,6 +131,7 @@ class CurriculumRepository(
         val bonus = if (practiceSolved) lesson.xpReward else (lesson.xpReward / 2)
         prefsRepo.awardXpAndUpdateStreak(bonus)
         evaluateBadges()
+        return bonus
     }
 
     suspend fun recordQuizAttempt(

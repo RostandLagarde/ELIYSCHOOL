@@ -1,82 +1,55 @@
 package com.eliyschool.ui.screens
 
 import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.core.*
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
-import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.PaddingValues
-import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
-import androidx.compose.material.icons.rounded.CheckCircle
-import androidx.compose.material.icons.rounded.ExpandLess
-import androidx.compose.material.icons.rounded.ExpandMore
-import androidx.compose.material.icons.rounded.CloudDone
-import androidx.compose.material.icons.rounded.CloudDownload
-import androidx.compose.material.icons.rounded.Lightbulb
-import androidx.compose.material.icons.rounded.PlayArrow
-import androidx.compose.material.icons.rounded.Quiz
-import androidx.compose.material.icons.rounded.Schedule
-import androidx.compose.material.icons.rounded.Timer
-import androidx.compose.material3.Button
-import androidx.compose.material3.ButtonDefaults
-import androidx.compose.material3.CircularProgressIndicator
-import androidx.compose.material3.ExperimentalMaterial3Api
-import androidx.compose.material3.Icon
-import androidx.compose.material3.IconButton
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
-import androidx.compose.material3.TextButton
-import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Surface
-import androidx.compose.material3.Text
-import androidx.compose.material3.TopAppBar
-import androidx.compose.material3.TopAppBarDefaults
-import androidx.compose.runtime.Composable
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableIntStateOf
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.setValue
+import androidx.compose.material.icons.rounded.*
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.draw.scale
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.eliyschool.data.local.ClassLevel
 import com.eliyschool.data.local.LessonEntity
 import com.eliyschool.data.local.LessonProgressEntity
 import com.eliyschool.data.local.QuizQuestionEntity
 import com.eliyschool.data.local.SubjectEntity
+import com.eliyschool.ui.components.CompactTopBar
+import com.eliyschool.ui.components.JuicyProgressBar
+import com.eliyschool.ui.components.LearnerAvatar
+import com.eliyschool.ui.components.PushButton
 import com.eliyschool.ui.components.VibrantCard
-import com.eliyschool.ui.components.subjectIconFor
+import com.eliyschool.ui.components.darker
 import com.eliyschool.ui.theme.LocalKamerColors
 import com.eliyschool.ui.viewmodel.DownloadStatus
 
-@OptIn(ExperimentalMaterial3Api::class)
+/** Horizontal offsets that make the lesson path snake left and right. */
+private val pathOffsets = listOf(0, 44, 70, 44, 0, -44, -70, -44)
+
 @Composable
 fun SubjectDetailScreen(
     subject: SubjectEntity,
     lessons: List<LessonEntity>,
     questions: List<QuizQuestionEntity>,
     progressMap: Map<String, LessonProgressEntity>,
+    avatarIndex: Int = 0,
     onBack: () -> Unit,
     onOpenLesson: (LessonEntity) -> Unit,
     onStartSubjectQuiz: () -> Unit,
@@ -87,290 +60,270 @@ fun SubjectDetailScreen(
     val accent = Color(subject.colorHex)
     val extra = LocalKamerColors.current
     val classDisplay = runCatching { ClassLevel.valueOf(subject.classLevel).displayName }.getOrDefault(subject.classLevel)
+    val done = lessons.count { progressMap[it.id]?.completed == true }
+    val currentIdx = lessons.indexOfFirst { progressMap[it.id]?.completed != true }
+    // Units of 12 lessons follow the three school terms (weeks 1-12, 13-24, 25-36).
+    val units = remember(lessons) { lessons.chunked(12) }
+    var showQuestions by remember { mutableStateOf(false) }
+    val listState = androidx.compose.foundation.lazy.rememberLazyListState()
 
-    Scaffold(
-        containerColor = MaterialTheme.colorScheme.background,
-        topBar = {
-            TopAppBar(
-                title = { Text(subject.name, maxLines = 1) },
-                navigationIcon = {
-                    IconButton(onClick = onBack, modifier = Modifier.testTag("subject_back_button")) {
-                        Icon(Icons.AutoMirrored.Rounded.ArrowBack, contentDescription = "Back")
-                    }
-                },
-                colors = TopAppBarDefaults.topAppBarColors(containerColor = MaterialTheme.colorScheme.background)
-            )
-        }
-    ) { innerPadding ->
-        Box(
-            modifier = Modifier
-                .fillMaxSize()
-                .padding(innerPadding),
-            contentAlignment = Alignment.TopCenter
-        ) {
+    Column(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) {
+        CompactTopBar(
+            title = { Text(subject.name, maxLines = 1, overflow = TextOverflow.Ellipsis) },
+            navigationIcon = {
+                IconButton(onClick = onBack, modifier = Modifier.testTag("subject_back_button")) {
+                    Icon(Icons.AutoMirrored.Rounded.ArrowBack, contentDescription = "Back", tint = MaterialTheme.colorScheme.onBackground)
+                }
+            }
+        )
+        Box(Modifier.fillMaxSize(), contentAlignment = Alignment.TopCenter) {
             LazyColumn(
-                modifier = Modifier
-                    .widthIn(max = 680.dp)
-                    .fillMaxSize(),
-                contentPadding = PaddingValues(16.dp),
-                verticalArrangement = Arrangement.spacedBy(14.dp)
+                state = listState,
+                modifier = Modifier.widthIn(max = 680.dp).fillMaxSize(),
+                contentPadding = PaddingValues(start = 14.dp, end = 14.dp, bottom = 16.dp),
+                verticalArrangement = Arrangement.spacedBy(10.dp)
             ) {
-                // Subject Hero Card
+                // Subject summary
                 item {
-                    Surface(
-                        shape = MaterialTheme.shapes.large,
-                        color = accent,
-                        modifier = Modifier.fillMaxWidth()
-                    ) {
-                        Column(
-                            modifier = Modifier
-                                .background(
-                                    Brush.linearGradient(
-                                        colors = listOf(accent, accent.copy(alpha = 0.78f))
-                                    )
-                                )
-                                .padding(20.dp),
-                            verticalArrangement = Arrangement.spacedBy(10.dp)
-                        ) {
-                            Row(
-                                verticalAlignment = Alignment.CenterVertically,
-                                horizontalArrangement = Arrangement.spacedBy(12.dp)
-                            ) {
-                                Box(
-                                    modifier = Modifier
-                                        .size(50.dp)
-                                        .clip(RoundedCornerShape(14.dp))
-                                        .background(Color.White.copy(alpha = 0.22f)),
-                                    contentAlignment = Alignment.Center
-                                ) {
-                                    Icon(
-                                        imageVector = subjectIconFor(subject.iconKey),
-                                        contentDescription = null,
-                                        tint = Color.White,
-                                        modifier = Modifier.size(28.dp)
-                                    )
-                                }
-                                Column {
-                                    Text(
-                                        text = "$classDisplay • ${subject.examFocus}",
-                                        style = MaterialTheme.typography.labelLarge,
-                                        color = Color.White.copy(alpha = 0.9f)
-                                    )
-                                    Text(
-                                        text = subject.name,
-                                        style = MaterialTheme.typography.headlineMedium,
-                                        color = Color.White
-                                    )
+                    Surface(shape = MaterialTheme.shapes.medium, color = MaterialTheme.colorScheme.surface, border = BorderStroke(1.dp, extra.cardBorder), modifier = Modifier.fillMaxWidth()) {
+                        Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                                SubjectIcon(subject, 40)
+                                Column(Modifier.weight(1f)) {
+                                    Text("$classDisplay · ${subject.examFocus}", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurface)
+                                    Text("$done of ${lessons.size} lessons done", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.onSurface)
                                 }
                             }
-                            Text(
-                                text = subject.description,
-                                style = MaterialTheme.typography.bodyMedium,
-                                color = Color.White.copy(alpha = 0.94f)
-                            )
-
-                            Row(
-                                modifier = Modifier.fillMaxWidth(),
-                                horizontalArrangement = Arrangement.spacedBy(10.dp)
-                            ) {
-                                Button(
+                            JuicyProgressBar(progress = if (lessons.isEmpty()) 0f else done.toFloat() / lessons.size, color = accent, modifier = Modifier.fillMaxWidth(), height = 10.dp)
+                            Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                                PushButton(
+                                    text = "Practice",
                                     onClick = onStartSubjectQuiz,
                                     enabled = questions.isNotEmpty(),
-                                    shape = RoundedCornerShape(12.dp),
-                                    colors = ButtonDefaults.buttonColors(
-                                        containerColor = Color.White,
-                                        contentColor = accent
-                                    ),
-                                    modifier = Modifier
-                                        .weight(1f)
-                                        .testTag("start_subject_quiz_button")
-                                ) {
-                                    Icon(Icons.Rounded.Quiz, contentDescription = null, modifier = Modifier.size(18.dp))
-                                    Spacer(Modifier.width(6.dp))
-                                    Text("Practice Quiz", fontWeight = FontWeight.Bold)
-                                }
-
-                                OutlinedButton(
+                                    color = accent.darker(0.1f),
+                                    icon = Icons.Rounded.Bolt,
+                                    height = 40.dp,
+                                    modifier = Modifier.weight(1f).testTag("start_subject_quiz_button")
+                                )
+                                PushButton(
+                                    text = "Timed mock",
                                     onClick = onStartTimedMock,
                                     enabled = questions.isNotEmpty(),
-                                    shape = RoundedCornerShape(12.dp),
-                                    colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.White),
-                                    border = androidx.compose.foundation.BorderStroke(1.5.dp, Color.White.copy(alpha = 0.85f)),
-                                    modifier = Modifier
-                                        .weight(1f)
-                                        .testTag("start_subject_mock_button")
-                                ) {
-                                    Icon(Icons.Rounded.Timer, contentDescription = null, modifier = Modifier.size(18.dp))
-                                    Spacer(Modifier.width(6.dp))
-                                    Text("Timed Mock", fontWeight = FontWeight.Bold)
-                                }
+                                    color = MaterialTheme.colorScheme.surfaceVariant,
+                                    contentColor = MaterialTheme.colorScheme.onSurface,
+                                    icon = Icons.Rounded.Timer,
+                                    height = 40.dp,
+                                    modifier = Modifier.weight(1f).testTag("start_subject_mock_button")
+                                )
                             }
                         }
                     }
                 }
 
-                // Must-memorise flashcard drill built from every lesson's key facts
+                // The lesson path, one unit per school term
+                units.forEachIndexed { u, unitLessons ->
+                    val first = u * 12
+                    val unitDone = unitLessons.count { progressMap[it.id]?.completed == true }
+                    item(key = "unit_$u") {
+                        Surface(
+                            shape = MaterialTheme.shapes.medium,
+                            color = if (u % 2 == 0) accent.darker(0.15f) else accent.darker(0.32f),
+                            modifier = Modifier.fillMaxWidth().padding(top = 6.dp)
+                        ) {
+                            Row(Modifier.padding(horizontal = 14.dp, vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
+                                Column(Modifier.weight(1f)) {
+                                    Text("UNIT ${u + 1} · TERM ${u + 1}", style = MaterialTheme.typography.labelSmall, fontWeight = FontWeight.ExtraBold, color = Color.White)
+                                    Text(
+                                        "Lessons ${first + 1}–${first + unitLessons.size}",
+                                        style = MaterialTheme.typography.titleSmall,
+                                        fontWeight = FontWeight.Bold,
+                                        color = Color.White
+                                    )
+                                }
+                                Text("$unitDone/${unitLessons.size}", style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.ExtraBold, color = Color.White)
+                                if (unitDone == unitLessons.size) {
+                                    Icon(Icons.Rounded.EmojiEvents, contentDescription = "Unit complete", tint = Color(0xFFFFD43B), modifier = Modifier.padding(start = 6.dp).size(22.dp))
+                                }
+                            }
+                        }
+                    }
+                    itemsIndexed(unitLessons, key = { _, l -> l.id }) { i, lesson ->
+                        val idx = first + i
+                        val completed = progressMap[lesson.id]?.completed == true
+                        PathNode(
+                            lesson = lesson,
+                            number = idx + 1,
+                            offset = pathOffsets[idx % pathOffsets.size],
+                            completed = completed,
+                            current = idx == currentIdx,
+                            perfect = progressMap[lesson.id]?.practiceSolved == true,
+                            accent = accent,
+                            avatarIndex = avatarIndex,
+                            onClick = { onOpenLesson(lesson) }
+                        )
+                    }
+                }
+
+                // Must-memorise flashcards built from every lesson's key facts
                 val memoriseFacts = lessons.flatMap { l -> l.memoriseList().map { l.title to it } }
                 if (memoriseFacts.isNotEmpty()) {
-                    item {
-                        MemoriseFlashcardDeck(facts = memoriseFacts, accent = accent)
-                    }
+                    item { MemoriseFlashcardDeck(facts = memoriseFacts, accent = accent) }
                 }
 
                 // Offline download status for this subject
                 item {
                     val offline = lessons.count { it.downloaded }
-                    VibrantCard(modifier = Modifier.fillMaxWidth()) {
-                        Row(
-                            verticalAlignment = Alignment.CenterVertically,
-                            horizontalArrangement = Arrangement.spacedBy(12.dp)
-                        ) {
+                    VibrantCard(modifier = Modifier.fillMaxWidth(), contentPadding = PaddingValues(12.dp)) {
+                        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                             Icon(
                                 if (offline == lessons.size && lessons.isNotEmpty()) Icons.Rounded.CloudDone else Icons.Rounded.CloudDownload,
                                 contentDescription = null,
-                                tint = accent
+                                tint = accent,
+                                modifier = Modifier.size(22.dp)
                             )
                             Column(modifier = Modifier.weight(1f)) {
+                                Text("$offline of ${lessons.size} lessons saved on this phone", style = MaterialTheme.typography.titleSmall, color = MaterialTheme.colorScheme.onSurface)
                                 Text(
-                                    text = "$offline of ${lessons.size} lessons saved on this phone",
-                                    style = MaterialTheme.typography.titleSmall,
-                                    color = MaterialTheme.colorScheme.onSurface
-                                )
-                                Text(
-                                    text = when (downloadStatus) {
+                                    when (downloadStatus) {
                                         DownloadStatus.LOADING -> "Downloading…"
                                         DownloadStatus.FAILED -> "Download failed. Check your internet connection."
                                         else -> "Lessons download when you open them. Save them all to study offline."
                                     },
                                     style = MaterialTheme.typography.bodySmall,
-                                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                                    color = MaterialTheme.colorScheme.onSurface
                                 )
                             }
                             if (downloadStatus == DownloadStatus.LOADING) {
-                                CircularProgressIndicator(modifier = Modifier.size(24.dp), strokeWidth = 2.dp)
+                                CircularProgressIndicator(modifier = Modifier.size(22.dp), strokeWidth = 2.dp)
                             } else if (offline < lessons.size) {
-                                TextButton(
-                                    onClick = onDownloadAll,
-                                    modifier = Modifier.testTag("download_subject_button")
-                                ) { Text("Save all") }
+                                TextButton(onClick = onDownloadAll, modifier = Modifier.testTag("download_subject_button")) { Text("Save all") }
                             }
                         }
                     }
                 }
 
-                // Lessons List Header
-                item {
-                    Text(
-                        text = "Lessons (${lessons.size})",
-                        style = MaterialTheme.typography.headlineSmall,
-                        color = MaterialTheme.colorScheme.onBackground
-                    )
-                }
-
-                itemsIndexed(lessons, key = { _, l -> l.id }) { idx, lesson ->
-                    val completed = progressMap[lesson.id]?.completed == true
-                    VibrantCard(
-                        onClick = { onOpenLesson(lesson) },
-                        borderColor = if (completed) extra.emeraldAccent.copy(alpha = 0.55f) else extra.cardBorder,
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .testTag("lesson_card_${lesson.id}")
-                    ) {
-                        Row(
-                            modifier = Modifier.fillMaxWidth(),
-                            verticalAlignment = Alignment.CenterVertically,
-                            horizontalArrangement = Arrangement.spacedBy(12.dp)
-                        ) {
-                            Box(
-                                modifier = Modifier
-                                    .size(42.dp)
-                                    .clip(CircleShape)
-                                    .background(
-                                        if (completed) extra.emeraldAccent.copy(alpha = 0.16f)
-                                        else accent.copy(alpha = 0.14f)
-                                    ),
-                                contentAlignment = Alignment.Center
-                            ) {
-                                if (completed) {
-                                    Icon(
-                                        Icons.Rounded.CheckCircle,
-                                        contentDescription = "Completed",
-                                        tint = extra.emeraldAccent
-                                    )
-                                } else {
-                                    Text(
-                                        text = "${idx + 1}",
-                                        style = MaterialTheme.typography.titleMedium,
-                                        color = accent
-                                    )
-                                }
-                            }
-
-                            Column(
-                                modifier = Modifier.weight(1f),
-                                verticalArrangement = Arrangement.spacedBy(4.dp)
-                            ) {
-                                Text(
-                                    text = lesson.title,
-                                    style = MaterialTheme.typography.titleMedium,
-                                    color = MaterialTheme.colorScheme.onSurface
-                                )
-                                Row(
-                                    verticalAlignment = Alignment.CenterVertically,
-                                    horizontalArrangement = Arrangement.spacedBy(10.dp)
-                                ) {
-                                    Row(
-                                        verticalAlignment = Alignment.CenterVertically,
-                                        horizontalArrangement = Arrangement.spacedBy(4.dp)
-                                    ) {
-                                        Icon(
-                                            Icons.Rounded.Schedule,
-                                            contentDescription = null,
-                                            modifier = Modifier.size(14.dp),
-                                            tint = MaterialTheme.colorScheme.onSurfaceVariant
-                                        )
-                                        Text(
-                                            text = "${lesson.durationMinutes} min",
-                                            style = MaterialTheme.typography.labelSmall,
-                                            color = MaterialTheme.colorScheme.onSurfaceVariant
-                                        )
-                                    }
-                                    Text(
-                                        text = "+${lesson.xpReward} XP",
-                                        style = MaterialTheme.typography.labelSmall,
-                                        color = extra.goldAccent,
-                                        fontWeight = FontWeight.Bold
-                                    )
-                                }
-                            }
-
-                            Icon(
-                                Icons.Rounded.PlayArrow,
-                                contentDescription = "Start lesson",
-                                tint = accent
-                            )
-                        }
-                    }
-                }
-
-                // Past Questions & Worked Solutions Section
+                // Past questions with worked solutions (folded to keep the page short)
                 if (questions.isNotEmpty()) {
                     item {
-                        Spacer(Modifier.height(4.dp))
-                        Text(
-                            text = "Questions & Step-by-Step Solutions (${questions.size})",
-                            style = MaterialTheme.typography.headlineSmall,
-                            color = MaterialTheme.colorScheme.onBackground
-                        )
+                        Row(
+                            Modifier
+                                .fillMaxWidth()
+                                .clip(MaterialTheme.shapes.small)
+                                .clickable { showQuestions = !showQuestions }
+                                .padding(vertical = 8.dp, horizontal = 4.dp),
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            Text(
+                                "Questions with step-by-step solutions (${questions.size})",
+                                style = MaterialTheme.typography.titleSmall,
+                                fontWeight = FontWeight.Bold,
+                                color = MaterialTheme.colorScheme.onBackground,
+                                modifier = Modifier.weight(1f)
+                            )
+                            Icon(if (showQuestions) Icons.Rounded.ExpandLess else Icons.Rounded.ExpandMore, contentDescription = null, tint = MaterialTheme.colorScheme.onBackground)
+                        }
                     }
-
-                    itemsIndexed(questions, key = { _, q -> q.id }) { idx, q ->
-                        PastQuestionExpandableCard(index = idx + 1, question = q, accent = accent)
+                    if (showQuestions) {
+                        itemsIndexed(questions, key = { _, q -> "q_" + q.id }) { idx, q ->
+                            PastQuestionExpandableCard(index = idx + 1, question = q, accent = accent)
+                        }
                     }
                 }
-
-                item { Spacer(Modifier.height(20.dp)) }
             }
+        }
+    }
+
+    // Open the path at the learner's next lesson
+    LaunchedEffect(lessons.size > 0) {
+        if (currentIdx > 3) {
+            val unitIdx = currentIdx / 12
+            // 1 summary item + for each earlier unit: header + its lessons
+            listState.scrollToItem(1 + unitIdx + currentIdx - 2)
+        }
+    }
+}
+
+/** One lesson on the path: a round button that snakes left/right, with its title underneath. */
+@Composable
+private fun PathNode(
+    lesson: LessonEntity,
+    number: Int,
+    offset: Int,
+    completed: Boolean,
+    current: Boolean,
+    perfect: Boolean,
+    accent: Color,
+    avatarIndex: Int,
+    onClick: () -> Unit
+) {
+    val extra = LocalKamerColors.current
+    val gold = Color(0xFFF5B301)
+    val face = when {
+        completed -> if (perfect) gold else accent
+        current -> accent
+        else -> MaterialTheme.colorScheme.surfaceVariant
+    }
+    val iconTint = if (completed || current) Color.White else MaterialTheme.colorScheme.onSurface
+    val pulse = rememberInfiniteTransition(label = "node")
+    val scale by pulse.animateFloat(1f, if (current) 1.07f else 1f, infiniteRepeatable(tween(850, easing = FastOutSlowInEasing), RepeatMode.Reverse), label = "s")
+
+    Column(
+        Modifier
+            .fillMaxWidth()
+            .padding(vertical = 2.dp),
+        horizontalAlignment = Alignment.CenterHorizontally
+    ) {
+        Column(Modifier.offset(x = offset.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+            if (current) {
+                Row(
+                    Modifier
+                        .clip(RoundedCornerShape(8.dp))
+                        .background(MaterialTheme.colorScheme.inverseSurface)
+                        .padding(horizontal = 8.dp, vertical = 3.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(4.dp)
+                ) {
+                    LearnerAvatar(avatarIndex, size = 18.dp)
+                    Text("START", style = MaterialTheme.typography.labelSmall, fontWeight = FontWeight.ExtraBold, color = MaterialTheme.colorScheme.inverseOnSurface)
+                }
+                Spacer(Modifier.height(4.dp))
+            }
+            Box(
+                Modifier
+                    .scale(scale)
+                    .size(width = 58.dp, height = 54.dp)
+                    .clickable(onClick = onClick)
+                    .testTag("lesson_card_${lesson.id}"),
+                contentAlignment = Alignment.TopCenter
+            ) {
+                // 3D lip under the round button
+                Box(Modifier.size(width = 58.dp, height = 50.dp).align(Alignment.BottomCenter).clip(CircleShape).background(face.darker(0.25f)))
+                Box(
+                    Modifier
+                        .size(width = 58.dp, height = 50.dp)
+                        .clip(CircleShape)
+                        .background(face)
+                        .then(if (current) Modifier.border(3.dp, accent.copy(alpha = 0.35f), CircleShape) else Modifier),
+                    contentAlignment = Alignment.Center
+                ) {
+                    when {
+                        completed && perfect -> Icon(Icons.Rounded.Star, contentDescription = "Done with a perfect quick check", tint = Color.White, modifier = Modifier.size(26.dp))
+                        completed -> Icon(Icons.Rounded.Check, contentDescription = "Done", tint = Color.White, modifier = Modifier.size(26.dp))
+                        current -> Icon(Icons.Rounded.PlayArrow, contentDescription = "Start", tint = iconTint, modifier = Modifier.size(28.dp))
+                        else -> Text("$number", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.ExtraBold, color = iconTint)
+                    }
+                }
+            }
+            Text(
+                lesson.title,
+                style = MaterialTheme.typography.labelMedium,
+                fontWeight = if (current) FontWeight.ExtraBold else FontWeight.SemiBold,
+                color = MaterialTheme.colorScheme.onBackground,
+                textAlign = TextAlign.Center,
+                maxLines = 2,
+                overflow = TextOverflow.Ellipsis,
+                modifier = Modifier.widthIn(max = 170.dp).padding(top = 3.dp)
+            )
         }
     }
 }

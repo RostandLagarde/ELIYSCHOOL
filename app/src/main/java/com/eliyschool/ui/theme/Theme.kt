@@ -44,15 +44,15 @@ private val KamerMilkyLightColorScheme = lightColorScheme(
     primary = ElectricCobalt,
     onPrimary = Color.White,
     primaryContainer = CobaltTint,
-    onPrimaryContainer = Color(0xFF0F2167),
+    onPrimaryContainer = Color(0xFF081650),
     secondary = CameroonEmerald,
     onSecondary = Color.White,
     secondaryContainer = EmeraldTint,
-    onSecondaryContainer = Color(0xFF043827),
+    onSecondaryContainer = Color(0xFF02261A),
     tertiary = SunnyAmber,
     onTertiary = Color.White,
     tertiaryContainer = AmberTint,
-    onTertiaryContainer = Color(0xFF472502),
+    onTertiaryContainer = Color(0xFF2E1800),
     background = MilkyCanvas,
     onBackground = InkMidnight,
     surface = MilkyCard,
@@ -64,15 +64,15 @@ private val KamerMilkyLightColorScheme = lightColorScheme(
     error = CoralCrimson,
     onError = Color.White,
     errorContainer = CoralTint,
-    onErrorContainer = Color(0xFF5D071D)
+    onErrorContainer = Color(0xFF450415)
 )
 
 val KamerShapes = Shapes(
     extraSmall = RoundedCornerShape(8.dp),
-    small = RoundedCornerShape(12.dp),
-    medium = RoundedCornerShape(18.dp),
-    large = RoundedCornerShape(24.dp),
-    extraLarge = RoundedCornerShape(30.dp)
+    small = RoundedCornerShape(10.dp),
+    medium = RoundedCornerShape(14.dp),
+    large = RoundedCornerShape(18.dp),
+    extraLarge = RoundedCornerShape(24.dp)
 )
 
 @Immutable

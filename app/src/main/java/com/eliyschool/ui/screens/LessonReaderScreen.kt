@@ -1,5 +1,11 @@
 package com.eliyschool.ui.screens
 
+import com.eliyschool.ui.components.CompactTopBar
+
+import com.eliyschool.ui.components.PushButton
+import com.eliyschool.ui.sound.LocalSoundFx
+import com.eliyschool.ui.sound.Sfx
+
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
@@ -37,7 +43,6 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
-import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.material3.minimumInteractiveComponentSize
 import androidx.compose.runtime.Composable
@@ -67,14 +72,16 @@ fun LessonReaderScreen(
     var selectedPracticeIdx by remember { mutableStateOf<Int?>(null) }
     var markedCompleteNow by remember { mutableStateOf(false) }
     val extra = LocalKamerColors.current
+    val sound = LocalSoundFx.current
 
     val practiceSolved = selectedPracticeIdx == lesson.practiceCorrectIndex
     val completed = isAlreadyCompleted || markedCompleteNow
 
     Scaffold(
+        contentWindowInsets = androidx.compose.foundation.layout.WindowInsets(0, 0, 0, 0),
         containerColor = MaterialTheme.colorScheme.background,
         topBar = {
-            TopAppBar(
+            CompactTopBar(
                 title = { Text(lesson.title, maxLines = 1) },
                 navigationIcon = {
                     IconButton(onClick = onBack, modifier = Modifier.testTag("lesson_back_button")) {
@@ -344,7 +351,10 @@ fun LessonReaderScreen(
                                     modifier = Modifier
                                         .fillMaxWidth()
                                         .minimumInteractiveComponentSize()
-                                        .clickable { selectedPracticeIdx = idx }
+                                        .clickable {
+                                            if (selectedPracticeIdx == null) sound?.play(if (isCorrect) Sfx.CORRECT else Sfx.WRONG)
+                                            selectedPracticeIdx = idx
+                                        }
                                         .testTag("lesson_practice_opt_$idx")
                                 ) {
                                     Row(
@@ -395,36 +405,23 @@ fun LessonReaderScreen(
 
                 // Complete Lesson CTA
                 item {
-                    Button(
+                    PushButton(
+                        text = if (completed) "Done · back to the path" else "Complete lesson  +${lesson.xpReward} XP",
                         onClick = {
-                            if (!markedCompleteNow) {
+                            if (!completed) {
                                 markedCompleteNow = true
                                 onCompleteLesson(practiceSolved)
                             } else {
                                 onBack()
                             }
                         },
-                        shape = RoundedCornerShape(16.dp),
-                        colors = ButtonDefaults.buttonColors(
-                            containerColor = if (completed) extra.emeraldAccent else MaterialTheme.colorScheme.primary,
-                            contentColor = MaterialTheme.colorScheme.onPrimary
-                        ),
+                        color = if (completed) extra.emeraldAccent else MaterialTheme.colorScheme.primary,
+                        icon = if (completed) Icons.Rounded.CheckCircle else Icons.Rounded.Star,
+                        clickSound = false,
                         modifier = Modifier
                             .fillMaxWidth()
-                            .height(54.dp)
                             .testTag("complete_lesson_button")
-                    ) {
-                        Icon(
-                            imageVector = if (completed) Icons.Rounded.CheckCircle else Icons.Rounded.Star,
-                            contentDescription = null
-                        )
-                        Spacer(Modifier.width(8.dp))
-                        Text(
-                            text = if (completed) "Lesson Completed! Tap to Return" else "Mark Complete (+${lesson.xpReward} XP)",
-                            style = MaterialTheme.typography.titleMedium,
-                            fontWeight = FontWeight.Bold
-                        )
-                    }
+                    )
                     Spacer(Modifier.height(16.dp))
                 }
             }
