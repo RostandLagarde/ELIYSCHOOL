@@ -1,0 +1,331 @@
+# Lower Sixth Economics
+@W 1
+C: Economics studies how society allocates scarce resources to satisfy unlimited wants. Microeconomics looks at individual markets, firms and consumers; macroeconomics at the whole economy (growth, inflation, unemployment). Positive statements are factual and testable; normative statements are value judgements. Economists use models with simplifying assumptions (ceteris paribus).
+E: "Raising fuel prices reduces car use" is positive; "fuel should be cheaper" is normative.
+M: Scarcity is the basic economic problem.
+M: Positive vs normative.
+M: Ceteris paribus: other things equal.
+X: Is "unemployment is 7%" positive or normative? >> Positive
+X: Define microeconomics. >> Study of individual markets, consumers and firms
+X: What does ceteris paribus mean? >> All other things being equal
+Q: A value judgement is a | normative statement | positive statement | model | fact
+@W 2
+C: Scarcity forces choice, and every choice has an opportunity cost: the next best alternative forgone. The production possibility frontier (PPF) shows maximum combinations of two goods with given resources and technology. Points inside show unemployment or inefficiency; outward shifts show economic growth. A concave PPF shows increasing opportunity cost.
+E: Moving from 100 to 80 units of food to gain 20 units of clothing: opportunity cost of 20 clothing = 20 food.
+M: Opportunity cost = next best alternative.
+M: Inside PPF: unused resources.
+M: Outward shift: growth.
+X: What causes a PPF to shift outward? >> More resources or better technology
+X: What does a point outside the PPF show? >> Currently unattainable output
+X: Why is the PPF usually concave? >> Resources are not equally suited to all uses
+Q: A point inside the PPF shows | unemployed or inefficient resources | maximum efficiency | growth | impossible output
+@W 3
+C: Economic systems answer what, how and for whom to produce. Market economies use price signals and private ownership (efficiency, choice; but inequality and market failure). Planned economies use state decisions (equity; but inefficiency and shortages). Mixed economies combine both; most countries, including Cameroon, are mixed. Transition economies move from planned to market.
+E: In Cameroon private firms operate alongside state enterprises such as CAMWATER.
+M: Three basic questions.
+M: Market vs planned vs mixed.
+M: Price mechanism signals and rations.
+X: Who decides in a planned economy? >> The state
+X: Give one advantage of the market system. >> Efficiency or consumer choice
+X: Give one disadvantage of the market system. >> Inequality or market failure
+Q: Most economies today are | mixed economies | pure market economies | pure planned economies | barter economies
+@W 4
+C: Specialisation (division of labour) raises productivity by using skills, saving time and enabling machinery, but can bring monotony and dependency. Exchange requires money, which acts as a medium of exchange, unit of account, store of value and standard of deferred payment, overcoming the double coincidence of wants in barter.
+E: A garment factory where each worker does one task produces more shirts per day.
+M: Specialisation raises output.
+M: Money solves the double coincidence of wants.
+M: Four functions of money.
+X: Give one disadvantage of division of labour. >> Monotony or over-dependence
+X: Name the four functions of money. >> Medium of exchange, unit of account, store of value, standard of deferred payment
+X: What is barter? >> Direct exchange of goods without money
+Q: Money overcomes the problem of | double coincidence of wants | scarcity | inflation | taxation
+@W 5
+C: Factors of production: land (natural resources; reward rent), labour (human effort; wages), capital (man-made aids; interest) and enterprise (risk-taking organisation; profit). Factor mobility can be geographical or occupational. Productivity = output per unit of input.
+E: A cocoa farmer uses land, family labour, tools (capital) and takes risks (enterprise).
+M: Land, labour, capital, enterprise.
+M: Rewards: rent, wages, interest, profit.
+M: Productivity = output per input.
+X: Reward for capital. >> Interest
+X: Define occupational mobility. >> Ability to change jobs
+X: Output 600 units by 20 workers. Labour productivity? >> 30 units per worker
+Q: The reward for enterprise is | profit | rent | wages | interest
+@W 6
+C: Economic data: index numbers (base year = 100; index = value / base value × 100), percentage changes, real vs nominal values (adjusting for inflation), averages and weighted averages. Interpret tables and graphs carefully: units, time periods, trends and exceptions.
+E: Price 250 FCFA in 2025 and 275 FCFA in 2026: index 110 with 2025 = 100.
+M: Index = value / base × 100.
+M: Real = nominal adjusted for inflation.
+M: % change = change / original × 100.
+X: Index if price rises from 400 to 500 (base 400). >> 125
+X: Nominal wage up 10%, prices up 4%. Approximate real change? >> +6%
+X: % change from 80 to 60. >> −25%
+Q: The base year of an index has a value of | 100 | 0 | 1 | 1000
+@W 7
+C: Demand is the quantity consumers are willing and able to buy at each price. The law of demand: price and quantity demanded are inversely related (income and substitution effects). Movements along the curve are caused by price; shifts by income, prices of related goods (substitutes, complements), tastes, population and expectations. Normal vs inferior goods.
+E: A rise in the price of bread raises demand for plantain (a substitute).
+M: Price change: movement along.
+M: Other factors: shift.
+M: Inferior goods: demand falls as income rises.
+X: Effect on demand for petrol if car prices fall. >> Increases (complements)
+X: Define an inferior good. >> A good whose demand falls as income rises
+X: What causes a movement along the demand curve? >> A change in the good's own price
+Q: An increase in income shifts demand for a normal good | to the right | to the left | not at all | downward along the curve
+@W 8
+C: Supply is the quantity producers are willing and able to sell at each price; the supply curve usually slopes upwards (higher price covers higher marginal costs and gives more profit). Shifts are caused by costs of production, technology, taxes and subsidies, weather, number of firms and prices of related goods (joint and competitive supply).
+E: A subsidy to maize farmers shifts supply to the right.
+M: Supply slopes upward.
+M: Costs, technology, taxes shift supply.
+M: Indirect tax shifts supply left.
+X: Effect of a drought on cocoa supply. >> Shifts left
+X: Effect of better technology. >> Shifts supply right
+X: Give an example of joint supply. >> Beef and leather
+Q: An indirect tax on a good shifts its supply curve | to the left | to the right | not at all | vertically down
+@W 9
+C: Equilibrium is where demand equals supply; there is no tendency to change. Excess demand (shortage) pushes price up; excess supply (surplus) pushes price down. Analyse changes by shifting curves and comparing new equilibrium price and quantity. Price acts as a signal, incentive and rationing device.
+E: Higher demand for fuel during holidays raises the equilibrium price and quantity.
+M: Equilibrium: Qd = Qs.
+M: Shortage raises price; surplus lowers it.
+M: Price signals, incentivises and rations.
+X: Qd = 100 − 2P, Qs = 20 + 2P. Equilibrium price? >> 20
+X: Effect of supply falling and demand rising on price. >> Price rises
+X: What is excess supply? >> Surplus: quantity supplied exceeds quantity demanded
+Q: When quantity demanded exceeds quantity supplied there is a | shortage | surplus | equilibrium | tax
+@W 10
+C: Price elasticity of demand PED = %ΔQd / %ΔP (elastic if magnitude > 1). Determinants: substitutes, necessity, proportion of income, time, addiction. Total revenue rises with a price cut if demand is elastic. Income elasticity YED (normal > 0, inferior < 0, luxury > 1). Cross elasticity XED (substitutes > 0, complements < 0). Price elasticity of supply PES depends on time, spare capacity and stocks.
+E: Price up 10%, quantity down 5%: PED = −0.5 (inelastic); revenue rises.
+M: PED > 1 elastic.
+M: YED < 0 inferior.
+M: XED > 0 substitutes.
+X: %ΔQd = −30, %ΔP = 10. PED? >> −3 (elastic)
+X: Income up 10%, demand up 15%. YED? >> 1.5 (luxury)
+X: XED of −0.8 shows? >> Complements
+Q: If demand is price elastic, a price cut will | increase total revenue | decrease total revenue | leave revenue unchanged | reduce quantity
+@W 11
+C: Consumer surplus is the difference between what consumers are willing to pay and what they actually pay (area below demand, above price). Producer surplus is the difference between price received and the minimum price producers would accept (area above supply, below price). Total welfare is their sum; deadweight loss shows welfare lost by taxes or price controls.
+E: A tax creates a wedge between buyer and seller prices and a deadweight loss triangle.
+M: Consumer surplus: below demand, above price.
+M: Producer surplus: above supply, below price.
+M: Deadweight loss = lost welfare.
+X: Willing to pay 1000 FCFA, price 700. Consumer surplus? >> 300 FCFA
+X: What happens to consumer surplus when price rises? >> It falls
+X: Define deadweight loss. >> Loss of total welfare from a market distortion
+Q: Consumer surplus is the area | below demand and above price | above supply | below supply | above demand
+@W 13
+C: In the short run at least one factor is fixed. The law of diminishing marginal returns: adding more of a variable factor to a fixed factor eventually makes marginal product fall. Total product (TP), average product (AP = TP/L) and marginal product (MP = ΔTP/ΔL); MP cuts AP at its maximum.
+E: Adding workers to a fixed-size farm: MP rises at first, then falls.
+M: Short run: a fixed factor.
+M: Diminishing marginal returns.
+M: MP cuts AP at AP's maximum.
+X: TP rises from 50 to 60 when one worker is added. MP? >> 10
+X: TP = 120 with 4 workers. AP? >> 30
+X: What is fixed in the short run? >> At least one factor, e.g. capital
+Q: Diminishing returns occur when | marginal product falls | total product falls immediately | all factors vary | prices fall
+@W 14
+C: Short-run costs: fixed (FC), variable (VC), total (TC = FC + VC), average (AC, AFC, AVC) and marginal cost (MC = ΔTC/ΔQ). MC cuts AC and AVC at their minimum. Long run: all factors vary; long-run average cost (LRAC) falls with economies of scale (technical, purchasing, financial, managerial) and rises with diseconomies of scale. Minimum efficient scale is the lowest output at minimum LRAC.
+E: FC 1000, VC 2000 at Q = 100: AC = 30.
+M: TC = FC + VC.
+M: MC cuts AC at its minimum.
+M: Economies of scale lower LRAC.
+X: TC rises from 500 to 540 as Q rises by 1. MC? >> 40
+X: AFC when FC = 600 and Q = 30. >> 20
+X: Give one diseconomy of scale. >> Poor communication or coordination
+Q: Average fixed cost always | falls as output rises | rises as output rises | stays constant | equals MC
+@W 15
+C: Total revenue TR = P × Q; average revenue AR = TR/Q = P; marginal revenue MR = ΔTR/ΔQ. Profit = TR − TC. Normal profit is the minimum to keep the firm in the industry (included in costs); supernormal profit is above it. Profit maximisation at MC = MR (with MC rising). Other objectives: sales maximisation, revenue maximisation (MR = 0), survival and social goals.
+E: If MR = 50 and MC = 40, producing one more unit adds 10 to profit.
+M: Profit max: MC = MR.
+M: Revenue max: MR = 0.
+M: Normal profit is a cost.
+X: TR = 5000, TC = 4200. Profit? >> 800
+X: Where is total revenue maximised? >> Where MR = 0
+X: Define normal profit. >> Minimum profit to keep resources in the industry
+Q: Profit is maximised where | MC = MR | AC = AR | TR = 0 | MR = 0 always
+@W 16
+C: Perfect competition: many firms, homogeneous products, perfect information, free entry and exit, firms are price takers (AR = MR = P). Short run: supernormal profits or losses possible; long run: entry and exit bring normal profit at minimum AC. It is allocatively (P = MC) and productively (min AC) efficient in the long run.
+E: Small tomato sellers in a large market are close to price takers.
+M: Firms are price takers.
+M: Long run: normal profit.
+M: Allocative and productive efficiency.
+X: Shape of the demand curve facing a perfectly competitive firm. >> Horizontal (perfectly elastic)
+X: What removes supernormal profit in the long run? >> Entry of new firms
+X: Condition for allocative efficiency. >> P = MC
+Q: In perfect competition firms are | price takers | price makers | monopolists | oligopolists
+@W 17
+C: Monopoly: a single seller with barriers to entry (legal, economies of scale, control of resources, brand). The monopolist is a price maker facing the market demand curve (MR below AR). It maximises profit at MC = MR and can earn supernormal profit in the long run. Costs: higher prices, lower output, allocative inefficiency; possible benefits: economies of scale, investment in research. Price discrimination needs separate markets and different elasticities.
+E: ENEO supplies most electricity in Cameroon: a near-monopoly.
+M: Barriers to entry.
+M: MR below AR.
+M: Price discrimination conditions.
+X: Give one barrier to entry. >> Patents or economies of scale
+X: Why can monopolies keep supernormal profit? >> Barriers prevent entry
+X: Give one condition for price discrimination. >> Markets can be separated
+Q: A monopolist is a | price maker | price taker | perfect competitor | small firm
+@W 18
+C: Oligopoly: a few large interdependent firms, barriers to entry, differentiated or homogeneous products. Behaviour: price rigidity (kinked demand curve), non-price competition, collusion (cartels, illegal in most countries) and game theory (prisoners' dilemma). Monopolistic competition: many firms, differentiated products, low barriers; short-run supernormal profit, long-run normal profit with excess capacity.
+E: Mobile networks (MTN, Orange, Camtel) compete with promotions rather than price wars.
+M: Oligopoly: interdependence.
+M: Kinked demand explains price rigidity.
+M: Monopolistic competition: differentiated, free entry.
+X: Give an example of non-price competition. >> Advertising or loyalty schemes
+X: What is a cartel? >> Firms colluding to fix prices or output
+X: Long-run profit in monopolistic competition. >> Normal profit
+Q: The kinked demand curve explains | price rigidity in oligopoly | perfect competition | monopoly profit | inflation
+@W 19
+C: Externalities are costs or benefits to third parties not reflected in market prices. Negative externalities (pollution) cause over-production: social cost = private cost + external cost. Positive externalities (education, vaccination) cause under-production. Market failure occurs where the market allocates resources inefficiently. Solutions: taxes, subsidies, regulation, tradable permits, property rights.
+E: A cement factory's dust harms nearby residents' health: a negative production externality.
+M: Social cost = private + external cost.
+M: Negative: over-produced.
+M: Positive: under-produced.
+X: Give an example of a positive externality. >> Vaccination or education
+X: Policy to reduce a negative externality. >> Tax or regulation
+X: What is market failure? >> Inefficient allocation of resources by the market
+Q: Pollution from a factory is a | negative externality | positive externality | public good | merit good
+@W 20
+C: Public goods are non-rival and non-excludable (street lighting, national defence); the free-rider problem means markets under-provide them, so governments supply them. Merit goods (education, health care) are under-consumed due to information failure or externalities; demerit goods (cigarettes, alcohol) are over-consumed.
+E: Street lights: one person's use does not reduce another's, and no one can be excluded.
+M: Public goods: non-rival, non-excludable.
+M: Free-rider problem.
+M: Merit under-consumed; demerit over-consumed.
+X: Give an example of a public good. >> National defence or street lighting
+X: Give an example of a demerit good. >> Cigarettes
+X: Why do markets under-provide public goods? >> Free-rider problem
+Q: Non-rivalry and non-excludability describe | public goods | private goods | demerit goods | luxury goods
+@W 21
+C: Information failure occurs when buyers or sellers lack full information: asymmetric information (sellers of used cars know more than buyers), moral hazard (behaviour changes after insurance), adverse selection (high-risk people buy more insurance). Consumers may underestimate benefits of merit goods or costs of demerit goods. Solutions: regulation, labelling, education, warranties.
+E: Insured motorists may drive less carefully: moral hazard.
+M: Asymmetric information.
+M: Moral hazard and adverse selection.
+M: Labelling and education help.
+X: Define asymmetric information. >> One party knows more than the other
+X: Example of adverse selection. >> Sick people buying more health insurance
+X: Government response to information failure. >> Compulsory labelling or education campaigns
+Q: Changing behaviour after being insured is | moral hazard | adverse selection | free riding | inflation
+@W 22
+C: Government intervention: indirect taxes (shift supply left, raise price), subsidies (shift supply right), maximum prices (below equilibrium; shortages, black markets), minimum prices (above equilibrium; surpluses), buffer stocks, state provision, regulation and tradable permits. Incidence of a tax depends on elasticities.
+E: A maximum price on fuel below equilibrium causes queues and black markets.
+M: Tax incidence depends on elasticity.
+M: Maximum price: shortage.
+M: Minimum price: surplus.
+X: Who bears more of a tax when demand is inelastic? >> Consumers
+X: Effect of a subsidy on price. >> Lowers it
+X: What does a buffer stock scheme do? >> Buys in gluts and sells in shortages to stabilise prices
+Q: A minimum price set above equilibrium causes | a surplus | a shortage | no effect | a black market always
+@W 23
+C: Government failure occurs when intervention makes resource allocation worse: imperfect information, unintended consequences, administrative costs, regulatory capture, conflicting objectives, corruption, and short-term political motives.
+E: Subsidised fuel may encourage smuggling to neighbouring countries.
+M: Intervention can fail.
+M: Unintended consequences.
+M: Information and administrative costs.
+X: Define government failure. >> When intervention worsens resource allocation
+X: Give one cause. >> Imperfect information or corruption
+X: Give an unintended consequence of rent control. >> Shortage of rental housing
+Q: Regulatory capture means regulators | serve the industry's interest | are independent | have no power | set taxes
+@W 25
+C: Labour demand is a derived demand: firms want workers for what they produce. Marginal revenue product MRP = MP × MR (or price); firms hire until MRP = wage. Demand for labour shifts with productivity, product demand and the price of capital. Elasticity depends on the proportion of costs, substitutability and product demand elasticity.
+E: If a worker adds 10 units sold at 500 FCFA, MRP = 5000 FCFA.
+M: Derived demand.
+M: MRP = MP × MR.
+M: Hire until MRP = wage.
+X: MP = 8, price = 250. MRP? >> 2000
+X: Why is labour demand "derived"? >> It depends on demand for the product
+X: Effect of higher productivity on labour demand. >> Increases it
+Q: Firms hire workers until the wage equals | MRP | AR | TC | MC
+@W 26
+C: Labour supply depends on wages, population, participation, education, migration and non-wage factors (conditions, hours). Wage determination: equilibrium in competitive labour markets; differences due to skills, education, trade unions, discrimination, monopsony employers and compensating differentials for dangerous jobs.
+E: Engineers earn more than unskilled labourers because of training and lower supply.
+M: Wages set by demand and supply.
+M: Skills and training raise wages.
+M: Unions and monopsony affect wages.
+X: Give one reason for wage differences. >> Skills, education or union power
+X: What is a monopsony employer? >> A single buyer of labour
+X: Give a non-wage factor affecting labour supply. >> Working conditions
+Q: A single employer in a labour market is a | monopsony | monopoly | oligopoly | cartel
+@W 27
+C: A national minimum wage sets a legal wage floor (in Cameroon the SMIG). Benefits: reduces poverty and exploitation, may increase motivation. Costs: may cause unemployment if set above equilibrium in competitive markets, raise costs, encourage informal work. In a monopsony, a minimum wage can raise both wages and employment.
+E: If the minimum wage is above equilibrium, quantity supplied of labour exceeds quantity demanded.
+M: Minimum wage is a wage floor.
+M: May cause unemployment.
+M: Can help under monopsony.
+X: Give one advantage of a minimum wage. >> Reduces poverty
+X: Give one disadvantage. >> Possible unemployment
+X: What is Cameroon's minimum wage called? >> SMIG
+Q: A minimum wage above equilibrium in a competitive market may cause | unemployment | labour shortage | lower wages | no change
+@W 28
+C: Income inequality is measured with the Lorenz curve and Gini coefficient (0 = perfect equality, 1 = complete inequality). Causes: differences in skills, wealth, location, gender, ownership of assets and employment. Redistribution uses progressive taxes, transfers, public services and minimum wages.
+E: A Lorenz curve further from the line of equality shows more inequality.
+M: Gini 0 to 1.
+M: Lorenz curve vs line of equality.
+M: Progressive taxes redistribute.
+X: What does a Gini of 0 mean? >> Perfect equality
+X: Give one cause of inequality. >> Differences in education or wealth
+X: Give one policy to reduce inequality. >> Progressive taxation or transfers
+Q: A higher Gini coefficient means | more inequality | less inequality | higher growth | lower prices
+@W 29
+C: Absolute poverty means income below what is needed for basic needs (the World Bank international poverty line, about $3 a day since 2025); relative poverty is income well below the average in a society. Causes include unemployment, low productivity, poor education and health, conflict and inequality. Policies: growth, education, health, social protection, microcredit and rural development.
+E: Microfinance institutions lend small amounts to women traders to start businesses.
+M: Absolute vs relative poverty.
+M: Many causes.
+M: Education and growth reduce poverty.
+X: Define relative poverty. >> Income well below the society's average
+X: Give one cause of poverty. >> Unemployment or poor health
+X: How can microcredit help? >> Funds small businesses for poor people
+Q: Poverty measured against a fixed minimum standard is | absolute poverty | relative poverty | inequality | inflation
+@W 30
+C: The informal sector includes unregistered economic activities (street trading, okada transport, small workshops). It provides jobs and incomes but brings low productivity, no social protection, tax loss and poor conditions. Policies: simpler registration, access to credit, training and social security extension.
+E: Many school leavers work as buyam-sellams in the informal sector.
+M: Unregistered, untaxed activities.
+M: Provides jobs but low protection.
+M: Formalisation policies.
+X: Give one benefit of the informal sector. >> Employment for many people
+X: Give one problem. >> Lack of social protection or tax revenue
+X: Give one policy to formalise it. >> Simpler business registration
+Q: The informal sector is characterised by | unregistered activities | large corporations | high taxes | strict regulation
+@W 31
+C: Diagram review: PPF, demand and supply shifts, elasticity and revenue, consumer and producer surplus, tax incidence, price controls, cost curves, market structures (perfect competition, monopoly), externalities and the labour market. Draw large, labelled diagrams and refer to them in your answers.
+E: Negative externality diagram: MSC above MPC, welfare loss triangle between Q₁ and Q*.
+M: Label axes and curves.
+M: Show equilibria.
+M: Refer to diagrams in the text.
+X: What is on the vertical axis of a labour market diagram? >> Wage rate
+X: In an externality diagram, what shows the welfare loss? >> The triangle between MSC and MPB from Q* to Q₁
+X: Monopoly profit area on a diagram. >> (AR − AC) × Q at MC = MR
+Q: In a diagram of a negative externality, MSC lies | above MPC | below MPC | on MPC | on the demand curve
+@W 32
+C: Essay practice: define key terms, explain with diagrams and examples, analyse chains of reasoning, and evaluate (short run vs long run, elasticity, size of effect, stakeholders). Conclude with a supported judgement.
+E: "Evaluate the use of indirect taxes to reduce smoking" – effectiveness depends on PED, smuggling, regressive effects.
+M: Define, explain, analyse, evaluate.
+M: Use diagrams.
+M: Judgement in the conclusion.
+X: Why does PED matter for a tax on cigarettes? >> Inelastic demand means small fall in consumption
+X: What is evaluation? >> Weighing arguments to reach a judgement
+X: Give one evaluation point for subsidies. >> Cost to the government (opportunity cost)
+Q: High-level essays must include | evaluation | only definitions | no diagrams | copied notes
+@W 33
+C: Data response practice: read titles and units, describe trends with figures, calculate changes and elasticities, explain with theory, and use the data to support evaluation. Avoid copying data without comment.
+E: "Rice prices rose 20% while imports fell 10%": link to supply shocks and elasticity.
+M: Quote figures.
+M: Calculate accurately.
+M: Link data to theory.
+X: Quantity falls 12% when price rises 6%. PED? >> −2
+X: Index 100 → 112. % change? >> 12%
+X: What should follow a quoted figure? >> An explanation using theory
+Q: In data response, good answers | use the data with theory | ignore the data | copy the table | use no figures
+@W 34
+C: Error analysis of common mistakes: confusing shifts with movements, wrong signs for elasticities, mixing up normal and supernormal profit, mislabelled diagrams and no evaluation. Keep an error log.
+E: Error: "A rise in price shifts demand left." Correction: it causes a contraction along the curve.
+M: Movement vs shift.
+M: Label diagrams.
+M: Always evaluate.
+X: Correct: "Inferior goods have positive YED." >> Inferior goods have negative YED
+X: Correct: "Public goods are rival." >> Public goods are non-rival
+X: Correct: "Monopolists are price takers." >> Monopolists are price makers
+Q: A change in the price of the good itself causes | a movement along demand | a shift of demand | no change | a shift of supply
+@W 35
+C: Year review: basic economic problem, markets, elasticity, costs and revenue, market structures, market failure and government intervention, labour markets, inequality, poverty and the informal sector. Build a glossary and diagram bank; practise past papers.
+E: Glossary: opportunity cost, PED, MRP, public good, Gini coefficient.
+M: Glossary.
+M: Diagram bank.
+M: Past papers.
+X: Define opportunity cost. >> The next best alternative forgone
+X: Define a merit good. >> A good under-consumed if left to the market
+X: Define marginal cost. >> Extra cost of producing one more unit
+Q: The next best alternative forgone is | opportunity cost | marginal cost | sunk cost | fixed cost
