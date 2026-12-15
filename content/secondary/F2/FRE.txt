@@ -1,0 +1,331 @@
+# Form 2 French
+@W 1
+C: Les matières scolaires: les mathématiques, le français, l'anglais, l'histoire, la géographie, la biologie, la chimie, la physique, l'informatique, le sport (EPS). Pour donner son avis: J'aime…, Je préfère…, Ma matière préférée est…, parce que…
+E: Je préfère l'informatique parce que c'est intéressant. Je n'aime pas la chimie.
+M: Je préfère + article + matière.
+M: Ma matière préférée est…
+M: Parce que = because.
+X: Traduis: "My favourite subject is history." >> Ma matière préférée est l'histoire
+X: Traduis: computer science >> l'informatique
+X: Donne ton avis sur les maths avec « parce que ». >> J'aime les maths parce que c'est utile
+Q: « I prefer » se dit | je préfère | j'aime pas | je suis | je vais
+@W 2
+C: L'emploi du temps (timetable): Le lundi, j'ai maths à sept heures trente. Le cours commence à… et finit à… La récréation (break) est à dix heures. « Le lundi » = every Monday.
+E: Le mardi, nous avons français de 8 h à 10 h, puis anglais.
+M: Le + jour = chaque semaine.
+M: Commencer à / finir à + heure.
+M: La récréation = break.
+X: Traduis: "On Wednesdays I have physics." >> Le mercredi, j'ai physique
+X: Complète: Le cours ___ (begins) à huit heures. >> commence
+X: Que veut dire « la récréation » ? >> Break time
+Q: « Le vendredi » veut dire | every Friday | last Friday | Friday's | on Friday morning only
+@W 3
+C: Les verbes en -IR (2e groupe) au présent: finir → je finis, tu finis, il finit, nous finissons, vous finissez, ils finissent. Autres: choisir, réussir, grandir, obéir, remplir.
+E: Nous finissons nos devoirs. Ils choisissent un livre.
+M: Terminaisons: -is, -is, -it, -issons, -issez, -issent.
+M: Nous finissons (avec -iss-).
+M: Choisir, réussir, obéir.
+X: Conjugue: je (choisir) >> je choisis
+X: Conjugue: nous (réussir) >> nous réussissons
+X: Conjugue: ils (obéir) >> ils obéissent
+Q: « Vous ___ vos exercices » (finir) | finissez | finissons | finis | finit
+@W 4
+C: Décrire son école: une salle de classe, la cour (yard), la bibliothèque (library), le laboratoire, la salle d'informatique, le terrain de sport, le bureau du proviseur (principal's office), la cantine, les toilettes. Mon école s'appelle… Il y a…
+E: Mon école s'appelle le Lycée Bilingue de Buea. Il y a une grande bibliothèque et deux laboratoires.
+M: Bibliothèque = library.
+M: Le proviseur = principal.
+M: Il y a + nombre + nom.
+X: Traduis: library >> la bibliothèque
+X: Traduis: "There is a big yard." >> Il y a une grande cour
+X: Qui dirige le lycée ? >> Le proviseur
+Q: « Laboratory » se dit | le laboratoire | la cour | la cantine | le bureau
+@W 5
+C: Les adjectifs s'accordent en genre et en nombre avec le nom: petit → petite → petits → petites. Cas particuliers: beau/belle, nouveau/nouvelle, vieux/vieille, blanc/blanche, heureux/heureuse. Place: souvent après le nom (un livre intéressant), mais beau, petit, grand, bon, jeune, vieux avant.
+E: une belle maison, des élèves intelligents, une robe blanche.
+M: Féminin + e, pluriel + s.
+M: Irréguliers: belle, nouvelle, vieille.
+M: BAGS (beauté, âge, bonté, taille) avant le nom.
+X: Accorde: une fille (heureux) >> une fille heureuse
+X: Accorde: des livres (nouveau) >> des nouveaux livres
+X: Place l'adjectif: un (grand) arbre / un arbre (grand) ? >> un grand arbre
+Q: Le féminin de « beau » est | belle | beaue | bel | beaux
+@W 6
+C: Le futur proche exprime une action proche: aller (au présent) + infinitif. Je vais manger, tu vas partir, il va pleuvoir, nous allons jouer, vous allez voir, ils vont venir. Mots: demain, ce soir, bientôt, la semaine prochaine.
+E: Demain, je vais visiter ma grand-mère. Il va pleuvoir ce soir.
+M: Aller + infinitif.
+M: Pour un futur proche.
+M: Demain, ce soir, bientôt.
+X: Mets au futur proche: Je mange. >> Je vais manger
+X: Traduis: "We are going to play football." >> Nous allons jouer au football
+X: Mets au futur proche: Ils partent. >> Ils vont partir
+Q: « Tu ___ dormir » (futur proche) | vas | va | vais | allez
+@W 7
+C: Le corps humain: la tête, les cheveux, les yeux (un œil), le nez, la bouche, les oreilles, le cou, les épaules, le bras, la main, le doigt, le ventre, le dos, la jambe, le genou, le pied.
+E: J'ai deux bras, deux mains et dix doigts.
+M: Un œil, des yeux.
+M: Le bras, la main, le doigt.
+M: La jambe, le pied.
+X: Traduis: head >> la tête
+X: Pluriel de « œil » ? >> yeux
+X: Traduis: "my back" >> mon dos
+Q: « Leg » se dit | la jambe | le bras | le cou | la main
+@W 8
+C: Chez le médecin: Qu'est-ce qui ne va pas ? J'ai mal à la tête / au ventre / aux dents. J'ai de la fièvre, je tousse, je suis fatigué(e). Le médecin examine et donne une ordonnance (prescription). Prenez ces comprimés trois fois par jour.
+E: — Docteur, j'ai mal à la gorge et j'ai de la fièvre. — Prenez ce sirop deux fois par jour.
+M: J'ai mal à la / au / aux + partie.
+M: J'ai de la fièvre.
+M: L'ordonnance = prescription.
+X: Traduis: "I have a headache." >> J'ai mal à la tête
+X: Complète: J'ai mal ___ ventre. >> au
+X: Que veut dire « ordonnance » ? >> Prescription
+Q: « J'ai mal aux dents » veut dire | I have toothache | I have a cold | I am hungry | I am tired
+@W 9
+C: L'impératif donne des ordres ou des conseils. Trois personnes, sans sujet: (tu) mange, (nous) mangeons, (vous) mangez. Pour les verbes en -er, pas de « s » à tu. Irréguliers: sois/soyez, aie/ayez, va. Négatif: Ne mange pas !
+E: Lave-toi les mains ! Buvez de l'eau ! Ne parlez pas en classe !
+M: Pas de sujet à l'impératif.
+M: -er: tu mange (sans s).
+M: Ne … pas autour du verbe.
+X: Mets à l'impératif (tu): manger >> Mange !
+X: Mets à l'impératif (vous): écouter >> Écoutez !
+X: Mets à la forme négative: Cours ! >> Ne cours pas !
+Q: L'impératif de « boire » (vous) est | buvez | boivez | boirez | bois
+@W 10
+C: Les sports: jouer au football, au basket, au handball, au volley; faire du sport, de la natation, du vélo, de la course, de l'athlétisme. Une équipe, un joueur, un match, gagner, perdre, un but (goal), le terrain.
+E: Les Lions Indomptables sont l'équipe nationale de football du Cameroun.
+M: Jouer au + jeu.
+M: Faire du / de la + activité.
+M: Gagner ≠ perdre.
+X: Complète: Je fais ___ natation. >> de la
+X: Complète: Il joue ___ basket. >> au
+X: Traduis: "Our team won the match." >> Notre équipe a gagné le match
+Q: « Faire du vélo » veut dire | to ride a bike | to play football | to swim | to run
+@W 11
+C: L'hygiène: se laver (wash), se brosser les dents, se laver les mains avant de manger, couper ses ongles, porter des vêtements propres, boire de l'eau potable. Propre (clean) ≠ sale (dirty). Une bonne hygiène protège la santé.
+E: Je me brosse les dents deux fois par jour.
+M: Se laver, se brosser les dents.
+M: Propre ≠ sale.
+M: L'hygiène protège la santé.
+X: Traduis: "Wash your hands." >> Lave-toi les mains
+X: Donne le contraire de « propre ». >> sale
+X: Combien de fois se brosser les dents ? >> Deux fois par jour
+Q: « Dirty » se dit | sale | propre | santé | savon
+@W 13
+C: Les vêtements: une chemise, un pantalon, une jupe, une robe, un t-shirt, un pull, des chaussures, des chaussettes, un chapeau, une cravate, un uniforme, un pagne (tissu africain), le kaba. Porter = to wear.
+E: À l'école, je porte un uniforme: une chemise blanche et un pantalon bleu.
+M: Porter = wear.
+M: Le pagne, le kaba.
+M: Une chemise, un pantalon.
+X: Traduis: shoes >> des chaussures
+X: Traduis: "She wears a dress." >> Elle porte une robe
+X: Que porte-t-on à l'école ? >> Un uniforme
+Q: « Shirt » se dit | une chemise | une jupe | un chapeau | une robe
+@W 14
+C: Les couleurs: rouge, bleu, vert, jaune, noir, blanc, gris, rose, violet, orange, marron. Elles s'accordent: une robe verte, des chemises blanches. Orange et marron sont invariables.
+E: Le drapeau du Cameroun est vert, rouge et jaune avec une étoile jaune.
+M: Les couleurs s'accordent.
+M: Blanc → blanche.
+M: Orange, marron: invariables.
+X: Accorde: une jupe (noir) >> une jupe noire
+X: Accorde: des chaussures (marron) >> des chaussures marron
+X: Quelles sont les couleurs du drapeau camerounais ? >> Vert, rouge, jaune
+Q: Le féminin de « blanc » est | blanche | blance | blanque | blanc
+@W 15
+C: Au magasin: Je cherche… Quelle taille faites-vous ? (size) Je fais du 40. Je peux l'essayer ? (try it on) C'est trop grand / petit. Ça coûte combien ? Je le prends.
+E: — Je cherche une chemise bleue. — Quelle taille ? — Taille M. Je peux l'essayer ?
+M: Taille = size; pointure = shoe size.
+M: Essayer = try on.
+M: Je le/la prends.
+X: Traduis: "Can I try it on?" >> Je peux l'essayer ?
+X: Traduis: "It's too big." >> C'est trop grand
+X: Que veut dire « Je le prends » ? >> I'll take it
+Q: « Size » pour les vêtements se dit | taille | prix | couleur | magasin
+@W 16
+C: La météo: Quel temps fait-il ? Il fait beau, il fait chaud, il fait froid, il fait du vent, il fait du soleil, il pleut, il y a des nuages, il y a un orage. Expressions avec « il fait » ou « il y a ».
+E: À Douala, il fait chaud et humide. Aujourd'hui, il pleut.
+M: Il fait + adjectif (chaud, froid, beau).
+M: Il pleut = it is raining.
+M: Il y a du vent / un orage.
+X: Traduis: "It is hot." >> Il fait chaud
+X: Traduis: "It is raining." >> Il pleut
+X: Pose la question sur le temps. >> Quel temps fait-il ?
+Q: « It is windy » se dit | il fait du vent | il pleut | il fait chaud | il neige
+@W 17
+C: Les saisons au Cameroun: la saison sèche et la saison des pluies. Au nord, la saison sèche est longue; l'harmattan souffle de novembre à février. En France: le printemps, l'été, l'automne, l'hiver. En + saison (en été), mais au printemps.
+E: Pendant la saison des pluies, il pleut beaucoup à Bamenda.
+M: Saison sèche / saison des pluies.
+M: L'harmattan: vent sec.
+M: Au printemps, en été, en automne, en hiver.
+X: Traduis: "the rainy season" >> la saison des pluies
+X: Quand souffle l'harmattan ? >> De novembre à février
+X: Complète: ___ hiver il fait froid en France. >> En
+Q: Le vent sec du Sahara est | l'harmattan | la mousson | l'orage | la pluie
+@W 18
+C: Les pronoms COD remplacent un complément d'objet direct: le, la, l', les (et me, te, nous, vous). Ils se placent avant le verbe. Je mange la mangue → Je la mange. Il regarde les enfants → Il les regarde.
+E: Tu as ton cahier ? — Oui, je l'ai.
+M: Le, la, l', les.
+M: Avant le verbe.
+M: L' devant une voyelle.
+X: Remplace: Je lis le livre. >> Je le lis
+X: Remplace: Nous aimons les fruits. >> Nous les aimons
+X: Remplace: Elle appelle sa mère. >> Elle l'appelle
+Q: « Je vois Marie » → | Je la vois | Je le vois | Je les vois | Je lui vois
+@W 19
+C: Le passé composé exprime une action terminée: avoir (présent) + participe passé. -er → -é (mangé), -ir → -i (fini), irréguliers: fait, pris, vu, eu, été, bu, lu, écrit, dit. J'ai mangé, tu as fini, il a pris.
+E: Hier, j'ai mangé du ndolé et j'ai regardé un film.
+M: Avoir + participe passé.
+M: -er → é; -ir → i.
+M: Irréguliers: fait, pris, vu.
+X: Mets au passé composé: Je parle. >> J'ai parlé
+X: Mets au passé composé: Nous finissons. >> Nous avons fini
+X: Participe passé de « faire » ? >> fait
+Q: « Ils ___ un film » (voir, passé composé) | ont vu | sont vu | ont voir | avons vu
+@W 20
+C: Certains verbes prennent être au passé composé: aller, venir, arriver, partir, entrer, sortir, monter, descendre, naître, mourir, rester, tomber, devenir, retourner (+ verbes pronominaux). Le participe s'accorde avec le sujet: elle est allée, ils sont venus.
+E: Hier, ma sœur est allée au marché et elle est rentrée à midi.
+M: Être + participe (verbes de mouvement).
+M: Accord avec le sujet.
+M: Elle est partie, ils sont arrivés.
+X: Mets au passé composé: Elle va à l'école. >> Elle est allée à l'école
+X: Mets au passé composé: Ils arrivent. >> Ils sont arrivés
+X: Mets au passé composé: Nous (f) sortons. >> Nous sommes sorties
+Q: « Marie ___ à Douala » (aller) | est allée | a allé | est allé | a allée
+@W 21
+C: Raconter son week-end: utiliser le passé composé et des indicateurs de temps: samedi matin, hier, le soir, ensuite, puis, après. Exemple: Samedi, je suis allé au marché, puis j'ai joué au football.
+E: Dimanche, je suis allée à l'église, ensuite j'ai rendu visite à mes cousins.
+M: Passé composé pour raconter.
+M: Hier, samedi matin, le soir.
+M: Ensuite, puis, après.
+X: Raconte une activité de samedi. >> Samedi, j'ai joué au football
+X: Traduis: "Yesterday I visited my aunt." >> Hier, j'ai rendu visite à ma tante
+X: Relie: J'ai mangé. J'ai dormi. (puis) >> J'ai mangé, puis j'ai dormi
+Q: « Hier » veut dire | yesterday | tomorrow | today | always
+@W 22
+C: Les marqueurs de temps organisent un récit: d'abord (first), ensuite / puis (then), après (after), pendant (during), soudain (suddenly), finalement / enfin (finally). Ils rendent le texte clair.
+E: D'abord, je me suis levé. Ensuite, j'ai pris mon bain. Enfin, je suis parti à l'école.
+M: D'abord → ensuite → enfin.
+M: Soudain = suddenly.
+M: Pendant = during.
+X: Traduis: "suddenly" >> soudain
+X: Mets dans l'ordre: enfin, d'abord, ensuite. >> d'abord, ensuite, enfin
+X: Complète: ___ les vacances, j'ai lu trois livres. >> Pendant
+Q: « Finally » se dit | enfin | d'abord | soudain | pendant
+@W 23
+C: Écrire un récit: un titre, une situation de départ (qui, où, quand), des événements au passé composé avec des marqueurs de temps, un problème, une solution et une fin. Relire pour vérifier les accords.
+E: « Un dimanche, Paul est allé à la plage de Kribi. Soudain, il a vu un enfant en danger… »
+M: Situation, événements, fin.
+M: Passé composé et marqueurs.
+M: Relire pour corriger.
+X: Écris une phrase de début de récit. >> Un samedi matin, je suis allé au marché avec ma mère
+X: Quel temps utilise-t-on pour raconter ? >> Le passé composé
+X: Pourquoi relire ? >> Pour corriger les fautes
+Q: Un récit commence par | la situation de départ | la fin | une liste | un poème
+@W 25
+C: Les fêtes au Cameroun: la fête de la Jeunesse (11 février), la fête du Travail (1er mai), la fête nationale (20 mai), Noël (25 décembre), le Nouvel An, la Tabaski, la fin du Ramadan, Pâques. On célèbre avec des défilés, des repas, de la musique et des danses.
+E: Le 20 mai, les élèves défilent devant les autorités.
+M: 11 février: fête de la Jeunesse.
+M: 20 mai: fête nationale.
+M: Le défilé = parade.
+X: Quelle fête le 20 mai ? >> La fête nationale
+X: Traduis: "parade" >> le défilé
+X: Quand est la fête de la Jeunesse ? >> Le 11 février
+Q: Noël est le | 25 décembre | 20 mai | 11 février | 1er mai
+@W 26
+C: Inviter un ami: Tu veux venir à mon anniversaire ? Je t'invite à ma fête samedi à 15 heures. Est-ce que tu es libre ? Une invitation écrite indique: la date, l'heure, le lieu, l'occasion.
+E: Salut Ayuk, je t'invite à mon anniversaire samedi 12 mars à 16 h chez moi. Tu viens ?
+M: Je t'invite à…
+M: Tu veux venir… ?
+M: Date, heure, lieu, occasion.
+X: Invite un ami à jouer au football. >> Tu veux venir jouer au football avec moi ?
+X: Quelles informations met-on dans une invitation ? >> Date, heure, lieu, occasion
+X: Traduis: "Are you free on Sunday?" >> Tu es libre dimanche ?
+Q: « Je t'invite » veut dire | I invite you | I visit you | I call you | I thank you
+@W 27
+C: Accepter: Oui, avec plaisir ! Volontiers ! D'accord ! C'est une bonne idée ! Refuser poliment: Désolé(e), je ne peux pas. Malheureusement, je suis occupé(e). Merci quand même. Donner une raison.
+E: — Tu viens à la plage ? — Désolée, je ne peux pas, je dois réviser.
+M: Accepter: avec plaisir, volontiers.
+M: Refuser: désolé, malheureusement.
+M: Donner une raison.
+X: Accepte une invitation. >> Oui, avec plaisir !
+X: Refuse poliment avec une raison. >> Désolé, je ne peux pas, je suis malade
+X: Traduis: "unfortunately" >> malheureusement
+Q: « Volontiers » sert à | accepter | refuser | saluer | demander
+@W 28
+C: La lettre amicale: le lieu et la date en haut à droite, une formule d'appel (Cher Paul, Chère Amina), le corps (nouvelles, questions), une formule finale (Amitiés, Bisous, À bientôt) et la signature.
+E: Buea, le 10 avril 2026. Chère Fatima, comment vas-tu ? … Amitiés, Ngozi.
+M: Lieu et date en haut.
+M: Cher (m) / Chère (f).
+M: Amitiés, à bientôt.
+X: Comment commencer une lettre à une amie ? >> Chère + prénom
+X: Donne une formule finale amicale. >> Amitiés / À bientôt
+X: Où écrit-on la date ? >> En haut à droite
+Q: Une lettre à un ami se termine par | Amitiés | Veuillez agréer | Monsieur | Objet
+@W 29
+C: La Francophonie regroupe les pays et peuples qui parlent français. L'Organisation internationale de la Francophonie (OIF) compte plus de 80 États. Le Cameroun en est membre. Le 20 mars est la Journée internationale de la Francophonie. Pays francophones: France, Sénégal, Côte d'Ivoire, Canada (Québec), Belgique.
+E: Le Cameroun est membre de la Francophonie et du Commonwealth.
+M: Francophonie = monde qui parle français.
+M: Le 20 mars: journée de la Francophonie.
+M: Cameroun: bilingue.
+X: Qu'est-ce que la Francophonie ? >> L'ensemble des pays qui parlent français
+X: Quand est la Journée de la Francophonie ? >> Le 20 mars
+X: Nomme deux pays francophones d'Afrique. >> Le Sénégal et la Côte d'Ivoire
+Q: Le Cameroun appartient à la Francophonie et au | Commonwealth | Mercosur | ASEAN | OPEP seulement
+@W 30
+C: Écouter une chanson française aide à apprendre le vocabulaire et la prononciation. Une chanson a des couplets (verses) et un refrain (chorus). On identifie le thème, les mots clés et les sentiments.
+E: On écoute une chanson de Manu Dibango ou de Charlotte Dipanda et on trouve les mots du refrain.
+M: Couplets et refrain.
+M: Trouver le thème.
+M: Noter les mots nouveaux.
+X: Traduis: "chorus" >> le refrain
+X: Comment une chanson aide-t-elle à apprendre ? >> Vocabulaire et prononciation
+X: Nomme un musicien camerounais. >> Manu Dibango / Charlotte Dipanda
+Q: La partie répétée d'une chanson est le | refrain | couplet | titre | chanteur
+@W 31
+C: Révision orale: parler de l'école, de la santé, du corps, des vêtements, de la météo, raconter au passé, inviter, accepter et refuser.
+E: Dialogue: — Qu'est-ce que tu as fait hier ? — Je suis allé au stade et j'ai regardé un match.
+M: Répondre en phrases complètes.
+M: Utiliser le passé composé.
+M: Être poli.
+X: Dis ce que tu as fait hier. >> Hier, j'ai fait mes devoirs
+X: Demande à un ami s'il veut venir au cinéma. >> Tu veux venir au cinéma ?
+X: Dis que tu as mal au pied. >> J'ai mal au pied
+Q: Pour refuser poliment on dit | Désolé, je ne peux pas | Volontiers | Avec plaisir | D'accord
+@W 32
+C: Révision grammaire: verbes en -ir, futur proche, impératif, accord des adjectifs, pronoms COD, passé composé avec avoir et être.
+E: Demain, nous allons finir le projet. Hier, elles sont parties tôt.
+M: Futur proche: aller + infinitif.
+M: Passé composé: avoir/être + participe.
+M: Accord des adjectifs.
+X: Conjugue: vous (choisir) >> vous choisissez
+X: Mets au passé composé: Elles viennent. >> Elles sont venues
+X: Remplace par un pronom: Je regarde la télé. >> Je la regarde
+Q: « Nous ___ partis » | sommes | avons | êtes | ont
+@W 33
+C: Compréhension écrite: lire le texte, repérer les mots-clés, répondre aux questions en phrases complètes, vrai ou faux avec justification, trouver le sens d'un mot dans le contexte.
+E: Texte: « Hier, Amadou est allé au marché de Mokolo. Il a acheté des tomates. » Q: Qu'a acheté Amadou ? R: Il a acheté des tomates.
+M: Lire les questions d'abord.
+M: Justifier vrai/faux avec le texte.
+M: Phrases complètes.
+X: « Marie est partie à 7 h. » Vrai ou faux: Marie est partie à 8 h ? >> Faux, elle est partie à 7 h
+X: « Ils ont joué au football. » Qu'ont-ils fait ? >> Ils ont joué au football
+X: Comment trouver le sens d'un mot inconnu ? >> Grâce au contexte
+Q: Pour répondre vrai ou faux, il faut | justifier avec le texte | deviner | ne rien écrire | copier tout le texte
+@W 34
+C: Production écrite: faire un plan (introduction, développement, conclusion), utiliser des connecteurs, varier les temps (présent, passé composé, futur proche), relire et corriger.
+E: Sujet: Racontez votre meilleur jour de vacances (80 mots).
+M: Plan en trois parties.
+M: Connecteurs logiques.
+M: Relire pour corriger.
+X: Quelles sont les trois parties d'une rédaction ? >> Introduction, développement, conclusion
+X: Donne deux connecteurs. >> d'abord, ensuite
+X: Corrige: « Elle est allé au marché. » >> Elle est allée au marché
+Q: Une rédaction commence par | l'introduction | la conclusion | la signature | la date
+@W 35
+C: Bilan de l'année: école, santé, corps, sports, hygiène, vêtements, météo, fêtes, invitations, lettre amicale, Francophonie; grammaire: -ir, futur proche, impératif, adjectifs, COD, passé composé.
+E: Objectif: écrire une petite lettre en français à un ami pendant les vacances.
+M: Révise le passé composé.
+M: Révise le vocabulaire.
+M: Pratique chaque jour.
+X: Traduis: "I am going to travel." >> Je vais voyager
+X: Mets à l'impératif (nous): partir >> Partons !
+X: Passé composé de « je viens » ? >> je suis venu(e)
+Q: « Hier, j'___ un livre » (lire) | ai lu | suis lu | ai lit | ai lire

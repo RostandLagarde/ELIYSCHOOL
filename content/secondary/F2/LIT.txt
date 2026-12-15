@@ -1,0 +1,331 @@
+# Form 2 Literature in English
+@W 1
+C: Figurative language goes beyond literal meaning: simile (like/as), metaphor (direct comparison), personification (human qualities), hyperbole (deliberate exaggeration for effect), and understatement.
+E: Hyperbole: "I have told you a million times!" Metaphor: "Life is a journey."
+M: Simile uses like/as.
+M: Metaphor: one thing is another.
+M: Hyperbole: exaggeration.
+X: Identify: "I'm so hungry I could eat an elephant." >> Hyperbole
+X: Identify: "Her smile was sunshine." >> Metaphor
+X: Why do writers use figurative language? >> To create vivid images and emphasis
+Q: "The bag weighed a ton" is | hyperbole | simile | onomatopoeia | irony
+@W 2
+C: Sound devices create music and meaning: rhyme (end sounds), internal rhyme, rhythm/metre, alliteration, assonance (repeated vowel sounds: "the rain in Spain"), consonance, onomatopoeia, repetition and refrain.
+E: "The crickets creaked in the cool calm night" — alliteration of /k/.
+M: Assonance: repeated vowels.
+M: Alliteration: repeated first consonants.
+M: Refrain: repeated line or stanza.
+X: Identify: "Hear the mellow wedding bells". >> Assonance (and alliteration)
+X: What is a refrain? >> A line repeated regularly in a poem or song
+X: Give the effect of onomatopoeia. >> It makes the scene sound real
+Q: Repeated vowel sounds are | assonance | alliteration | rhyme scheme | metaphor
+@W 3
+C: Irony is a contrast between expectation and reality. Verbal irony: saying the opposite of what is meant. Situational irony: the opposite of what is expected happens. Dramatic irony: the audience knows something a character does not.
+E: A fire station burns down — situational irony.
+M: Verbal: say the opposite.
+M: Situational: unexpected outcome.
+M: Dramatic: audience knows more.
+X: Identify: "What lovely weather!" said during a storm. >> Verbal irony
+X: Define dramatic irony. >> When the audience knows something a character doesn't
+X: Give an example of situational irony. >> A police station is robbed
+Q: When the audience knows more than a character it is | dramatic irony | verbal irony | hyperbole | a simile
+@W 4
+C: A symbol is an object, person or event that stands for a bigger idea. Writers use symbols to add deeper meaning.
+E: A dove symbolises peace; darkness often symbolises evil or ignorance; a broken pot may symbolise a broken family.
+M: A symbol represents an idea.
+M: Common: dove = peace, light = hope.
+M: Explain what it represents and why.
+X: What does a dove usually symbolise? >> Peace
+X: What might "a rising sun" symbolise? >> Hope / a new beginning
+X: Define a symbol. >> Something that stands for a bigger idea
+Q: In literature, light often symbolises | hope or knowledge | fear | sadness | hunger
+@W 5
+C: Tone is the writer's attitude to the subject (angry, humorous, sad, sarcastic). Mood is the feeling created in the reader (tense, peaceful, gloomy). Word choice, imagery and rhythm create both.
+E: A dirge has a sorrowful tone and a gloomy mood.
+M: Tone = writer's attitude.
+M: Mood = reader's feeling.
+M: Created by word choice.
+X: Distinguish tone and mood. >> Tone is the writer's attitude; mood is the reader's feeling
+X: Give three words to describe tone. >> Bitter, joyful, sarcastic
+X: How do writers create mood? >> Through setting, imagery and word choice
+Q: The writer's attitude is the | tone | mood | plot | setting
+@W 6
+C: Diction is word choice. Denotation is a word's dictionary meaning; connotation is the feelings or associations it carries. Writers choose words for their effect.
+E: "Home" and "house" denote a building, but "home" connotes warmth and love.
+M: Diction = word choice.
+M: Denotation = literal meaning.
+M: Connotation = associations.
+X: Give the connotation of "snake" for a person. >> Treacherous / sly
+X: Which has a more positive connotation: "slim" or "skinny"? >> Slim
+X: Define diction. >> The writer's choice of words
+Q: The emotional association of a word is its | connotation | denotation | rhyme | tense
+@W 7
+C: Introducing a novel: study the author, the historical and social context, the setting, the narrator and point of view, and the opening chapters for main characters and conflict.
+E: A novel set in colonial Cameroon reflects tensions between villagers and colonial officials.
+M: Study author and context.
+M: Identify narrator and setting.
+M: Opening introduces conflict.
+X: Why study the author's background? >> It helps us understand themes and context
+X: Give two things revealed in the opening chapter. >> Main characters and setting
+X: What is a first-person narrator? >> A character who tells the story using "I"
+Q: The time and place of a novel is its | setting | plot | theme | tone
+@W 8
+C: Plot structure (Freytag's pyramid): exposition, rising action, climax, falling action, denouement (final resolution, untying of the knot).
+E: In "The Old Man and the Medal", Meka's medal ceremony leads to his humiliation (climax) and disillusionment (denouement).
+M: Exposition → rising action → climax.
+M: Falling action → denouement.
+M: Denouement ties up loose ends.
+X: Define denouement. >> The final resolution of the plot
+X: What happens in the rising action? >> Complications build tension
+X: Name the turning point. >> The climax
+Q: The final unravelling of a plot is the | denouement | exposition | climax | prologue
+@W 9
+C: Characters develop through the story. Dynamic (round) characters change because of experiences; static (flat) characters stay the same. Track a character's motives, actions, relationships and change with evidence.
+E: Meka changes from a loyal admirer of the colonisers to a disillusioned man.
+M: Dynamic characters change.
+M: Static characters don't.
+M: Use evidence of change.
+X: Distinguish dynamic and static characters. >> Dynamic change; static stay the same
+X: What is a motive? >> The reason for a character's actions
+X: How can you show a character changes? >> Compare behaviour at the beginning and end
+Q: A character who changes is | dynamic | static | flat | minor
+@W 10
+C: Themes are central ideas explored in the novel (colonialism, identity, injustice, tradition and change, love, betrayal). Support a theme with incidents and short quotations from different parts of the book.
+E: Theme of colonial hypocrisy: Meka is given a medal yet treated with contempt.
+M: Identify main themes.
+M: Support with evidence and quotes.
+M: Link themes to characters.
+X: Give two common themes in African novels. >> Colonialism and tradition vs change
+X: How do you support a theme? >> With incidents and quotations
+X: Can minor characters develop themes? >> Yes
+Q: A central idea a novel explores is its | theme | setting | narrator | chapter
+@W 11
+C: Context is the historical, social and cultural background of a work. Understanding context helps explain characters' behaviour and the writer's message.
+E: Knowing about French colonial rule helps readers understand Oyono's satire.
+M: Context = background of a work.
+M: Historical, social, cultural.
+M: Context explains meaning.
+X: Define context. >> The background (historical, social) of a literary work
+X: Why study context? >> To understand the work's meaning
+X: Give one example of social context. >> Village customs / class divisions
+Q: The historical background of a novel is its | context | climax | rhyme | mood
+@W 13
+C: A narrative poem tells a story with characters and events. A ballad is a narrative poem, often in quatrains with a refrain, originally sung. An epic is a long narrative poem about heroes.
+E: The Sundiata epic tells the story of the founder of Mali.
+M: Narrative poems tell stories.
+M: Ballads: quatrains, refrains.
+M: Epics: long heroic stories.
+X: Define a narrative poem. >> A poem that tells a story
+X: Name an African epic. >> Sundiata
+X: Give one feature of a ballad. >> Refrain / quatrains / simple language
+Q: A long poem about a hero's deeds is an | epic | ode | lyric | sonnet
+@W 14
+C: A lyric poem expresses personal feelings and thoughts of a single speaker (persona). Types: ode (praise), elegy (mourning), sonnet (14 lines), love poems.
+E: An elegy mourning a lost grandmother expresses grief and memory.
+M: Lyric = personal emotion.
+M: Ode praises; elegy mourns.
+M: The speaker is the persona.
+X: What is a lyric poem? >> A short poem expressing personal feelings
+X: Define an elegy. >> A poem of mourning
+X: How many lines in a sonnet? >> Fourteen
+Q: A poem of praise is an | ode | elegy | epic | ballad
+@W 15
+C: Form and structure: how a poem is arranged — stanza types (couplet, tercet, quatrain), line length, rhyme scheme (abab), metre, free verse, enjambment (line runs on) and caesura (pause within a line).
+E: Rhyme scheme of "day / night / play / light" is abab.
+M: Couplet 2, tercet 3, quatrain 4.
+M: Rhyme scheme letters.
+M: Enjambment and caesura.
+X: What is enjambment? >> A sentence running over the end of a line
+X: Give the rhyme scheme: sun, fun, rain, again. >> aabb
+X: What is free verse? >> Poetry without regular rhyme or metre
+Q: A three-line stanza is a | tercet | couplet | quatrain | sestet
+@W 16
+C: Cameroonian poetry: poets like Bate Besong, Bole Butake, Nol Alembong, Mbella Sonne Dipoko and Juliana Makuchi Nfah-Abbenyi explore themes of identity, injustice, the Anglophone experience, nature and tradition, often using oral forms.
+E: Bate Besong's poems criticise corruption and abuse of power.
+M: Know Cameroonian poets.
+M: Themes: identity, injustice.
+M: Oral traditions influence style.
+X: Name two Cameroonian poets. >> Bate Besong and Nol Alembong
+X: Give one theme of Cameroonian poetry. >> Injustice / identity
+X: How do oral traditions influence poetry? >> Use of proverbs, songs and repetition
+Q: A Cameroonian poet known for social criticism is | Bate Besong | Shakespeare | Wordsworth | Senghor of France
+@W 17
+C: Comparing poems: identify similarities and differences in theme, tone, imagery, structure and language. Use comparison words: both, similarly, whereas, however, in contrast.
+E: Both poems treat death, but one is bitter while the other is peaceful.
+M: Compare theme, tone, devices.
+M: Use comparison connectives.
+M: Give evidence from both.
+X: Give three comparison words. >> Both, whereas, similarly
+X: What aspects can you compare? >> Theme, tone, imagery, structure
+X: Why use evidence from both poems? >> To support the comparison
+Q: "Whereas" is used to show | contrast | addition | time | cause
+@W 18
+C: Responding to poetry: state your point, quote evidence, explain the effect of language (PEE/PEEL), link to theme and give a personal response.
+E: Point: The poet shows despair. Evidence: "the night swallowed my hope". Explanation: the metaphor suggests hope is completely lost.
+M: Point, Evidence, Explain, Link.
+M: Analyse effects of devices.
+M: Give a personal response.
+X: What does PEEL stand for? >> Point, Evidence, Explain, Link
+X: Why explain the effect of a device? >> To show how it creates meaning
+X: Why give a personal response? >> To show engagement with the poem
+Q: In PEEL, the "E" after Point is | Evidence | Ending | Emotion | Example only
+@W 19
+C: A play's context: the playwright's life, the period, society and issues addressed. Plays often comment on politics, tradition and change. The setting may be a village, palace or city.
+E: Bole Butake's "Lake God" uses a lake disaster to comment on power and corruption.
+M: Know the playwright.
+M: Understand social issues.
+M: Setting shapes conflict.
+X: Name a Cameroonian playwright. >> Bole Butake
+X: Why do playwrights write about society? >> To criticise or reflect social issues
+X: What is setting in drama? >> The time and place of the action
+Q: A person who writes plays is a | playwright | poet | novelist | critic
+@W 20
+C: Plays are divided into acts and scenes. Summarising each scene helps follow the plot: who is present, what happens, and why it matters.
+E: Act 1 Scene 1 introduces the conflict; the final scene resolves it.
+M: Acts divide into scenes.
+M: Summarise scene by scene.
+M: Note key events and speakers.
+X: What is a scene? >> A division of an act in one place and time
+X: Why summarise scenes? >> To follow plot development
+X: What does a new scene often signal? >> Change of time or place
+Q: A play's main divisions are | acts | chapters | stanzas | verses
+@W 21
+C: Dramatic techniques: dialogue, monologue (long speech), soliloquy (character alone speaks thoughts aloud), aside (brief remark to the audience others can't hear), dramatic irony, stage directions, chorus.
+E: In Shakespeare's Hamlet, "To be or not to be" is a soliloquy.
+M: Soliloquy: alone, thoughts aloud.
+M: Aside: to audience only.
+M: Dramatic irony creates suspense.
+X: Define soliloquy. >> A speech made alone revealing a character's thoughts
+X: Define aside. >> A remark to the audience unheard by other characters
+X: Give one effect of dramatic irony. >> Creates suspense
+Q: A short remark to the audience not heard by others is | an aside | a soliloquy | a chorus | a scene
+@W 22
+C: Conflict drives drama: between characters, with society, with tradition, or within a character. Tension rises until the climax and is resolved (or not) at the end.
+E: A chief's greed conflicts with his people's needs, leading to revolt.
+M: Conflict drives action.
+M: Tension builds to a climax.
+M: Resolution may be tragic or happy.
+X: Name three types of conflict. >> Character vs character, vs society, vs self
+X: What is tension? >> Build-up of suspense or strain
+X: Why is conflict important? >> It moves the plot and reveals character
+Q: A struggle between a character and society is | external conflict | internal conflict | a soliloquy | an aside
+@W 23
+C: Performance: blocking (positions on stage), voice (projection, tone), movement, gestures, costumes, props and lighting help communicate meaning to the audience.
+E: A king wears a traditional cap and holds a staff (props and costume).
+M: Blocking = stage positions.
+M: Props and costumes support meaning.
+M: Project voice to the audience.
+X: Define props. >> Objects used by actors on stage
+X: What is blocking? >> Planning actors' positions and movements
+X: Why are costumes important? >> They show character, period and status
+Q: Objects used by actors are | props | scripts | asides | acts
+@W 25
+C: Folktales are traditional stories passed down orally. Features: animal characters, a trickster (Tortoise, Hare, Spider), magic, repetition, songs, and a moral. They entertain and teach values.
+E: Tortoise tricks the birds to eat their food and falls, cracking his shell — a lesson on greed.
+M: Oral, traditional stories.
+M: Trickster characters.
+M: End with a moral.
+X: Name a common trickster in African folktales. >> Tortoise (Hare, Spider/Anansi)
+X: Give two functions of folktales. >> Entertain and teach morals
+X: Give two features of folktales. >> Animal characters and songs
+Q: The cunning character in many folktales is the | trickster | hero only | narrator | chief
+@W 26
+C: Proverbs are short, wise sayings expressing truths and advice. They show wisdom, are used in speeches and conflict settlement, and their meaning depends on context.
+E: "When two elephants fight, the grass suffers" — the weak suffer in conflicts of the powerful.
+M: Proverbs = wise sayings.
+M: Meaning depends on context.
+M: Used by elders and in speeches.
+X: Explain: "One finger cannot pick up a grain." >> Cooperation is necessary
+X: Give one function of proverbs. >> Teach wisdom / settle disputes
+X: Why do elders use proverbs? >> To speak with wisdom and authority
+Q: "Many hands make light work" teaches | cooperation | laziness | greed | pride
+@W 27
+C: Oral songs and chants are performed at occasions: work songs, lullabies, praise songs, war songs, dirges (funerals), wedding and initiation songs. Features: call and response, repetition, rhythm, drums and dance.
+E: Farmers sing work songs to keep rhythm while hoeing.
+M: Songs suit occasions.
+M: Call and response pattern.
+M: Rhythm and repetition.
+X: Name three types of oral songs. >> Lullaby, dirge, work song
+X: What is call and response? >> A leader sings and a group answers
+X: When are dirges sung? >> At funerals
+Q: A song to put babies to sleep is a | lullaby | dirge | war song | praise song
+@W 28
+C: A myth explains origins or natural phenomena, often with gods (e.g. how the world or death began). A legend is a story about a historical figure or event with exaggerated details (e.g. founding heroes).
+E: Legends tell how Ngonnso founded Nso; myths explain why the sky is far from the earth.
+M: Myth: explains origins.
+M: Legend: exaggerated history.
+M: Both preserve culture.
+X: Distinguish myth and legend. >> Myth explains origins; legend tells of historical heroes with exaggeration
+X: Give an example of a legend. >> The founding of Nso by Ngonnso
+X: Give one function of myths. >> Explain natural phenomena
+Q: A story explaining how death came into the world is a | myth | legend | ballad | report
+@W 29
+C: Collecting oral texts: identify a source (elder, storyteller), ask permission, record (audio, notes), note context (occasion, performer), transcribe, translate and preserve.
+E: Recording a grandmother's folktale and writing it down in English with the original song.
+M: Ask permission.
+M: Record performance and context.
+M: Transcribe and translate.
+X: Why note the context of an oral text? >> Meaning depends on the occasion and performer
+X: Give two tools for recording. >> Phone recorder and notebook
+X: Why collect oral texts? >> To preserve culture
+Q: Writing down recorded speech is | transcription | translation only | performance | editing
+@W 30
+C: Presenting oral texts: perform folktales, songs and proverbs with expression, gestures, audience participation and respect for the culture they come from.
+E: A storyteller asks the audience to sing the refrain of a folktale song.
+M: Perform with expression.
+M: Involve the audience.
+M: Respect cultural meaning.
+X: Give two performance techniques for storytelling. >> Gestures and voice changes
+X: How can the audience participate? >> Singing refrains / responding
+X: Why respect cultural meaning? >> Oral texts belong to communities
+Q: Audience joining in a refrain is | participation | a soliloquy | an aside | a denouement
+@W 31
+C: Prose review: novel context, plot structure, character development, themes, narrative techniques, symbolism, irony and tone.
+E: Question: "Show how the writer uses irony to criticise colonialism."
+M: Use PEEL in answers.
+M: Know plot and characters.
+M: Support themes with evidence.
+X: Define dynamic character. >> A character who changes
+X: What is denouement? >> Final resolution of the plot
+X: Give one example of situational irony. >> A honoured man is humiliated at his own ceremony
+Q: The background of a novel is its | context | climax | rhyme | diction
+@W 32
+C: Unseen poetry practice: identify subject, speaker, tone and mood, form and structure, devices and their effects, and themes. Write a structured response.
+E: In an unseen poem about the city: metaphors of noise, a frustrated tone, theme of alienation.
+M: Read carefully twice.
+M: Analyse devices and effects.
+M: State theme and tone.
+X: Identify the device: "The wind howled its anger." >> Personification
+X: Give the rhyme scheme: tree, sky, free, high. >> abab
+X: What is a persona? >> The speaker in a poem
+Q: "The city is a jungle" is a | metaphor | simile | hyperbole | refrain
+@W 33
+C: Drama review: context, acts and scenes, dramatic techniques (soliloquy, aside, dramatic irony), character conflict and performance elements.
+E: Question: "How does the playwright create suspense?" (dramatic irony, conflict, cliffhanger scenes)
+M: Know dramatic terms.
+M: Explain techniques' effects.
+M: Discuss performance.
+X: Define soliloquy. >> A character speaking thoughts alone on stage
+X: Give two performance elements. >> Props and costumes
+X: How does dramatic irony create suspense? >> The audience waits for characters to discover the truth
+Q: The playwright's instructions in brackets are | stage directions | asides | soliloquies | dialogue
+@W 34
+C: Literature Day: perform folktales, recite poems, act scenes, present book reviews and celebrate Cameroonian and world literature.
+E: Students stage a scene from a Cameroonian play and recite Bate Besong's poems.
+M: Choose suitable pieces.
+M: Rehearse in groups.
+M: Perform confidently.
+X: Give three Literature Day activities. >> Recitation, drama, storytelling
+X: Why rehearse? >> To perform confidently and smoothly
+X: Give one benefit of Literature Day. >> Promotes love of reading
+Q: Saying a poem from memory is | recitation | transcription | review | analysis
+@W 35
+C: Year review: figurative and sound devices, irony, symbolism, tone, diction; the novel (plot, character, theme, context); poetry types and form; drama techniques; oral literature (folktales, proverbs, songs, myths).
+E: Self-check: define ten literary terms with examples.
+M: Revise terms with examples.
+M: Practise PEEL paragraphs.
+M: Read a novel over the holiday.
+X: Define irony. >> A contrast between expectation and reality
+X: What is an elegy? >> A poem of mourning
+X: Give an example of a trickster. >> Tortoise
+Q: A three-line stanza is a | tercet | couplet | quatrain | sonnet

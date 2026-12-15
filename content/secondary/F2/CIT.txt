@@ -1,0 +1,331 @@
+# Form 2 Citizenship Education
+@W 1
+C: Human rights are basic rights and freedoms that belong to every person because they are human. They are universal (for everyone), inalienable (cannot be taken away), indivisible and based on human dignity.
+E: The right to life and freedom from torture apply to all people everywhere.
+M: Human rights belong to everyone.
+M: Universal and inalienable.
+M: Based on human dignity.
+X: Define human rights. >> Basic rights and freedoms every person has because they are human
+X: What does "universal" mean? >> They apply to all people everywhere
+X: Give three human rights. >> Life, education, freedom of expression
+Q: Rights that cannot be taken away are | inalienable | temporary | optional | private
+@W 2
+C: The Universal Declaration of Human Rights (UDHR) was adopted by the United Nations General Assembly on 10 December 1948. It has 30 articles listing civil, political, economic, social and cultural rights. 10 December is Human Rights Day.
+E: Article 26 states that everyone has the right to education.
+M: UDHR adopted 10 December 1948.
+M: 30 articles.
+M: 10 December = Human Rights Day.
+X: When was the UDHR adopted? >> 10 December 1948
+X: Which organisation adopted it? >> The United Nations
+X: How many articles does it have? >> 30
+Q: Human Rights Day is | 10 December | 20 May | 11 February | 1 January
+@W 3
+C: Cameroon's Constitution (1996) guarantees rights in its preamble: equality, freedom of religion, expression, association and movement, right to property, education, fair trial and a healthy environment. Duties include obeying laws and paying taxes.
+E: The preamble states that every person has the right to life and physical integrity.
+M: Constitution of 1996.
+M: Rights are in the preamble.
+M: Citizens also have duties.
+X: Where are rights listed in the Constitution? >> In the preamble
+X: Name three rights in the Constitution. >> Freedom of religion, expression, education
+X: In which year was the current Constitution adopted? >> 1996
+Q: Cameroon's current Constitution dates from | 1996 | 1960 | 1884 | 2010
+@W 4
+C: Violations of rights include torture, arbitrary arrest, child abuse, discrimination, domestic violence, child marriage and denial of education. Protection: courts, the National Commission on Human Rights and Freedoms, NGOs, police and reporting.
+E: Forcing a 14-year-old girl into marriage violates her rights.
+M: Violations harm dignity.
+M: Report abuse.
+M: Courts and commissions protect rights.
+X: Give three examples of human rights violations. >> Torture, child abuse, discrimination
+X: Name one body that protects rights in Cameroon. >> National Commission on Human Rights and Freedoms
+X: What should you do if you witness abuse? >> Report to trusted adults or authorities
+Q: Arresting someone without reason is | arbitrary arrest | a fair trial | a right | justice
+@W 5
+C: Gender equality means women and men, girls and boys have equal rights, opportunities and treatment. Obstacles: stereotypes, early marriage, unequal access to education and jobs. Promotion: education for girls, laws, awareness, shared household tasks.
+E: Encouraging girls to study science and boys to help with cooking promotes equality.
+M: Equal rights for all genders.
+M: Challenge stereotypes.
+M: Education promotes equality.
+X: Define gender equality. >> Equal rights and opportunities for women and men
+X: Give two obstacles to gender equality. >> Stereotypes and early marriage
+X: Give two ways to promote it. >> Educate girls and share chores fairly
+Q: The belief that only boys can be engineers is a | stereotype | right | law | fact
+@W 6
+C: Persons with disabilities have physical, sensory, intellectual or mental impairments. They have equal rights. Inclusion means making society accessible: ramps, braille, sign language, inclusive schools and respect, not pity or mockery.
+E: A ramp at the school entrance helps a student using a wheelchair.
+M: Disability ≠ inability.
+M: Inclusion removes barriers.
+M: Respect and support.
+X: Give two ways to include persons with disabilities. >> Ramps and sign language interpreters
+X: What is braille? >> A reading system of raised dots for the blind
+X: Why should we not mock persons with disabilities? >> They deserve dignity and respect
+Q: A ramp improves | accessibility | discrimination | noise | taxes
+@W 7
+C: Democracy is government of the people, by the people, for the people (Abraham Lincoln). Features: free and fair elections, rule of law, separation of powers, respect for rights, freedom of the press and multiparty politics. Direct democracy vs representative democracy.
+E: Cameroonians aged 20 and above vote to elect representatives.
+M: Government by the people.
+M: Free elections and rule of law.
+M: Representative democracy elects leaders.
+X: Define democracy. >> Government of the people, by the people, for the people
+X: Give three features of democracy. >> Free elections, rule of law, freedom of press
+X: Distinguish direct and representative democracy. >> Direct: people decide; representative: they elect leaders
+Q: In a democracy power belongs to | the people | one family | the army | foreigners
+@W 8
+C: Government has three arms: the executive (implements laws: President, Prime Minister, ministers), the legislature (makes laws: Parliament — National Assembly and Senate), and the judiciary (interprets laws: courts, Supreme Court). Separation of powers prevents abuse.
+E: Parliament votes the budget; the courts judge cases; ministers run ministries.
+M: Executive implements.
+M: Legislature makes laws.
+M: Judiciary interprets.
+X: Name the three arms of government. >> Executive, legislature, judiciary
+X: Name the two houses of Cameroon's Parliament. >> National Assembly and Senate
+X: Why separate powers? >> To prevent abuse of power
+Q: The arm of government that makes laws is the | legislature | executive | judiciary | army
+@W 9
+C: Elections choose leaders. ELECAM (Elections Cameroon) organises them. Voters must register; voting age is 20. Steps: registration, campaign, voting by secret ballot, counting, proclamation of results (Constitutional Council for presidential). Types: presidential, legislative, municipal, regional, senatorial.
+E: On election day, voters show their card, take ballot papers, vote secretly in a booth and put the envelope in the box.
+M: ELECAM organises elections.
+M: Voting age: 20.
+M: Secret ballot.
+X: Which body organises elections in Cameroon? >> ELECAM
+X: What is the voting age? >> 20 years
+X: Why is the ballot secret? >> To prevent intimidation and ensure free choice
+Q: Elections in Cameroon are organised by | ELECAM | the police | schools | churches
+@W 10
+C: Political parties are organised groups seeking power to implement their programmes (manifestos). Cameroon has a multiparty system since 1990. Parties educate citizens, present candidates and check government (opposition).
+E: Parties publish manifestos before elections explaining their plans.
+M: Parties seek power to govern.
+M: Manifesto = programme.
+M: Multiparty since 1990.
+X: Define a political party. >> An organised group seeking power to govern
+X: What is a manifesto? >> A party's programme/plan
+X: Since when has Cameroon had multiparty politics? >> 1990
+Q: A party's plan for governing is its | manifesto | constitution | ballot | budget
+@W 11
+C: Decentralisation transfers powers and resources from central government to regional and local authorities (regions and councils). Cameroon's 2019 General Code of Regional and Local Authorities created regional councils and gave a special status to the North West and South West.
+E: Regional councils manage some regional development projects.
+M: Power shared with local authorities.
+M: Regions and councils.
+M: Special status for NW and SW.
+X: Define decentralisation. >> Transfer of powers from central to local authorities
+X: Name two decentralised authorities. >> Regions and councils
+X: Give one advantage of decentralisation. >> Development closer to the people
+Q: Transferring power to regions and councils is | decentralisation | centralisation | dictatorship | taxation
+@W 13
+C: Poverty is the lack of means to meet basic needs (food, shelter, health, education). Causes: unemployment, low education, corruption, large families, poor infrastructure, conflicts. Effects: hunger, disease, crime, school dropout.
+E: A family unable to pay school fees keeps children at home.
+M: Poverty = unmet basic needs.
+M: Causes: unemployment, corruption.
+M: Effects: disease, crime, dropout.
+X: Define poverty. >> Inability to meet basic needs
+X: Give three causes of poverty. >> Unemployment, corruption, poor education
+X: Give two effects of poverty. >> Malnutrition and crime
+Q: Food, shelter and health are | basic needs | luxuries | wants only | taxes
+@W 14
+C: Unemployment is when people able and willing to work cannot find jobs. Causes: few industries, mismatch of skills, population growth, rural exodus. Solutions: vocational training, self-employment, entrepreneurship, agriculture, government programmes (FNE, PIAASI).
+E: A young welder trained at a technical school opens his own workshop.
+M: Unemployment: willing but no job.
+M: Skills and self-employment help.
+M: Vocational training is key.
+X: Define unemployment. >> When people willing and able to work cannot find jobs
+X: Give two causes of unemployment. >> Few industries and lack of skills
+X: Give two solutions. >> Vocational training and self-employment
+Q: Starting your own business is | self-employment | unemployment | taxation | migration
+@W 15
+C: Drug abuse is the harmful use of substances (cannabis, tramadol, alcohol, tobacco, glue). Causes: peer pressure, curiosity, stress, availability. Effects: addiction, mental illness, crime, school failure. Prevention: education, good friends, sports, counselling; rehabilitation helps addicts.
+E: Tramadol abuse among youths causes dependence and health problems.
+M: Drug abuse harms body and mind.
+M: Peer pressure is a major cause.
+M: Say no and seek help.
+X: Name three commonly abused drugs. >> Cannabis, tramadol, alcohol
+X: Give two effects of drug abuse. >> Addiction and mental illness
+X: Give two ways to prevent drug abuse. >> Education and avoiding bad company
+Q: Treatment to help addicts recover is | rehabilitation | abuse | peer pressure | addiction
+@W 16
+C: Child labour is work that harms a child's health, education or development (e.g. hawking during school hours, mining, heavy farm work, domestic servitude). It is illegal. Protection: laws, education, social services, reporting to authorities.
+E: A 10-year-old selling goods on the street all day instead of attending school.
+M: Child labour harms children.
+M: It denies education.
+M: It is illegal; report it.
+X: Define child labour. >> Work that harms a child's health or education
+X: Give two examples of child labour. >> Street hawking during school and mining
+X: Distinguish light chores and child labour. >> Light chores don't harm health or schooling
+Q: A child hawking during school hours is | child labour | education | volunteering | a right
+@W 17
+C: Rural-urban migration (rural exodus) is movement from villages to towns. Push factors: poverty, lack of jobs, services and amenities; pull factors: jobs, schools, hospitals, electricity. Effects: overcrowding, slums, unemployment in towns; labour shortage in villages.
+E: Young people leave villages for Douala seeking jobs.
+M: Push factors drive away.
+M: Pull factors attract.
+M: Causes slums and village labour loss.
+X: Give two push factors. >> Lack of jobs and poor amenities
+X: Give two pull factors. >> Jobs and better schools
+X: Give one effect on towns. >> Overcrowding / slums
+Q: Better jobs in towns are a | pull factor | push factor | tax | disaster
+@W 18
+C: Solving social problems: identify the problem, find causes, suggest solutions, make an action plan (who, what, when, resources), act and evaluate. Communities, government and NGOs work together.
+E: A youth group fights drug abuse through awareness talks and sports activities.
+M: Identify problem and causes.
+M: Plan solutions.
+M: Act together and evaluate.
+X: List the steps of an action plan. >> Identify, plan, act, evaluate
+X: Who can help solve social problems? >> Community, government, NGOs
+X: Suggest an action against child labour. >> Awareness campaign / report cases
+Q: Checking whether a project worked is | evaluation | planning | migration | voting
+@W 19
+C: Conflict is a disagreement between individuals or groups. Causes: competition for resources (land, water), prejudice, discrimination, misunderstanding, injustice, political differences. Unresolved conflicts can become violent.
+E: Farmers and herders sometimes clash over grazing land.
+M: Conflict = disagreement.
+M: Causes: resources, prejudice.
+M: Manage it before it becomes violent.
+X: Define prejudice. >> A negative opinion formed without knowledge
+X: Give three causes of conflict. >> Land disputes, prejudice, injustice
+X: Give one effect of violent conflict. >> Loss of life / displacement
+Q: A farmer–herder clash is often about | land and resources | sports | music | elections only
+@W 20
+C: Peaceful conflict resolution: dialogue (talking), negotiation (bargaining), mediation (neutral third party helps), arbitration (third party decides), compromise (each side gives something), reconciliation and forgiveness.
+E: A quarter head mediates between two neighbours over a fence.
+M: Dialogue and negotiation.
+M: Mediation: neutral helper.
+M: Compromise: both give a little.
+X: Define mediation. >> Using a neutral person to help two sides agree
+X: Define compromise. >> Each side gives up something to agree
+X: Give one benefit of peaceful resolution. >> Maintains relationships and peace
+Q: A neutral person helping two parties agree is a | mediator | judge only | soldier | candidate
+@W 21
+C: Security forces maintain law and order and defend the nation: the police (urban security, traffic), gendarmerie (rural and judicial police), army, navy, air force, customs. Citizens should cooperate with them and report crime; forces must respect human rights.
+E: Calling 117 (police) or 113 (gendarmerie) in emergencies.
+M: Police and gendarmerie keep order.
+M: Army defends the nation.
+M: Cooperate and report crime.
+X: Name three security forces. >> Police, gendarmerie, army
+X: What is the police emergency number in Cameroon? >> 117
+X: Give one duty of citizens towards security. >> Report suspicious activities
+Q: The emergency number for the police in Cameroon is | 117 | 911 | 112 only | 100
+@W 22
+C: Disasters: natural (floods, landslides, volcanic eruptions, earthquakes) and man-made (fires, road accidents, explosions). Preparedness: fire drills, early warnings, first aid kits, emergency numbers (fire brigade 118), evacuation plans and not building on flood plains.
+E: A school fire drill teaches students to leave calmly to the assembly point.
+M: Prepare before disasters.
+M: Practise drills.
+M: Know emergency numbers.
+X: Give two natural disasters in Cameroon. >> Floods and landslides (eruptions)
+X: Give the fire brigade number. >> 118
+X: What should you do in a fire drill? >> Leave calmly to the assembly point
+Q: Practising escape from fire is a | fire drill | festival | debate | budget
+@W 23
+C: Living together peacefully requires tolerance, respect, dialogue, sharing, empathy and accepting diversity of language, religion, ethnicity and opinion. Hate speech and tribalism destroy peace.
+E: Students from different regions share food and languages during cultural week.
+M: Tolerance and respect.
+M: Avoid hate speech.
+M: Diversity enriches.
+X: Define empathy. >> Understanding and sharing others' feelings
+X: Give two values for living together. >> Tolerance and respect
+X: Why is hate speech dangerous? >> It causes division and violence
+Q: Insulting people because of their tribe is | hate speech | tolerance | dialogue | empathy
+@W 25
+C: Needs are things necessary for survival (food, water, shelter, clothing, health care, education). Wants are things we desire but can live without (phones, fashion, entertainment). Because resources are limited, we must make choices (opportunity cost).
+E: Choosing to buy textbooks instead of new shoes; the shoes are the opportunity cost.
+M: Needs: necessary for survival.
+M: Wants: desirable, not essential.
+M: Choices have opportunity costs.
+X: Distinguish needs and wants. >> Needs are essential; wants are desires
+X: Classify a smartphone for a student. >> Usually a want
+X: Define opportunity cost. >> The next best alternative given up
+Q: Food and water are | needs | wants | luxuries | taxes
+@W 26
+C: A budget is a plan of income and expenditure over a period. Steps: list income, list expenses (needs first), compare, adjust, save. A balanced budget has income = expenses; surplus = income > expenses; deficit = expenses > income.
+E: Pocket money 5 000 F: transport 2 000 F, lunch 2 000 F, savings 1 000 F.
+M: Budget = plan of income and spending.
+M: Needs before wants.
+M: Surplus or deficit.
+X: Define a deficit. >> When expenses exceed income
+X: Income 10 000 F, expenses 8 000 F. Surplus? >> 2 000 F
+X: Why make a budget? >> To control spending and save
+Q: Spending more than you earn gives a | deficit | surplus | profit | saving
+@W 27
+C: Saving is keeping part of income for future use. Ways: piggy bank, savings accounts in banks or microfinance (credit unions), njangi (rotating savings groups), mobile money savings. Benefits: emergencies, investment, achieving goals.
+E: A njangi group contributes weekly and each member collects the total in turn.
+M: Save for the future.
+M: Njangi = rotating savings group.
+M: Banks keep savings safe.
+X: What is a njangi? >> A group where members contribute and take turns collecting
+X: Give two places to save money. >> Bank and credit union
+X: Give two reasons to save. >> Emergencies and future goals
+Q: A rotating savings group in Cameroon is a | njangi | budget | tax | loan shark
+@W 28
+C: Taxes are compulsory payments to the government used to fund public services (schools, roads, hospitals, security). Direct taxes (income tax, property tax) are paid by individuals; indirect taxes (VAT, customs duties) are included in prices. Paying taxes is a civic duty; evasion is a crime.
+E: VAT of 19.25% is included in the price of many goods in Cameroon.
+M: Taxes fund public services.
+M: Direct vs indirect taxes.
+M: Tax evasion is illegal.
+X: Define tax. >> A compulsory payment to the government
+X: Give an example of an indirect tax. >> VAT / customs duty
+X: Give two uses of taxes. >> Building roads and schools
+Q: VAT is an example of | indirect tax | direct tax | a loan | a saving
+@W 29
+C: Consumer rights: safety, information (labels, prices), choice, being heard (complaints), redress (refund or replacement) and education. Consumers should check expiry dates, keep receipts and report fraud to consumer associations or authorities.
+E: Returning a faulty phone with the receipt to get a replacement.
+M: Right to safety and information.
+M: Keep receipts.
+M: Check expiry dates.
+X: Give three consumer rights. >> Safety, information, redress
+X: Why keep receipts? >> To prove purchase for refunds or complaints
+X: What should you check on food packaging? >> Expiry date
+Q: A refund for a faulty product is | redress | taxation | budgeting | saving
+@W 30
+C: An entrepreneur identifies an opportunity and starts a business, taking risks to make profit. Qualities: creativity, hard work, risk-taking, perseverance, good management. Steps: idea, market research, plan, capital, start, manage.
+E: A student starts selling homemade juice at break time after testing demand.
+M: Entrepreneur = business starter.
+M: Needs creativity and perseverance.
+M: Plan before starting.
+X: Define entrepreneur. >> A person who starts and runs a business taking risks
+X: Give three qualities of an entrepreneur. >> Creativity, hard work, risk-taking
+X: What is market research? >> Finding out what customers want
+Q: Profit = | income − costs | costs − income | income + costs | taxes
+@W 31
+C: Rights review: human rights, UDHR, constitutional rights, violations, gender equality, disability rights, social problems (poverty, unemployment, drugs, child labour, migration).
+E: Question: "Explain three causes and three effects of rural-urban migration."
+M: Know rights and duties.
+M: Know causes and solutions of social problems.
+M: Use examples.
+X: When was the UDHR adopted? >> 1948
+X: Give two effects of drug abuse. >> Addiction and crime
+X: Define inclusion. >> Making sure everyone can participate fully
+Q: Child labour violates the right to | education | vote | drive | marry
+@W 32
+C: Government review: democracy, arms of government, elections, political parties, decentralisation, security forces and conflict resolution.
+E: Question: "Describe the role of ELECAM in elections."
+M: Three arms of government.
+M: ELECAM and voting age.
+M: Peaceful conflict resolution.
+X: Which arm interprets laws? >> Judiciary
+X: What is the voting age in Cameroon? >> 20
+X: Define arbitration. >> A third party decides a dispute
+Q: The President heads the | executive | judiciary | legislature only | gendarmerie
+@W 33
+C: Citizenship project: investigate a local issue (waste, drug abuse, road safety, saving), plan an awareness campaign or service activity, carry it out, collect evidence and present results.
+E: A savings club project teaching classmates to budget and save weekly.
+M: Choose a relevant issue.
+M: Plan and act.
+M: Present evidence.
+X: Suggest a project on financial literacy. >> School savings club
+X: Give two forms of evidence for a project. >> Photos and survey results
+X: Why evaluate a project? >> To see if it achieved its goals
+Q: Photos of a clean-up are | evidence | a manifesto | a tax | a budget
+@W 34
+C: Debate practice: motion, proposition and opposition, chairperson, timekeeper, rebuttal (answering opponents' points), respect and evidence-based arguments.
+E: Motion: "Decentralisation will speed up development in Cameroon."
+M: Prepare arguments with evidence.
+M: Rebut respectfully.
+M: Follow the chair.
+X: What is a rebuttal? >> Answering the opponent's arguments
+X: Who keeps time in a debate? >> The timekeeper
+X: Why use evidence? >> To make arguments convincing
+Q: The side opposing a motion is the | opposition | proposition | chair | jury
+@W 35
+C: Year review: human rights and their protection, democracy and government, elections, decentralisation, social problems and solutions, conflict and security, disaster preparedness, financial literacy (needs, budgets, saving, taxes, consumer rights, entrepreneurship).
+E: Self-check: draw a chart of the three arms of government with their roles.
+M: Revise key dates and bodies.
+M: Revise social problems.
+M: Practise budgeting.
+X: What does ELECAM do? >> Organises elections
+X: Give one consumer right. >> Right to safety
+X: Define tax. >> A compulsory payment to government
+Q: A plan of income and spending is a | budget | manifesto | ballot | constitution

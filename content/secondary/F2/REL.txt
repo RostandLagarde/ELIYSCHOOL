@@ -1,0 +1,331 @@
+# Form 2 Religious Studies
+@W 1
+C: After Joseph's death, the Israelites multiplied in Egypt. A new Pharaoh who "did not know Joseph" feared them, made them slaves (building Pithom and Rameses) and ordered Hebrew baby boys to be killed. The midwives Shiphrah and Puah feared God and saved them (Exodus 1).
+E: Moses' mother hid him in a basket on the Nile; Pharaoh's daughter adopted him (Exodus 2).
+M: Israelites were oppressed in Egypt.
+M: Pharaoh ordered baby boys killed.
+M: God protected Moses.
+X: Why did Pharaoh oppress the Israelites? >> He feared their growing numbers
+X: Name the two midwives who feared God. >> Shiphrah and Puah
+X: Who adopted Moses? >> Pharaoh's daughter
+Q: The Israelites in Egypt were | slaves | rulers | traders | soldiers
+@W 2
+C: Moses fled to Midian after killing an Egyptian. While tending sheep, God called him from a burning bush that was not consumed, revealing His name "I AM WHO I AM" (Yahweh) and sending him to free Israel. Moses made excuses; God promised to be with him and gave Aaron as spokesman (Exodus 3–4).
+E: God told Moses, "Take off your sandals, for the place where you stand is holy ground."
+M: God called Moses from a burning bush.
+M: God's name: I AM WHO I AM.
+M: Aaron helped Moses speak.
+X: Where did God call Moses? >> At the burning bush on Mount Horeb (Sinai)
+X: What name did God reveal? >> I AM WHO I AM (Yahweh)
+X: Give one excuse Moses made. >> He was not a good speaker
+Q: God spoke to Moses from a | burning bush | cloud only | river | tent
+@W 3
+C: Pharaoh refused to free Israel, so God sent ten plagues (blood, frogs, gnats, flies, livestock disease, boils, hail, locusts, darkness, death of the firstborn). At the first Passover, Israelites put lamb's blood on doorposts and the angel of death passed over them (Exodus 7–12).
+E: Jews still celebrate the Passover to remember their deliverance.
+M: Ten plagues on Egypt.
+M: Passover: blood on doorposts.
+M: God delivered Israel.
+X: Name three plagues. >> Blood, frogs, locusts
+X: What was the last plague? >> Death of the firstborn
+X: What does Passover remember? >> God's deliverance of Israel from Egypt
+Q: At Passover the Israelites marked their doors with | lamb's blood | oil | water | ash
+@W 4
+C: Israel left Egypt (the Exodus). Pharaoh pursued them. At the Red Sea, Moses stretched out his hand; God parted the waters and Israel crossed on dry ground. The Egyptians drowned when the waters returned. Miriam led a song of praise (Exodus 14–15).
+E: God led them by a pillar of cloud by day and a pillar of fire by night.
+M: Exodus = departure from Egypt.
+M: God parted the Red Sea.
+M: Pillar of cloud and fire.
+X: What does "Exodus" mean? >> Going out / departure
+X: How did God guide Israel? >> Pillar of cloud by day, fire by night
+X: Who led the women in praise? >> Miriam
+Q: Israel crossed the | Red Sea | Jordan only | Nile | Mediterranean
+@W 5
+C: At Mount Sinai God made a covenant with Israel: "You shall be my people and I will be your God." He gave the Ten Commandments on stone tablets and other laws. Israel promised obedience but soon worshipped a golden calf while Moses was on the mountain (Exodus 19–20, 32).
+E: Moses broke the tablets in anger when he saw the golden calf.
+M: Sinai covenant: God and Israel.
+M: Ten Commandments given.
+M: Golden calf = idolatry.
+X: Where did God give the law? >> Mount Sinai
+X: What sin did Israel commit at Sinai? >> Worshipping a golden calf (idolatry)
+X: What were the commandments written on? >> Stone tablets
+Q: The golden calf is an example of | idolatry | charity | prayer | fasting
+@W 6
+C: In the wilderness for 40 years, Israel grumbled (murmured) about food and water. God provided manna, quails and water from the rock. Lessons: trust God's provision, avoid complaining, obey. The generation that doubted did not enter Canaan.
+E: Manna appeared each morning except on the Sabbath; a double portion came on the sixth day.
+M: God provided manna and quails.
+M: Murmuring shows lack of trust.
+M: 40 years in the wilderness.
+X: What was manna? >> Bread-like food God provided in the wilderness
+X: How long did Israel wander? >> 40 years
+X: Give one lesson from the wilderness. >> Trust God / don't complain
+Q: The food God sent from heaven was | manna | bread from Egypt | fish | rice
+@W 7
+C: Joshua succeeded Moses and led Israel into Canaan. God told him, "Be strong and courageous." They crossed the Jordan on dry ground and conquered Jericho when its walls fell after marching around it for seven days. Rahab was saved for hiding the spies (Joshua 1–6).
+E: Joshua's final challenge: "As for me and my house, we will serve the LORD" (Joshua 24:15).
+M: Joshua succeeded Moses.
+M: Be strong and courageous.
+M: Walls of Jericho fell.
+X: Who succeeded Moses? >> Joshua
+X: How did Jericho fall? >> Israel marched round it and the walls fell
+X: Who hid the Israelite spies? >> Rahab
+Q: The first city Israel conquered in Canaan was | Jericho | Jerusalem | Babylon | Nazareth
+@W 8
+C: The Judges were leaders God raised to deliver Israel when they sinned and were oppressed. The cycle: sin → oppression → crying to God → deliverance by a judge. Deborah (a prophetess and judge) led with Barak; Gideon defeated the Midianites with 300 men; Samson had great strength.
+E: Gideon tested God with a fleece before going to battle.
+M: Cycle of sin and deliverance.
+M: Deborah: woman judge.
+M: Gideon: 300 men.
+X: Describe the cycle in Judges. >> Sin, oppression, crying out, deliverance
+X: Name a woman judge. >> Deborah
+X: How many men did Gideon use? >> 300
+Q: The judge who defeated Midian with 300 men was | Gideon | Samson | Samuel | Saul
+@W 9
+C: Samuel was born after his mother Hannah prayed; she dedicated him to God under Eli the priest. God called young Samuel at night ("Speak, LORD, for your servant is listening"). He became prophet, judge and anointed the first kings, Saul and David (1 Samuel 1–3, 16).
+E: Samuel thought Eli was calling him three times before Eli realised it was God.
+M: Hannah's answered prayer.
+M: "Speak, Lord, your servant listens."
+M: Samuel anointed Saul and David.
+X: Who was Samuel's mother? >> Hannah
+X: What did Samuel say when God called? >> Speak, LORD, for your servant is listening
+X: Name the two kings Samuel anointed. >> Saul and David
+Q: Samuel grew up serving under | Eli | Moses | Saul | David
+@W 10
+C: Israel demanded a king "like other nations". Samuel warned them but anointed Saul. Saul disobeyed God: he offered a sacrifice instead of waiting for Samuel, and spared King Agag and the best animals. Samuel said, "To obey is better than sacrifice." God rejected Saul (1 Samuel 8–15).
+E: Saul later became jealous of David and tried to kill him.
+M: Saul was Israel's first king.
+M: He disobeyed God.
+M: Obedience is better than sacrifice.
+X: Why did Israel want a king? >> To be like other nations
+X: Give one act of Saul's disobedience. >> Offering sacrifice himself / sparing Agag
+X: What did Samuel say to Saul? >> To obey is better than sacrifice
+Q: Israel's first king was | Saul | David | Solomon | Samuel
+@W 11
+C: David, a shepherd boy, was anointed by Samuel, killed Goliath with a sling and stone, and became king. He made Jerusalem the capital and brought the Ark there. God made a covenant promising his dynasty would last forever. David sinned with Bathsheba and arranged Uriah's death, but repented sincerely (Psalm 51) when Nathan confronted him.
+E: Nathan's parable of the poor man's lamb made David see his sin.
+M: David defeated Goliath.
+M: Davidic covenant: everlasting throne.
+M: David sinned but repented.
+X: How did David defeat Goliath? >> With a sling and a stone, trusting God
+X: Which prophet confronted David? >> Nathan
+X: What lesson does David's repentance teach? >> Confess sins sincerely; God forgives
+Q: David made his capital at | Jerusalem | Jericho | Hebron forever | Egypt
+@W 13
+C: The Sermon on the Mount (Matthew 5–7) contains Jesus' key teachings: the Beatitudes ("Blessed are the poor in spirit… the meek… the peacemakers"), salt and light, love your enemies, the Lord's Prayer, do not worry, the Golden Rule, and building on rock.
+E: "Blessed are the peacemakers, for they shall be called children of God" (Matthew 5:9).
+M: Beatitudes: blessings for the humble.
+M: Love your enemies.
+M: Golden Rule: treat others as you want.
+X: What are the Beatitudes? >> Blessings Jesus pronounced in the Sermon on the Mount
+X: State the Golden Rule. >> Do to others what you want them to do to you
+X: Give one beatitude. >> Blessed are the meek, for they shall inherit the earth
+Q: "Blessed are the peacemakers" is from the | Beatitudes | Ten Commandments | Psalms | Genesis
+@W 14
+C: Parables are earthly stories with heavenly meanings. Examples: the Sower (different responses to God's word), the Good Samaritan (who is my neighbour), the Prodigal Son (God's forgiveness), the Lost Sheep, the Mustard Seed (the kingdom grows).
+E: In the Prodigal Son, the father runs to welcome his repentant son — God welcomes sinners.
+M: Parable = story with a spiritual lesson.
+M: Prodigal Son: forgiveness.
+M: Good Samaritan: love your neighbour.
+X: Define a parable. >> An earthly story with a heavenly meaning
+X: What does the parable of the Sower teach? >> People respond differently to God's word
+X: Who is my neighbour (Good Samaritan)? >> Anyone in need
+Q: The parable about a son who wasted his inheritance is | the Prodigal Son | the Sower | the Mustard Seed | the Lost Coin
+@W 15
+C: Jesus healed many: a leper, the paralytic let down through the roof, blind Bartimaeus, the centurion's servant, the woman with bleeding. Healing showed God's power, compassion and the importance of faith ("Your faith has made you well").
+E: Friends lowered a paralysed man through a roof; Jesus forgave his sins and healed him (Mark 2).
+M: Healing shows compassion.
+M: Faith is important.
+M: Jesus has power over sickness.
+X: Name two healing miracles. >> Blind Bartimaeus and the paralytic
+X: What did Jesus often say to those healed? >> Your faith has made you well
+X: What do healing miracles teach? >> God's compassion and power
+Q: Bartimaeus was healed of | blindness | leprosy | paralysis | fever
+@W 16
+C: Nature miracles show Jesus' authority over creation: turning water into wine at Cana, calming the storm, feeding the five thousand with five loaves and two fish, walking on water.
+E: "Who is this? Even the wind and the waves obey him!" (Mark 4:41).
+M: Jesus has authority over nature.
+M: Feeding of the 5 000.
+M: Calming of the storm.
+X: Where did Jesus turn water into wine? >> At a wedding in Cana
+X: What did Jesus use to feed 5 000? >> Five loaves and two fish
+X: What does calming the storm teach? >> Jesus has power over nature; trust him
+Q: Jesus' first miracle was at | Cana | Jerusalem | Bethlehem | Capernaum
+@W 17
+C: Jesus welcomed outcasts: tax collectors (Zacchaeus, Matthew), sinners, lepers, Samaritans (the woman at the well), women and children. He showed compassion and inclusion, challenging religious leaders who despised them.
+E: Zacchaeus climbed a tree to see Jesus; after Jesus visited him, he repaid four times what he had cheated.
+M: Jesus welcomed outcasts.
+M: Zacchaeus repented.
+M: Inclusion and compassion.
+X: Who was Zacchaeus? >> A tax collector who repented after meeting Jesus
+X: Why were tax collectors despised? >> They worked for Rome and cheated people
+X: Give one lesson for today. >> Accept and help the rejected
+Q: The tax collector who climbed a tree was | Zacchaeus | Matthew | Peter | Judas
+@W 18
+C: Prayer is communication with God: praise, thanksgiving, confession and requests. Jesus taught the Lord's Prayer and to pray sincerely, privately, persistently and with faith. Muslims pray five times daily (salat); traditional believers pray through ancestors.
+E: The Lord's Prayer begins "Our Father, who art in heaven…" (Matthew 6:9-13).
+M: Prayer = talking with God.
+M: The Lord's Prayer.
+M: Pray with faith and sincerity.
+X: Name four types of prayer. >> Praise, thanksgiving, confession, petition
+X: Which prayer did Jesus teach? >> The Lord's Prayer
+X: How often do Muslims pray daily? >> Five times
+Q: Asking God for forgiveness is a prayer of | confession | praise | thanksgiving | worship only
+@W 19
+C: On Palm Sunday Jesus entered Jerusalem riding a donkey, fulfilling Zechariah 9:9. Crowds spread palm branches and cloaks, shouting "Hosanna to the Son of David!" He then cleansed the Temple, driving out traders.
+E: The donkey showed Jesus came as a humble, peaceful king.
+M: Triumphal entry on a donkey.
+M: Crowds shouted Hosanna.
+M: Jesus cleansed the Temple.
+X: On what animal did Jesus enter Jerusalem? >> A donkey
+X: What did the crowd shout? >> Hosanna to the Son of David
+X: Why did Jesus cleanse the Temple? >> It had become a market instead of a house of prayer
+Q: The day of the triumphal entry is | Palm Sunday | Easter Sunday | Good Friday | Pentecost
+@W 20
+C: At the Last Supper (Passover meal), Jesus washed his disciples' feet (humble service), predicted Judas' betrayal and Peter's denial, and instituted the Lord's Supper: bread (his body) and wine (his blood of the new covenant). Christians remember it in Holy Communion (Eucharist).
+E: "Do this in remembrance of me" (Luke 22:19).
+M: Jesus washed the disciples' feet.
+M: Bread and wine: body and blood.
+M: Eucharist / Holy Communion.
+X: What did foot-washing teach? >> Humility and service
+X: What do bread and wine represent? >> Jesus' body and blood
+X: Who betrayed Jesus? >> Judas Iscariot
+Q: The Last Supper is remembered in | Holy Communion | baptism | Christmas | marriage
+@W 21
+C: Jesus prayed in Gethsemane, was arrested after Judas' kiss, tried by the Sanhedrin (blasphemy), Pilate and Herod. Peter denied him three times. Pilate released Barabbas and sentenced Jesus. He was crucified at Golgotha between two criminals, saying "Father, forgive them," and died.
+E: The sign on the cross read "Jesus of Nazareth, King of the Jews."
+M: Arrest in Gethsemane.
+M: Trial before Pilate.
+M: Crucified at Golgotha.
+X: Where was Jesus arrested? >> Garden of Gethsemane
+X: Who sentenced Jesus to death? >> Pontius Pilate
+X: Give one saying of Jesus on the cross. >> Father, forgive them, for they know not what they do
+Q: The Roman governor at Jesus' trial was | Pilate | Herod the Great | Caesar | Caiaphas
+@W 22
+C: On the third day (Easter Sunday), women found the tomb empty; angels announced, "He is risen." Jesus appeared to Mary Magdalene, the disciples (including doubting Thomas), the two on the road to Emmaus. The resurrection is the foundation of Christian hope.
+E: Thomas believed after seeing Jesus' wounds: "My Lord and my God!"
+M: The empty tomb on the third day.
+M: Appearances to many witnesses.
+M: Resurrection gives hope.
+X: Who first saw the risen Jesus? >> Mary Magdalene
+X: Why was Thomas called "doubting"? >> He refused to believe without seeing
+X: What is the importance of the resurrection? >> It shows victory over death and gives hope
+Q: Jesus rose on | the third day | the first day | the seventh day | the fortieth day
+@W 23
+C: Forty days after the resurrection, Jesus gave the Great Commission ("Go and make disciples of all nations… baptising them") and promised the Holy Spirit. He then ascended into heaven from the Mount of Olives (Acts 1). The disciples were to be his witnesses.
+E: "You will be my witnesses in Jerusalem… and to the ends of the earth" (Acts 1:8).
+M: Ascension after 40 days.
+M: Great Commission.
+M: Promise of the Holy Spirit.
+X: What is the Great Commission? >> Jesus' command to make disciples of all nations
+X: How many days after the resurrection was the Ascension? >> 40
+X: What did Jesus promise before ascending? >> The Holy Spirit
+Q: Jesus ascended from the | Mount of Olives | Mount Sinai | Mount Cameroon | Calvary
+@W 25
+C: Love and service: Jesus taught the greatest commandments — love God and love your neighbour. Love is shown by serving others humbly (1 Corinthians 13: love is patient, kind, not proud). Examples: the Good Samaritan, Mother Teresa.
+E: Volunteering at an orphanage is loving service.
+M: Love God and neighbour.
+M: Love is patient and kind.
+M: Serve humbly.
+X: State the two greatest commandments. >> Love God and love your neighbour
+X: Give two qualities of love (1 Cor 13). >> Patient and kind
+X: Give one way to serve others. >> Helping the sick / volunteering
+Q: The greatest commandment is to | love God | build temples | fast always | be rich
+@W 26
+C: Forgiveness means pardoning those who wrong us, as God forgives us. Jesus taught to forgive "seventy times seven" and told the parable of the Unforgiving Servant. Reconciliation restores broken relationships. Forgiveness brings peace.
+E: Joseph forgave his brothers; Jesus forgave those who crucified him.
+M: Forgive as God forgives.
+M: Seventy times seven.
+M: Reconciliation restores peace.
+X: How many times should we forgive? >> Seventy times seven (without limit)
+X: Define reconciliation. >> Restoring a broken relationship
+X: Give one benefit of forgiveness. >> Peace / healing relationships
+Q: The parable warning against refusing to forgive is | the Unforgiving Servant | the Sower | the Talents | the Lost Sheep
+@W 27
+C: Honesty is telling the truth and not cheating or stealing. Integrity is being consistently honest and moral even when no one sees. The Bible condemns lying (Ananias and Sapphira, Acts 5) and praises truthful people. Examination malpractice is dishonest.
+E: Ananias and Sapphira lied about the price of their land and died.
+M: Honesty = truthfulness.
+M: Integrity = consistent morality.
+M: Cheating is dishonest.
+X: Define integrity. >> Being honest and moral even when unobserved
+X: Give a Bible example of dishonesty. >> Ananias and Sapphira
+X: Give one form of dishonesty in school. >> Exam cheating
+Q: Ananias and Sapphira were punished for | lying | praying | giving | fasting
+@W 28
+C: Care for the needy: the Bible commands care for widows, orphans, the poor and strangers. Jesus said, "Whatever you did for one of the least of these… you did for me" (Matthew 25). Islam requires zakat (almsgiving).
+E: Donating clothes to displaced persons shows care for the needy.
+M: Help the poor and vulnerable.
+M: Serving them is serving Christ.
+M: Islam: zakat.
+X: Name three needy groups in the Bible. >> Widows, orphans, the poor
+X: What is zakat? >> Compulsory almsgiving in Islam
+X: Give one way students can help the needy. >> Donate clothes / visit orphanages
+Q: In Matthew 25, helping the least is helping | Christ | oneself only | the king | the rich
+@W 29
+C: Life is sacred because humans are made in God's image. "You shall not murder." Threats to life: violence, abortion, drug abuse, suicide, reckless driving, war. Christians promote peace, protect life and care for health.
+E: Cain's murder of Abel was condemned by God.
+M: Life is sacred.
+M: Do not kill.
+M: Protect and promote life.
+X: Why is life sacred? >> Humans are made in God's image
+X: Give three threats to life. >> Violence, drug abuse, reckless driving
+X: Give one way to respect life. >> Avoid violence / care for health
+Q: The commandment protecting life is | You shall not murder | Keep the Sabbath | Honour parents | Do not covet
+@W 30
+C: Religious tolerance and interfaith dialogue promote peace: respect different beliefs, avoid insults, learn about others, cooperate on common good. Cameroon's secular constitution guarantees freedom of religion.
+E: Christian and Muslim leaders jointly pray for peace in Cameroon.
+M: Respect other faiths.
+M: Dialogue builds peace.
+M: Freedom of religion is a right.
+X: Define interfaith dialogue. >> Conversation and cooperation between religions
+X: Give two benefits of tolerance. >> Peace and unity
+X: What does the Constitution guarantee? >> Freedom of religion
+Q: Respecting other religions is | tolerance | heresy | idolatry | apostasy
+@W 31
+C: Old Testament review: Israel in Egypt, Moses' call, plagues and Passover, Exodus, Sinai covenant, wilderness, Joshua, the Judges, Samuel, Saul and David.
+E: Question: "Narrate the call of Moses and state two lessons."
+M: Know stories in order.
+M: Know key leaders.
+M: Draw moral lessons.
+X: Who led Israel into Canaan? >> Joshua
+X: What did Saul do wrong? >> He disobeyed God
+X: Name the prophet who confronted David. >> Nathan
+Q: The Ten Commandments were given at | Mount Sinai | Jericho | the Red Sea | Jerusalem
+@W 32
+C: New Testament review: Sermon on the Mount, parables, miracles, Jesus and outcasts, prayer, the passion (entry, Last Supper, trial, crucifixion), resurrection and ascension.
+E: Question: "Describe the events of the Last Supper and their importance to Christians."
+M: Know the passion week.
+M: Know parables and miracles.
+M: Explain significance.
+X: Name a nature miracle. >> Calming the storm
+X: What happened at Gethsemane? >> Jesus prayed and was arrested
+X: What is the Great Commission? >> Command to make disciples of all nations
+Q: Jesus was crucified at | Golgotha | Bethlehem | Nazareth | Cana
+@W 33
+C: Ethics review: love and service, forgiveness, honesty and integrity, care for the needy, respect for life and religious tolerance.
+E: Question: "How can a student show integrity during examinations?"
+M: Link values to Bible stories.
+M: Apply values to life.
+M: Give examples.
+X: Give a story showing forgiveness. >> Joseph and his brothers / the Prodigal Son
+X: Give one way to show integrity. >> Refuse to cheat
+X: Why care for the needy? >> It shows love and serves God
+Q: Pardoning someone who wronged you is | forgiveness | revenge | pride | jealousy
+@W 34
+C: Service project: plan an act of service (visit the sick, help the elderly, clean a place of worship, collect items for the needy), carry it out and reflect on the values practised.
+E: A class collects books and clothes for an orphanage and presents a report.
+M: Plan a service activity.
+M: Act with love.
+M: Reflect on the values.
+X: Suggest a service project. >> Collecting clothes for an orphanage
+X: Which value does it practise? >> Love / care for the needy
+X: Why reflect after the project? >> To learn from it
+Q: Helping others without pay is | service | business | taxation | trade
+@W 35
+C: Year review: from Egypt to the kingdom (Moses, Joshua, Judges, Samuel, Saul, David), the teaching, miracles, death and resurrection of Jesus, and Christian moral values.
+E: Self-check: put these in order — Exodus, Joshua, Judges, Saul, David.
+M: Revise OT leaders in order.
+M: Revise the passion and resurrection.
+M: Practise moral values.
+X: Who was Israel's first king? >> Saul
+X: What is a parable? >> An earthly story with a heavenly meaning
+X: What day did Jesus rise? >> The third day (Sunday)
+Q: Moses was called at the | burning bush | Red Sea | Jordan | Jericho
