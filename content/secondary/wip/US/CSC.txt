@@ -1,0 +1,331 @@
+# Upper Sixth Computer Science
+@W 1
+C: Object-oriented programming (OOP) models programs as objects that combine data (attributes) and behaviour (methods). A class is a blueprint; an object is an instance. Encapsulation hides data behind methods (private attributes, public getters and setters). A constructor initialises a new object.
+E: class Student: name, mark; method average(). s = Student("Ngwa", 72) creates an object.
+M: Class = blueprint; object = instance.
+M: Encapsulation hides data.
+M: Constructor initialises objects.
+X: What is an object? >> An instance of a class
+X: Why make attributes private? >> To protect data from direct access
+X: What does a constructor do? >> Sets up a new object's initial values
+Q: A blueprint for creating objects is a | class | method | variable | loop
+@W 2
+C: Inheritance lets a subclass reuse and extend a superclass (Teacher and Student inherit from Person). Polymorphism lets the same method name behave differently for different classes (overriding). Abstraction shows only essential features. These make code reusable and easier to maintain.
+E: Shape has area(); Circle and Square override area() with their own formulas.
+M: Inheritance: subclass extends superclass.
+M: Polymorphism: same method, different behaviour.
+M: Overriding redefines an inherited method.
+X: Which class inherits in "Dog extends Animal"? >> Dog
+X: What is overriding? >> A subclass redefining a superclass method
+X: Give one benefit of inheritance. >> Code reuse
+Q: The same method behaving differently in different classes is | polymorphism | encapsulation | iteration | compilation
+@W 3
+C: File processing stores data permanently. Text files are read line by line; binary files store data compactly. Steps: open (read, write or append mode), process, close. Records can be stored in sequential, serial or random-access files. Handle errors such as missing files with exception handling (try/except).
+E: Opening "marks.txt" in append mode adds new results without deleting old ones.
+M: Open, process, close.
+M: Modes: read, write, append.
+M: Use exception handling.
+X: Which mode adds data to the end? >> Append
+X: Why close a file? >> To save data and free resources
+X: What happens to existing data in write mode? >> It is overwritten
+Q: Opening a file to add to the end uses | append mode | write mode | read mode | delete mode
+@W 4
+C: An abstract data type (ADT) defines data and operations without stating implementation. Stack (LIFO: push, pop, peek), queue (FIFO: enqueue, dequeue), linked list (nodes with pointers), binary tree (each node has up to two children; binary search tree keeps left < node < right). Implemented with arrays or pointers.
+E: The browser "back" button uses a stack.
+M: Stack: LIFO.
+M: Queue: FIFO.
+M: BST: left smaller, right larger.
+X: Push 3, push 5, pop: what is returned? >> 5
+X: Which ADT suits a print queue? >> A queue
+X: In-order traversal of a BST gives what? >> The items in sorted order
+Q: Last in, first out describes a | stack | queue | tree | list
+@W 5
+C: A hash table stores key–value pairs; a hash function maps a key to an index (e.g. key mod table size). Collisions occur when two keys hash to the same index; resolve by open addressing (linear probing) or chaining (linked lists). Good hash functions spread keys evenly, giving near O(1) lookup.
+E: Table size 10: key 47 → index 7; key 57 also → 7 (collision).
+M: Hash function maps key to index.
+M: Collisions: probing or chaining.
+M: Average lookup O(1).
+X: Index of key 34 with h(k) = k mod 7? >> 6
+X: What is chaining? >> Storing colliding items in a linked list at the index
+X: Average time to search a good hash table? >> O(1)
+Q: Two keys mapping to the same index is a | collision | overflow | underflow | recursion
+@W 6
+C: A graph has vertices (nodes) and edges, which may be directed or weighted. Representations: adjacency matrix or adjacency list. Traversals: breadth-first search (queue, level by level) and depth-first search (stack or recursion). Dijkstra's algorithm finds shortest paths in graphs with non-negative weights.
+E: A road map of towns (Buea, Limbe, Douala) with distances is a weighted graph.
+M: Vertices and edges.
+M: BFS uses a queue; DFS uses a stack.
+M: Dijkstra: shortest paths.
+X: Which traversal uses a queue? >> Breadth-first search
+X: Representation suited to sparse graphs? >> Adjacency list
+X: What does Dijkstra's algorithm find? >> Shortest paths from a start vertex
+Q: Breadth-first search uses a | queue | stack | tree | hash table
+@W 7
+C: Development methodologies: waterfall (sequential stages: analysis, design, implementation, testing, maintenance; suits fixed requirements), agile (short iterations, frequent feedback, e.g. Scrum), spiral (risk-driven cycles), and rapid application development (prototypes). Choice depends on project size, risk and how clear requirements are.
+E: A school's exam-results app with changing needs suits agile development.
+M: Waterfall: sequential.
+M: Agile: iterative with feedback.
+M: Spiral: risk-focused.
+X: Weakness of waterfall? >> Hard to change requirements later
+X: What is a sprint in Scrum? >> A short fixed development cycle
+X: Which methodology uses prototypes heavily? >> Rapid application development
+Q: A methodology with short iterations and frequent feedback is | agile | waterfall | linear | batch
+@W 8
+C: Requirements analysis finds out what a system must do. Methods: interviews, questionnaires, observation, document study. Requirements are functional (what it does) or non-functional (performance, security, usability). The output is a requirements specification agreed with the client.
+E: Functional: "The system shall print report cards." Non-functional: "Reports load in under 2 seconds."
+M: Fact-finding: interview, questionnaire, observation.
+M: Functional vs non-functional.
+M: Produce a requirements specification.
+X: Is "the app must be secure" functional or non-functional? >> Non-functional
+X: Give one fact-finding method. >> Interview
+X: Who must agree the specification? >> The client
+Q: "Response within 2 seconds" is a | non-functional requirement | functional requirement | test case | algorithm
+@W 9
+C: System design plans how the system will work: data design (entity–relationship diagrams, normalised tables), process design (data flow diagrams, flowcharts, pseudocode, structure charts), interface design (screens, forms, reports) and choice of hardware and software.
+E: An ERD shows that one class has many students (one-to-many).
+M: ERDs for data.
+M: DFDs and pseudocode for processes.
+M: Design user interfaces.
+X: What does an ERD show? >> Entities and their relationships
+X: Tool to show data moving through a system? >> A data flow diagram
+X: Relationship between a teacher and subjects taught by many teachers? >> Many-to-many
+Q: A diagram of entities and relationships is an | ERD | DFD | Gantt chart | flowchart only
+@W 10
+C: Testing strategies: unit, integration, system and acceptance testing. Black-box testing checks inputs/outputs without seeing code; white-box tests internal paths. Test data: normal, boundary (extreme) and erroneous. Alpha testing is in-house; beta testing by real users.
+E: For marks 0–100: normal 50, boundary 0 and 100, erroneous −5 or "abc".
+M: Normal, boundary, erroneous data.
+M: Black-box vs white-box.
+M: Alpha in-house; beta by users.
+X: Boundary values for an age 18–60 field? >> 18 and 60
+X: Which testing looks at the code? >> White-box testing
+X: Who does acceptance testing? >> The client or users
+Q: Testing with values at the edges of a range uses | boundary data | normal data only | random data | no data
+@W 11
+C: Maintenance keeps software working: corrective (fix bugs), adaptive (adapt to new environments), perfective (improve performance or features) and preventive. Documentation: technical (for developers: code comments, design, data dictionary) and user (manuals, help, tutorials).
+E: Updating an app for a new Android version is adaptive maintenance.
+M: Corrective, adaptive, perfective.
+M: Technical documentation for developers.
+M: User documentation for users.
+X: Fixing a crash is which maintenance? >> Corrective
+X: What is a data dictionary? >> A description of all data items
+X: Give an item of user documentation. >> A user manual
+Q: Improving software speed is | perfective maintenance | corrective maintenance | adaptive maintenance | testing
+@W 13
+C: A finite state machine (FSM) has states, inputs and transitions, with a start state and possibly accepting states. State transition diagrams and tables represent them. FSMs model traffic lights, vending machines and lexical analysers. Mealy machines produce output on transitions.
+E: A turnstile has states Locked and Unlocked; inserting a coin moves Locked → Unlocked.
+M: States, inputs, transitions.
+M: Accepting states mark valid input.
+M: Used in lexical analysis.
+X: Represent an FSM in table form. >> A state transition table
+X: Give a real FSM example. >> Traffic lights
+X: What is an accepting state? >> A state showing the input is valid
+Q: An FSM moves between states using | transitions | variables | arrays | loops
+@W 14
+C: Regular expressions describe patterns in strings: a* (zero or more a), a+ (one or more), a? (optional), [0-9] (any digit), . (any character), ^ and $ (start and end). Every regular expression can be recognised by an FSM. They are used in validation and searching.
+E: ^[0-9]{9}$ matches a 9-digit phone number such as 677123456.
+M: * zero or more; + one or more.
+M: [0-9] matches a digit.
+M: Regex ↔ FSM.
+X: Does "ab*" match "a"? >> Yes
+X: Does "ab+" match "a"? >> No
+X: What does ^ mean? >> Start of the string
+Q: In a regular expression, + means | one or more | zero or more | optional | any character
+@W 15
+C: Translators convert source code to machine code. A compiler translates the whole program into an executable (fast to run, errors reported together). An interpreter translates and executes line by line (easier debugging, slower). Assemblers convert assembly language. Compilation stages: lexical analysis (tokens), syntax analysis (parse tree), semantic analysis, code generation and optimisation.
+E: C is usually compiled; Python is usually interpreted (via bytecode).
+M: Compiler: whole program, executable.
+M: Interpreter: line by line.
+M: Stages: lexical, syntax, code generation.
+X: Which stage produces tokens? >> Lexical analysis
+X: Advantage of an interpreter? >> Easier debugging
+X: What converts assembly language? >> An assembler
+Q: Breaking source code into tokens is | lexical analysis | code generation | optimisation | linking
+@W 16
+C: Computability asks what problems can be solved by algorithms. A Turing machine (tape, head, states, rules) models any computation. The halting problem (whether any program halts on given input) is undecidable. Complexity: Big O notation (O(1), O(log n), O(n), O(n²), O(2ⁿ)); tractable problems have polynomial-time solutions.
+E: Binary search is O(log n); bubble sort is O(n²).
+M: Turing machine models computation.
+M: Halting problem is undecidable.
+M: Big O describes growth of time.
+X: Complexity of linear search? >> O(n)
+X: Who proved the halting problem undecidable? >> Alan Turing
+X: Is O(2ⁿ) tractable? >> No
+Q: The halting problem is | undecidable | easily solved | O(1) | a sorting method
+@W 17
+C: Artificial intelligence (AI) makes computers perform tasks needing intelligence: machine learning (learning from data), neural networks, natural language processing, computer vision and expert systems. Uses: crop disease detection, translation, medical diagnosis. Issues: bias in data, privacy, jobs and accountability.
+E: A phone app that identifies cassava diseases from leaf photos uses machine learning.
+M: Machine learning learns from data.
+M: Neural networks mimic neurones.
+M: Issues: bias, privacy, jobs.
+X: What is training data? >> Examples used to teach a model
+X: Give one use of AI in agriculture. >> Detecting crop diseases
+X: Give one ethical concern of AI. >> Bias in decisions
+Q: A system that learns patterns from data uses | machine learning | a compiler | a spreadsheet | a router
+@W 18
+C: Legal and ethical issues: data protection and privacy, copyright and software licences (proprietary, open source), computer misuse (hacking, malware), cybercrime laws (Cameroon's 2010 law on cybersecurity and cybercriminality), digital divide, e-waste and online behaviour.
+E: Copying paid software without a licence breaks copyright law.
+M: Respect data privacy.
+M: Copyright and licences.
+M: Hacking is illegal.
+X: What is open-source software? >> Software whose code can be viewed and changed freely
+X: What is the digital divide? >> Unequal access to technology
+X: Name an environmental issue of computing. >> E-waste
+Q: Unauthorised access to a computer system is | hacking | backing up | encryption | compiling
+@W 19
+C: Project analysis: choose a real problem with a client (e.g. a school library system), investigate the current system, identify users and problems, and write objectives that are specific and measurable. This forms the first section of the A Level project.
+E: Objective: "Librarians can search books by title or author in under 3 seconds."
+M: Real problem and client.
+M: Investigate the current system.
+M: SMART objectives.
+X: Why have a real client? >> To get genuine requirements and feedback
+X: Make "fast search" measurable. >> Search results in under 3 seconds
+X: Give one investigation method. >> Interviewing the client
+Q: Project objectives should be | measurable | vague | secret | optional
+@W 20
+C: Project design: plan data structures, database tables, algorithms (pseudocode or flowcharts), user interface sketches and a test plan. Good design is detailed enough for another programmer to build the system.
+E: A table Books(BookID, Title, Author, Status) with BookID as primary key.
+M: Data structures and tables.
+M: Algorithms in pseudocode.
+M: Plan tests early.
+X: What uniquely identifies a record? >> The primary key
+X: Why plan tests during design? >> To check every objective is tested
+X: What should UI sketches show? >> Layout of screens and inputs
+Q: A field that uniquely identifies a record is a | primary key | foreign key | label | index only
+@W 21
+C: Project implementation: build the system in stages, using meaningful names, comments, modular code (functions/procedures) and validation (range, type, presence, format checks). Keep evidence (screenshots, code listings) and record changes.
+E: Validate that a mark entry is an integer between 0 and 100.
+M: Modular, commented code.
+M: Validation checks.
+M: Keep evidence.
+X: Name two validation checks. >> Range check and presence check
+X: Why use meaningful variable names? >> Makes code easier to read
+X: What evidence should you keep? >> Screenshots and code listings
+Q: Checking that a field is not empty is a | presence check | range check | format check | length check only
+@W 22
+C: Project testing and evaluation: carry out the test plan with normal, boundary and erroneous data, record results with evidence, fix errors, get user feedback, and evaluate how well each objective was met, suggesting improvements.
+E: "Objective 3 met: search returned results in 1.2 s; improvement: add barcode scanning."
+M: Follow the test plan.
+M: Evidence for every test.
+M: Evaluate against objectives.
+X: What should an evaluation compare against? >> The original objectives
+X: Why get user feedback? >> To judge usability
+X: Suggest an improvement for a library system. >> Barcode scanning
+Q: An evaluation judges the project against its | objectives | colour scheme | length | programming language only
+@W 23
+C: Mock practical: solve programming tasks under time: read the problem, plan with pseudocode, code in modules, test with suitable data and handle errors. Typical tasks: file processing, searching and sorting, OOP classes and data structures.
+E: Write a function that reads marks from a file and returns the average.
+M: Plan before coding.
+M: Test with varied data.
+M: Handle errors.
+X: Why plan with pseudocode first? >> To organise the logic
+X: What test data for an average function? >> Normal, empty file and invalid values
+X: Name a sorting algorithm. >> Merge sort
+Q: Planning logic in structured English is | pseudocode | machine code | assembly | HTML
+@W 25
+C: Revision of computer systems: hardware components (CPU, memory, storage), the fetch–decode–execute cycle and registers (PC, MAR, MDR, CIR, ACC), binary and hexadecimal, logic gates and Boolean algebra, operating systems and system software.
+E: Hex 2F = 2 × 16 + 15 = 47 in denary.
+M: Fetch–decode–execute cycle.
+M: Registers: PC, MAR, MDR.
+M: Binary and hexadecimal.
+X: Convert 1011 to denary. >> 11
+X: Convert 255 to hexadecimal. >> FF
+X: Output of A AND B when A = 1, B = 0? >> 0
+Q: The register holding the address of the next instruction is the | program counter | accumulator | MDR | CIR
+@W 26
+C: Revision of programming fundamentals: data types, variables, selection (if, case), iteration (for, while, repeat), procedures and functions, parameters (by value and by reference), arrays and recursion.
+E: factorial(n) = n × factorial(n − 1) with base case factorial(0) = 1.
+M: Selection and iteration.
+M: Functions return values.
+M: Recursion needs a base case.
+X: What is a base case? >> The condition that stops recursion
+X: factorial(4)? >> 24
+X: Difference between by value and by reference? >> By value copies; by reference passes the original
+Q: A loop that runs a known number of times is a | for loop | while loop | if statement | case statement
+@W 27
+C: Revision of algorithms and data structures: linear search O(n), binary search O(log n) on sorted data, bubble sort and insertion sort O(n²), merge sort O(n log n), stacks, queues, linked lists, trees and Big O analysis.
+E: Binary search of 1024 items needs at most 11 comparisons.
+M: Binary search needs sorted data.
+M: Merge sort O(n log n).
+M: Bubble sort O(n²).
+X: Max comparisons for binary search on 16 items? >> 5 (log₂16 + 1)
+X: Complexity of merge sort? >> O(n log n)
+X: Which search works on unsorted data? >> Linear search
+Q: Binary search requires the data to be | sorted | unsorted | in a stack | encrypted
+@W 28
+C: Revision of databases: tables, records, fields, primary and foreign keys, relationships, normalisation (1NF, 2NF, 3NF), SQL (SELECT, FROM, WHERE, ORDER BY, INSERT, UPDATE, DELETE, JOIN) and data integrity.
+E: SELECT Name FROM Students WHERE Mark > 70 ORDER BY Name;
+M: Primary and foreign keys.
+M: Normalisation removes redundancy.
+M: SQL SELECT … FROM … WHERE.
+X: SQL to delete records with Mark < 0? >> DELETE FROM Students WHERE Mark < 0
+X: What links two tables? >> A foreign key
+X: What does normalisation reduce? >> Data redundancy
+Q: The SQL keyword to choose rows by condition is | WHERE | SELECT | FROM | ORDER
+@W 29
+C: Revision of networks and communication: LAN, WAN, topologies (star, bus, mesh), protocols (TCP/IP, HTTP, HTTPS, FTP), IP and MAC addresses, DNS, packet switching, network security (firewalls, encryption) and the Internet.
+E: DNS converts a domain name like eliyschool.ditconsult.net into an IP address.
+M: TCP/IP protocol stack.
+M: DNS resolves names.
+M: HTTPS encrypts web traffic.
+X: What does DNS do? >> Translates domain names into IP addresses
+X: Topology where all devices link to a central switch? >> Star
+X: What does a firewall do? >> Filters network traffic
+Q: The protocol for secure web pages is | HTTPS | FTP | SMTP | HTTP only
+@W 30
+C: Revision of this year's Terms 1–2 units: OOP, file processing, ADTs, hash tables, graphs, development methodologies, analysis, design, testing, maintenance, FSMs, regular expressions, translators, computability, AI and legal issues. Make summary notes and practise past questions.
+E: Draw a stack and queue diagram, and trace a BFS on a small graph.
+M: Summary notes per unit.
+M: Trace algorithms by hand.
+M: Practise past questions.
+X: Index of key 25 with h(k) = k mod 10? >> 5
+X: Which test data is "abc" for a mark field? >> Erroneous data
+X: Name two OOP features. >> Inheritance and encapsulation
+Q: Tracing an algorithm by hand helps | understand its steps | compile it | speed up the CPU | encrypt data
+@W 31
+C: Paper 1 (objective questions) in Computer Science: read carefully, work out conversions and traces on scrap paper, eliminate wrong options and keep to time. Attempt every item.
+E: Convert hex A3 to denary on scrap paper (163) before choosing.
+M: Work out on scrap paper.
+M: Eliminate wrong options.
+M: Attempt every item.
+X: Convert hex A3 to denary. >> 163
+X: Convert 13 to binary. >> 1101
+X: Why trace on paper? >> To avoid careless errors
+Q: Hexadecimal A equals denary | 10 | 11 | 16 | 9
+@W 32
+C: Papers 2 and 3 (theory and practical): define terms precisely, give examples, write clear pseudocode with indentation, trace algorithms in tables and, in the practical, write working, commented, tested code.
+E: A trace table records the value of each variable after every step.
+M: Precise definitions with examples.
+M: Clear pseudocode.
+M: Use trace tables.
+X: What is a trace table? >> A table showing variable values at each step
+X: Why indent pseudocode? >> To show structure clearly
+X: What should practical code include? >> Comments and testing
+Q: A table showing variable values as an algorithm runs is a | trace table | truth table | hash table | timetable
+@W 33
+C: Mock examination: sit all Computer Science papers in timed conditions, including the practical programming paper. Time by marks, start with confident questions and save time to test code.
+E: In the practical, save work often and test each function as it is written.
+M: Timed conditions.
+M: Save and test often.
+M: Time by marks.
+X: Why test each function as you go? >> Errors are easier to find
+X: Why save often? >> To avoid losing work
+X: Minutes per mark for 80 marks in 2 hours? >> 1.5
+Q: In a practical exam, you should save your work | often | only at the end | never | once
+@W 34
+C: Mock feedback and re-teaching: identify weak areas (Big O, SQL syntax, trace errors, vague definitions), re-teach them, redo questions and keep an error log.
+E: Error log: "Forgot the base case in a recursive function."
+M: Identify weak areas.
+M: Redo questions.
+M: Keep an error log.
+X: Common recursion error? >> Missing base case
+X: Common SQL error? >> Missing WHERE condition
+X: Why keep an error log? >> To avoid repeating mistakes
+Q: A recursive function without a base case can cause | a stack overflow | faster code | a compile speed-up | encryption
+@W 35
+C: Final revision and exam technique: revise definitions, algorithms, number conversions and SQL; practise past papers and timed programming; read questions carefully and show working.
+E: Learn exact definitions such as "an algorithm is a step-by-step procedure to solve a problem".
+M: Revise definitions and algorithms.
+M: Practise timed programming.
+M: Show working.
+X: Define an algorithm. >> A step-by-step procedure to solve a problem
+X: Convert 1111 1111 to denary. >> 255
+X: Why practise timed programming? >> To build speed and accuracy
+Q: A step-by-step procedure to solve a problem is an | algorithm | operating system | network | database
