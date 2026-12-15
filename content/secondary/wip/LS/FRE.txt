@@ -1,0 +1,331 @@
+# Lower Sixth French
+@W 1
+C: Révision des temps de l'indicatif : présent, passé composé, imparfait, plus-que-parfait, passé simple, futur simple, futur antérieur et conditionnel. Le passé composé exprime une action achevée ; l'imparfait décrit une situation ou une habitude dans le passé ; le passé simple est le temps du récit écrit.
+E: Quand j'étais petit, j'allais au marché de Buea chaque samedi (imparfait = habitude).
+M: Passé composé : action ponctuelle achevée.
+M: Imparfait : description, habitude.
+M: Passé simple : récit littéraire.
+X: Conjuguez « finir » au passé simple, 3e personne du singulier. >> il finit
+X: Conjuguez « aller » au futur, nous. >> nous irons
+X: Quel temps pour une habitude passée ? >> L'imparfait
+Q: « Hier, il ___ à Douala. » (partir) | est parti | partait toujours | partira | part
+@W 2
+C: Le subjonctif s'emploie après les expressions de volonté (vouloir que), de sentiment (être content que), de doute (douter que), de nécessité (il faut que) et après certaines conjonctions (bien que, pour que, avant que, à condition que). Formation : radical de la 3e personne du pluriel au présent + -e, -es, -e, -ions, -iez, -ent.
+E: Il faut que tu finisses tes devoirs avant que le professeur arrive.
+M: Volonté, sentiment, doute, nécessité → subjonctif.
+M: Bien que, pour que, avant que + subjonctif.
+M: Après que + indicatif.
+X: Mettez au subjonctif : il faut que nous (faire). >> fassions
+X: Mettez au subjonctif : je veux qu'il (venir). >> vienne
+X: « Après que » demande quel mode ? >> L'indicatif
+Q: « Bien qu'il ___ malade, il est venu. » | soit | est | sera | était
+@W 3
+C: La concordance des temps : si le verbe principal est au présent ou au futur, le verbe subordonné garde le temps logique. Si le verbe principal est au passé, le présent devient imparfait, le passé composé devient plus-que-parfait et le futur devient conditionnel présent. Phrases conditionnelles : si + présent → futur ; si + imparfait → conditionnel présent ; si + plus-que-parfait → conditionnel passé.
+E: Il dit qu'il viendra → Il a dit qu'il viendrait.
+M: Passé principal : futur → conditionnel.
+M: Si + imparfait → conditionnel présent.
+M: Si + plus-que-parfait → conditionnel passé.
+X: Complétez : Si j'avais de l'argent, j'(acheter) un livre. >> achèterais
+X: Transformez : Elle dit qu'elle est fatiguée (passé). >> Elle a dit qu'elle était fatiguée
+X: Complétez : S'il avait plu, nous (rester) à la maison. >> serions restés
+Q: « Si tu travailles, tu ___. » | réussiras | réussirais | aurais réussi | réussissais
+@W 4
+C: Les propositions subordonnées : relative (introduite par qui, que, dont, où, lequel), complétive (introduite par que, complément du verbe), et circonstancielle (de temps, cause, conséquence, but, concession, condition). Identifier la subordonnée aide à bien ponctuer et à varier le style.
+E: Le livre dont je parle est sur la table (relative). Je sors parce qu'il fait beau (cause).
+M: Relative : qui, que, dont, où.
+M: Complétive : verbe + que.
+M: Circonstancielle : temps, cause, but, etc.
+X: Quel pronom relatif remplace « de + nom » ? >> dont
+X: Nature de « pour que tu comprennes » ? >> Subordonnée circonstancielle de but
+X: Complétez : La ville ___ je suis né est Bamenda. >> où
+Q: « L'homme ___ parle est mon oncle. » | qui | que | dont | où
+@W 5
+C: Le style : registres de langue (familier, courant, soutenu) et figures de style (comparaison, métaphore, personnification, hyperbole, antithèse, anaphore, litote, euphémisme). Un bon style est clair, varié et adapté au destinataire.
+E: « Va, je ne te hais point » (litote : dire moins pour suggérer plus).
+M: Trois registres : familier, courant, soutenu.
+M: Métaphore : comparaison sans outil.
+M: Anaphore : répétition en début de phrase.
+X: « Il est fort comme un lion » est une ___. >> comparaison
+X: Donnez le registre soutenu de « bouquin ». >> ouvrage
+X: Qu'est-ce qu'une hyperbole ? >> Une exagération
+Q: L'opposition de deux idées contraires est une | antithèse | anaphore | litote | métaphore
+@W 6
+C: La traduction anglais-français demande de rendre le sens, pas les mots un à un. Attention aux faux amis (actually = en fait, library = bibliothèque, eventually = finalement), aux temps (present perfect souvent → passé composé ou présent avec « depuis ») et à l'ordre des mots.
+E: I have lived in Limbe for five years → J'habite à Limbe depuis cinq ans.
+M: Traduire le sens, pas mot à mot.
+M: Attention aux faux amis.
+M: Present perfect + for → présent + depuis.
+X: Traduisez « library ». >> bibliothèque
+X: Traduisez « actually ». >> en fait
+X: Traduisez « She has been waiting for an hour. » >> Elle attend depuis une heure
+Q: « Eventually » se traduit par | finalement | éventuellement | peut-être | souvent
+@W 7
+C: La lecture analytique étudie un texte de près : situer le passage, dégager le thème, analyser l'énonciation (qui parle ? à qui ?), le lexique, les figures de style, le rythme et la structure, puis interpréter. On formule une problématique et on organise la lecture en deux ou trois axes.
+E: Problématique : « Comment l'auteur rend-il la ville à la fois fascinante et menaçante ? »
+M: Situer, analyser, interpréter.
+M: Formuler une problématique.
+M: Organiser en axes.
+X: Qu'est-ce que l'énonciation ? >> Qui parle, à qui, dans quelle situation
+X: Combien d'axes en général ? >> Deux ou trois
+X: Que relève-t-on dans le lexique ? >> Les champs lexicaux
+Q: Un ensemble de mots liés au même thème forme un | champ lexical | registre | rythme | vers
+@W 8
+C: Le résumé de texte réduit un texte au quart (ou à la longueur demandée) en gardant l'ordre des idées et le point de vue de l'auteur, sans citer ni commenter. On repère les idées principales et les connecteurs logiques, puis on reformule avec ses propres mots. On indique le nombre de mots.
+E: Un texte de 400 mots se résume en 100 mots, à 10 % près.
+M: Respecter l'ordre et le point de vue.
+M: Ni citation ni commentaire.
+M: Reformuler avec ses propres mots.
+X: À quelle longueur réduit-on souvent un texte ? >> Au quart
+X: Peut-on donner son avis ? >> Non
+X: Que faut-il repérer d'abord ? >> Les idées principales
+Q: Dans un résumé, on écrit | avec ses propres mots | des citations | son opinion | des exemples nouveaux
+@W 9
+C: La contraction de texte ressemble au résumé mais vise surtout à réduire un texte argumentatif en gardant sa logique (thèse, arguments, exemples clés). On supprime les répétitions et les détails, on garde les liens logiques (donc, cependant, en effet).
+E: « Cependant » marque une opposition qu'il faut conserver dans la contraction.
+M: Garder thèse et arguments.
+M: Supprimer répétitions et détails.
+M: Conserver les connecteurs logiques.
+X: Donnez un connecteur de conséquence. >> donc
+X: Que supprime-t-on ? >> Les répétitions et les détails
+X: « En effet » exprime quel rapport ? >> L'explication
+Q: « Cependant » exprime | l'opposition | la cause | la conséquence | le but
+@W 10
+C: Le vocabulaire thématique enrichit l'expression : environnement (déforestation, pollution, réchauffement climatique), santé (paludisme, vaccination), technologie (numérique, réseaux sociaux), société (chômage, exode rural, corruption). On apprend les mots par familles et par synonymes.
+E: L'exode rural vide les villages de l'Ouest au profit de Douala et Yaoundé.
+M: Apprendre par thèmes.
+M: Utiliser familles de mots.
+M: Employer synonymes et antonymes.
+X: Que signifie « exode rural » ? >> Le départ des campagnes vers les villes
+X: Donnez un mot de la famille de « polluer ». >> pollution
+X: Synonyme de « chômage » ? >> manque d'emploi
+Q: Le départ des jeunes des villages vers les villes est | l'exode rural | la déforestation | la vaccination | le tourisme
+@W 11
+C: La compréhension orale : écouter un document (journal, interview), noter les mots-clés, repérer qui parle, de quoi, où, quand et pourquoi. On répond avec des phrases complètes. Il faut faire attention aux chiffres, aux noms propres et aux mots de liaison.
+E: Pendant une émission de CRTV, on note les dates et les noms de lieux.
+M: Noter les mots-clés.
+M: Qui, quoi, où, quand, pourquoi.
+M: Répondre en phrases complètes.
+X: Que faut-il noter pendant l'écoute ? >> Les mots-clés
+X: Citez deux questions de repérage. >> Qui et quand
+X: À quoi faut-il faire attention ? >> Aux chiffres et aux noms propres
+Q: Pendant l'écoute, on prend des | notes | photos | dessins | vacances
+@W 13
+C: La dissertation discute une question littéraire ou générale. Plan : introduction (amorce, sujet, problématique, annonce du plan), développement en deux ou trois parties (dialectique : thèse, antithèse, synthèse ; ou analytique), conclusion (bilan et ouverture). Chaque paragraphe : idée, argument, exemple.
+E: Sujet : « La lecture est-elle encore utile à l'ère du numérique ? » (plan dialectique).
+M: Introduction : amorce, problématique, plan.
+M: Plan dialectique : thèse, antithèse, synthèse.
+M: Paragraphe : idée, argument, exemple.
+X: Que contient la conclusion ? >> Un bilan et une ouverture
+X: Quelles sont les parties d'un plan dialectique ? >> Thèse, antithèse, synthèse
+X: Qu'annonce-t-on à la fin de l'introduction ? >> Le plan
+Q: La question centrale d'une dissertation est la | problématique | conclusion | citation | amorce
+@W 14
+C: Le commentaire de texte présente une lecture organisée d'un extrait : introduction (auteur, œuvre, situation, problématique, axes), développement en deux ou trois axes avec citations analysées, conclusion. On ne paraphrase pas : on montre comment le texte produit du sens.
+E: Axe 1 : un portrait réaliste ; axe 2 : une critique sociale.
+M: Situer l'extrait.
+M: Axes de lecture avec citations.
+M: Éviter la paraphrase.
+X: Qu'est-ce que la paraphrase ? >> Répéter le texte sans l'analyser
+X: Que doit-on associer à chaque citation ? >> Une analyse
+X: Combien d'axes ? >> Deux ou trois
+Q: Dans un commentaire, il faut éviter la | paraphrase | citation | problématique | conclusion
+@W 15
+C: L'essai argumentatif défend une opinion personnelle de façon logique. Structure : introduction avec la thèse, arguments classés du plus faible au plus fort, exemples concrets, réfutation de l'opinion adverse, conclusion. Les connecteurs (d'abord, ensuite, de plus, enfin, en conclusion) guident le lecteur.
+E: Thèse : « Le téléphone portable doit être réglementé à l'école. »
+M: Thèse claire dès l'introduction.
+M: Arguments + exemples.
+M: Réfuter l'opinion contraire.
+X: Qu'est-ce qu'une réfutation ? >> Répondre à l'argument opposé
+X: Donnez un connecteur d'addition. >> de plus
+X: Dans quel ordre classe-t-on les arguments ? >> Du plus faible au plus fort
+Q: L'opinion défendue dans un essai est la | thèse | antithèse | amorce | référence
+@W 16
+C: La lettre officielle (administrative) suit une forme fixe : coordonnées de l'expéditeur, du destinataire, lieu et date, objet, formule d'appel (Monsieur le Directeur,), corps de la lettre (motif, demande, justification), formule de politesse, signature. Le ton est courtois et le registre soutenu.
+E: « Je vous prie d'agréer, Monsieur le Délégué, l'expression de ma haute considération. »
+M: Indiquer l'objet.
+M: Registre soutenu.
+M: Formule de politesse finale.
+X: Que met-on dans « Objet » ? >> Le motif de la lettre
+X: Donnez une formule d'appel. >> Monsieur le Directeur
+X: Quel registre utiliser ? >> Soutenu
+Q: Une lettre officielle se termine par une | formule de politesse | blague | question | liste
+@W 17
+C: Le compte rendu rapporte de façon objective un événement, une réunion ou une lecture : titre, date, lieu, participants, déroulement, décisions ou idées principales. On utilise le présent ou le passé, la 3e personne, un style neutre et précis.
+E: Compte rendu de la réunion du club de français du 12 mars : trois décisions ont été prises.
+M: Rester objectif.
+M: Indiquer date, lieu, participants.
+M: Résumer les décisions principales.
+X: Quel style utilise-t-on ? >> Neutre et objectif
+X: Citez deux informations obligatoires. >> La date et le lieu
+X: À quelle personne écrit-on ? >> À la 3e personne
+Q: Un compte rendu doit être | objectif | humoristique | poétique | familier
+@W 18
+C: L'atelier de correction aide à améliorer ses écrits : relire pour l'orthographe (accords sujet-verbe, participes passés), la grammaire, la ponctuation, les répétitions et la cohérence. Le participe passé avec « être » s'accorde avec le sujet ; avec « avoir », avec le COD placé avant.
+E: Les lettres que j'ai écrites (COD « que » placé avant → accord).
+M: Avec être : accord avec le sujet.
+M: Avec avoir : accord avec le COD placé avant.
+M: Relire plusieurs fois.
+X: Corrigez : « Elles sont arrivé. » >> Elles sont arrivées
+X: Corrigez : « La robe que j'ai acheté. » >> La robe que j'ai achetée
+X: Que vérifie-t-on en relisant ? >> L'orthographe, la grammaire, la ponctuation
+Q: « Les filles sont ___ hier. » | venues | venu | venus | venue
+@W 19
+C: La littérature francophone regroupe les œuvres écrites en français hors de France : Afrique, Caraïbes, Québec, Belgique, Suisse. En Afrique : la Négritude (Senghor, Césaire, Damas), le roman colonial et postcolonial (Mongo Beti, Ferdinand Oyono, Camara Laye, Ahmadou Kourouma), et des auteurs camerounais contemporains (Calixthe Beyala, Léonora Miano).
+E: Une vie de boy de Ferdinand Oyono critique la colonisation à travers le journal de Toundi.
+M: Négritude : Senghor, Césaire, Damas.
+M: Auteurs camerounais : Mongo Beti, Oyono, Beyala, Miano.
+M: Thèmes : colonisation, identité, indépendance.
+X: Qui a écrit Une vie de boy ? >> Ferdinand Oyono
+X: Citez un poète de la Négritude. >> Léopold Sédar Senghor
+X: Citez une romancière camerounaise. >> Calixthe Beyala
+Q: Ville cruelle et Le pauvre Christ de Bomba sont de | Mongo Beti | Senghor | Césaire | Kourouma
+@W 20
+C: Œuvre 1, contexte : situer l'auteur, l'époque, le mouvement littéraire, la date de publication et les circonstances historiques. Le contexte éclaire les intentions de l'auteur et les thèmes de l'œuvre.
+E: Un roman publié en 1956, pendant la colonisation, porte souvent une critique du système colonial.
+M: Situer auteur et époque.
+M: Identifier le mouvement littéraire.
+M: Relier contexte et thèmes.
+X: Pourquoi étudier le contexte ? >> Pour comprendre les intentions de l'auteur
+X: Citez un élément du contexte. >> La date de publication
+X: Que relie-t-on au contexte ? >> Les thèmes de l'œuvre
+Q: L'époque et les circonstances d'une œuvre forment son | contexte | intrigue | style | dénouement
+@W 21
+C: Œuvre 1, personnages et thèmes : dresser la fiche de chaque personnage principal (portrait, rôle, évolution, relations) et relever les grands thèmes avec citations. Le héros peut évoluer au fil du récit ; certains personnages sont des types (le colon, le prêtre, l'opprimé).
+E: Toundi passe de la naïveté admirative à la lucidité amère.
+M: Fiche personnage : portrait, rôle, évolution.
+M: Thèmes avec citations.
+M: Personnages-types.
+X: Que contient une fiche personnage ? >> Portrait, rôle, évolution, relations
+X: Qu'est-ce qu'un personnage-type ? >> Un personnage qui représente un groupe
+X: Que faut-il pour chaque thème ? >> Des citations
+Q: Le personnage principal d'un roman est le | héros | narrateur toujours | lecteur | éditeur
+@W 22
+C: Œuvre 1, écriture : étudier le point de vue (narrateur interne, externe, omniscient), la forme (journal, récit, lettres), le style (ironie, humour, réalisme), le rythme et le vocabulaire. L'ironie permet souvent de critiquer sans le dire directement.
+E: Le journal intime de Toundi donne un point de vue interne et rend l'ironie plus forte.
+M: Point de vue : interne, externe, omniscient.
+M: Forme du récit.
+M: L'ironie critique indirectement.
+X: Qu'est-ce qu'un point de vue interne ? >> On voit à travers un personnage
+X: Qu'est-ce que l'ironie ? >> Dire le contraire de ce qu'on pense pour critiquer
+X: Citez une forme de récit. >> Le journal intime
+Q: Un narrateur qui sait tout sur tous est | omniscient | interne | externe | absent
+@W 23
+C: Œuvre 2, étude : appliquer la même méthode (contexte, résumé, personnages, thèmes, écriture) à la deuxième œuvre au programme et la comparer à la première : thèmes communs, différences de genre et de style.
+E: Comparer un roman et une pièce de théâtre sur le pouvoir : récit d'un côté, dialogue de l'autre.
+M: Même méthode que pour l'œuvre 1.
+M: Comparer thèmes et styles.
+M: Noter les différences de genre.
+X: Citez deux étapes de la méthode. >> Contexte et thèmes
+X: Pourquoi comparer les deux œuvres ? >> Pour mieux les comprendre et préparer l'examen
+X: Citez une différence de genre. >> Roman contre théâtre
+Q: Le théâtre repose surtout sur le | dialogue | journal | résumé | poème
+@W 25
+C: L'exposé oral : choisir un sujet, faire des recherches, préparer un plan (introduction, deux ou trois parties, conclusion), des notes en mots-clés, et s'entraîner. À l'oral, on parle clairement, on regarde l'auditoire et on respecte le temps.
+E: Exposé de 5 minutes sur « Les langues au Cameroun » avec un plan en trois parties.
+M: Plan clair.
+M: Notes en mots-clés.
+M: Regarder l'auditoire, respecter le temps.
+X: Pourquoi des mots-clés plutôt qu'un texte ? >> Pour parler naturellement
+X: Que faut-il respecter ? >> Le temps
+X: Combien de parties ? >> Deux ou trois
+Q: Pendant un exposé, il faut regarder | l'auditoire | le plafond | ses pieds | la fenêtre
+@W 26
+C: Le débat : exprimer son opinion (à mon avis, je pense que), approuver (je suis d'accord), désapprouver poliment (je ne partage pas votre avis), nuancer (certes… mais). On écoute les autres, on attend son tour et on argumente avec des exemples.
+E: « Certes, les réseaux sociaux informent, mais ils propagent aussi des fausses nouvelles. »
+M: Exprimer, approuver, désapprouver.
+M: Nuancer : certes… mais.
+M: Écouter et respecter son tour.
+X: Comment désapprouver poliment ? >> Je ne partage pas votre avis
+X: Donnez une expression pour nuancer. >> Certes… mais
+X: Que faut-il pour argumenter ? >> Des exemples
+Q: « Je suis d'accord avec vous » exprime | l'approbation | le refus | la colère | le doute
+@W 27
+C: Le commentaire oral : lire l'extrait à voix haute de façon expressive, le situer, présenter la problématique et le plan, puis développer avec des citations. Il faut parler sans lire ses notes et répondre aux questions de l'examinateur.
+E: Commencer par : « Cet extrait se situe au début du roman, lorsque le héros arrive en ville. »
+M: Lecture expressive.
+M: Situer et annoncer le plan.
+M: Parler sans lire ses notes.
+X: Par quoi commence-t-on ? >> Par une lecture expressive
+X: Que présente-t-on avant le développement ? >> La problématique et le plan
+X: Que faut-il faire à la fin ? >> Répondre aux questions
+Q: Au début du commentaire oral, on | situe l'extrait | récite un poème | chante | se tait
+@W 28
+C: L'actualité : suivre les nouvelles (journaux, radio, télévision, sites fiables), résumer un fait d'actualité, donner son avis et vérifier les sources. Il faut distinguer les faits des opinions et se méfier des fausses nouvelles.
+E: Résumer en cinq phrases un article sur la Coupe d'Afrique des Nations.
+M: Distinguer faits et opinions.
+M: Vérifier les sources.
+M: Résumer puis commenter.
+X: Qu'est-ce qu'une fausse nouvelle ? >> Une information fausse présentée comme vraie
+X: Comment vérifier une information ? >> Comparer plusieurs sources fiables
+X: Donnez un exemple de fait. >> Le match a eu lieu dimanche
+Q: « Je trouve cette décision injuste » est | une opinion | un fait | une date | une source
+@W 29
+C: L'entretien : se présenter, répondre aux questions avec précision, poser des questions, utiliser le vouvoiement et un registre courant ou soutenu. On prépare des réponses sur ses études, ses projets et ses centres d'intérêt.
+E: « Je m'appelle Ngum, je suis en Lower Sixth et je souhaite devenir médecin. »
+M: Se présenter clairement.
+M: Vouvoyer l'interlocuteur.
+M: Préparer ses projets et goûts.
+X: Comment s'adresse-t-on à un examinateur ? >> On le vouvoie
+X: Donnez un sujet à préparer. >> Ses projets d'avenir
+X: Quel registre utiliser ? >> Courant ou soutenu
+Q: Pour parler à un inconnu, on utilise | vous | tu | toi | ton
+@W 30
+C: Prononciation et fluidité : bien articuler les voyelles nasales (an, on, in, un), faire les liaisons obligatoires (les amis, nous avons), respecter l'intonation montante des questions et descendante des affirmations. Lire à voix haute chaque jour améliore la fluidité.
+E: « Les enfants » se prononce avec liaison : [le-z-enfants].
+M: Voyelles nasales : an, on, in.
+M: Liaisons obligatoires.
+M: Intonation montante pour les questions.
+X: Faut-il faire la liaison dans « nous avons » ? >> Oui
+X: Quelle intonation pour une question ? >> Montante
+X: Comment améliorer la fluidité ? >> Lire à voix haute chaque jour
+Q: Dans « les amis », on fait | une liaison | une élision | une pause | un accent
+@W 31
+C: Épreuve écrite blanche : gérer son temps (lecture, brouillon, rédaction, relecture), lire attentivement les consignes, faire un plan au brouillon et garder dix minutes pour relire. On s'entraîne sur des sujets d'examen.
+E: Pour 3 heures : 20 min lecture et plan, 2 h 20 rédaction, 20 min relecture.
+M: Lire les consignes.
+M: Plan au brouillon.
+M: Garder du temps pour relire.
+X: Pourquoi faire un brouillon ? >> Pour organiser ses idées
+X: Combien de temps garder pour relire ? >> Au moins dix minutes
+X: Que lit-on en premier ? >> Les consignes
+Q: Avant de rédiger, on fait un | plan | dessin | résumé du livre | calcul
+@W 32
+C: Épreuve de littérature : questions sur les œuvres au programme (personnages, thèmes, extraits). Il faut citer précisément, analyser et répondre directement à la question. Les fiches de révision par œuvre sont très utiles.
+E: Question : « Montrez que le héros évolue. » Répondre avec trois étapes et trois citations.
+M: Répondre directement.
+M: Citer et analyser.
+M: Réviser avec des fiches.
+X: Que faut-il faire après une citation ? >> L'analyser
+X: Quel outil de révision est utile ? >> Les fiches par œuvre
+X: Comment montrer une évolution ? >> Par étapes avec citations
+Q: Une bonne réponse de littérature contient des | citations analysées | dessins | listes de mots | calculs
+@W 33
+C: Oral blanc : s'entraîner à l'exposé, au commentaire et à l'entretien dans les conditions de l'examen, avec un temps de préparation limité. On reçoit des conseils sur la voix, la posture, la langue et l'organisation.
+E: Dix minutes de préparation, puis dix minutes de présentation devant le professeur.
+M: S'entraîner en conditions réelles.
+M: Soigner voix et posture.
+M: Organiser ses idées vite.
+X: Pourquoi faire un oral blanc ? >> Pour s'entraîner aux conditions de l'examen
+X: Citez un critère d'évaluation. >> La voix ou la posture
+X: Que faire pendant la préparation ? >> Organiser ses idées en plan
+Q: Un oral blanc est un oral | d'entraînement | officiel | écrit | facultatif sans note
+@W 34
+C: Analyse des erreurs : relever ses fautes fréquentes (accords, conjugaisons, prépositions, anglicismes, ponctuation), les classer et les corriger. Les anglicismes sont des expressions calquées sur l'anglais (« prendre une décision » est correct, mais « faire du sens » est un anglicisme pour « avoir du sens »).
+E: Anglicisme : « Je suis d'accord avec ça » est correct, mais « ça fait du sens » est fautif.
+M: Classer ses erreurs.
+M: Éviter les anglicismes.
+M: Vérifier accords et conjugaisons.
+X: Corrigez « ça fait du sens ». >> ça a du sens
+X: Corrigez « Je suis allé à Paris en 2020 et je l'ai aimé beaucoup. » >> Je l'ai beaucoup aimé
+X: Qu'est-ce qu'un anglicisme ? >> Une expression calquée sur l'anglais
+Q: « Ça fait du sens » est | un anglicisme | correct | soutenu | poétique
+@W 35
+C: Bilan de l'année : revoir la grammaire (temps, subjonctif, concordance), les méthodes (résumé, dissertation, commentaire, essai), les œuvres étudiées et l'oral. Se fixer des objectifs pour l'Upper Sixth et le GCE A Level.
+E: Objectif : maîtriser le plan de dissertation et réviser une œuvre par mois.
+M: Revoir grammaire et méthodes.
+M: Réviser les œuvres.
+M: Se fixer des objectifs.
+X: Citez deux méthodes étudiées. >> Le résumé et la dissertation
+X: Quel examen prépare-t-on ? >> Le GCE A Level
+X: Donnez un objectif possible. >> Réviser une œuvre par mois
+Q: À la fin de l'année, on fait le | bilan | brouillon | débat | dessin
