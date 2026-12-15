@@ -1,0 +1,331 @@
+# Form 5 Geography
+@W 1
+C: A full map analysis describes relief (heights, slopes, valleys, ridges), drainage (rivers, patterns, direction of flow), vegetation, settlement (pattern and site), communications (roads, railways, footpaths) and land use. Always quote grid references, heights in metres and distances using the scale. Relate human features to physical features.
+E: "The settlement at 452318 is nucleated, sited at a road junction on gently sloping land near a river."
+M: Describe relief, drainage, settlement, communications, land use.
+M: Quote grid references and figures.
+M: Relate human to physical features.
+X: How many figures in a grid reference that locates a point precisely? >> Six
+X: Scale 1:50 000. 4 cm on the map = ? km >> 2 km
+X: Which way does a river flow relative to contours? >> From high to low ground
+Q: Close contour lines show | a steep slope | a gentle slope | flat land | a river
+@W 2
+C: Gradient = vertical interval ÷ horizontal equivalent, expressed as a ratio 1 : n with both values in the same units. A cross-section (profile) is drawn by marking contour heights along a line on paper, plotting them on a graph with a suitable vertical scale, and joining with a smooth line. Vertical exaggeration = horizontal scale ÷ vertical scale. Intervisibility depends on whether high ground blocks the line of sight.
+E: Rise of 100 m over 2 km: gradient = 100 : 2000 = 1 : 20.
+M: Gradient = VI ÷ HE.
+M: Use the same units.
+M: Label the cross-section with features.
+X: Rise 50 m over 1 km. Gradient? >> 1 : 20
+X: Rise 200 m over 4 km. Gradient? >> 1 : 20
+X: What can block intervisibility between two points? >> Higher ground between them
+Q: Gradient is expressed as | 1 : n | n % only | n km | a grid reference
+@W 3
+C: Human features on maps include settlements (nucleated, linear, dispersed), communications, economic activities (plantations, quarries, mines, markets) and services (schools, hospitals, churches, post offices). Explain their location: settlements near water and roads, plantations on gentle slopes with fertile soils, roads following valleys and avoiding steep slopes.
+E: A linear settlement along a main road benefits from transport and trade.
+M: Patterns: nucleated, linear, dispersed.
+M: Roads follow valleys and gentle slopes.
+M: Explain location with physical factors.
+X: Name the settlement pattern along a road. >> Linear
+X: Why do roads avoid steep slopes? >> Construction is costly and difficult
+X: Name one service shown on topographic maps. >> School, hospital or church
+Q: Scattered houses form a | dispersed settlement | nucleated settlement | linear settlement | town
+@W 4
+C: Aerial photographs are vertical (taken straight down, like a map) or oblique (taken at an angle; low oblique shows no horizon, high oblique shows the horizon). Interpret features by tone, texture, shape, size and pattern. Divide the photo into foreground, middle ground and background (or a grid) to describe locations. Photos show more detail than maps but have no grid or contours.
+E: Regular rows of trees with fine texture suggest a plantation such as tea or oil palm.
+M: Vertical vs oblique photos.
+M: Use tone, texture, shape and pattern.
+M: Describe position by foreground, middle ground, background.
+X: Which oblique photo shows the horizon? >> High oblique
+X: Give one advantage of a photo over a map. >> Shows real detail of the landscape
+X: Give one disadvantage. >> No scale, contours or grid
+Q: A photo taken directly above the ground is | vertical | low oblique | high oblique | panoramic
+@W 5
+C: Statistical maps and graphs present data: bar graphs and line graphs (changes over time), pie charts (shares: angle = value ÷ total × 360°), climographs (temperature line and rainfall bars), dot maps, choropleth (shaded density) maps, flow lines and proportional symbols. Choose the method that suits the data and describe what it shows.
+E: Exports 40% of a total: pie angle = 0.4 × 360 = 144°.
+M: Pie angle = value ÷ total × 360°.
+M: Climograph: temperature line, rainfall bars.
+M: Choropleth maps show density by shading.
+X: Value 25 out of 100. Pie angle? >> 90°
+X: Best graph for change over time? >> Line graph
+X: Map using arrows of varying width? >> Flow map
+Q: A map shading areas by population density is a | choropleth map | dot map | topographic map | flow map
+@W 6
+C: Timed map paper practice: allocate time by marks, start with questions you can do quickly (grid references, distances, gradients), then descriptions and explanations. Use precise evidence from the map in every answer, write in full sentences, and draw sketch maps with a frame, title, key, north arrow and scale.
+E: A sketch map always has a frame, title, key, north arrow and scale.
+M: Time by marks.
+M: Quote map evidence.
+M: Sketch maps need frame, title, key, north arrow, scale.
+X: Name three items every sketch map needs. >> Title, key and north arrow (also frame and scale)
+X: Scale 1:25 000. 6 cm = ? km >> 1.5 km
+X: Four-figure grid reference gives what? >> A grid square
+Q: The four cardinal points include | north, south, east, west | NE and SW only | up and down | left and right
+@W 7
+C: Plate tectonics: the crust is divided into plates moving on the mantle. Constructive margins (plates move apart) form ridges and rift valleys; destructive margins form fold mountains, trenches and volcanoes; conservative margins cause earthquakes. Landforms: fold mountains, block mountains (horsts), rift valleys (grabens), volcanoes (Mount Cameroon) and lava plateaux.
+E: Mount Cameroon (about 4040 m) is an active volcano on the Cameroon Volcanic Line.
+M: Plates move on the mantle.
+M: Faulting forms horsts and rift valleys.
+M: Mount Cameroon is an active volcano.
+X: Name an active volcano in Cameroon. >> Mount Cameroon
+X: Landform formed when land sinks between two faults. >> Rift valley
+X: What happens at a constructive margin? >> Plates move apart
+Q: The East African Rift Valley was formed by | faulting | folding | glaciation | deposition
+@W 8
+C: Rivers erode (hydraulic action, abrasion, attrition, solution), transport and deposit. Upper course: V-shaped valleys, waterfalls, rapids. Middle: meanders. Lower: floodplains, levees, ox-bow lakes, deltas. Coasts: erosion forms cliffs, caves, arches and stacks; deposition forms beaches, spits and bars. Waves are constructive or destructive.
+E: The Wouri estuary at Douala is lined with mangroves on the coast of Cameroon.
+M: Upper: V-valleys, waterfalls.
+M: Lower: floodplains, deltas, ox-bows.
+M: Coastal erosion: cave → arch → stack.
+X: How is an ox-bow lake formed? >> A meander is cut off by erosion and deposition
+X: Process where rocks knock against each other and wear down. >> Attrition
+X: Name a depositional coastal feature. >> Beach, spit or bar
+Q: A delta forms at a river's | mouth | source | waterfall | watershed
+@W 9
+C: Climate types: equatorial (hot, wet all year, rainfall over 2000 mm), tropical wet and dry (savanna) with a dry season, Sahel/semi-arid, desert, and mountain climates. Factors: latitude, altitude, distance from sea, winds and ocean currents. Vegetation follows climate: equatorial rainforest, savanna grassland, steppe, desert and montane forest.
+E: Debundscha near Mount Cameroon is among the wettest places in the world (about 10 000 mm a year).
+M: Climate depends on latitude, altitude, sea, winds.
+M: Rainforest in the equatorial south.
+M: Savanna in the north.
+X: Name the vegetation of the hot wet equatorial zone. >> Tropical rainforest
+X: Why is the Western Highlands cooler than Douala? >> Higher altitude
+X: What wind brings dry, dusty air from the Sahara? >> The Harmattan
+Q: Temperature falls with | increasing altitude | decreasing altitude | more rainfall | longer days
+@W 10
+C: Soil forms from weathered rock, organic matter, air and water. Factors: parent rock, climate, organisms, relief and time. Soil profile: O (humus), A (topsoil), B (subsoil), C (weathered rock). Tropical soils include laterites (leached, red, iron-rich) and fertile volcanic soils. Soil erosion is reduced by contour ploughing, terracing, cover crops and agroforestry.
+E: Volcanic soils around Buea and the West Region support intensive farming.
+M: Soil horizons: O, A, B, C.
+M: Leaching washes nutrients down.
+M: Terraces reduce erosion on slopes.
+X: Which horizon is topsoil? >> A horizon
+X: What is leaching? >> Washing of minerals down the soil by rainwater
+X: Name one method to reduce soil erosion. >> Terracing, contour ploughing or cover crops
+Q: Fertile soils around Mount Cameroon come from | volcanic rocks | sand dunes | glaciers | coral
+@W 11
+C: Natural hazards: earthquakes, volcanic eruptions, landslides, floods, droughts and storms. Effects can be primary (immediate) and secondary (later). Management: prediction, monitoring, land-use planning, building design, early warning and emergency response. Cameroon examples: Lake Nyos gas disaster (1986), floods in Maroua and Limbe landslides.
+E: In 1986 carbon dioxide released from Lake Nyos killed about 1700 people.
+M: Hazards can be natural or human-made.
+M: Prediction and preparation reduce losses.
+M: Lake Nyos (1986): CO₂ disaster.
+X: What gas escaped from Lake Nyos? >> Carbon dioxide
+X: Name one way to reduce flood damage. >> Building dams or levees, or avoiding floodplains
+X: Give one cause of landslides. >> Heavy rain on steep slopes or deforestation
+Q: The Lake Nyos disaster happened in | 1986 | 1972 | 1960 | 2000
+@W 13
+C: Population geography: distribution (dense in fertile highlands, coasts and cities; sparse in dry, forested or rugged areas), growth (birth rate − death rate + migration), structure (population pyramids), and migration (rural–urban, push and pull factors). Problems of rapid growth and of ageing populations.
+E: Rural–urban migration to Douala and Yaoundé is driven by jobs and services.
+M: Natural increase = birth rate − death rate.
+M: Pyramids show age and sex structure.
+M: Push and pull factors explain migration.
+X: Birth rate 38‰, death rate 10‰. Natural increase? >> 28 per thousand (2.8%)
+X: Give one pull factor of cities. >> Jobs, schools or hospitals
+X: Wide-based pyramid shows? >> High birth rate (young population)
+Q: Movement from villages to towns is | rural–urban migration | emigration | immigration | counter-urbanisation
+@W 14
+C: Settlements develop on sites with water, defence, fertile land, a bridging point or route junction. Functions include administrative, commercial, industrial, port and religious. Urban land use: CBD, residential zones, industrial zones. Urban problems: slums, traffic congestion, unemployment, waste and pollution; solutions: planning, housing schemes and public transport.
+E: Douala grew as a port at the Wouri estuary; Yaoundé is the administrative capital.
+M: Site and situation explain growth.
+M: Towns have functions.
+M: Urban problems need planning.
+X: Main function of Douala. >> Port and commercial centre
+X: What is the CBD? >> Central business district
+X: Name one urban problem. >> Slums, congestion or pollution
+Q: The administrative capital of Cameroon is | Yaoundé | Douala | Bamenda | Garoua
+@W 15
+C: Agriculture types: subsistence (food for the family, shifting cultivation, bush fallowing), commercial (cash crops: cocoa, coffee, cotton, banana, oil palm, rubber, tea), plantations (CDC, Pamol) and livestock (pastoral nomadism in the north). Problems: poor roads, price changes, pests, soil exhaustion and limited credit. Solutions: improved seeds, cooperatives and mechanisation.
+E: The Cameroon Development Corporation runs banana, rubber and oil palm plantations in the South West.
+M: Subsistence vs commercial farming.
+M: Cocoa in the south; cotton in the north.
+M: Cooperatives help farmers.
+X: Main cash crop of the north. >> Cotton
+X: What is shifting cultivation? >> Farming a plot then moving on when soil is exhausted
+X: Name a plantation company in the South West. >> CDC or Pamol
+Q: Tea is grown in Cameroon at | Tole and Ndu | Garoua | Kousseri | Kribi beach
+@W 16
+C: Industry is primary (extraction), secondary (manufacturing), tertiary (services) or quaternary (information). Location factors: raw materials, power, labour, market, transport, capital and government policy. Energy sources: hydroelectric (Edéa, Song Loulou, Lom Pangar), thermal, petroleum, and renewable (solar, biomass). Problems: high costs, power cuts and competition.
+E: Edéa has aluminium smelting because of cheap HEP from the Sanaga River.
+M: Industry sectors: primary to quaternary.
+M: Location factors decide where industries go.
+M: Cameroon's main power is HEP.
+X: Name an HEP station in Cameroon. >> Edéa, Song Loulou or Lom Pangar
+X: Which sector includes banking? >> Tertiary
+X: Name one industrial location factor. >> Raw materials, power or market
+Q: Manufacturing is the | secondary sector | primary sector | tertiary sector | quaternary sector
+@W 17
+C: Trade is internal or international. Cameroon exports crude oil, timber, cocoa, coffee, cotton, bananas and aluminium; imports machinery, vehicles, fuel products and food. Transport: roads (main mode), railway (Camrail: Douala–Yaoundé–Ngaoundéré), ports (Douala, Kribi deep-sea port), airports. Regional trade within CEMAC and the African Continental Free Trade Area.
+E: The Kribi deep-sea port handles large ships that cannot reach Douala.
+M: Exports mainly primary products.
+M: Douala and Kribi are the main ports.
+M: CEMAC is a regional economic community.
+X: Name the main railway company. >> Camrail
+X: Name two Cameroon exports. >> Crude oil and cocoa (also timber, coffee, cotton)
+X: Why is Kribi port important? >> It is a deep-sea port for large ships
+Q: The Trans-Cameroon railway links Douala to | Ngaoundéré | Maroua | Bamenda | Buea
+@W 18
+C: Development is measured by GNI per head, the Human Development Index (income, education, life expectancy), literacy and access to services. Developing countries face poverty, debt, poor infrastructure and dependence on primary exports. Strategies: education, health, infrastructure, industrialisation, fair trade, aid and good governance.
+E: HDI combines life expectancy, years of schooling and income per person.
+M: HDI = health, education, income.
+M: Dependence on primary exports is risky.
+M: Education drives development.
+X: What does HDI measure? >> Human development (health, education, income)
+X: Give one indicator of development. >> Literacy rate or life expectancy
+X: Why is relying on one export risky? >> Its price may fall
+Q: GNI per head measures | average income per person | population | rainfall | land area
+@W 19
+C: Cameroon physical case studies: regions (coastal lowlands, southern plateau, Western Highlands, Adamawa Plateau, northern plains), Mount Cameroon volcano, rivers (Sanaga, Wouri, Benue, Logone), Lake Chad shrinkage, crater lakes (Nyos, Barombi Mbo) and climate zones. Use named examples with facts in answers.
+E: The Adamawa Plateau is the "water tower" of Cameroon; rivers flow from it in several directions.
+M: Use named places and facts.
+M: Sanaga is the longest river.
+M: Lake Chad is shrinking.
+X: Longest river in Cameroon. >> Sanaga
+X: Why is Lake Chad shrinking? >> Drought, evaporation and irrigation use
+X: Which plateau is called the water tower? >> Adamawa Plateau
+Q: The highest mountain in Cameroon is | Mount Cameroon | Mount Oku | Mandara | Mount Manengouba
+@W 20
+C: Cameroon economic case studies: CDC plantations, cocoa farming in the Centre and South, cotton (SODECOTON) in the north, oil at Limbe (SONARA) and offshore fields, forestry in the East, Edéa aluminium, Douala industrial zone, the Kribi port, and tourism (Waza Park, Limbe beaches, Mount Cameroon race).
+E: SODECOTON buys and gins cotton in the North and Far North regions.
+M: Know one case study per activity.
+M: Give location, factors, problems and solutions.
+M: Use figures where possible.
+X: Company for cotton in the north. >> SODECOTON
+X: Region known for timber. >> East Region
+X: Name a tourist attraction. >> Waza National Park or Mount Cameroon
+Q: The Cameroon oil refinery is at | Limbe | Garoua | Bertoua | Ebolowa
+@W 21
+C: Africa case studies: the Nile and the Aswan High Dam (Egypt), cocoa in Ghana and Côte d'Ivoire, oil in Nigeria (Niger Delta), copper in Zambia, gold in South Africa, the Sahel and desertification, tourism in Kenya, and the Volta River Project (Ghana).
+E: The Aswan High Dam controls Nile floods and produces HEP, but traps fertile silt.
+M: Know one case per major topic.
+M: Include benefits and problems.
+M: Name places and figures.
+X: Country of the Aswan High Dam. >> Egypt
+X: Main copper producer named in the syllabus. >> Zambia
+X: Problem in the Niger Delta. >> Oil pollution
+Q: Ghana's Akosombo Dam is on the | Volta River | Niger River | Congo River | Nile
+@W 22
+C: World case studies: the Rhine and the Ruhr industrial region (Germany), rice in Asian monsoon lands, the Prairies wheat belt (Canada and the USA), Japan's industry with few raw materials, Amazon deforestation (Brazil), and population policy in China.
+E: Japan imports raw materials and exports high-value manufactured goods.
+M: Compare world cases with Cameroon.
+M: Know factors and problems.
+M: Give named examples.
+X: Major wheat-growing area of North America. >> The Prairies
+X: River that serves the Ruhr. >> Rhine
+X: Main problem in the Amazon. >> Deforestation
+Q: Monsoon Asia is famous for growing | rice | wheat | cocoa | cotton
+@W 23
+C: Geography essays: read the command word (describe, explain, compare, assess), plan quickly, write an introduction defining terms, develop points in paragraphs with named examples and facts, use sketch maps or diagrams where useful, and write a short conclusion. Match the length to the marks.
+E: "Explain factors influencing the location of Edéa aluminium" → power, raw materials, transport, labour, government.
+M: Follow the command word.
+M: Use named examples and facts.
+M: Add diagrams where useful.
+X: What does "explain" require? >> Reasons why
+X: What does "describe" require? >> What it is like (features)
+X: What goes in an introduction? >> Definitions and the main idea
+Q: The command word "compare" means | show similarities and differences | describe one only | list facts | draw a map
+@W 25
+C: Map reading revision: grid references, scale and distance, direction and bearings, contours and relief, gradients, cross-sections, drainage, settlement and land use, sketch maps and aerial photographs. Practise complete past map papers.
+E: Bearing of B from A is measured clockwise from north at A.
+M: Bearings clockwise from north.
+M: Quote evidence.
+M: Practise full map papers.
+X: Bearing of due south. >> 180°
+X: Distance of 7 cm at 1:50 000. >> 3.5 km
+X: What shows a spur on a map? >> Contours forming a V pointing downhill
+Q: A bearing of 090° points | east | north | south | west
+@W 26
+C: Physical geography revision: earth's structure and tectonics, rocks and weathering, rivers, coasts, climate, vegetation and soils. Use annotated diagrams to explain processes.
+E: Annotated diagram of a waterfall: hard rock over soft rock, undercutting, plunge pool.
+M: Annotate diagrams.
+M: Explain processes step by step.
+M: Link climate, vegetation and soils.
+X: Type of weathering in hot deserts. >> Physical (exfoliation)
+X: Rock formed from cooled magma. >> Igneous
+X: What forms a plunge pool? >> Erosion beneath a waterfall
+Q: Granite is an example of | igneous rock | sedimentary rock | metamorphic rock | soil
+@W 27
+C: Population and settlement revision: distribution and density, growth and structure, migration, settlement sites and patterns, urbanisation and its problems. Use Cameroon examples.
+E: Density = population ÷ area; 1 000 000 people on 10 000 km² = 100 per km².
+M: Density = population ÷ area.
+M: Use named Cameroon examples.
+M: Know urban problems and solutions.
+X: 50 000 people on 500 km². Density? >> 100 per km²
+X: Give one problem of rapid urbanisation. >> Slums or unemployment
+X: Give one effect of emigration on a village. >> Labour shortage
+Q: Population density is population divided by | area | birth rate | income | height
+@W 28
+C: World regional studies revision: physical and economic geography of Cameroon, Nigeria, Africa's major regions and selected world regions, with emphasis on agriculture, industry, energy and trade.
+E: Nigeria's economy depends heavily on oil from the Niger Delta.
+M: Know key facts for each region.
+M: Compare regions.
+M: Give named examples.
+X: Nigeria's main export. >> Crude oil
+X: Desert north of the Sahel. >> Sahara
+X: Most populous country in Africa. >> Nigeria
+Q: The largest desert in Africa is the | Sahara | Kalahari | Namib | Gobi
+@W 29
+C: Environment and resource management revision: deforestation, desertification, soil erosion, pollution, climate change and conservation. Sustainable development meets present needs without harming future generations.
+E: Agroforestry plants trees with crops to protect soil and provide income.
+M: Sustainable development protects the future.
+M: Reforestation fights deforestation.
+M: Afforestation and windbreaks fight desertification.
+X: Define sustainable development. >> Meeting present needs without harming future generations
+X: Give one cause of desertification. >> Overgrazing or deforestation
+X: Give one way to fight climate change. >> Plant trees or use renewable energy
+Q: Planting trees where there were none is | afforestation | deforestation | urbanisation | erosion
+@W 30
+C: Revision of this year's Terms 1–2 units: map analysis, gradients, aerial photos, statistical maps, physical reviews (tectonics, rivers, coasts, climate, soils, hazards) and human reviews (population, settlement, agriculture, industry, trade, development) with case studies. Make case-study cards.
+E: Case-study card: Lake Nyos – where, when, cause, effects, responses.
+M: Make case-study cards.
+M: Practise map skills weekly.
+M: Use past questions.
+X: Gradient: rise 100 m over 500 m. >> 1 : 5
+X: Name a Cameroon HEP dam. >> Edéa or Song Loulou
+X: Name a push factor. >> Unemployment or poor services
+Q: A case-study card should include | place, facts, causes and effects | only a title | pictures only | nothing
+@W 31
+C: Paper 1 is objective questions on map work, physical and human geography. Eliminate wrong options, check calculations, and answer every question.
+E: Map distance 3 cm at 1:100 000 = 3 km.
+M: Eliminate wrong options.
+M: Check calculations.
+M: Answer every question.
+X: 5 cm at 1:100 000. >> 5 km
+X: Instrument for measuring rainfall. >> Rain gauge
+X: Instrument for humidity. >> Hygrometer
+Q: Wind direction is shown by a | wind vane | rain gauge | barometer | thermometer
+@W 32
+C: Papers 2 and 3 test map work, physical and human geography in structured questions and essays. Use the command word, named examples, figures, sketch maps and diagrams. Plan essays and manage time by marks.
+E: "With reference to a named example, explain the effects of floods" → name the place and year, then give effects.
+M: Use named examples.
+M: Draw clear diagrams.
+M: Manage time by marks.
+X: What does "with reference to a named example" mean? >> Use a specific real place
+X: How should diagrams be labelled? >> Clearly, with annotations
+X: How many points for a 6-mark explain question? >> About three developed points
+Q: A good geography answer includes | named examples and facts | only opinions | no structure | copied text
+@W 33
+C: The mock examination covers all papers under exam conditions. Plan time, read instructions, choose questions carefully and check map calculations.
+E: A 2-hour paper with 4 essays: about 27 minutes each and 12 minutes to check.
+M: Timed conditions.
+M: Choose questions wisely.
+M: Check calculations.
+X: 100 minutes, 4 questions, 8 minutes check. Minutes per question? >> 23
+X: Why sit a mock? >> To find weak topics and practise timing
+X: 2 cm at 1:50 000. >> 1 km
+Q: The mock exam should be done | under exam conditions | with notes | in groups | without timing
+@W 34
+C: After the mock, classify mistakes: missing examples, wrong map calculations, weak diagrams, ignoring the command word. Rewrite weak answers and keep an error log.
+E: Error: gave a general answer on floods. Correction: name Maroua floods and give effects.
+M: Classify mistakes.
+M: Rewrite weak answers.
+M: Keep an error log.
+X: Correct: "Contours far apart show steep slopes." >> They show gentle slopes
+X: Correct: "Douala is the capital of Cameroon." >> Yaoundé is the capital
+X: Correct: "Mount Cameroon is extinct." >> It is active
+Q: An error log helps you | avoid repeating mistakes | memorise wrong answers | skip revision | finish early
+@W 35
+C: Final revision: map skills, key diagrams, definitions and case-study cards. Prepare a ruler, pencil, eraser, string (for curved distances) and calculator. In the exam read carefully, answer what is asked and include examples.
+E: Use string to measure a curved road on a map, then compare it with the scale line.
+M: Bring string for curved distances.
+M: Use case studies.
+M: Read questions carefully.
+X: How do you measure a curved distance on a map? >> With string or the straight-edge of paper
+X: Define weathering. >> Breakdown of rocks in place
+X: Define erosion. >> Wearing away and removal of material by agents
+Q: The instrument for measuring air pressure is the | barometer | hygrometer | anemometer | rain gauge
