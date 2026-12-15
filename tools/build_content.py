@@ -124,9 +124,11 @@ def parse_primary(path):
             elif tag == "M": cur["m"].append(rest)
             elif tag == "X":
                 if ">>" not in rest: fail(path, n, "X needs 'question >> answer'")
+                if "|||" in rest: fail(path, n, "X must not contain '|||'")
                 q, a = rest.split(">>", 1); cur["x"].append((q.strip(), a.strip()))
             elif tag == "Q":
                 parts = [x.strip() for x in rest.split("|")]
+                if any(not x for x in parts): fail(path, n, "Q has an empty part (a stray '|'?)")
                 if len(parts) < 3: fail(path, n, "Q needs question | correct | wrong ...")
                 cur["q"] = parts
     for w, b in out.items():

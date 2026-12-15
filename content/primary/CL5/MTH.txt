@@ -227,7 +227,7 @@ M: Ask clear questions.
 M: Record results in a table.
 X: How do you show 5 in tallies? >> Four lines with a line across
 X: Give one way to collect data. >> Survey (counting, measuring)
-X: Tallies: |||| |||| ||. How many? >> 12
+X: A tally shows two gates of five and two more strokes. How many? >> 12
 Q: A tally bundle shows | 5 | 4 | 10 | 3
 @W 26
 C: Graphs show data: bar graphs, line graphs and pie charts.

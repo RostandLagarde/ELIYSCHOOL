@@ -265,7 +265,7 @@ E: Favourite fruits of 30 students: mango |||| |||| || (12), orange |||| ||| (8)
 M: Tally in groups of five.
 M: Frequency is how often a value occurs.
 M: Total frequency = number of data items.
-X: What does |||| | represent? >> 6
+X: A tally shows one gate of five strokes and one more stroke. What number is it? >> 6
 X: In a survey of 40 students, 15 like football. How many do not? >> 25
 X: Name two ways of collecting data. >> Questionnaire, observation (experiment, interview)
 Q: How many times a value occurs is its | frequency | mean | range | tally
