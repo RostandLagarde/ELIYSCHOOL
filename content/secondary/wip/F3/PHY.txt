@@ -1,0 +1,331 @@
+# Form 3 Physics
+@W 1
+C: Every measurement has some uncertainty. Random errors scatter readings (reduce by repeating and averaging); systematic errors shift all readings the same way (zero error, wrong calibration). Accuracy is closeness to the true value; precision is closeness of repeated readings and the smallest scale division.
+E: A balance that reads 0.2 g with nothing on it has a zero error; subtract 0.2 g from every reading.
+M: Random errors: repeat and average.
+M: Systematic errors: zero error, calibration.
+M: Accuracy ≠ precision.
+X: Give one example of a systematic error. >> Zero error on an instrument
+X: How can random errors be reduced? >> Repeat readings and average
+X: Distinguish accuracy and precision. >> Accuracy: near true value; precision: readings close together
+Q: A zero error is a | systematic error | random error | human error only | parallax
+@W 2
+C: Vernier calipers read to 0.01 cm (0.1 mm): main scale reading + (coinciding vernier division × 0.01 cm). Micrometer screw gauge reads to 0.01 mm: sleeve reading + thimble reading × 0.01 mm. Correct for zero error: corrected = reading − zero error.
+E: Main scale 2.3 cm, vernier line 6 coincides → 2.36 cm.
+M: Vernier: 0.01 cm.
+M: Micrometer: 0.01 mm.
+M: Subtract zero error.
+X: Main scale 4.1 cm, 7th vernier line coincides. Reading? >> 4.17 cm
+X: Sleeve 5.5 mm, thimble 28. Reading? >> 5.78 mm
+X: Reading 3.52 mm, zero error +0.02 mm. Corrected? >> 3.50 mm
+Q: A micrometer screw gauge reads to | 0.01 mm | 0.1 mm | 1 mm | 0.1 cm
+@W 3
+C: Scalars have magnitude only (mass, distance, speed, time, energy, temperature). Vectors have magnitude and direction (displacement, velocity, acceleration, force, momentum, weight). Vectors are drawn as arrows to scale.
+E: "60 km/h" is a speed; "60 km/h north" is a velocity.
+M: Scalar: size only.
+M: Vector: size + direction.
+M: Arrows represent vectors.
+X: Classify: energy, weight, time, momentum. >> Scalar, vector, scalar, vector
+X: Why is weight a vector? >> It has a direction (downwards)
+X: How is a vector represented? >> By an arrow drawn to scale
+Q: Which is a vector? | Acceleration | Mass | Time | Energy
+@W 4
+C: Vectors are added head-to-tail (triangle method) or by the parallelogram method; the resultant joins the start to the end. Parallel vectors add or subtract directly. Perpendicular vectors: use Pythagoras and tan θ.
+E: 3 N east + 4 N north: resultant 5 N at tan⁻¹(4/3) ≈ 53° north of east.
+M: Head-to-tail addition.
+M: Perpendicular: Pythagoras.
+M: Opposite forces subtract.
+X: 6 N and 8 N at right angles. Resultant? >> 10 N
+X: 10 N east and 4 N west. Resultant? >> 6 N east
+X: Name two methods for adding vectors. >> Triangle and parallelogram
+Q: Forces of 5 N and 12 N at right angles give a resultant of | 13 N | 17 N | 7 N | 60 N
+@W 5
+C: A force F at angle θ to the horizontal can be resolved into components: horizontal F cos θ and vertical F sin θ. Components act independently.
+E: Pulling a load with 100 N at 30°: horizontal 86.6 N, vertical 50 N.
+M: Horizontal = F cos θ.
+M: Vertical = F sin θ.
+M: Components are perpendicular.
+X: Resolve 20 N at 60° to horizontal: horizontal component? >> 10 N
+X: Vertical component of 50 N at 30°? >> 25 N
+X: Why resolve forces? >> To find effects in two perpendicular directions
+Q: The horizontal component of F at angle θ is | F cos θ | F sin θ | F tan θ | F/θ
+@W 6
+C: Graphs in physics: independent variable on the x-axis, labelled axes with units, sensible scales, line of best fit, gradient = Δy/Δx (with units), intercept. A straight line through the origin means direct proportion.
+E: A force–extension graph: gradient gives the spring constant k (N/m).
+M: Label axes with units.
+M: Line of best fit.
+M: Through origin → proportional.
+X: What does a straight line through the origin show? >> Direct proportion
+X: Gradient of a v–t graph gives? >> Acceleration
+X: Why draw a line of best fit? >> To average out random errors
+Q: The gradient of a distance–time graph is | speed | acceleration | force | distance
+@W 7
+C: Newton's second law: resultant force = mass × acceleration (F = ma). 1 newton gives 1 kg an acceleration of 1 m/s². Weight W = mg is a special case.
+E: A 1 200 kg car with resultant force 3 600 N accelerates at 3 m/s².
+M: F = ma.
+M: 1 N = 1 kg m/s².
+M: Use the resultant force.
+X: Force on 5 kg accelerating at 4 m/s²? >> 20 N
+X: 600 N on 150 kg. Acceleration? >> 4 m/s²
+X: Engine force 2 000 N, friction 500 N, mass 500 kg. a? >> 3 m/s²
+Q: F = ma is Newton's | second law | first law | third law | law of gravity
+@W 8
+C: Newton's third law: when body A exerts a force on body B, B exerts an equal and opposite force on A. Action–reaction pairs act on different bodies and are of the same type.
+E: A rocket pushes gases backwards; the gases push the rocket forwards.
+M: Equal and opposite forces.
+M: Act on different bodies.
+M: Rockets and swimming use it.
+X: State Newton's third law. >> For every action there is an equal and opposite reaction
+X: Give the reaction to the Earth pulling you down. >> You pull the Earth up
+X: Explain how a swimmer moves forward. >> Pushes water back; water pushes swimmer forward
+Q: Action and reaction forces act on | different bodies | the same body | nothing | only liquids
+@W 9
+C: Momentum p = mass × velocity (kg m/s), a vector. Impulse = force × time = change in momentum (FΔt = Δp). Longer collision time reduces force (airbags, crumple zones, bending knees when landing).
+E: A 0.5 kg ball at 20 m/s has momentum 10 kg m/s.
+M: p = mv.
+M: Impulse = FΔt = Δp.
+M: Longer time, smaller force.
+X: Momentum of 70 kg at 3 m/s? >> 210 kg m/s
+X: Δp = 12 kg m/s over 0.04 s. Force? >> 300 N
+X: Why do airbags save lives? >> Increase collision time, reducing force
+Q: The unit of momentum is | kg m/s | N/m | J | W
+@W 10
+C: Principle of conservation of momentum: in a closed system, total momentum before = total momentum after a collision or explosion. Explosions: total momentum zero before, so parts move in opposite directions (recoil).
+E: A gun recoils backwards when a bullet is fired forwards.
+M: Momentum is conserved.
+M: Collisions and explosions.
+M: Recoil in opposite direction.
+X: 2 kg at 6 m/s hits a stationary 1 kg; they stick. Velocity after? >> 4 m/s
+X: Explain recoil of a gun. >> Bullet forward momentum equals gun backward momentum
+X: State the principle. >> Total momentum is constant if no external force acts
+Q: A gun recoils because of | conservation of momentum | friction | gravity | heat
+@W 11
+C: Equations of uniformly accelerated motion: v = u + at; s = ut + ½at²; v² = u² + 2as; s = ½(u + v)t. Free fall uses a = g ≈ 10 m/s².
+E: A stone dropped from rest falls for 3 s: v = 30 m/s; s = ½ × 10 × 9 = 45 m.
+M: v = u + at.
+M: s = ut + ½at².
+M: v² = u² + 2as.
+X: u = 0, a = 2 m/s², t = 5 s. Find v. >> 10 m/s
+X: u = 10, v = 30, a = 5. Find s. >> 80 m
+X: A ball is dropped from 20 m. Speed on landing (g = 10)? >> 20 m/s
+Q: v² = u² + | 2as | at | ½at² | 2at
+@W 13
+C: Kinetic theory: matter is made of tiny particles in constant random motion. Solids: fixed positions, vibrate; liquids: close but move past each other; gases: far apart, move fast. Brownian motion (random movement of smoke particles) is evidence. Temperature relates to average kinetic energy.
+E: Smoke particles seen under a microscope jiggle randomly as air molecules hit them.
+M: Particles always moving.
+M: Brownian motion is evidence.
+M: Higher temperature, faster particles.
+X: Describe particles in a gas. >> Far apart, moving fast and randomly
+X: What is Brownian motion? >> Random movement of particles due to molecular collisions
+X: What happens to particles when heated? >> They move faster
+Q: Brownian motion is evidence for | moving particles | gravity | light waves | magnetism
+@W 14
+C: Specific heat capacity c is the energy needed to raise 1 kg of a substance by 1 °C (J/kg °C). Q = mcΔθ. Water has a high c (4 200 J/kg °C), so it heats and cools slowly — useful in cooling systems and explains mild coastal climates.
+E: Heating 2 kg of water by 10 °C needs Q = 2 × 4 200 × 10 = 84 000 J.
+M: Q = mcΔθ.
+M: Water: 4 200 J/kg °C.
+M: High c: slow temperature change.
+X: Energy to heat 0.5 kg water by 20 °C? >> 42 000 J
+X: 9 000 J raises 1 kg of metal by 10 °C. Find c. >> 900 J/kg °C
+X: Why is water used in car radiators? >> High specific heat capacity
+Q: The unit of specific heat capacity is | J/kg °C | J/kg | W/m | N/kg
+@W 15
+C: Latent heat is energy absorbed or released during a change of state without temperature change. Q = mL. Specific latent heat of fusion (melting, ice: 336 000 J/kg); of vaporisation (boiling, water: 2 260 000 J/kg).
+E: Steam burns are worse than boiling water because steam releases latent heat when it condenses on skin.
+M: Q = mL.
+M: No temperature change during change of state.
+M: Fusion: melting; vaporisation: boiling.
+X: Energy to melt 2 kg of ice (L = 336 000 J/kg)? >> 672 000 J
+X: Why does temperature stay constant while ice melts? >> Energy breaks bonds, not raising kinetic energy
+X: Why are steam burns severe? >> Steam releases latent heat on condensing
+Q: Energy to change state without temperature change is | latent heat | specific heat | power | work
+@W 16
+C: Gas laws (fixed mass): Boyle's law pV = constant (temperature constant); Charles' law V/T = constant (pressure constant, T in kelvin); pressure law p/T = constant (volume constant). Combined: p₁V₁/T₁ = p₂V₂/T₂.
+E: A gas at 100 kPa, 2 m³ compressed to 1 m³ at the same temperature: p = 200 kPa.
+M: Boyle: pV = constant.
+M: Charles: V/T constant.
+M: Use kelvin for T.
+X: p₁ = 100 kPa, V₁ = 6 m³, V₂ = 3 m³. Find p₂. >> 200 kPa
+X: Convert 27 °C to kelvin. >> 300 K
+X: Volume 2 m³ at 300 K, heated to 600 K at constant p. New V? >> 4 m³
+Q: Boyle's law states that pV is constant at constant | temperature | volume | pressure | mass only
+@W 17
+C: Evaporation occurs at the surface of a liquid at any temperature; the faster molecules escape, lowering the average kinetic energy, so the liquid cools. Faster with higher temperature, larger surface area, wind and low humidity. Boiling occurs throughout the liquid at a fixed temperature.
+E: Water in a clay pot (canari) stays cool as water seeps out and evaporates.
+M: Evaporation causes cooling.
+M: Faster with wind, heat, large area.
+M: Boiling: throughout, fixed temperature.
+X: Why does sweating cool you? >> Evaporation removes heat
+X: Give two factors increasing evaporation. >> Wind and large surface area
+X: Distinguish boiling and evaporation. >> Boiling: throughout at fixed temperature; evaporation: surface at any temperature
+Q: Evaporation | causes cooling | causes heating | needs 100 °C | happens throughout
+@W 18
+C: Thermometers use a thermometric property that changes with temperature (expansion of liquid, resistance, e.m.f.). Liquid-in-glass (mercury, alcohol), clinical thermometer (35–42 °C, constriction), thermocouple (wide range, fast response), digital thermometers.
+E: Alcohol thermometers are used in very cold regions because alcohol freezes at −115 °C.
+M: Thermometric property changes with T.
+M: Clinical: constriction, narrow range.
+M: Thermocouple: wide range.
+X: Give one advantage of a thermocouple. >> Wide range / fast response
+X: Why does a clinical thermometer have a constriction? >> To keep the reading until it is read
+X: Why use alcohol for low temperatures? >> Low freezing point
+Q: A thermometer using two different metals is a | thermocouple | clinical | mercury | alcohol
+@W 19
+C: Waves transfer energy without transferring matter. Properties: amplitude (maximum displacement), wavelength λ (distance between successive crests), frequency f (waves per second, Hz), period T = 1/f, wave speed v.
+E: Ripples on a pond carry energy outward but the water mostly moves up and down.
+M: Waves transfer energy, not matter.
+M: λ, f, amplitude, period.
+M: T = 1/f.
+X: Define wavelength. >> Distance between two successive crests
+X: f = 50 Hz. Find T. >> 0.02 s
+X: What does amplitude relate to? >> Energy (loudness/brightness)
+Q: The number of waves per second is | frequency | wavelength | amplitude | speed
+@W 20
+C: Wave equation: v = fλ. Speed depends on the medium. When a wave enters a new medium its speed and wavelength change but frequency stays the same.
+E: A radio wave of 100 MHz travels at 3 × 10⁸ m/s: λ = 3 m.
+M: v = fλ.
+M: Frequency unchanged across media.
+M: Light speed 3 × 10⁸ m/s.
+X: f = 200 Hz, λ = 1.7 m. Find v. >> 340 m/s
+X: v = 3 × 10⁸ m/s, f = 6 × 10¹⁴ Hz. Find λ. >> 5 × 10⁻⁷ m
+X: What stays constant when a wave changes medium? >> Frequency
+Q: v = fλ: if f doubles and v is constant, λ | halves | doubles | stays | quadruples
+@W 21
+C: Transverse waves vibrate perpendicular to the direction of travel (light, water waves, waves on a string) and have crests and troughs. Longitudinal waves vibrate parallel to the direction of travel (sound) and have compressions and rarefactions.
+E: A slinky pushed back and forth shows longitudinal waves; shaken side to side shows transverse waves.
+M: Transverse: perpendicular.
+M: Longitudinal: parallel.
+M: Sound is longitudinal.
+X: Give two examples of transverse waves. >> Light and water waves
+X: What are compressions? >> Regions where particles are close together
+X: Is sound transverse or longitudinal? >> Longitudinal
+Q: Light waves are | transverse | longitudinal | mechanical only | compressional
+@W 22
+C: The electromagnetic spectrum (increasing frequency): radio, microwaves, infrared, visible light, ultraviolet, X-rays, gamma rays. All travel at 3 × 10⁸ m/s in a vacuum, are transverse and need no medium. Uses and dangers vary.
+E: Microwaves cook food; X-rays image bones; UV causes sunburn.
+M: Radio → micro → IR → visible → UV → X → gamma.
+M: All travel at 3 × 10⁸ m/s.
+M: High frequency = more dangerous.
+X: Give a use of infrared. >> Remote controls / thermal cameras
+X: Which has the highest frequency? >> Gamma rays
+X: Give one danger of UV. >> Skin cancer / sunburn
+Q: Bones are imaged using | X-rays | radio waves | microwaves | infrared
+@W 23
+C: Sound is a longitudinal mechanical wave needing a medium. Speed: ~340 m/s in air, faster in liquids and solids. Pitch depends on frequency; loudness on amplitude. Echo: reflected sound; used to measure distance (d = vt/2). Ultrasound (>20 kHz) is used in medical scans and sonar.
+E: An echo returns after 2 s from a cliff: distance = 340 × 2 ÷ 2 = 340 m.
+M: Sound needs a medium.
+M: d = vt ÷ 2 for echoes.
+M: Ultrasound > 20 kHz.
+X: Echo heard after 4 s (v = 340 m/s). Distance to wall? >> 680 m
+X: Give one use of ultrasound. >> Scanning unborn babies / sonar
+X: Why can't sound travel in space? >> No medium
+Q: Sound travels fastest in | solids | air | vacuum | gases
+@W 25
+C: Electric current is the rate of flow of charge: I = Q/t. Charge Q is in coulombs (C), current in amperes (A). In metals, current is a flow of electrons; conventional current flows from + to −.
+E: 6 C passing in 3 s gives a current of 2 A.
+M: I = Q/t.
+M: Charge in coulombs.
+M: Conventional current + to −.
+X: 0.5 A for 60 s. Charge? >> 30 C
+X: 120 C in 1 minute. Current? >> 2 A
+X: In which direction do electrons flow? >> From − to +
+Q: The unit of charge is the | coulomb | ampere | volt | ohm
+@W 26
+C: Potential difference (p.d.) is the energy transferred per unit charge between two points: V = W/Q, measured in volts with a voltmeter in parallel. E.m.f. is the energy given per coulomb by a source.
+E: A 12 V battery gives 12 J to each coulomb.
+M: V = W/Q.
+M: 1 V = 1 J/C.
+M: Voltmeter in parallel.
+X: 60 J transferred by 5 C. p.d.? >> 12 V
+X: Energy given to 10 C by a 9 V battery? >> 90 J
+X: How is a voltmeter connected? >> In parallel
+Q: 1 volt = 1 | joule per coulomb | coulomb per second | ohm per amp | watt per amp
+@W 27
+C: Resistance R = V/I (ohms, Ω). Ohm's law: current through a metallic conductor is proportional to the p.d. across it at constant temperature. Resistance depends on length (∝), cross-sectional area (inversely), material and temperature. Filament lamps and diodes are non-ohmic.
+E: 6 V across a resistor with 0.2 A gives R = 30 Ω.
+M: V = IR.
+M: Ohm's law: I ∝ V at constant T.
+M: Longer, thinner wire → more resistance.
+X: V = 12 V, R = 4 Ω. Find I. >> 3 A
+X: State Ohm's law. >> Current is proportional to p.d. at constant temperature
+X: How does length affect resistance? >> Longer wire, greater resistance
+Q: Ohm's law applies to | metallic conductors at constant temperature | all diodes | filament lamps | insulators
+@W 28
+C: Series resistors: R = R₁ + R₂ + …; same current through each; p.d. shared. Parallel: 1/R = 1/R₁ + 1/R₂ + …; same p.d. across each; current shared; total resistance is less than the smallest.
+E: 6 Ω and 3 Ω in parallel: 1/R = 1/6 + 1/3 = 1/2 → R = 2 Ω.
+M: Series: add.
+M: Parallel: add reciprocals.
+M: Parallel total < smallest.
+X: 4 Ω and 6 Ω in series. Total? >> 10 Ω
+X: Two 10 Ω in parallel. Total? >> 5 Ω
+X: Why is parallel resistance smaller? >> More paths for current
+Q: 2 Ω and 2 Ω in parallel give | 1 Ω | 4 Ω | 2 Ω | 0.5 Ω
+@W 29
+C: Electrical power P = VI = I²R = V²/R (watts). Energy E = Pt (joules) or in kilowatt-hours (kWh) = kW × hours. Cost = units (kWh) × price per unit.
+E: A 2 kW iron used for 3 hours uses 6 kWh; at 80 F/kWh it costs 480 F.
+M: P = VI.
+M: E = Pt.
+M: 1 kWh = 3.6 × 10⁶ J.
+X: Power of a device using 2 A at 220 V? >> 440 W
+X: A 100 W bulb on for 10 hours. Energy in kWh? >> 1 kWh
+X: Cost of 15 kWh at 90 F per unit? >> 1 350 F
+Q: The unit used by electricity companies is the | kWh | joule | watt | volt
+@W 30
+C: House wiring: live (brown), neutral (blue), earth (green/yellow). Fuses and switches are on the live wire. Fuse rating should be slightly above normal current. Earth wire protects metal-cased appliances. Ring mains and circuit breakers.
+E: A 1 000 W kettle on 220 V draws about 4.5 A — a 5 A fuse fits.
+M: Live brown, neutral blue, earth green/yellow.
+M: Fuse in live wire.
+M: Earth protects metal casing.
+X: What colour is the live wire? >> Brown
+X: Why is the fuse on the live wire? >> So the appliance is disconnected from high voltage when it blows
+X: Choose a fuse (3 A, 5 A, 13 A) for 2 200 W at 220 V. >> 13 A
+Q: The earth wire is | green and yellow | brown | blue | red
+@W 31
+C: Practical review: vernier and micrometer readings, verifying Newton's second law, specific heat capacity, wave measurements, Ohm's law experiments; record, graph and evaluate.
+E: Ohm's law practical: plot V against I; gradient = resistance.
+M: Tabulate readings with units.
+M: Plot graphs correctly.
+M: State precautions.
+X: Gradient of V–I graph gives? >> Resistance
+X: Give one precaution in Ohm's law practical. >> Switch off between readings to avoid heating
+X: How do you reduce heat loss in heat capacity experiments? >> Insulate the container
+Q: In an Ohm's law practical the ammeter is connected in | series | parallel | across the cell | the voltmeter
+@W 32
+C: Calculation review: vectors, F = ma, momentum, equations of motion, Q = mcΔθ, Q = mL, gas laws, v = fλ, I = Q/t, V = IR, P = VI, energy cost.
+E: A 2 kg trolley at 3 m/s hits a 1 kg trolley at rest; they move together at 2 m/s.
+M: Write formula first.
+M: Substitute with units.
+M: Check reasonableness.
+X: F = 15 N, m = 3 kg. a? >> 5 m/s²
+X: Energy to heat 2 kg water by 50 °C? >> 420 000 J
+X: 3 Ω and 6 Ω in parallel. Total R? >> 2 Ω
+Q: P = I²R with I = 2 A, R = 5 Ω gives | 20 W | 10 W | 7 W | 2.5 W
+@W 33
+C: Theory review: measurement and errors, vectors, Newton's laws, momentum, kinetic theory, thermal physics, waves, electromagnetic spectrum, sound and electricity.
+E: Explain why a gun recoils using momentum conservation.
+M: Learn laws precisely.
+M: Explain with physics terms.
+M: Use diagrams.
+X: State Newton's second law. >> Resultant force equals mass times acceleration
+X: State Boyle's law. >> pV is constant at constant temperature
+X: Name two electromagnetic waves. >> Radio waves and X-rays
+Q: Sound waves are | longitudinal | transverse | electromagnetic | gamma
+@W 34
+C: Physics project: build and explain, e.g. a simple electric motor, a water rocket (Newton's third law), a solar water heater (radiation and specific heat), or a model house wiring circuit.
+E: A water rocket shows action–reaction: water pushed down, rocket pushed up.
+M: Choose a principle.
+M: Build safely.
+M: Explain with physics.
+X: Which law does a water rocket demonstrate? >> Newton's third law
+X: Suggest an electricity project. >> Model house wiring / simple motor
+X: Why paint a solar heater black? >> To absorb more radiation
+Q: A water rocket demonstrates | Newton's third law | Ohm's law | Boyle's law | Hooke's law
+@W 35
+C: Year review: measurement, vectors, Newton's laws, momentum, motion equations, kinetic theory, heat, gas laws, waves, sound, electricity and house wiring.
+E: Self-check: list all formulas with units on one page.
+M: Revise formulas.
+M: Practise calculations.
+M: Learn definitions.
+X: Give the equation linking momentum, mass and velocity. >> p = mv
+X: Give the wave equation. >> v = fλ
+X: Give Ohm's law equation. >> V = IR
+Q: The unit of power is the | watt | joule | volt | coulomb
