@@ -1,0 +1,331 @@
+# Upper Sixth Further Mathematics
+@W 1
+C: A complex number z = x + iy has modulus r = √(x² + y²) and argument θ (angle from the positive real axis, usually −π < θ ≤ π). Polar (modulus–argument) form: z = r(cos θ + i sin θ) = re^(iθ). When multiplying, multiply moduli and add arguments; when dividing, divide moduli and subtract arguments.
+E: z = 1 + i: r = √2, θ = π/4, so z = √2(cos π/4 + i sin π/4).
+M: r = √(x² + y²).
+M: z = r(cos θ + i sin θ) = re^(iθ).
+M: Multiply: multiply moduli, add arguments.
+X: Modulus of 3 − 4i? >> 5
+X: Argument of −2 (real)? >> π
+X: Write i in polar form. >> cos π/2 + i sin π/2
+Q: When multiplying complex numbers, their arguments | add | multiply | subtract | divide
+@W 2
+C: De Moivre's theorem: [r(cos θ + i sin θ)]ⁿ = rⁿ(cos nθ + i sin nθ) for integer n. It is used to compute powers, to express cos nθ and sin nθ in powers of cos θ and sin θ, and with z + 1/z = 2 cos θ to express powers of cos θ in multiple angles.
+E: (1 + i)⁸ = (√2)⁸(cos 2π + i sin 2π) = 16.
+M: (cos θ + i sin θ)ⁿ = cos nθ + i sin nθ.
+M: z + 1/z = 2 cos θ.
+M: z − 1/z = 2i sin θ.
+X: Compute (cos π/6 + i sin π/6)⁶. >> −1
+X: Express cos 2θ in terms of cos θ. >> 2cos²θ − 1
+X: Find (1 + i)⁴. >> −4
+Q: (cos θ + i sin θ)³ equals | cos 3θ + i sin 3θ | 3cos θ + 3i sin θ | cos³θ | cos 3θ − i sin 3θ
+@W 3
+C: The nth roots of unity solve zⁿ = 1: z = e^(2πik/n), k = 0, 1, …, n − 1. They lie equally spaced on the unit circle and form a regular n-gon; their sum is 0. Roots of zⁿ = w are found by writing w in polar form and adding 2πk/n to the argument.
+E: Cube roots of unity: 1, ω, ω² with ω = e^(2πi/3) and 1 + ω + ω² = 0.
+M: zⁿ = 1 has n roots e^(2πik/n).
+M: Roots form a regular polygon.
+M: Sum of the roots is 0.
+X: How many 5th roots of unity? >> 5
+X: Value of 1 + ω + ω² for cube roots? >> 0
+X: Fourth roots of unity? >> 1, i, −1, −i
+Q: The sum of the nth roots of unity (n > 1) is | 0 | 1 | n | −1
+@W 4
+C: Further matrices: determinants of 3 × 3 matrices, inverse A⁻¹ = adj(A)/det A (exists only if det A ≠ 0), solving systems of three linear equations, and eigenvalues λ from det(A − λI) = 0 with eigenvectors satisfying Av = λv. Diagonalisation: A = PDP⁻¹, so Aⁿ = PDⁿP⁻¹.
+E: A = [[2,0],[0,3]] has eigenvalues 2 and 3.
+M: Inverse exists only if det ≠ 0.
+M: Eigenvalues: det(A − λI) = 0.
+M: Aⁿ = PDⁿP⁻¹.
+X: Determinant of [[1,2],[3,4]]? >> −2
+X: Eigenvalues of [[4,1],[0,2]]? >> 4 and 2
+X: What does det A = 0 mean? >> A is singular and has no inverse
+Q: A matrix with zero determinant is | singular | orthogonal | identity | diagonal
+@W 5
+C: Conic sections: parabola y² = 4ax (focus (a,0), directrix x = −a), ellipse x²/a² + y²/b² = 1, hyperbola x²/a² − y²/b² = 1 (asymptotes y = ±(b/a)x), rectangular hyperbola xy = c². Each has parametric forms, e.g. parabola (at², 2at), ellipse (a cos θ, b sin θ).
+E: y² = 12x is a parabola with a = 3, focus (3,0), directrix x = −3.
+M: Parabola y² = 4ax: focus (a,0).
+M: Ellipse x²/a² + y²/b² = 1.
+M: Hyperbola asymptotes y = ±(b/a)x.
+X: Focus of y² = 8x? >> (2, 0)
+X: Asymptotes of x²/9 − y²/4 = 1? >> y = ±(2/3)x
+X: Parametric form of an ellipse? >> (a cos θ, b sin θ)
+Q: The curve xy = c² is a | rectangular hyperbola | parabola | ellipse | circle
+@W 6
+C: Further vectors: the vector (cross) product a × b is perpendicular to both a and b with magnitude (magnitude of a)(magnitude of b) sin θ. Plane equations: r·n = p (scalar product form) or ax + by + cz = d. Distance from a point to a plane = (magnitude of ax₀ + by₀ + cz₀ − d)/√(a² + b² + c²). Angle between planes uses their normals.
+E: i × j = k; the plane x + 2y + 2z = 9 has normal (1,2,2).
+M: a × b is perpendicular to a and b.
+M: Plane: r·n = p.
+M: Angle between planes from normals.
+X: Compute j × k. >> i
+X: Normal to 3x − y + 2z = 5? >> (3, −1, 2)
+X: Distance from origin to x + 2y + 2z = 9? >> 3
+Q: The vector product of two vectors is | perpendicular to both | parallel to both | a scalar | always zero
+@W 7
+C: Arc length of y = f(x) from a to b: s = ∫√(1 + (dy/dx)²) dx; parametric: s = ∫√((dx/dt)² + (dy/dt)²) dt. Surface area of revolution about the x-axis: S = 2π∫y √(1 + (dy/dx)²) dx (or the parametric equivalent).
+E: Circle x = r cos t, y = r sin t, 0 to 2π: s = ∫r dt = 2πr.
+M: s = ∫√(1 + (y′)²) dx.
+M: Parametric: s = ∫√(ẋ² + ẏ²) dt.
+M: S = 2π∫y ds.
+X: Arc length of y = x from 0 to 3? >> 3√2
+X: Arc length of x = 3t, y = 4t, 0 ≤ t ≤ 1? >> 5
+X: Surface area of a sphere of radius r? >> 4πr²
+Q: The arc length of a full circle of radius r is | 2πr | πr² | 4πr² | πr
+@W 8
+C: An improper integral has an infinite limit or an integrand that is infinite in the range. Evaluate as a limit: ∫₁^∞ f(x) dx = lim (t → ∞) ∫₁ᵗ f(x) dx. It converges if the limit is finite. ∫₁^∞ 1/xᵖ dx converges for p > 1; ∫₀¹ 1/xᵖ dx converges for p < 1.
+E: ∫₁^∞ 1/x² dx = lim [−1/x]₁ᵗ = 1.
+M: Replace infinity by a limit.
+M: Converges if the limit is finite.
+M: ∫₁^∞ 1/xᵖ converges for p > 1.
+X: Evaluate ∫₀^∞ e^(−x) dx. >> 1
+X: Does ∫₁^∞ 1/x dx converge? >> No, it diverges
+X: Evaluate ∫₀¹ 1/√x dx. >> 2
+Q: ∫₁^∞ 1/x² dx equals | 1 | 0 | infinity | 2
+@W 9
+C: Second-order linear differential equations a y″ + b y′ + c y = f(x). Solve the auxiliary equation am² + bm + c = 0: real distinct roots → y = Ae^(m₁x) + Be^(m₂x); repeated root → (A + Bx)e^(mx); complex roots p ± qi → e^(px)(A cos qx + B sin qx). Add a particular integral for f(x) ≠ 0.
+E: y″ − 3y′ + 2y = 0: m = 1, 2, so y = Aeˣ + Be^(2x).
+M: Auxiliary equation am² + bm + c = 0.
+M: Complex roots give sines and cosines.
+M: General = complementary + particular.
+X: Solve y″ + 4y = 0. >> y = A cos 2x + B sin 2x
+X: Solve y″ − 2y′ + y = 0. >> y = (A + Bx)eˣ
+X: Particular integral form for f(x) = 6? >> A constant
+Q: Repeated root m gives complementary function | (A + Bx)e^(mx) | Ae^(mx) + Be^(mx) | A cos mx | Ae^(mx) only
+@W 10
+C: Series solutions: Maclaurin series f(x) = f(0) + f′(0)x + f″(0)x²/2! + …; Taylor series about a. Standard series: eˣ = 1 + x + x²/2! + …, sin x = x − x³/3! + …, cos x = 1 − x²/2! + …, ln(1 + x) = x − x²/2 + x³/3 − … (−1 < x ≤ 1). Use them for approximations and limits.
+E: sin x ≈ x for small x, so lim (sin x)/x = 1 as x → 0.
+M: Maclaurin: expand about 0.
+M: eˣ = Σ xⁿ/n!.
+M: Series help find limits.
+X: First three terms of e^(2x)? >> 1 + 2x + 2x²
+X: Maclaurin series of cos x up to x⁴? >> 1 − x²/2 + x⁴/24
+X: lim (x → 0) (1 − cos x)/x²? >> 1/2
+Q: The Maclaurin series of sin x starts | x − x³/6 | 1 − x²/2 | 1 + x | x + x²
+@W 11
+C: Polar coordinates (r, θ): x = r cos θ, y = r sin θ. Sketch curves such as r = a (circle), r = aθ (spiral), r = a(1 + cos θ) (cardioid). Area enclosed between θ = α and θ = β is A = ½∫r² dθ.
+E: Area of r = a for 0 to 2π: ½∫a² dθ = πa².
+M: x = r cos θ, y = r sin θ.
+M: Area = ½∫r² dθ.
+M: Cardioid r = a(1 + cos θ).
+X: Convert (2, π/2) to Cartesian. >> (0, 2)
+X: Area enclosed by r = 2 for 0 ≤ θ ≤ π? >> 2π
+X: Area of the cardioid r = 1 + cos θ? >> 3π/2
+Q: Area in polar coordinates is | ½∫r² dθ | ∫r dθ | ∫r² dr | π∫r dθ
+@W 13
+C: The Poisson distribution Po(λ) models rare random events in a fixed interval: P(X = r) = e^(−λ)λʳ/r!, mean = variance = λ. The sum of independent Poisson variables is Poisson: Po(λ) + Po(μ) = Po(λ + μ). Probability generating functions can derive the mean and variance.
+E: Faults 2 per km: in 3 km, X ~ Po(6).
+M: P(X = r) = e^(−λ)λʳ/r!.
+M: Mean = variance = λ.
+M: Independent Poissons add.
+X: P(X = 0) for Po(1)? >> e^(−1) ≈ 0.368
+X: Distribution of X + Y for Po(2) and Po(3)? >> Po(5)
+X: Variance of Po(7)? >> 7
+Q: Po(2) + Po(3) for independent variables is | Po(5) | Po(6) | Po(1) | B(5, 0.5)
+@W 14
+C: Continuous random variables: pdf f(x), cdf F(x) = ∫f, F′(x) = f(x). E(X) = ∫x f(x) dx; Var(X) = E(X²) − [E(X)]²; E(g(X)) = ∫g(x) f(x) dx. Mode is where f is greatest; median where F(m) = 0.5. Uniform (rectangular) distribution on [a, b]: mean (a + b)/2, variance (b − a)²/12.
+E: Uniform on [0, 6]: mean 3, variance 3.
+M: F′(x) = f(x).
+M: Var(X) = E(X²) − [E(X)]².
+M: Uniform: variance (b − a)²/12.
+X: Mean of uniform on [2, 10]? >> 6
+X: If F(x) = x³ on [0,1], find f(x). >> 3x²
+X: Median of F(x) = x² on [0,1]? >> √0.5 ≈ 0.707
+Q: The derivative of the cdf is the | pdf | mean | variance | median
+@W 15
+C: The normal distribution N(μ, σ²): standardise Z = (X − μ)/σ. Use inverse normal tables to find unknown μ or σ from given probabilities. Linear combinations of independent normals are normal: aX + bY ~ N(aμ_X + bμ_Y, a²σ_X² + b²σ_Y²).
+E: If P(X < 50) = 0.9 and σ = 5, then (50 − μ)/5 = 1.2816, so μ ≈ 43.6.
+M: Z = (X − μ)/σ.
+M: Inverse tables find μ or σ.
+M: aX + bY is normal with variance a²σ² + b²σ².
+X: z for P(Z < z) = 0.975? >> 1.96
+X: Distribution of X + Y, X ~ N(10, 4), Y ~ N(5, 9)? >> N(15, 13)
+X: Var(2X) if Var(X) = 3? >> 12
+Q: If X ~ N(μ, σ²), Z = | (X − μ)/σ | (X − σ)/μ | X/σ | μ − X
+@W 16
+C: Sampling and estimation: unbiased estimators of the population mean (x̄) and variance (s² = Σ(x − x̄)²/(n − 1)). The sample mean has variance σ²/n and is approximately normal by the Central Limit Theorem. Confidence intervals: x̄ ± z σ/√n; with small samples and unknown σ from a normal population, use the t-distribution with n − 1 degrees of freedom.
+E: n = 10, x̄ = 20, s = 3: 95% CI uses t₉ = 2.262: 20 ± 2.262(3/√10).
+M: s² divides by n − 1.
+M: CI = x̄ ± z σ/√n.
+M: Small sample, unknown σ: t-distribution.
+X: Unbiased variance divisor for n = 8? >> 7
+X: Degrees of freedom for a t-interval with n = 12? >> 11
+X: Standard error for s = 4, n = 16? >> 1
+Q: The unbiased estimate of variance divides by | n − 1 | n | n + 1 | 2n
+@W 17
+C: Hypothesis tests for a mean (z or t), a proportion (binomial) and a Poisson rate. Steps: hypotheses, significance level, distribution under H₀, test statistic or critical region, decision and conclusion in context. Size of a test = P(Type I error); power = 1 − P(Type II error).
+E: Testing a coin: H₀: p = 0.5, H₁: p ≠ 0.5, 2-tailed at 5%.
+M: Critical region: values leading to rejection.
+M: Size = P(Type I error).
+M: Power = 1 − P(Type II error).
+X: What is the power of a test? >> Probability of rejecting a false H₀
+X: Hypotheses for testing if a die favours six? >> H₀: p = 1/6, H₁: p > 1/6
+X: Statistic for small sample, unknown σ? >> t
+Q: The probability of a Type I error is the test's | size | power | mean | variance
+@W 18
+C: Chi-squared (χ²) tests compare observed (O) and expected (E) frequencies: χ² = Σ(O − E)²/E. Goodness-of-fit tests check whether data fit a distribution; contingency tables test independence with degrees of freedom (rows − 1)(columns − 1). Combine classes so that each E ≥ 5.
+E: A 3 × 4 contingency table has (3 − 1)(4 − 1) = 6 degrees of freedom.
+M: χ² = Σ(O − E)²/E.
+M: Contingency df = (r − 1)(c − 1).
+M: Expected frequencies at least 5.
+X: df for a 2 × 2 table? >> 1
+X: (O − E)²/E for O = 12, E = 10? >> 0.4
+X: Why combine classes? >> To make expected frequencies at least 5
+Q: A contingency table chi-squared test checks | independence | the mean | variance | correlation sign
+@W 19
+C: Damped oscillations: a mass on a spring with resistance proportional to velocity gives ẍ + 2kẋ + ω²x = 0. Light damping (k < ω): decaying oscillations; critical damping (k = ω): fastest return without oscillation; heavy damping (k > ω): slow return. Forced oscillations add a driving term and can cause resonance.
+E: Car shock absorbers are designed near critical damping.
+M: ẍ + 2kẋ + ω²x = 0.
+M: Light damping: decaying oscillations.
+M: Critical: fastest return, no oscillation.
+X: Damping type if k > ω? >> Heavy damping
+X: Where is critical damping used? >> Car suspension
+X: What is resonance? >> Large amplitude when driving frequency matches natural frequency
+Q: Fastest return to equilibrium without oscillating is | critical damping | light damping | heavy damping | resonance
+@W 20
+C: Oblique collisions of smooth spheres: momentum is conserved along the line of centres; velocity components perpendicular to the line of centres are unchanged; Newton's law of restitution applies along the line of centres. For a sphere hitting a smooth wall, the parallel component is unchanged and the perpendicular component is multiplied by e.
+E: A ball hits a smooth wall at 10 m/s at 60° to the wall, e = 0.5: parallel 5 m/s, perpendicular 10 sin 60° × 0.5 ≈ 4.33 m/s.
+M: Perpendicular components unchanged.
+M: Restitution along line of centres.
+M: Momentum conserved along line of centres.
+X: Which component is unchanged at a smooth wall? >> The component parallel to the wall
+X: Perpendicular speed 6 m/s, e = 0.5: rebound speed? >> 3 m/s
+X: Along which line does the impulse act? >> The line of centres
+Q: For smooth spheres, velocity perpendicular to the line of centres is | unchanged | reversed | doubled | zero
+@W 21
+C: Rotational dynamics: angular velocity ω, angular acceleration α, moment of inertia I = Σmr² (rod about centre ML²/12, disc about axis ½MR²). Torque = Iα; rotational kinetic energy ½Iω²; angular momentum Iω is conserved without external torque. Parallel axis theorem: I = I_G + Md².
+E: A disc of mass 2 kg and radius 0.5 m: I = ½(2)(0.25) = 0.25 kg m².
+M: Torque = Iα.
+M: Rotational KE = ½Iω².
+M: Parallel axis: I = I_G + Md².
+X: Rotational KE for I = 2, ω = 3? >> 9 J
+X: I of a rod (M = 3 kg, L = 2 m) about its centre? >> 1 kg m²
+X: I of that rod about one end? >> 4 kg m²
+Q: Rotational kinetic energy equals | ½Iω² | Iω | Iα | ½mv
+@W 22
+C: Dimensional analysis checks equations and predicts relationships using dimensions M (mass), L (length), T (time). Velocity [LT⁻¹], force [MLT⁻²], energy [ML²T⁻²]. Each term in a valid equation has the same dimensions. To find a formula like T = k mᵃ lᵇ gᶜ, equate powers of M, L and T.
+E: Pendulum: T = k √(l/g) from dimensional analysis.
+M: Force: MLT⁻².
+M: All terms must have the same dimensions.
+M: Equate powers of M, L, T.
+X: Dimensions of energy? >> ML²T⁻²
+X: Dimensions of pressure? >> ML⁻¹T⁻²
+X: Is s = ut + ½at² dimensionally consistent? >> Yes, every term is L
+Q: The dimensions of velocity are | LT⁻¹ | MLT⁻² | L²T | ML
+@W 23
+C: Mixed mechanics problems combine topics: collisions followed by projectile motion, circular motion with energy, damped oscillations, and rotation. Identify the stages, choose the principle for each (momentum, energy, Newton's laws) and link the answers.
+E: A bullet embeds in a block on a string; momentum gives the block's speed, then energy gives the height of swing.
+M: Split into stages.
+M: Choose the right principle per stage.
+M: Check energy losses in collisions.
+X: Principle for the instant of a collision? >> Conservation of momentum
+X: Principle for the swing after? >> Conservation of energy
+X: Height reached at 4 m/s, g = 10? >> 0.8 m
+Q: The ballistic pendulum uses momentum then | energy | friction | moments | impulse only
+@W 25
+C: Revision of proof and complex numbers: proof by induction (base case, assume for k, prove for k + 1), contradiction and counter-example; complex arithmetic, Argand diagrams, loci (modulus of z − a = r is a circle), polar form, De Moivre and roots of unity.
+E: Prove 1 + 2 + … + n = n(n + 1)/2 by induction.
+M: Induction: base, assume, prove k + 1, conclude.
+M: Modulus of z − a = r is a circle.
+M: De Moivre for powers.
+X: Base case for 1 + … + n = n(n+1)/2? >> n = 1: 1 = 1
+X: Locus of modulus of z − 2 = 3? >> Circle centre 2, radius 3
+X: Square roots of −4? >> 2i and −2i
+Q: Proof by induction needs a base case and an | inductive step | example | diagram | counter-example
+@W 26
+C: Revision of matrices and transformations: 2 × 2 transformation matrices (rotation by θ: [[cos θ, −sin θ],[sin θ, cos θ]], reflection, enlargement, shear), combined transformations (BA means A first), determinant as area scale factor, invariant points and lines, and eigenvalues.
+E: Rotation by 90°: [[0,−1],[1,0]] maps (1,0) to (0,1).
+M: BA: apply A first.
+M: det = area scale factor.
+M: Invariant point: Ax = x.
+X: Matrix for enlargement scale 3? >> [[3,0],[0,3]]
+X: Area scale factor of [[2,1],[1,3]]? >> 5
+X: Image of (1,0) under rotation 90° anticlockwise? >> (0,1)
+Q: The determinant of a transformation matrix gives the | area scale factor | angle | perimeter | translation
+@W 27
+C: Revision of series and further calculus: summation formulas (Σr = n(n+1)/2, Σr² = n(n+1)(2n+1)/6, Σr³ = [n(n+1)/2]²), method of differences, Maclaurin series, hyperbolic functions, improper integrals, arc length and polar areas.
+E: Σ 1/(r(r+1)) from 1 to n = 1 − 1/(n+1) by differences.
+M: Σr² = n(n+1)(2n+1)/6.
+M: Method of differences.
+M: Standard Maclaurin series.
+X: Σr from 1 to 10? >> 55
+X: Σr² from 1 to 3? >> 14
+X: Σr³ from 1 to 3? >> 36
+Q: The sum of r from 1 to n is | n(n+1)/2 | n² | n(n−1) | 2n
+@W 28
+C: Revision of differential equations: first-order separable and integrating factor (y′ + P(x)y = Q(x), factor e^(∫P dx)); second-order with constant coefficients, complementary function plus particular integral; applying boundary conditions; modelling growth, cooling and oscillations.
+E: y′ + 2y = 4: integrating factor e^(2x), so y = 2 + Ae^(−2x).
+M: Integrating factor e^(∫P dx).
+M: General = CF + PI.
+M: Apply initial conditions last.
+X: Integrating factor for y′ + y/x = x? >> x
+X: Solve y″ − y = 0. >> y = Aeˣ + Be^(−x)
+X: Particular integral for y″ + y = 3? >> y = 3
+Q: The integrating factor of y′ + P(x)y = Q(x) is | e^(∫P dx) | ∫P dx | e^P | 1/P
+@W 29
+C: Revision of further mechanics: elastic strings and springs (Hooke's law T = λx/l), simple harmonic motion (ẍ = −ω²x, period 2π/ω, v² = ω²(a² − x²)), circular motion, oblique collisions, damping and rotation.
+E: SHM amplitude 0.5 m, ω = 4: max speed = aω = 2 m/s.
+M: SHM: ẍ = −ω²x.
+M: Period = 2π/ω.
+M: Max speed = aω.
+X: Period for ω = π? >> 2 s
+X: Max acceleration for a = 0.2, ω = 5? >> 5 m/s²
+X: Tension for λ = 30 N, l = 1.5 m, x = 0.5 m? >> 10 N
+Q: In SHM, maximum speed equals | aω | aω² | a/ω | ω/a
+@W 30
+C: Revision of this year's Terms 1–2 units: polar complex numbers and De Moivre, roots of unity, further matrices, conics, vector products and planes, arc length, improper integrals, second-order differential equations, series, polar areas, further statistics and further mechanics. Make a formula sheet and attempt one mixed question per unit.
+E: Mixed: find eigenvalues, then use diagonalisation to compute A⁵.
+M: Formula sheet for each unit.
+M: Mixed questions link topics.
+M: Check conditions (convergence, det ≠ 0).
+X: Area of r = 2 cos θ for −π/2 to π/2? >> π
+X: Eigenvalues of [[1,0],[0,−1]]? >> 1 and −1
+X: χ² df for a 2 × 3 table? >> 2
+Q: Diagonalisation is useful for computing | powers of a matrix | determinants of zero | areas | derivatives
+@W 31
+C: Paper 1 (objective questions) for Further Mathematics: work the answer before reading options, use quick checks (special values, dimensions, symmetry), eliminate wrong options and manage time evenly. Do not leave blanks unless negative marking is stated.
+E: Testing θ = 0 quickly checks a trigonometric identity option.
+M: Solve before looking at options.
+M: Use special values to check.
+M: Manage time evenly.
+X: How can special values help? >> They quickly rule out wrong formulas
+X: What should you do with blanks? >> Attempt every item unless negative marking applies
+X: Value of 1 + ω + ω²? >> 0
+Q: A quick check of an identity is to | substitute a special value | guess | skip it | rewrite the question
+@W 32
+C: Paper 2 (structured / essay): set out proofs clearly, state theorems used, give exact answers and show every step. For statistics, state hypotheses and conclusions in context; for mechanics, draw diagrams and state principles.
+E: "By De Moivre's theorem, (cos θ + i sin θ)⁵ = cos 5θ + i sin 5θ."
+M: State theorems used.
+M: Exact answers when asked.
+M: Context in statistics conclusions.
+X: Why state the theorem? >> It earns method marks and shows reasoning
+X: How end a hypothesis test? >> With a conclusion in context
+X: What should a mechanics answer start with? >> A clear diagram
+Q: Method marks are earned by | showing working | the final answer only | neat handwriting only | long answers
+@W 33
+C: Mock examination: sit complete Further Mathematics papers in timed conditions without notes. Use mark-based timing, start with confident questions and leave ten minutes to check.
+E: A 3-hour paper of 100 marks gives about 1.8 minutes per mark.
+M: Timed, no notes.
+M: Time by marks.
+M: Leave time to check.
+X: Minutes per mark for 120 marks in 3 hours? >> 1.5
+X: Why start with confident questions? >> To secure marks quickly
+X: How long should you keep for checking? >> About ten minutes
+Q: In a mock exam, notes are | not allowed | required | optional | marked
+@W 34
+C: Mock feedback: classify errors (algebra slips, sign errors, wrong method, missing conditions such as convergence or det ≠ 0), redo questions, and re-teach weak areas. Update a personal error log.
+E: Error log: "Forgot to check that the geometric series converges."
+M: Classify errors.
+M: Re-teach weak topics.
+M: Keep an error log.
+X: Name a missing-condition error. >> Not checking that det ≠ 0
+X: Why redo questions? >> To correct the method
+X: What is a sign error? >> Getting + and − wrong
+Q: Forgetting to check convergence is a | missing condition | correct step | proof | theorem
+@W 35
+C: Final revision and exam technique: review formula booklets, practise full papers, sleep well, bring calculator and instruments, read every question carefully and attempt all questions. Stay calm and show all working.
+E: Night before: light revision of key results such as De Moivre and χ² steps.
+M: Practise full papers.
+M: Read questions carefully.
+M: Attempt every question.
+X: Name one thing to bring. >> A scientific calculator
+X: Why attempt every question? >> Partial credit is possible
+X: What should you revise the night before? >> Key formulas only, lightly
+Q: On exam day you should | read questions carefully | rush every answer | skip working | leave early
