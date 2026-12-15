@@ -1,0 +1,331 @@
+# Upper Sixth Physics
+@W 1
+C: An electric field is a region where a charge feels a force. Field strength E = F/q (N/C). For a point charge, Coulomb's law gives F = kQq/r² with k = 1/(4πε₀) ≈ 9.0 × 10⁹ N m² C⁻², so E = kQ/r² (inverse square). Between parallel plates the field is uniform: E = V/d. Field lines run from positive to negative.
+E: E at 0.3 m from a 2 μC charge = 9 × 10⁹ × 2 × 10⁻⁶ / 0.09 = 2 × 10⁵ N/C.
+M: E = F/q.
+M: Point charge: E = kQ/r².
+M: Parallel plates: E = V/d.
+X: E between plates 2 cm apart at 400 V? >> 2 × 10⁴ V/m
+X: Force on 3 μC in a field of 1000 N/C? >> 3 × 10⁻³ N
+X: How does E change if r doubles (point charge)? >> It falls to one quarter
+Q: The field between parallel plates is | uniform | radial | zero | inverse square
+@W 2
+C: Electric potential V at a point is the work done per unit positive charge bringing it from infinity: V = kQ/r (scalar). Potential difference ΔV = W/q. Equipotentials are perpendicular to field lines; field strength is the negative potential gradient E = −dV/dr. Electric potential energy of two charges = kQq/r.
+E: Moving 2 C through 12 V needs 24 J.
+M: V = kQ/r.
+M: W = qΔV.
+M: E = −dV/dr.
+X: Work to move 5 μC through 200 V? >> 1 × 10⁻³ J
+X: V at 0.5 m from 1 nC? >> 18 V
+X: Angle between equipotentials and field lines? >> 90°
+Q: Electric potential is a | scalar | vector | force | current
+@W 3
+C: A capacitor stores charge: C = Q/V (farad). Parallel-plate C = ε₀εᵣA/d. Energy stored W = ½QV = ½CV² = Q²/(2C). In parallel C_total = C₁ + C₂; in series 1/C_total = 1/C₁ + 1/C₂. A dielectric increases capacitance.
+E: 100 μF at 12 V stores Q = 1.2 mC and W = ½ × 10⁻⁴ × 144 = 7.2 mJ.
+M: C = Q/V.
+M: W = ½CV².
+M: Parallel capacitors add.
+X: Two 4 μF in series? >> 2 μF
+X: Energy in 2 μF at 100 V? >> 0.01 J
+X: Charge on 470 μF at 9 V? >> 4.23 mC
+Q: Capacitors in parallel give total capacitance | C₁ + C₂ | 1/(C₁ + C₂) | C₁C₂ | C₁ − C₂
+@W 4
+C: A capacitor discharging through resistor R: Q = Q₀e^(−t/RC), and similarly V and I. The time constant τ = RC is the time for the charge to fall to 1/e (≈ 37%) of its initial value. Half-life t½ = RC ln 2 ≈ 0.69RC. Charging: V = V₀(1 − e^(−t/RC)).
+E: R = 10 kΩ, C = 100 μF: τ = 1 s.
+M: Q = Q₀e^(−t/RC).
+M: τ = RC: falls to 37%.
+M: t½ = 0.69RC.
+X: τ for 2 MΩ and 5 μF? >> 10 s
+X: Fraction left after 2τ? >> e^(−2) ≈ 0.135
+X: Half-life for RC = 2 s? >> about 1.39 s
+Q: After one time constant, the charge left is about | 37% | 50% | 63% | 10%
+@W 5
+C: A magnetic field exerts a force on a current-carrying conductor: F = BIL sin θ (Fleming's left-hand rule). Magnetic flux density B is in tesla. Fields: long straight wire B = μ₀I/(2πr); solenoid B = μ₀nI. Parallel currents in the same direction attract.
+E: A 0.2 m wire carrying 3 A at right angles to 0.5 T feels F = 0.3 N.
+M: F = BIL sin θ.
+M: Left-hand rule for motor effect.
+M: Solenoid: B = μ₀nI.
+X: Force on 0.1 m wire, 2 A, 0.4 T perpendicular? >> 0.08 N
+X: Force when the wire is parallel to B? >> Zero
+X: Do parallel currents in the same direction attract or repel? >> Attract
+Q: The unit of magnetic flux density is the | tesla | weber | henry | farad
+@W 6
+C: A charge moving in a magnetic field feels F = Bqv (perpendicular to v), causing circular motion with r = mv/(Bq). In crossed electric and magnetic fields, a velocity selector passes particles with v = E/B. These ideas explain the mass spectrometer and the cathode-ray tube; e/m of the electron was measured this way.
+E: A proton at 10⁶ m/s in 0.1 T: r = (1.67 × 10⁻²⁷ × 10⁶)/(0.1 × 1.6 × 10⁻¹⁹) ≈ 0.10 m.
+M: F = Bqv.
+M: r = mv/(Bq).
+M: Velocity selector: v = E/B.
+X: Speed passed by E = 2 × 10⁴ V/m, B = 0.1 T? >> 2 × 10⁵ m/s
+X: What happens to r if v doubles? >> r doubles
+X: Does the magnetic force do work on the charge? >> No, it is perpendicular to motion
+Q: In a velocity selector, v equals | E/B | B/E | EB | E + B
+@W 7
+C: Electromagnetic induction: a changing magnetic flux linkage induces an emf. Faraday's law: ε = −N dΦ/dt; Lenz's law: the induced current opposes the change causing it. Flux Φ = BA cos θ (weber). For a rod moving in a field, ε = BLv. Applications: generators, induction cookers, dynamos.
+E: Flux through 200 turns changes by 0.01 Wb in 0.5 s: ε = 200 × 0.02 = 4 V.
+M: Φ = BA.
+M: ε = N dΦ/dt.
+M: Lenz: induced current opposes the change.
+X: emf for a 0.5 m rod at 4 m/s in 0.2 T? >> 0.4 V
+X: Flux through 0.02 m² in 0.5 T (perpendicular)? >> 0.01 Wb
+X: Which law gives the direction of induced current? >> Lenz's law
+Q: The induced current always opposes the change, by | Lenz's law | Ohm's law | Coulomb's law | Hooke's law
+@W 8
+C: Alternating current varies sinusoidally: I = I₀ sin ωt with ω = 2πf. Root-mean-square values give the same heating as d.c.: I_rms = I₀/√2, V_rms = V₀/√2. Mean power P = I_rms V_rms. Cameroon's mains supply is about 220 V at 50 Hz.
+E: Peak 311 V gives V_rms = 311/√2 ≈ 220 V.
+M: I_rms = I₀/√2.
+M: ω = 2πf.
+M: Mains in Cameroon ≈ 220 V, 50 Hz.
+X: Peak current for I_rms = 2 A? >> about 2.83 A
+X: Period at 50 Hz? >> 0.02 s
+X: Mean power for 220 V rms and 5 A rms (resistive)? >> 1100 W
+Q: The rms value of a sine wave of peak V₀ is | V₀/√2 | V₀/2 | √2V₀ | 2V₀
+@W 9
+C: A transformer changes alternating voltage using mutual induction: Vs/Vp = Ns/Np. For an ideal transformer VpIp = VsIs. Step-up transformers increase voltage for transmission, reducing current and so I²R losses in cables. Losses: eddy currents (reduced by laminated cores), resistance of coils, and hysteresis.
+E: 220 V to 11 V needs Ns/Np = 1/20.
+M: Vs/Vp = Ns/Np.
+M: Ideal: VpIp = VsIs.
+M: High-voltage transmission reduces I²R loss.
+X: Output of 1000:50 turns from 240 V? >> 12 V
+X: Why laminate the core? >> To reduce eddy currents
+X: Why transmit at high voltage? >> Smaller current means less heat loss
+Q: A transformer works only with | alternating current | direct current | static charge | light
+@W 10
+C: Rectification converts a.c. to d.c. using diodes. A half-wave rectifier (one diode) passes one half-cycle; a full-wave bridge rectifier (four diodes) passes both halves in the same direction. A smoothing capacitor across the load reduces ripple; a larger capacitance or load resistance gives less ripple.
+E: Phone chargers use a transformer, bridge rectifier and smoothing capacitor.
+M: Diode conducts one way.
+M: Bridge rectifier uses four diodes.
+M: Capacitor smooths the output.
+X: How many diodes in a bridge rectifier? >> Four
+X: What reduces ripple? >> A larger smoothing capacitor
+X: What does a half-wave rectifier remove? >> One half of each cycle
+Q: A device that lets current flow in one direction only is a | diode | resistor | capacitor | transformer
+@W 11
+C: Power supply in Cameroon: electricity is mostly from hydroelectric dams (Song Loulou, Edéa, Lom Pangar storage, Memve'ele, Nachtigal) with some thermal (gas at Kribi) and growing solar in the north. Energy is transmitted at high voltage and stepped down for homes. Issues: load shedding, losses, rural access and the need for renewable sources.
+E: Nachtigal on the Sanaga River adds about 420 MW of hydro capacity.
+M: Mainly hydroelectric.
+M: High-voltage transmission.
+M: Solar growing in the north.
+X: Name a Cameroonian hydroelectric dam. >> Song Loulou
+X: Energy change in a hydro plant? >> Gravitational potential energy to electrical energy
+X: Give one advantage of solar in the north. >> High sunshine
+Q: Most of Cameroon's electricity comes from | hydroelectric power | nuclear power | coal | wind
+@W 13
+C: Simple harmonic motion: acceleration is proportional to displacement and directed towards equilibrium: a = −ω²x. Solutions x = A cos ωt; v = ±ω√(A² − x²); max speed Aω; max acceleration Aω². Period T = 2π/ω: mass–spring T = 2π√(m/k), simple pendulum T = 2π√(l/g). Energy interchanges between KE and PE.
+E: A 1 m pendulum (g = 9.8) has T = 2π√(1/9.8) ≈ 2.0 s.
+M: a = −ω²x.
+M: T = 2π√(m/k), T = 2π√(l/g).
+M: Max speed Aω.
+X: Period of 0.5 kg on spring k = 50 N/m? >> about 0.63 s
+X: Max speed if A = 0.1 m, ω = 10 rad/s? >> 1 m/s
+X: Does the period of a pendulum depend on mass? >> No
+Q: In SHM acceleration is proportional to | displacement | velocity | time | mass
+@W 14
+C: Damping reduces amplitude over time as energy is lost (light, critical, heavy damping). Forced oscillations occur when a periodic driving force acts; resonance occurs when the driving frequency equals the natural frequency, giving maximum amplitude. Damping reduces the resonant peak and broadens it.
+E: Soldiers break step on bridges to avoid resonance.
+M: Damping removes energy.
+M: Resonance: driving frequency = natural frequency.
+M: Damping lowers and widens the peak.
+X: Give a useful example of resonance. >> Tuning a radio
+X: Give a harmful example of resonance. >> A bridge oscillating violently
+X: Effect of more damping on resonance? >> Lower, broader peak
+Q: Maximum amplitude when driving frequency equals natural frequency is | resonance | damping | interference | diffraction
+@W 15
+C: The photoelectric effect: light above a threshold frequency f₀ ejects electrons from a metal, regardless of intensity. Einstein's equation hf = φ + KE_max, where φ = hf₀ is the work function. Intensity affects the number of electrons, not their maximum energy. This supports the photon (particle) model of light.
+E: Light of energy 4.0 eV on a metal with φ = 2.5 eV gives KE_max = 1.5 eV.
+M: hf = φ + KE_max.
+M: Below f₀, no emission.
+M: Intensity affects number, not energy.
+X: Photon energy at f = 5 × 10¹⁴ Hz (h = 6.63 × 10⁻³⁴)? >> 3.3 × 10⁻¹⁹ J
+X: Threshold frequency if φ = 3.3 × 10⁻¹⁹ J? >> about 5 × 10¹⁴ Hz
+X: What does increasing intensity change? >> The number of electrons emitted
+Q: The photoelectric effect supports the | particle nature of light | wave-only model | ether theory | caloric theory
+@W 16
+C: Wave–particle duality: light shows wave behaviour (diffraction, interference) and particle behaviour (photoelectric effect). Matter also has wave properties: the de Broglie wavelength λ = h/p = h/(mv). Electron diffraction through graphite confirms this.
+E: An electron at 2 × 10⁶ m/s: λ = 6.63 × 10⁻³⁴ / (9.11 × 10⁻³¹ × 2 × 10⁶) ≈ 3.6 × 10⁻¹⁰ m.
+M: λ = h/p.
+M: Electron diffraction proves matter waves.
+M: Light is both wave and particle.
+X: λ for momentum 6.63 × 10⁻²⁴ kg m/s? >> 1 × 10⁻¹⁰ m
+X: What does electron diffraction show? >> Electrons behave as waves
+X: What happens to λ if speed increases? >> It decreases
+Q: The de Broglie wavelength equals | h/p | p/h | hp | h/m
+@W 17
+C: Electrons in atoms occupy discrete energy levels. A transition from E₂ to E₁ emits a photon with hf = E₂ − E₁. Emission spectra show bright lines; absorption spectra show dark lines at the same frequencies. Hydrogen levels: Eₙ = −13.6/n² eV. Ionisation energy is the energy to remove an electron from the ground state.
+E: Hydrogen n = 2 → 1: ΔE = 13.6 − 3.4 = 10.2 eV (ultraviolet).
+M: hf = E₂ − E₁.
+M: Line spectra show discrete levels.
+M: Hydrogen: Eₙ = −13.6/n² eV.
+X: Energy of hydrogen n = 3 level? >> −1.51 eV
+X: Ionisation energy of hydrogen? >> 13.6 eV
+X: Photon energy for n = 3 → 2? >> 1.89 eV
+Q: Dark lines on a continuous spectrum form an | absorption spectrum | emission spectrum | X-ray | rainbow only
+@W 18
+C: Nuclear physics: radioactive decay is random; activity A = λN; N = N₀e^(−λt); half-life t½ = ln 2/λ. Alpha (He nucleus), beta (electron) and gamma (EM radiation) differ in penetration and ionisation. Mass defect and binding energy E = Δmc²; fission (uranium) and fusion (hydrogen) release energy.
+E: After 3 half-lives, 1/8 of the nuclei remain.
+M: A = λN; t½ = ln 2/λ.
+M: E = Δmc².
+M: Fission splits; fusion joins.
+X: Fraction left after 4 half-lives? >> 1/16
+X: Decay constant for t½ = 10 s? >> 0.0693 s⁻¹
+X: Energy from Δm = 1 × 10⁻³⁰ kg? >> 9 × 10⁻¹⁴ J
+Q: The most penetrating radiation is | gamma | alpha | beta | visible light
+@W 19
+C: The operational amplifier (op-amp) has very high open-loop gain, high input resistance and low output resistance. As a comparator, output saturates according to which input is higher. Inverting amplifier gain = −R_f/R_in; non-inverting gain = 1 + R_f/R_in. Negative feedback gives stable, predictable gain.
+E: Inverting amplifier with R_f = 100 kΩ and R_in = 10 kΩ has gain −10.
+M: Inverting gain = −R_f/R_in.
+M: Non-inverting gain = 1 + R_f/R_in.
+M: Comparator output saturates.
+X: Non-inverting gain with R_f = 9 kΩ, R_in = 1 kΩ? >> 10
+X: Output of inverting amp (gain −5) for 0.2 V input? >> −1 V
+X: Why use negative feedback? >> For stable, predictable gain
+Q: Inverting amplifier gain is | −R_f/R_in | R_in/R_f | 1 + R_f/R_in | R_f × R_in
+@W 20
+C: Sensors convert physical quantities to electrical signals: LDR (resistance falls with light), thermistor (NTC: resistance falls with temperature), strain gauge, microphone and piezoelectric crystals. They are used in potential dividers whose output feeds a comparator or processing circuit: V_out = V_in × R₂/(R₁ + R₂).
+E: A thermistor in a potential divider switches on a fan when it gets hot.
+M: LDR: resistance falls with light.
+M: NTC thermistor: resistance falls with heat.
+M: Potential divider formula.
+X: V_out for 12 V, R₁ = 2 kΩ, R₂ = 4 kΩ (across R₂)? >> 8 V
+X: What happens to an LDR's resistance in the dark? >> It increases
+X: Give a use of a strain gauge. >> Measuring bridge strain
+Q: An NTC thermistor's resistance when hotter | decreases | increases | stays the same | becomes infinite
+@W 21
+C: Planning experiments: identify independent, dependent and control variables; choose apparatus and ranges; describe the method; plan how to analyse (straight-line graph); identify risks and precautions; suggest how to reduce uncertainties. Typical tasks: investigating how a variable affects another.
+E: To test T = 2π√(l/g), vary l, measure T over 20 oscillations, plot T² against l.
+M: Independent, dependent, controlled variables.
+M: Plan for a straight-line graph.
+M: Include safety precautions.
+X: What should you plot to test T² ∝ l? >> T² against l
+X: Why time 20 oscillations? >> To reduce timing uncertainty
+X: Name a control variable for a pendulum. >> Amplitude
+Q: The variable you change on purpose is the | independent variable | dependent variable | control variable | constant
+@W 22
+C: Data analysis: tabulate results with units, plot graphs with best-fit lines, find gradients and intercepts, and relate them to physical quantities. Uncertainties: absolute, percentage; when multiplying, add percentage uncertainties; when raising to a power, multiply by the power. Error bars and worst-fit lines give uncertainty in the gradient.
+E: If l has 2% uncertainty and T has 1%, g from 4π²l/T² has 2 + 2(1) = 4%.
+M: Multiply/divide: add % uncertainties.
+M: Power n: multiply % by n.
+M: Worst-fit line gives gradient uncertainty.
+X: % uncertainty in 20.0 ± 0.5 cm? >> 2.5%
+X: % uncertainty in r² if r has 3%? >> 6%
+X: What does the gradient of T² vs l give? >> 4π²/g
+Q: When quantities are multiplied, percentage uncertainties | add | multiply | cancel | divide
+@W 23
+C: Mock practical: follow instructions accurately, record raw readings with correct precision, repeat and average, plot graphs on a suitable scale (at least half the grid), calculate gradients with large triangles, and comment on sources of error and improvements.
+E: Use a large gradient triangle covering more than half the line.
+M: Record to instrument precision.
+M: Repeat and average.
+M: Use a large gradient triangle.
+X: Why repeat readings? >> To reduce random error
+X: How large should the graph be? >> At least half the grid
+X: Suggest an improvement for timing. >> Use a fiducial marker or light gates
+Q: Repeating and averaging reduces | random error | systematic error | zero error only | parallax always
+@W 25
+C: Revision of measurement and kinematics: SI units, prefixes, scalars and vectors, errors (random, systematic, zero error), significant figures, motion graphs, suvat equations and projectile motion.
+E: s–t gradient = velocity; v–t gradient = acceleration; v–t area = displacement.
+M: Base SI units: kg, m, s, A, K, mol, cd.
+M: suvat for constant acceleration.
+M: Projectile: horizontal and vertical independent.
+X: Convert 5 mA to amperes. >> 0.005 A
+X: Distance from rest at 2 m/s² for 5 s? >> 25 m
+X: What is a zero error? >> A reading when the true value is zero
+Q: Displacement is a | vector | scalar | unit | prefix
+@W 26
+C: Revision of dynamics and energy: Newton's laws, momentum and impulse, conservation of momentum, work, energy and power, efficiency, and conservation of energy.
+E: Efficiency = useful output / total input × 100%.
+M: F = Δp/Δt.
+M: P = W/t = Fv.
+M: Efficiency = useful/total × 100%.
+X: Momentum of 3 kg at 4 m/s? >> 12 kg m/s
+X: Power to lift 50 kg by 2 m in 4 s (g = 10)? >> 250 W
+X: Efficiency if 80 J useful out of 200 J? >> 40%
+Q: The rate of change of momentum equals | force | energy | power | work
+@W 27
+C: Revision of materials and circular motion: density, Hooke's law, stress = F/A, strain = ΔL/L, Young modulus = stress/strain, elastic and plastic behaviour; circular motion a = v²/r, F = mv²/r; gravitational fields g = GM/r² and orbits.
+E: Steel wire stress 2 × 10⁸ Pa and strain 10⁻³ gives E = 2 × 10¹¹ Pa.
+M: Young modulus = stress/strain.
+M: F = mv²/r.
+M: g = GM/r².
+X: Stress for 100 N on 2 × 10⁻⁶ m²? >> 5 × 10⁷ Pa
+X: Centripetal force for 1 kg at 2 m/s, r = 0.5 m? >> 8 N
+X: What is the elastic limit? >> The point beyond which deformation is permanent
+Q: Young modulus is stress divided by | strain | force | area | extension only
+@W 28
+C: Revision of waves: progressive waves (v = fλ), transverse and longitudinal, polarisation, superposition, interference (path difference nλ for constructive), diffraction gratings d sin θ = nλ, stationary waves (nodes λ/2 apart), and the Doppler effect.
+E: f = 500 Hz, λ = 0.68 m: v = 340 m/s.
+M: v = fλ.
+M: Grating: d sin θ = nλ.
+M: Nodes are λ/2 apart.
+X: Wavelength for v = 3 × 10⁸ m/s, f = 100 MHz? >> 3 m
+X: Distance between adjacent nodes for λ = 0.4 m? >> 0.2 m
+X: Which waves can be polarised? >> Transverse waves
+Q: Only transverse waves can be | polarised | reflected | refracted | diffracted
+@W 29
+C: Revision of thermal physics: temperature scales (T(K) = θ(°C) + 273), specific heat capacity Q = mcΔθ, latent heat Q = mL, ideal gas law pV = nRT, kinetic theory pV = ⅓Nm⟨c²⟩, and internal energy.
+E: Heating 2 kg of water by 10 K: Q = 2 × 4200 × 10 = 84 000 J.
+M: Q = mcΔθ.
+M: Q = mL.
+M: pV = nRT.
+X: Convert 27 °C to kelvin. >> 300 K
+X: Energy to melt 0.5 kg ice (L = 3.3 × 10⁵ J/kg)? >> 1.65 × 10⁵ J
+X: What happens to p if T doubles at constant V? >> p doubles
+Q: The ideal gas equation is | pV = nRT | p = mv | V = IR | E = mc²
+@W 30
+C: Revision of this year's Terms 1–2 units: electric fields and potential, capacitance, magnetic fields and induction, a.c. and transformers, rectification, SHM and resonance, quantum physics, nuclear physics, op-amps and sensors. Make a formula sheet and practise mixed questions.
+E: Mixed: a capacitor discharges through a resistor while a sensor circuit switches a light.
+M: Formula sheet for each unit.
+M: Practise mixed questions.
+M: Check units in every answer.
+X: τ for 1 kΩ and 1 mF? >> 1 s
+X: Force on 1 μC in 10⁴ N/C? >> 0.01 N
+X: Turns ratio to change 220 V to 22 V? >> 10:1
+Q: The time constant of an RC circuit is | RC | R/C | C/R | R + C
+@W 31
+C: Paper 1 (objective questions) in Physics: calculate before reading options, check units and orders of magnitude, use dimensional reasoning, and eliminate wrong options. Keep a steady pace and answer every item.
+E: If an answer's units do not match the quantity, eliminate that option.
+M: Calculate first.
+M: Check units and magnitude.
+M: Answer every item.
+X: How can units help? >> They rule out wrong options
+X: Typical order of magnitude of an atom's size? >> 10⁻¹⁰ m
+X: Speed of light in vacuum? >> 3 × 10⁸ m/s
+Q: An answer with the wrong units should be | eliminated | chosen | doubled | ignored only if long
+@W 32
+C: Papers 2 and 3 (theory and practical): show equations, substitutions and units; give answers to suitable significant figures; explain physics in clear sentences using key terms. In the practical, record readings precisely, plot graphs well, and discuss errors and improvements.
+E: "Using F = BIL: F = 0.5 × 2 × 0.1 = 0.1 N."
+M: Equation, substitution, answer with unit.
+M: Explain with key terms.
+M: Discuss errors and improvements.
+X: What earns method marks? >> Showing the equation and substitution
+X: In the practical, how should readings be recorded? >> To the instrument's precision with units
+X: Name an improvement to reduce parallax. >> Read the scale at eye level
+Q: A complete calculation shows the equation, substitution and | answer with unit | only the answer | a diagram only | a guess
+@W 33
+C: Mock examination: sit full Physics papers under timed conditions, including a practical. Allocate time by marks, start with confident questions and leave time to check units and significant figures.
+E: For a 2-hour, 80-mark paper, spend about 1.5 minutes per mark.
+M: Timed, no notes.
+M: Time by marks.
+M: Check units and s.f.
+X: Minutes per mark for 60 marks in 1.5 hours? >> 1.5
+X: What should you check at the end? >> Units and significant figures
+X: Why include a practical in the mock? >> To practise practical skills under time
+Q: Exam time should be allocated according to | marks | page length | difficulty only | order only
+@W 34
+C: Mock feedback and re-teaching: analyse mistakes (unit errors, wrong formula, poor explanations, graph errors), re-learn weak topics, redo questions and update an error log.
+E: Error log: "Forgot to convert cm² to m² in stress calculation."
+M: Analyse each mistake.
+M: Re-learn weak topics.
+M: Keep an error log.
+X: Convert 2 cm² to m². >> 2 × 10⁻⁴ m²
+X: Name a common graph error. >> Using a small scale
+X: Why redo questions? >> To fix the method
+Q: Forgetting to convert units is a | unit error | method mark | correct step | constant
+@W 35
+C: Final revision and exam technique: review the data and formula sheet, practise past papers, learn definitions precisely, bring a calculator, ruler and pencil, and read questions carefully. Show working and attempt every question.
+E: Learn exact definitions, e.g. "the tesla is the flux density that gives 1 N on 1 m of wire carrying 1 A at right angles".
+M: Learn definitions exactly.
+M: Bring calculator, ruler, pencil.
+M: Show working.
+X: Define the farad. >> 1 coulomb per volt
+X: Name two items to bring. >> Calculator and ruler
+X: Why learn definitions exactly? >> Marks depend on precise wording
+Q: One farad equals one | coulomb per volt | volt per ampere | joule per second | newton per coulomb
