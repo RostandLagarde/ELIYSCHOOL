@@ -1,0 +1,331 @@
+# Upper Sixth Literature in English
+@W 1
+C: The second set novel begins with context: the author's life, the period and place of writing, and the political and social issues of the time. Note publication date, setting and the literary tradition it belongs to (realist, postcolonial, feminist, protest). Context explains the writer's concerns but must be linked to the text.
+E: A novel written after independence may express disillusionment with corrupt new rulers.
+M: Author, period, setting, tradition.
+M: Link context to the text.
+M: Note publication date.
+X: Give two aspects of context. >> Historical period and the author's life
+X: What is post-independence disillusionment? >> Disappointment with leaders after independence
+X: Why note the publication date? >> It places the novel in its historical moment
+Q: The background against which a novel was written is its | context | climax | plot | style
+@W 2
+C: Narrative in the second novel: identify the narrator and point of view, time structure (chronological, flashback, multiple timelines), pace, and narrative techniques (stream of consciousness, epistolary form, multiple narrators). Ask how these choices shape the reader's sympathy and understanding.
+E: Multiple narrators let the reader compare different versions of the same events.
+M: Point of view shapes sympathy.
+M: Time structure: linear or non-linear.
+M: Techniques: multiple narrators, letters.
+X: What is an epistolary novel? >> A novel written as letters
+X: What is stream of consciousness? >> Presenting a character's flow of thoughts
+X: Effect of multiple narrators? >> Different perspectives on events
+Q: A novel told through letters is | epistolary | dramatic | lyrical | satirical
+@W 3
+C: Characters and themes in the second novel: build character profiles (traits, development, relationships, symbolic role) with quotations, and trace themes (power, gender, identity, tradition and modernity, corruption, exile). Show how characters embody or challenge themes.
+E: A strong female character resisting forced marriage develops a theme of gender and freedom.
+M: Profiles with quotations.
+M: Themes as full ideas.
+M: Characters embody themes.
+X: What should a character profile include? >> Traits, development and quotations
+X: Rewrite "corruption" as a theme. >> Power corrupts those who hold it
+X: How do characters relate to themes? >> They embody or challenge them
+Q: A character who represents an idea is | symbolic | flat only | minor | absent
+@W 4
+C: Comparing novels: compare the two set novels by theme, character, setting, narrative technique and context. Use comparative language (similarly, whereas, in contrast) and integrate comparison in each paragraph rather than writing about each novel separately.
+E: "Both novels explore colonialism, but whereas Achebe uses a third-person narrator, Oyono uses a diary."
+M: Compare theme, character, technique.
+M: Integrate comparison.
+M: Use comparative connectives.
+X: Give two comparative connectives. >> Whereas and similarly
+X: Why integrate comparison? >> It shows analytical linking
+X: Name a feature to compare. >> Narrative technique
+Q: Writing about both texts in each paragraph is | integrated comparison | separate analysis | summary | narration
+@W 5
+C: Critical perspectives: apply theories to texts (feminist, Marxist, postcolonial, psychoanalytic, ecocritical). Quote critics where useful and evaluate different interpretations. Examiners reward awareness that texts can be read in different ways.
+E: A Marxist reading of a novel focuses on class conflict between workers and owners.
+M: Theories give different readings.
+M: Evaluate interpretations.
+M: Support with textual evidence.
+X: What does ecocriticism study? >> The relationship between literature and the environment
+X: What does a feminist reading focus on? >> Representation of women and gender power
+X: Why mention different interpretations? >> To show critical awareness
+Q: A reading focused on class conflict is | Marxist | feminist | formalist | ecocritical
+@W 6
+C: Prose essay: plan a thesis, use 4–6 paragraphs each with a point, embedded quotation and analysis of language and technique, relate to context and critical views where relevant, and conclude. For extract questions, analyse the passage closely and link it to the whole novel.
+E: Embedded quotation: The narrator calls the city "a hungry mouth", suggesting it consumes the poor.
+M: Clear thesis.
+M: Embedded quotations.
+M: Link extract to whole text.
+X: What is an embedded quotation? >> A short quotation built into your sentence
+X: What should an extract answer link to? >> The whole novel
+X: How many paragraphs is typical? >> Four to six
+Q: Short quotations woven into sentences are | embedded quotations | block quotes | footnotes | summaries
+@W 7
+C: The second set play: study its context (playwright, period, theatrical tradition, social issues), genre (tragedy, comedy, satire, African ritual drama) and first performance. Consider the intended audience and how political conditions shaped the play.
+E: Many Cameroonian plays of the 1980s–90s use allegory to criticise abuse of power.
+M: Playwright and period.
+M: Genre and tradition.
+M: Political context.
+X: What is allegory? >> A story with a hidden symbolic meaning
+X: Why might a playwright use allegory? >> To criticise power indirectly
+X: Name a Cameroonian playwright. >> Bole Butake or Bate Besong
+Q: A story whose characters stand for ideas or groups is an | allegory | ode | elegy | sonnet
+@W 8
+C: Structure and characters in the second play: map acts and scenes, exposition, conflict, climax and resolution; analyse characters through dialogue, action, soliloquy, contrast and stage directions. Consider how the audience's view of characters changes.
+E: A chorus of villagers comments on the chief's actions and guides audience response.
+M: Map acts and turning points.
+M: Characters through dialogue and action.
+M: Role of a chorus.
+X: What is the role of a chorus? >> To comment on the action
+X: What reveals inner thoughts on stage? >> A soliloquy
+X: Why map turning points? >> To understand dramatic structure
+Q: A group that comments on the action in a play is a | chorus | narrator | prompter | audience
+@W 9
+C: Themes and techniques in the second play: identify themes (power, corruption, gender, tradition, environment) and techniques (symbolism, song and dance, ritual, irony, humour, language register, stagecraft) and explain how techniques convey themes on stage.
+E: Song and dance in a ritual scene show community values and heighten tension.
+M: Themes conveyed through techniques.
+M: Ritual, song and symbolism.
+M: Stagecraft creates meaning.
+X: What is dramatic irony? >> The audience knows something a character does not
+X: How can song serve a play? >> It creates mood and comments on events
+X: Give a stagecraft element. >> Lighting
+Q: When the audience knows more than a character, it is | dramatic irony | verbal irony | satire | hyperbole
+@W 10
+C: Comparing plays: compare the two set plays (e.g. Shakespeare and an African play) by theme, character, structure, language and staging. Note differences in theatrical tradition and audience, as well as shared concerns such as power and justice.
+E: Both Macbeth and an African play about a tyrant explore ambition, but use different staging traditions.
+M: Compare themes and techniques.
+M: Note theatrical traditions.
+M: Shared concerns, different methods.
+X: Give one shared theme in many plays. >> Power
+X: Give one difference between Shakespearean and African ritual drama. >> African ritual drama uses music and dance more
+X: What connective shows contrast? >> Whereas
+Q: Comparing plays should consider both themes and | methods | page numbers | prices | authors' ages only
+@W 11
+C: Drama essay: write about the play as performance, analyse dialogue and stagecraft, refer to audience response, use quotations and key scenes, and conclude with a judgement. Context questions ask about the extract's importance and links to the whole play.
+E: "The audience would feel horror as the ghost appears, heightened by darkness and silence."
+M: Treat the play as performance.
+M: Audience response.
+M: Link extract to whole play.
+X: Why mention the audience? >> Plays are written for performance
+X: What should a context answer explain? >> The extract's importance in the play
+X: Give a stagecraft feature. >> Sound effects
+Q: A drama essay should treat the play as a | performance | novel | poem | report
+@W 13
+C: Set poems review: revisit each poem's speaker, situation, tone, form, structure, imagery, sound and themes. Group poems by theme and prepare short quotations. Practise comparing two poems in timed conditions.
+E: Group poems on exile, death, nature and protest with two quotations each.
+M: Review each poem's features.
+M: Group by theme.
+M: Learn short quotations.
+X: What is tone? >> The speaker's attitude
+X: Why group poems? >> Exam questions often compare poems on a theme
+X: What is enjambment? >> A sentence running over a line break
+Q: A sentence continuing past the end of a line is | enjambment | caesura | rhyme | metre
+@W 14
+C: Unseen poetry: read several times, identify subject, speaker and situation, then analyse tone, imagery, sound, form and structure. Build an interpretation and support each point with quotations and analysis of effect.
+E: In an unseen poem about rain, onomatopoeia like "pattering" creates a gentle mood.
+M: Read several times.
+M: Interpret, then analyse.
+M: Quote and explain effects.
+X: What is onomatopoeia? >> Words that imitate sounds
+X: What is a caesura? >> A pause in the middle of a line
+X: Why build an interpretation first? >> To give the essay direction
+Q: Words that imitate sounds are | onomatopoeia | alliteration | assonance | metaphor
+@W 15
+C: Unseen prose: analyse an unseen passage's narrative voice, setting, characterisation, language, imagery, sentence structure and tone. Identify what the passage reveals and how the writer creates effects.
+E: Short sentences in a tense scene increase pace and suspense.
+M: Narrative voice and tone.
+M: Sentence structure affects pace.
+M: Analyse language and imagery.
+X: Effect of short sentences? >> They increase pace and tension
+X: What is a first-person narrator's limitation? >> Only one viewpoint
+X: What should you identify first? >> What the passage is about
+Q: Short sentences in a passage often create | tension | calm | confusion only | humour only
+@W 16
+C: Comparative poetry essay: introduce both poems and the shared theme, compare point by point (subject, tone, imagery, form, sound), balance attention and conclude with which poem is more effective or how they differ.
+E: "Both poems lament loss, but whereas the first uses a strict sonnet, the second's free verse mirrors chaos."
+M: Introduce both poems.
+M: Point-by-point comparison.
+M: Balanced treatment.
+X: Why balance both poems? >> Marks require both to be analysed
+X: Give one feature to compare. >> Form
+X: How should a comparative essay conclude? >> With a judgement on similarities and differences
+Q: A comparative essay should treat both poems | equally | unequally | only briefly | separately only
+@W 17
+C: Literary context: understand movements (Romanticism, Modernism, Négritude, postcolonial literature, African feminist writing) and how texts respond to their times. Relate texts to historical events such as colonialism, independence and political struggles.
+E: Négritude poets like Senghor celebrated African identity against colonial assimilation.
+M: Literary movements.
+M: Texts respond to their times.
+M: Link to history.
+X: Name a Négritude poet. >> Léopold Sédar Senghor
+X: What did Modernism experiment with? >> Form and narrative
+X: Name an African feminist writer. >> Buchi Emecheta
+Q: Négritude celebrated | African identity | European empire | machines | cities only
+@W 18
+C: Critical writing clinic: improve essays by sharpening thesis statements, using precise terminology, embedding quotations, analysing effects, avoiding plot summary and writing strong topic sentences and conclusions.
+E: Weak thesis: "This novel is about many things." Strong: "The novel shows that colonial power destroys communities from within."
+M: Sharp thesis.
+M: Precise terminology.
+M: Avoid plot summary.
+X: Improve "The poet uses imagery." >> The poet's imagery of fire conveys rage
+X: What is a topic sentence? >> The opening sentence stating a paragraph's point
+X: Why avoid plot summary? >> It shows no analysis
+Q: A paragraph's opening sentence stating its point is a | topic sentence | conclusion | quotation | footnote
+@W 19
+C: Shakespeare review: revisit the set Shakespeare play's plot, characters, themes, language (blank verse, prose, imagery), dramatic techniques (soliloquy, aside, dramatic irony) and context (Elizabethan/Jacobean beliefs, the Globe).
+E: In Macbeth, the witches reflect Jacobean fears of witchcraft and James I's interest in it.
+M: Blank verse and prose.
+M: Soliloquy and dramatic irony.
+M: Elizabethan/Jacobean context.
+X: What is blank verse? >> Unrhymed iambic pentameter
+X: Which king was linked with Macbeth's context? >> James I
+X: What is an aside? >> A remark heard by the audience only
+Q: Unrhymed iambic pentameter is | blank verse | free verse | a sonnet | a ballad
+@W 20
+C: Context questions practice: identify where the extract occurs, what happens before and after, its significance to plot, character and theme, and analyse its language. Answer each part fully and use the extract's words.
+E: "This extract comes just before the climax, revealing the hero's growing doubt."
+M: Locate the extract.
+M: Before and after.
+M: Significance and language.
+X: First step in a context question? >> Locate the extract in the text
+X: What else must you explain? >> Its significance
+X: Why use the extract's words? >> As evidence for analysis
+Q: A context question first asks you to | locate the extract | write a poem | summarise the whole book | give your opinion only
+@W 21
+C: Timed essay practice: write full essays in 45 minutes (5 plan, 35 write, 5 check) on prose, drama and poetry questions. Keep to the question and maintain analysis throughout.
+E: Plan: thesis; three to four analytical points with quotations; conclusion.
+M: 5 / 35 / 5 minutes.
+M: Keep to the question.
+M: Analyse throughout.
+X: How long to write in a 45-minute essay? >> About 35 minutes
+X: What should the plan include? >> Thesis and main points
+X: Why check at the end? >> To fix errors
+Q: In a 45-minute essay, planning should take about | 5 minutes | 20 minutes | 1 minute | 30 minutes
+@W 22
+C: Quotation review: learn short, flexible quotations for each text, organised by character and theme. Choose quotations rich in language for analysis. Practise using them accurately in sentences.
+E: A short quotation like "fair is foul" can support themes of deception and appearance.
+M: Short, flexible quotations.
+M: Organise by theme and character.
+M: Quote accurately.
+X: Why learn short quotations? >> They are easy to remember and embed
+X: How should quotations be organised? >> By theme and character
+X: What makes a quotation good for analysis? >> Rich language and imagery
+Q: The best quotations for exams are usually | short and rich | very long | paraphrased | invented
+@W 23
+C: Error clinic: correct common mistakes such as plot retelling, ignoring the question, misused terms, inaccurate quotations, unsupported claims and weak conclusions. Rewrite paragraphs and set targets.
+E: Unsupported: "The hero is brave." Supported: "His refusal to flee, 'I will stand', shows courage."
+M: Support every claim.
+M: Quote accurately.
+M: Answer the question.
+X: How do you support a claim? >> With a quotation and analysis
+X: Name a common error. >> Retelling the plot
+X: What should a conclusion do? >> Answer the question directly
+Q: A claim without evidence is | unsupported | analysed | convincing | strong
+@W 25
+C: Revision of approaches to literature: genres, critical vocabulary, close reading, literary theory (formalist, Marxist, feminist, postcolonial, reader-response) and how context shapes meaning.
+E: Postcolonial readings focus on identity, power and resistance in formerly colonised societies.
+M: Key terms and genres.
+M: Literary theories.
+M: Context and meaning.
+X: What does postcolonial criticism examine? >> Colonialism, identity and resistance
+X: What is a motif? >> A recurring image or idea
+X: What is close reading? >> Detailed analysis of language in a passage
+Q: Studying a text's language in fine detail is | close reading | skimming | summarising | translation
+@W 26
+C: Revision of African prose: both set novels and key African novelists (Achebe, Ngugi, Oyono, Beti, Emecheta, Adichie). Themes: colonialism, culture clash, independence, gender and corruption; techniques: proverbs, oral traditions and narrative voice.
+E: Chimamanda Ngozi Adichie's Half of a Yellow Sun explores the Biafran war.
+M: Major African novelists.
+M: Themes: culture clash, gender, power.
+M: Use of proverbs and oral forms.
+X: Who wrote Half of a Yellow Sun? >> Chimamanda Ngozi Adichie
+X: Who wrote Weep Not, Child? >> Ngugi wa Thiong'o
+X: Why do African novelists use proverbs? >> To reflect oral culture
+Q: Things Fall Apart was published in | 1958 | 1960 | 1972 | 1945
+@W 27
+C: Revision of drama: genres (tragedy, comedy, satire), structure, characterisation, dramatic devices (soliloquy, aside, irony, chorus), stagecraft, and the set African plays.
+E: Wole Soyinka, Nobel laureate (1986), used Yoruba ritual in his plays.
+M: Tragedy and comedy features.
+M: Dramatic devices.
+M: Stagecraft.
+X: Who won the Nobel Prize in 1986? >> Wole Soyinka
+X: What is catharsis? >> Release of pity and fear
+X: What is satire? >> Using humour to criticise
+Q: The first African Nobel laureate in Literature was | Wole Soyinka | Chinua Achebe | Ngugi wa Thiong'o | Mongo Beti
+@W 28
+C: Revision of Shakespeare: plot, characters, themes, language, dramatic techniques and context of the set play(s). Learn key soliloquies and scenes.
+E: Key scenes for Macbeth: the witches, the dagger soliloquy, the banquet, the sleepwalking scene.
+M: Key scenes and soliloquies.
+M: Language and imagery.
+M: Context.
+X: Name a key Macbeth soliloquy. >> "Is this a dagger which I see before me"
+X: Name a Shakespearean tragedy. >> Hamlet
+X: Name a Shakespearean comedy. >> Twelfth Night
+Q: Which of these is a Shakespearean tragedy | Othello | Twelfth Night | As You Like It | The Tempest
+@W 29
+C: Revision of poetry: forms (sonnet, ode, elegy, ballad, free verse), metre and rhythm, imagery and sound devices, African poetry (Senghor, Okara, Soyinka, Awoonor, Okigbo, Cameroonian poets) and the set poems.
+E: Gabriel Okara's "Once Upon a Time" contrasts genuine and false smiles.
+M: Poetic forms.
+M: Imagery and sound.
+M: African poets.
+X: What is an ode? >> A poem praising a subject
+X: Who wrote "Piano and Drums"? >> Gabriel Okara
+X: Number of lines in a sonnet? >> 14
+Q: A poem of mourning is an | elegy | ode | ballad | limerick
+@W 30
+C: Revision of this year's Terms 1–2 units: second novel, second play, comparing texts, critical perspectives, set poems, unseen poetry and prose, literary context, Shakespeare and context questions. Make quotation banks and essay plans.
+E: Prepare essay plans on power, gender and identity across all texts.
+M: Quotation banks.
+M: Essay plans by theme.
+M: Practise unseen texts.
+X: Name one comparative theme. >> Power
+X: What helps unseen practice? >> Reading new poems often
+X: What is a quotation bank? >> A collection of key quotations
+Q: A collection of key quotations organised for revision is a | quotation bank | glossary | index | bibliography
+@W 31
+C: Paper 1 (objective questions) in Literature: read extracts carefully, identify devices, speakers and contexts, and eliminate wrong options. Recall key terms and facts about set texts.
+E: Identify the device in "The wind whispered": personification.
+M: Identify devices.
+M: Recall set text facts.
+M: Eliminate wrong options.
+X: Device in "as brave as a lion"? >> Simile
+X: Device in "Life is a journey"? >> Metaphor
+X: Device in "I've told you a million times"? >> Hyperbole
+Q: "The wind whispered" is an example of | personification | simile | onomatopoeia only | litotes
+@W 32
+C: Paper 2 (structured / essay): plan answers, focus on the question, use embedded quotations and analysis, refer to context and interpretations, and conclude clearly. Manage time across prose, drama and poetry questions.
+E: A strong essay links each paragraph back to the question's key words.
+M: Focus on the question.
+M: Embedded quotations.
+M: Manage time.
+X: Why link back to key words? >> To stay relevant
+X: What should be balanced across questions? >> Time
+X: What strengthens analysis? >> Comment on language effects
+Q: Good essays link each paragraph to the | question | title page | author's biography only | plot summary
+@W 33
+C: Mock examination: sit all Literature papers in timed conditions without texts or notes (unless rules allow). Plan each essay and leave time to check.
+E: Allocate 45 minutes per essay in a 3-hour, four-essay paper.
+M: Timed conditions.
+M: Plan each essay.
+M: Leave time to check.
+X: Time per essay for 4 essays in 3 hours? >> 45 minutes
+X: Why plan each essay? >> To keep arguments clear
+X: What should you check? >> Quotations and spelling of names
+Q: In a mock exam you should | follow exam timing | read novels | use notes | skip planning
+@W 34
+C: Mock feedback and re-teaching: identify weaknesses (plot summary, weak analysis, inaccurate quotations, poor time use), rewrite paragraphs and keep an error log.
+E: Error log: "Ran out of time on the poetry essay — plan timing."
+M: Identify weaknesses.
+M: Rewrite paragraphs.
+M: Keep an error log.
+X: Common time error? >> Spending too long on the first essay
+X: How to fix plot summary? >> Focus on how and why the writer creates effects
+X: Why keep an error log? >> To avoid repeating mistakes
+Q: Focusing on how a writer creates effects is | analysis | narration | summary | paraphrase
+@W 35
+C: Final revision and exam technique: revise quotation banks, essay plans, key terms and context; practise timed essays; read questions carefully and answer the exact question.
+E: Read each question twice and underline key words.
+M: Revise quotations and plans.
+M: Practise timed essays.
+M: Underline key words.
+X: Why underline key words? >> To focus the answer
+X: Name one thing to revise. >> Quotation banks
+X: Why practise timed essays? >> To build speed
+Q: Before writing, underline the question's | key words | author | page numbers | title only
