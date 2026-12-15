@@ -1,0 +1,331 @@
+# Form 2 Mathematics
+@W 1
+C: Indices show repeated multiplication: aⁿ = a × a × … (n times); a is the base, n the index (power). Laws: aᵐ × aⁿ = aᵐ⁺ⁿ; aᵐ ÷ aⁿ = aᵐ⁻ⁿ; (aᵐ)ⁿ = aᵐⁿ; a⁰ = 1; a⁻ⁿ = 1/aⁿ.
+E: 2³ × 2⁴ = 2⁷ = 128; 5⁶ ÷ 5⁴ = 5² = 25.
+M: Multiply: add indices.
+M: Divide: subtract indices.
+M: a⁰ = 1; a⁻¹ = 1/a.
+X: Simplify 3⁴ × 3². >> 3⁶ = 729
+X: Simplify x⁹ ÷ x³. >> x⁶
+X: Evaluate 2⁻³. >> 1/8
+Q: (2³)² = | 2⁶ | 2⁵ | 2⁹ | 4³ only
+@W 2
+C: Standard form writes numbers as A × 10ⁿ where 1 ≤ A < 10 and n is an integer. Large numbers have positive n; small numbers have negative n.
+E: 45 000 = 4.5 × 10⁴; 0.0036 = 3.6 × 10⁻³.
+M: 1 ≤ A < 10.
+M: Large numbers: positive power.
+M: Small numbers: negative power.
+X: Write 270 000 in standard form. >> 2.7 × 10⁵
+X: Write 0.0052 in standard form. >> 5.2 × 10⁻³
+X: Write 3.1 × 10³ as an ordinary number. >> 3100
+Q: 6 400 in standard form is | 6.4 × 10³ | 64 × 10² | 0.64 × 10⁴ | 6.4 × 10²
+@W 3
+C: A square number is n²; its square root √ undoes squaring. Perfect squares: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144. A cube is n³; cube root ∛. Square roots can be found by prime factorisation.
+E: 144 = 2⁴ × 3², so √144 = 2² × 3 = 12. 4³ = 64, ∛64 = 4.
+M: √ undoes squaring.
+M: Cube = n × n × n.
+M: Use prime factors for roots.
+X: Find √196. >> 14
+X: Find 5³. >> 125
+X: Find ∛27. >> 3
+Q: √81 = | 9 | 8 | 18 | 40.5
+@W 4
+C: A ratio compares quantities of the same kind, written a : b. Simplify by dividing by the HCF. To share in a ratio: add the parts, find one part, multiply.
+E: Share 12 000 FCFA in the ratio 1 : 3: total parts 4, one part 3 000, shares 3 000 and 9 000 FCFA.
+M: Simplify ratios like fractions.
+M: Same units before comparing.
+M: Share: total parts → one part → multiply.
+X: Simplify 18 : 24. >> 3 : 4
+X: Share 50 mangoes in the ratio 2 : 3. >> 20 and 30
+X: Express 50 cm : 2 m in simplest form. >> 1 : 4
+Q: 15 : 25 simplified is | 3 : 5 | 5 : 3 | 1 : 5 | 3 : 25
+@W 5
+C: Direct proportion: both quantities increase together (cost and number of items). Inverse proportion: one increases as the other decreases (workers and time). Unitary method: find the value of one unit first.
+E: 5 pens cost 750 F → 1 pen 150 F → 8 pens 1 200 F. 4 men take 6 days → 1 man 24 days → 8 men 3 days.
+M: Direct: more → more.
+M: Inverse: more → less.
+M: Unitary: find one unit first.
+X: 3 kg of rice cost 1 800 F. Find the cost of 7 kg. >> 4 200 F
+X: 6 workers finish in 10 days. How long for 15 workers? >> 4 days
+X: Is speed and travel time for a fixed distance direct or inverse? >> Inverse
+Q: More workers finish a job in less time: this is | inverse proportion | direct proportion | ratio only | interest
+@W 6
+C: Number bases: base ten uses digits 0–9; base two (binary) uses 0 and 1; base five uses 0–4. Convert to base ten by place values; convert from base ten by repeated division, reading remainders upwards.
+E: 1011₂ = 8 + 0 + 2 + 1 = 11₁₀. 13₁₀ = 1101₂.
+M: Place values are powers of the base.
+M: Base ten → other: divide, read remainders up.
+M: Binary uses only 0 and 1.
+X: Convert 110₂ to base ten. >> 6
+X: Convert 9₁₀ to base two. >> 1001₂
+X: Convert 23₅ to base ten. >> 13
+Q: 101₂ in base ten is | 5 | 3 | 101 | 6
+@W 7
+C: Cost price (CP) is what you pay; selling price (SP) is what you sell for. Profit = SP − CP; Loss = CP − SP. Percentage profit or loss = profit (or loss) ÷ CP × 100%.
+E: CP 5 000 F, SP 6 000 F: profit 1 000 F = 20%.
+M: Profit = SP − CP.
+M: % profit = profit ÷ CP × 100.
+M: Loss when SP < CP.
+X: CP 2 000 F, SP 2 500 F. Find % profit. >> 25%
+X: CP 8 000 F, SP 6 000 F. Find % loss. >> 25%
+X: A trader wants 10% profit on 4 000 F. Find SP. >> 4 400 F
+Q: CP 1 000 F, SP 1 200 F gives a profit of | 20% | 12% | 200% | 2%
+@W 8
+C: A discount is a reduction from the marked price. Discount = rate × marked price. Sale price = marked price − discount.
+E: A shirt marked 10 000 F at 15% discount: discount 1 500 F, sale price 8 500 F.
+M: Discount = % × marked price.
+M: Sale price = marked − discount.
+M: % discount = discount ÷ marked × 100.
+X: Find 10% discount on 25 000 F. >> 2 500 F
+X: Find the sale price of 12 000 F with 25% discount. >> 9 000 F
+X: Marked 5 000 F, sold for 4 000 F. Find % discount. >> 20%
+Q: 20% off 5 000 F gives a sale price of | 4 000 F | 1 000 F | 4 800 F | 6 000 F
+@W 9
+C: Simple interest I = P × R × T ÷ 100, where P is principal, R rate per year (%), T time in years. Amount A = P + I.
+E: 100 000 F at 5% for 3 years: I = 100 000 × 5 × 3 ÷ 100 = 15 000 F; A = 115 000 F.
+M: I = PRT ÷ 100.
+M: Amount = principal + interest.
+M: Convert months to years (÷12).
+X: Find the interest on 50 000 F at 4% for 2 years. >> 4 000 F
+X: Find the amount on 20 000 F at 10% for 6 months. >> 21 000 F
+X: I = 6 000 F, P = 30 000 F, T = 4 years. Find R. >> 5%
+Q: Simple interest formula is | PRT/100 | P + R + T | P/RT | 100PRT
+@W 10
+C: Bills and budgets: electricity bill = units used × rate + fixed charges; water bills similarly. A budget plans income and expenses; balance = income − expenditure.
+E: 150 kWh at 80 F each plus 1 000 F fixed charge = 13 000 F.
+M: Bill = units × rate + fixed charge.
+M: Budget: income vs expenses.
+M: Savings = income − expenses.
+X: 200 units at 50 F plus 500 F rent. Find the bill. >> 10 500 F
+X: Income 60 000 F, expenses 45 000 F. Find savings. >> 15 000 F
+X: Meter readings 3 420 and 3 520. Find units used. >> 100 units
+Q: A plan of income and spending is a | budget | bill | discount | ratio
+@W 11
+C: Currency conversion uses exchange rates. Multiply to convert from foreign currency to FCFA; divide to convert FCFA to foreign currency. 1 € = 655.957 FCFA (fixed).
+E: 20 € × 656 ≈ 13 120 FCFA. 6 000 FCFA ÷ 600 (if 1 $ = 600 F) = 10 $.
+M: Know the exchange rate.
+M: Foreign → FCFA: multiply.
+M: FCFA → foreign: divide.
+X: Convert 50 € to FCFA (1 € = 656 F). >> 32 800 FCFA
+X: Convert 12 000 FCFA to dollars (1 $ = 600 F). >> 20 $
+X: Why is the euro rate fixed? >> The FCFA is pegged to the euro
+Q: To convert euros to FCFA you | multiply by the rate | divide by the rate | add the rate | subtract
+@W 13
+C: An algebraic fraction has algebraic expressions in the numerator or denominator. Simplify by cancelling common factors (not terms). Add/subtract with a common denominator.
+E: 6x/9 = 2x/3; x/2 + x/3 = 3x/6 + 2x/6 = 5x/6.
+M: Cancel factors, not terms.
+M: LCM gives common denominator.
+M: Simplify fully.
+X: Simplify 4a/12. >> a/3
+X: Simplify x/4 + x/4. >> x/2
+X: Simplify 2/x + 3/x. >> 5/x
+Q: 10y/15 simplifies to | 2y/3 | y/5 | 10/15y | 2/3
+@W 14
+C: Factorising is the reverse of expanding. Find the HCF of all terms and take it outside the brackets.
+E: 6x + 9 = 3(2x + 3); x² − 5x = x(x − 5); 4ab + 8a = 4a(b + 2).
+M: Take out the HCF.
+M: Check by expanding.
+M: Include variables in the HCF.
+X: Factorise 5x + 15. >> 5(x + 3)
+X: Factorise 3y² + 6y. >> 3y(y + 2)
+X: Factorise 12pq − 8p. >> 4p(3q − 2)
+Q: 7a + 14 factorised is | 7(a + 2) | 7(a + 14) | a(7 + 14) | 14(a + 7)
+@W 15
+C: Linear equations with brackets: expand, collect like terms, do the same to both sides, solve. Check by substitution.
+E: 3(x + 2) = 18 → 3x + 6 = 18 → 3x = 12 → x = 4.
+M: Expand brackets first.
+M: Same operation on both sides.
+M: Check the answer.
+X: Solve 2(x − 3) = 10. >> x = 8
+X: Solve 5x + 4 = 2x + 19. >> x = 5
+X: Solve x/3 + 2 = 6. >> x = 12
+Q: If 4(x + 1) = 20 then x = | 4 | 5 | 6 | 16
+@W 16
+C: An inequality compares unequal quantities: <, >, ≤, ≥. Solve like an equation, but reverse the sign when multiplying or dividing by a negative. Show solutions on a number line (open circle < >, closed circle ≤ ≥).
+E: 2x + 3 > 11 → 2x > 8 → x > 4.
+M: Solve like equations.
+M: Reverse sign if × or ÷ by a negative.
+M: Open circle for <, >; closed for ≤, ≥.
+X: Solve 3x − 1 ≤ 8. >> x ≤ 3
+X: Solve −2x < 6. >> x > −3
+X: List integers satisfying 1 < x ≤ 4. >> 2, 3, 4
+Q: Solve x + 5 ≥ 9 | x ≥ 4 | x ≤ 4 | x ≥ 14 | x = 4
+@W 17
+C: Changing the subject of a formula: rearrange so that the required letter stands alone, using inverse operations on both sides.
+E: v = u + at → t = (v − u)/a. A = lw → w = A/l.
+M: Use inverse operations.
+M: Do the same to both sides.
+M: Isolate the required letter.
+X: Make x the subject: y = x + 7. >> x = y − 7
+X: Make r the subject: C = 2πr. >> r = C/(2π)
+X: Make b the subject: P = 2a + 2b. >> b = (P − 2a)/2
+Q: If y = 3x then x = | y/3 | 3y | y − 3 | 3/y
+@W 18
+C: A sequence is a list of numbers following a rule. An arithmetic sequence has a common difference d; nth term = a + (n − 1)d, or dn + c.
+E: 3, 7, 11, 15…: d = 4, nth term = 4n − 1.
+M: Find the common difference.
+M: nth term = dn + c.
+M: Check with n = 1.
+X: Find the next two terms: 5, 8, 11, … >> 14, 17
+X: Find the nth term of 2, 4, 6, 8. >> 2n
+X: Find the 10th term of 4n + 1. >> 41
+Q: The nth term of 5, 10, 15, … is | 5n | n + 5 | 5n + 5 | 10n
+@W 19
+C: A polygon is a closed shape with straight sides. Sum of interior angles = (n − 2) × 180°. Exterior angles of any polygon add to 360°. A regular polygon has equal sides and angles: each exterior angle = 360° ÷ n.
+E: Hexagon: interior sum = 4 × 180° = 720°; each interior angle (regular) = 120°.
+M: Interior sum = (n − 2) × 180°.
+M: Exterior angles sum to 360°.
+M: Interior + exterior = 180°.
+X: Find the interior angle sum of a pentagon. >> 540°
+X: Find each exterior angle of a regular octagon. >> 45°
+X: A regular polygon has exterior angle 30°. How many sides? >> 12
+Q: The interior angles of a quadrilateral add up to | 360° | 180° | 540° | 720°
+@W 20
+C: Geometrical constructions use a ruler and compasses: bisect a line (perpendicular bisector), bisect an angle, construct 60° (equilateral triangle arc), 90°, then 30° and 45° by bisecting.
+E: Bisecting 60° gives 30°; bisecting 90° gives 45°.
+M: Use compasses and a ruler only.
+M: 60° from equal arcs.
+M: Bisect to get 30° and 45°.
+X: How do you construct 30°? >> Construct 60° and bisect it
+X: What does a perpendicular bisector do? >> Cuts a line in half at 90°
+X: How do you get 45°? >> Construct 90° and bisect it
+Q: Bisecting a 120° angle gives | 60° | 30° | 45° | 90°
+@W 21
+C: Triangles can be constructed from SSS (three sides), SAS (two sides and the included angle), ASA (two angles and the included side). Leave construction arcs visible.
+E: Construct triangle ABC with AB = 6 cm, AC = 5 cm, BC = 4 cm using arcs from A and B.
+M: SSS, SAS, ASA.
+M: Leave arcs visible.
+M: Measure to check.
+X: What does SAS stand for? >> Side, Angle, Side
+X: Which tool draws arcs? >> A pair of compasses
+X: Can you construct a triangle with sides 2, 3 and 7 cm? >> No (2 + 3 < 7)
+Q: Three given sides means the case | SSS | SAS | ASA | AAA
+@W 22
+C: Parts of a circle: centre, radius (centre to edge), diameter (= 2r), chord (line joining two points), arc (part of circumference), sector (slice), segment (area cut off by a chord), tangent (touches once).
+E: The longest chord of a circle is its diameter.
+M: Diameter = 2 × radius.
+M: Chord joins two points on the circle.
+M: Tangent touches the circle once.
+X: The radius is 7 cm. Find the diameter. >> 14 cm
+X: What is a sector? >> Region between two radii and an arc
+X: What is the longest chord? >> The diameter
+Q: A line touching a circle at one point is a | tangent | chord | radius | arc
+@W 23
+C: Line symmetry: a shape folds onto itself along a mirror line. Rotational symmetry: the shape fits onto itself when turned; the order is how many times in a full turn. A regular n-gon has n lines and order n.
+E: A square has 4 lines of symmetry and rotational order 4.
+M: Lines of symmetry = mirror lines.
+M: Order = fits in one full turn.
+M: Regular n-gon: n lines, order n.
+X: How many lines of symmetry has an equilateral triangle? >> 3
+X: Give the order of rotational symmetry of a rectangle. >> 2
+X: How many lines of symmetry has a circle? >> Infinitely many
+Q: A regular hexagon has rotational symmetry of order | 6 | 3 | 2 | 12
+@W 25
+C: Circumference C = πd = 2πr, with π ≈ 3.14 or 22/7. To find the radius from circumference: r = C ÷ 2π.
+E: r = 7 cm: C = 2 × 22/7 × 7 = 44 cm.
+M: C = πd = 2πr.
+M: π ≈ 22/7 ≈ 3.14.
+M: Diameter = 2r.
+X: Find C when d = 10 cm (π = 3.14). >> 31.4 cm
+X: Find C when r = 14 cm (π = 22/7). >> 88 cm
+X: C = 44 cm. Find r (π = 22/7). >> 7 cm
+Q: Circumference of a circle with diameter 7 cm (π = 22/7) is | 22 cm | 44 cm | 14 cm | 154 cm
+@W 26
+C: Area of a circle A = πr². For a semicircle use πr²/2. Radius must be used, not diameter.
+E: r = 7 cm: A = 22/7 × 49 = 154 cm².
+M: A = πr².
+M: Halve for a semicircle.
+M: Square the radius first.
+X: Find the area when r = 14 cm (π = 22/7). >> 616 cm²
+X: Find the area when d = 20 cm (π = 3.14). >> 314 cm²
+X: Find the area of a semicircle with r = 7 cm. >> 77 cm²
+Q: Area of a circle with r = 10 cm (π = 3.14) | 314 cm² | 62.8 cm² | 31.4 cm² | 100 cm²
+@W 27
+C: A compound shape is made of simple shapes. Split it into rectangles, triangles, circles; find each area and add (or subtract cut-outs).
+E: An L-shape split into rectangles 6×2 and 3×4 has area 12 + 12 = 24 cm².
+M: Split into simple shapes.
+M: Add parts, subtract holes.
+M: Label all lengths.
+X: A rectangle 10 × 6 with a 2 × 2 square cut out. Find the area. >> 56 cm²
+X: A square of side 4 with a semicircle (r = 2) on one side (π = 3.14). >> 22.28 cm²
+X: Area of a triangle with base 8 and height 5? >> 20 cm²
+Q: Area of a rectangle 7 cm by 3 cm is | 21 cm² | 10 cm² | 20 cm² | 42 cm²
+@W 28
+C: A prism has the same cross-section all along its length. Volume = area of cross-section × length. Cuboid V = l × w × h; cylinder V = πr²h; triangular prism V = ½bh × l.
+E: A cylinder with r = 7 cm, h = 10 cm: V = 22/7 × 49 × 10 = 1 540 cm³.
+M: V = cross-section area × length.
+M: Cylinder V = πr²h.
+M: 1 litre = 1 000 cm³.
+X: Volume of a cuboid 5 × 4 × 3 cm. >> 60 cm³
+X: Volume of a triangular prism: triangle area 12 cm², length 10 cm. >> 120 cm³
+X: How many litres is 5 000 cm³? >> 5 litres
+Q: Volume of a cylinder is | πr²h | 2πrh | πr² | lwh/2
+@W 29
+C: Averages: mean = sum ÷ number of values; median = middle value when ordered (average of two middle values if even); mode = most frequent value. Range = highest − lowest.
+E: 3, 5, 5, 7, 10: mean 6, median 5, mode 5, range 7.
+M: Mean = total ÷ count.
+M: Median = middle of ordered list.
+M: Mode = most common.
+X: Find the mean of 4, 8, 6, 2. >> 5
+X: Find the median of 9, 2, 7, 4. >> 5.5
+X: Find the mode of 3, 4, 4, 5, 6, 4. >> 4
+Q: The middle value of ordered data is the | median | mean | mode | range
+@W 30
+C: A pie chart shows data as sectors of a circle. Angle = frequency ÷ total × 360°. Measure angles with a protractor and label each sector.
+E: 30 students, 10 walk: angle = 10/30 × 360° = 120°.
+M: Angle = (freq ÷ total) × 360°.
+M: Angles add up to 360°.
+M: Label sectors or use a key.
+X: 12 out of 36 students like football. Find the angle. >> 120°
+X: A sector is 90°. What fraction is it? >> 1/4
+X: Total 60; a sector of 72° represents how many? >> 12
+Q: All angles in a pie chart add up to | 360° | 180° | 100° | 90°
+@W 31
+C: Number review: indices, standard form, roots, ratio and proportion, bases, profit and loss, discount, simple interest, bills and currency.
+E: Mixed: 2⁵ ÷ 2² = 8; 0.0007 = 7 × 10⁻⁴; 25% profit on 8 000 F gives SP 10 000 F.
+M: Know index laws.
+M: Know money formulas.
+M: Show working.
+X: Write 0.045 in standard form. >> 4.5 × 10⁻²
+X: Interest on 40 000 F at 5% for 3 years. >> 6 000 F
+X: Convert 1100₂ to base ten. >> 12
+Q: 3⁰ = | 1 | 0 | 3 | 30
+@W 32
+C: Algebra review: algebraic fractions, factorising, linear equations and inequalities, change of subject and sequences.
+E: Solve 3(x − 2) = x + 8 → 3x − 6 = x + 8 → 2x = 14 → x = 7.
+M: Expand, collect, solve.
+M: Reverse inequality sign with negatives.
+M: nth term = dn + c.
+X: Factorise 8x − 12. >> 4(2x − 3)
+X: Solve 4x − 3 > 13. >> x > 4
+X: Make h the subject of V = lwh. >> h = V/(lw)
+Q: The nth term of 7, 10, 13, … is | 3n + 4 | 3n + 7 | 7n + 3 | n + 3
+@W 33
+C: Geometry review: polygons, constructions, triangles, circles and their parts, symmetry, circumference, area of circles and compound shapes, volume of prisms.
+E: Each interior angle of a regular pentagon = 540° ÷ 5 = 108°.
+M: Polygon angle formulas.
+M: Circle formulas: 2πr, πr².
+M: Prism volume = area × length.
+X: Each interior angle of a regular hexagon? >> 120°
+X: Area of a circle with r = 3.5 cm (π = 22/7)? >> 38.5 cm²
+X: Volume of a cylinder r = 1 m, h = 2 m (π = 3.14)? >> 6.28 m³
+Q: A regular pentagon has how many lines of symmetry? | 5 | 4 | 10 | 1
+@W 34
+C: A statistics project: choose a question, collect data (survey or observation), organise in a frequency table, draw a bar chart or pie chart, calculate averages and write conclusions.
+E: Survey "How do Form 2 students travel to school?" with a pie chart and the modal method.
+M: Ask a clear question.
+M: Tabulate, chart, calculate.
+M: Draw conclusions.
+X: Give two methods of collecting data. >> Questionnaire and observation
+X: Which average shows the most popular choice? >> The mode
+X: What is a frequency table? >> A table showing how often each value occurs
+Q: Asking people questions to collect data is a | survey | sector | ratio | prism
+@W 35
+C: Year review: number (indices, standard form, ratio, bases, commercial arithmetic), algebra (factorising, equations, inequalities, formulas, sequences), geometry (polygons, constructions, circles, symmetry, area, volume) and statistics.
+E: Self-check: rank topics from easiest to hardest and plan revision for the hardest three.
+M: Revise formulas.
+M: Practise past questions.
+M: Show working clearly.
+X: Find 15% of 20 000 F. >> 3 000 F
+X: Solve 2x/3 = 8. >> x = 12
+X: Find the mean of 10, 20, 30. >> 20
+Q: Sum of exterior angles of any polygon is | 360° | 180° | 540° | depends on sides

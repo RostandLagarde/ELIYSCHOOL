@@ -1,0 +1,331 @@
+# Form 2 English Language
+@W 1
+C: Continuous (progressive) tenses show actions in progress. Present continuous: am/is/are + verb-ing (I am reading). Past continuous: was/were + verb-ing (She was cooking when I arrived). Future continuous: will be + verb-ing.
+E: While we were playing football, it started to rain.
+M: Continuous = be + verb-ing.
+M: Past continuous often goes with "when" or "while".
+M: Stative verbs (know, like) are not usually continuous.
+X: Complete: They ___ (watch) TV when the light went off. >> were watching
+X: Correct: "I am knowing the answer." >> I know the answer
+X: Put into the future continuous: I travel to Buea. >> I will be travelling to Buea
+Q: "She ___ when the phone rang." | was sleeping | is sleep | slept was | sleeping
+@W 2
+C: Perfect tenses link two times. Present perfect: has/have + past participle (I have finished) for past actions with present relevance. Past perfect: had + past participle for an action before another past action (The bus had left when we arrived).
+E: I have lived in Kumba since 2020. When we reached the hall, the exam had started.
+M: Present perfect: has/have + past participle.
+M: Past perfect: had + past participle.
+M: Use "since" with a point in time, "for" with a period.
+X: Complete: She ___ (eat) before we came. >> had eaten
+X: Complete: I have known him ___ five years. >> for
+X: Give the past participle of "write". >> written
+Q: "We ___ our homework already." | have done | has did | had do | done have
+@W 3
+C: Modal verbs express ability (can, could), permission (may, can), possibility (may, might), obligation (must, have to), advice (should, ought to). They are followed by the base form of the verb, without "to" (except ought to).
+E: You must wear your uniform. You should revise daily. It might rain.
+M: Modal + base verb (must go, not must to go).
+M: Must = obligation; should = advice.
+M: May/might = possibility.
+X: Correct: "He can to swim." >> He can swim
+X: Which modal shows advice? >> Should
+X: Rewrite with a modal of obligation: It is necessary to obey rules. >> You must obey the rules
+Q: "You ___ see a doctor" (advice) | should | can to | musts | might to
+@W 4
+C: A phrase is a group of words without a subject-verb pair (in the morning, the tall boy). A clause has a subject and a verb. A main (independent) clause can stand alone; a subordinate (dependent) clause cannot.
+E: "When the bell rang" is a subordinate clause; "we went home" is a main clause.
+M: Phrase: no subject + verb.
+M: Clause: has subject + verb.
+M: Main clause stands alone.
+X: Phrase or clause: "under the mango tree"? >> Phrase
+X: Identify the main clause: "Although it rained, we played." >> we played
+X: Is "because she was sick" a main or subordinate clause? >> Subordinate
+Q: "The girl sang" is a | main clause | phrase | subordinate clause | preposition
+@W 5
+C: A compound sentence joins two main clauses with a coordinating conjunction (FANBOYS: for, and, nor, but, or, yet, so), usually with a comma before it, or with a semicolon.
+E: I wanted to go, but it was too late. She studied hard, so she passed.
+M: FANBOYS join main clauses.
+M: Comma before the conjunction.
+M: A semicolon can also join them.
+X: Join with "so": It rained. The match was cancelled. >> It rained, so the match was cancelled
+X: List the FANBOYS. >> for, and, nor, but, or, yet, so
+X: Join with "but": He is poor. He is happy. >> He is poor, but he is happy
+Q: A compound sentence has | two main clauses | one phrase | no verb | only a subordinate clause
+@W 6
+C: A complex sentence has a main clause and at least one subordinate clause introduced by a subordinating conjunction: because, although, when, if, since, while, unless, after, before. If the subordinate clause comes first, use a comma.
+E: Although he was tired, he finished his work.
+M: Subordinators: because, although, when, if.
+M: Comma when the subordinate clause comes first.
+M: Complex = main + subordinate.
+X: Join with "because": She stayed home. She was ill. >> She stayed home because she was ill
+X: Join with "although": It was late. We continued. >> Although it was late, we continued
+X: Identify the subordinator: "Unless you hurry, you will be late." >> Unless
+Q: "If you study, you will pass" is a | complex sentence | simple sentence | phrase | compound sentence
+@W 7
+C: The main idea is the central point of a paragraph, often in the topic sentence (usually the first). Supporting ideas explain, give examples or evidence for it.
+E: Main idea: "Trees are useful." Support: they give shade, fruit, timber and oxygen.
+M: Topic sentence states the main idea.
+M: Supporting details explain it.
+M: Ask: what is the paragraph mainly about?
+X: What is a topic sentence? >> The sentence that states the main idea of a paragraph
+X: Give two supporting ideas for "Exercise is good for health." >> Strengthens the heart; reduces stress
+X: Where is the topic sentence usually found? >> At the beginning of the paragraph
+Q: The central point of a paragraph is its | main idea | example | conclusion only | title
+@W 8
+C: A fact can be proved true (Yaoundé is the capital of Cameroon). An opinion is a personal belief or judgement (Yaoundé is the most beautiful city). Opinion words: best, worst, beautiful, I think, should. Bias is a one-sided view.
+E: "Mount Cameroon is about 4 095 m high" is a fact; "climbing it is fun" is an opinion.
+M: Facts can be checked.
+M: Opinions are personal views.
+M: Watch for biased writing.
+X: Fact or opinion: "Football is the best sport." >> Opinion
+X: Fact or opinion: "Water boils at 100 °C." >> Fact
+X: Give two opinion signal words. >> I think, best (beautiful, should)
+Q: "Cameroon has ten regions" is a | fact | opinion | bias | metaphor
+@W 9
+C: Inference is working out what is not directly stated, using clues in the text and your knowledge. Deduction reaches a logical conclusion from evidence.
+E: "She came in shaking her wet umbrella." We infer it was raining.
+M: Infer = read between the lines.
+M: Use clues from the text.
+M: Support inferences with evidence.
+X: "His hands were covered in chalk." What can you infer? >> He is probably a teacher / was writing on the board
+X: Define inference. >> A conclusion drawn from clues
+X: "The streets were empty and shops closed." Infer the time. >> Late at night / a public holiday
+Q: Reading between the lines is | inference | spelling | summary | dictation
+@W 10
+C: Summary writing gives the main points of a passage briefly in your own words. Steps: read, underline key points, leave out examples and repetition, write in continuous prose, keep to the word limit.
+E: A 300-word passage on malaria summarised in 60 words: causes, symptoms, prevention.
+M: Keep only key points.
+M: Use your own words.
+M: Respect the word limit.
+X: Give two things to leave out of a summary. >> Examples and repetition
+X: Why use your own words? >> To show understanding and avoid copying
+X: What is the first step in summary writing? >> Read the passage carefully
+Q: A summary should be | brief and in your own words | longer than the text | full of examples | a poem
+@W 11
+C: Visual texts include charts, graphs, tables, notices, posters, timetables and maps. Read the title, labels, key and figures; compare values; draw conclusions.
+E: A bar chart shows most students travel to school on foot.
+M: Read title, labels and key first.
+M: Compare highest and lowest values.
+M: Answer from the data, not guesses.
+X: What should you read first on a chart? >> The title
+X: Name three types of visual texts. >> Chart, table, notice
+X: What does a key on a chart do? >> It explains colours or symbols
+Q: Information arranged in rows and columns is a | table | poem | letter | essay
+@W 13
+C: Planning a composition: understand the topic, brainstorm ideas, make an outline (introduction, body paragraphs, conclusion), then write and revise. Each paragraph has one main idea.
+E: Outline for "My Best Day": intro (the day), body (events morning, afternoon), conclusion (feelings).
+M: Plan before writing.
+M: Outline: introduction, body, conclusion.
+M: One idea per paragraph.
+X: Give the three parts of an outline. >> Introduction, body, conclusion
+X: Why plan a composition? >> To organise ideas and stay on topic
+X: What is brainstorming? >> Quickly listing ideas on a topic
+Q: A plan of a composition is an | outline | summary | dictionary | glossary
+@W 14
+C: A narrative composition tells a story: setting, characters, conflict, climax, resolution. Use past tenses, time connectors (first, then, suddenly, finally), dialogue and vivid description.
+E: "Suddenly, the canoe tipped over. 'Help!' cried Ebot."
+M: Story elements: setting, conflict, climax.
+M: Use past tense and connectors.
+M: Punctuate dialogue correctly.
+X: Give three time connectors. >> First, suddenly, finally
+X: Punctuate: help me shouted the boy >> "Help me!" shouted the boy.
+X: What is the climax of a story? >> The most exciting/turning point
+Q: A story composition is | narrative | descriptive | argumentative | a report
+@W 15
+C: A descriptive composition paints a picture of a person, place or event using the five senses, adjectives, imagery (similes, metaphors) and an organised order (top to bottom, near to far).
+E: "The market buzzed like a beehive; the smell of grilled fish filled the air."
+M: Use the five senses.
+M: Use precise adjectives and imagery.
+M: Organise description logically.
+X: Name the five senses. >> Sight, hearing, smell, taste, touch
+X: Write a simile about rain. >> The rain fell like stones on the roof
+X: What is the aim of descriptive writing? >> To help the reader picture something
+Q: Descriptive writing appeals to the | senses | budget | timetable | law
+@W 16
+C: A formal letter has: writer's address, date, recipient's title and address, salutation (Dear Sir/Madam), subject heading, body (purpose, details, request), complimentary close (Yours faithfully), signature and full name.
+E: A letter to the principal asking permission to start a debate club.
+M: Two addresses and a date.
+M: Dear Sir/Madam → Yours faithfully.
+M: Formal language, no slang.
+X: What closing goes with "Dear Sir"? >> Yours faithfully
+X: Where does the subject heading go? >> After the salutation
+X: Give one feature of formal language. >> No contractions or slang
+Q: A formal letter to an unnamed official ends with | Yours faithfully | Your friend | Love | Bye
+@W 17
+C: A report gives factual information on an event or investigation: title, introduction (purpose, date, place), findings in paragraphs or headings, conclusion and recommendations. Use the past tense and an impersonal style.
+E: "Report on the School Clean-up Campaign held on 12 March."
+M: Title and clear headings.
+M: Facts, not opinions.
+M: End with recommendations.
+X: Give four parts of a report. >> Title, introduction, findings, recommendations
+X: Which tense is used for reporting events? >> Past tense
+X: Why add recommendations? >> To suggest improvements
+Q: A report should be mainly | factual | imaginary | poetic | humorous
+@W 18
+C: Editing for style: vary sentence length and openings, replace overused words (nice, good, said) with precise ones, cut repetition and wordiness, and check grammar, spelling and punctuation.
+E: "The food was nice" → "The food was delicious."
+M: Vary sentences.
+M: Choose precise words.
+M: Remove repetition.
+X: Replace "said" in: "Stop!" he said loudly. >> "Stop!" he shouted.
+X: Improve: "It was a very very big house." >> It was an enormous house
+X: Give two things to check when editing. >> Spelling and punctuation
+Q: Replacing "nice" with "delicious" improves | word choice | punctuation | handwriting | length
+@W 19
+C: English has short vowels (/ɪ/ ship, /e/ bed, /æ/ cat, /ʌ/ cup, /ɒ/ pot, /ʊ/ put) and long vowels (/iː/ sheep, /ɑː/ car, /ɔː/ door, /uː/ food, /ɜː/ bird). Minimal pairs differ by one sound: ship/sheep, full/fool.
+E: Saying "sheep" for "ship" changes the meaning.
+M: Short vs long vowels change meaning.
+M: Minimal pairs: ship/sheep, full/fool.
+M: /ɜː/ as in bird, girl, work.
+X: Give a minimal pair with /ɪ/ and /iː/. >> ship/sheep (bit/beat)
+X: Which word has a long vowel: cat or car? >> car
+X: Give a word with /ɜː/. >> bird / girl / work
+Q: "Pull" and "pool" are a | minimal pair | homophone pair | rhyme only | antonyms
+@W 20
+C: A consonant cluster is two or more consonants together without a vowel: str (street), spl (splash), sk (school), -nts (students), -sts (tests). Pronounce all sounds without adding extra vowels.
+E: Say "school", not "sukul"; "students", not "studentis".
+M: Clusters: str, spl, sk, -sts.
+M: Don't insert extra vowels.
+M: Practise final clusters carefully.
+X: Underline the cluster in "spring". >> spr
+X: Give a word with a final cluster. >> tests / desks / hands
+X: What is a consonant cluster? >> Two or more consonants without a vowel between
+Q: "Street" begins with the cluster | str | st | sr | tr
+@W 21
+C: Listening for detail: prepare by reading questions, listen for key words, numbers, names and dates, and take short notes using abbreviations.
+E: Listening to a radio announcement: "Exams start on Monday 6 June at 8 a.m. in Hall B."
+M: Read questions before listening.
+M: Note names, numbers, dates.
+M: Use short notes and abbreviations.
+X: Why read the questions before listening? >> To know what details to listen for
+X: Give two common abbreviations in notes. >> e.g., & (Mon, no.)
+X: What details are often tested? >> Names, numbers, dates, places
+Q: In note-taking you should write | key words | every word | nothing | only verbs
+@W 22
+C: Discussion skills: take turns, listen actively, agree and disagree politely ("I see your point, but…", "I agree because…"), give reasons and examples, and stay on topic.
+E: "I partly agree, but I think phones should be allowed only for research."
+M: Take turns; don't interrupt.
+M: Disagree politely with reasons.
+M: Stay on the topic.
+X: Give a polite way to disagree. >> I see your point, but…
+X: Why give reasons? >> To support your opinion
+X: Give one rule of group discussion. >> Do not interrupt others
+Q: "I take your point, but…" is used to | disagree politely | greet | apologise | end a letter
+@W 23
+C: Public speaking: prepare (know your audience and purpose), structure (opening, main points, conclusion), deliver with clear voice, eye contact, good posture, gestures and suitable pace.
+E: A two-minute speech on "Keep our school clean" with three points and a strong ending.
+M: Know audience and purpose.
+M: Eye contact and clear voice.
+M: Strong opening and conclusion.
+X: Give three delivery skills. >> Eye contact, clear voice, gestures
+X: Why make eye contact? >> To engage the audience
+X: Give one way to open a speech. >> A question / quotation / story
+Q: Looking at the audience while speaking is | eye contact | gesture | pace | posture
+@W 25
+C: Words are formed by adding prefixes (before the root: un-, dis-, re-, mis-, pre-) and suffixes (after: -ness, -ful, -less, -ment, -ly, -tion). Prefixes often change meaning; suffixes often change word class.
+E: happy → unhappy → happiness; employ → employment.
+M: Prefix changes meaning.
+M: Suffix often changes word class.
+M: Root = base word.
+X: Add a prefix to make the opposite of "honest". >> dishonest
+X: Form a noun from "kind". >> kindness
+X: Form an adjective from "care". >> careful / careless
+Q: In "rewrite", "re-" is a | prefix | suffix | root | clause
+@W 26
+C: A phrasal verb is a verb + particle (adverb or preposition) with a new meaning: give up (stop), look after (care for), put off (postpone), turn down (refuse), run out of (finish supply), carry on (continue).
+E: The meeting was put off until Friday.
+M: Verb + particle = new meaning.
+M: Give up = stop; put off = postpone.
+M: Look after = take care of.
+X: Replace with a phrasal verb: The match was postponed. >> The match was put off
+X: What does "turn down" mean? >> Refuse
+X: Use "run out of" in a sentence. >> We ran out of sugar
+Q: "Look after" means | take care of | search | admire | leave
+@W 27
+C: Homophones sound the same but differ in spelling and meaning: there/their/they're, to/too/two, hear/here, right/write, piece/peace, weather/whether.
+E: Their books are there, and they're new.
+M: Same sound, different meaning.
+M: their (possession), there (place), they're (they are).
+M: to/too/two.
+X: Choose: I want ___ (to/too/two) go. >> to
+X: Choose: ___ (Their/There) house is big. >> Their
+X: Give a homophone of "peace". >> piece
+Q: "I ___ the bell" | hear | here | hair | hare
+@W 28
+C: Question tags are short questions at the end of statements to check information. A positive statement takes a negative tag and vice versa, using the same auxiliary: You are ready, aren't you? She didn't come, did she? Special: I am → aren't I?
+E: He can swim, can't he? They went home, didn't they?
+M: Positive → negative tag.
+M: Negative → positive tag.
+M: Use the same auxiliary.
+X: Add a tag: She is your sister, ___? >> isn't she
+X: Add a tag: You don't like rice, ___? >> do you
+X: Add a tag: Let's go, ___? >> shall we
+Q: "He came late, ___?" | didn't he | did he | wasn't he | doesn't he
+@W 29
+C: Active voice: subject does the action (The boy broke the window). Passive: subject receives the action — be + past participle (The window was broken by the boy). The agent (by…) can be omitted.
+E: Active: Farmers grow cocoa. Passive: Cocoa is grown by farmers.
+M: Passive = be + past participle.
+M: Object becomes subject.
+M: Agent introduced by "by".
+X: Change to passive: The teacher marked the scripts. >> The scripts were marked by the teacher
+X: Change to active: The cake was eaten by Ali. >> Ali ate the cake
+X: When is the passive useful? >> When the doer is unknown or unimportant
+Q: "The letter was written by Joy" is | passive | active | a question tag | a phrase
+@W 30
+C: Register is the level of formality chosen for the situation and audience: formal (official letters, speeches), informal (friends), slang and pidgin (very informal). Choose register to suit purpose, audience and context.
+E: Formal: "I would be grateful if you could assist." Informal: "Can you help me?"
+M: Match register to audience.
+M: Formal: no slang or contractions.
+M: Avoid slang in exams.
+X: Formal or informal: "Hey, what's up?" >> Informal
+X: Make formal: "Can't come, sorry." >> I regret that I will be unable to attend
+X: Give one situation for formal register. >> Job application / letter to the principal
+Q: Writing to a minister needs | formal register | slang | pidgin | text speak
+@W 31
+C: Grammar review: tenses (continuous, perfect), modals, phrases and clauses, compound and complex sentences, question tags, active and passive voice, word formation and phrasal verbs.
+E: Error correction: "She have went home" → "She has gone home."
+M: Check subject–verb agreement.
+M: Check tense forms.
+M: Check sentence structure.
+X: Correct: "They was playing." >> They were playing
+X: Add a tag: You can drive, ___? >> can't you
+X: Change to passive: People speak English here. >> English is spoken here
+Q: "She has ___ her lunch" | eaten | ate | eat | eating
+@W 32
+C: Comprehension review: skim for gist, scan for details, find main ideas, distinguish fact and opinion, make inferences, explain vocabulary in context and answer in full sentences in your own words.
+E: Question: "What does the word 'vanished' mean as used in the passage?" → disappeared.
+M: Skim first, then scan.
+M: Use evidence from the text.
+M: Answer in your own words.
+X: What is skimming? >> Reading quickly for the general idea
+X: What is scanning? >> Searching for specific information
+X: How do you find a word's meaning in context? >> Use surrounding words and clues
+Q: Reading quickly for the general idea is | skimming | scanning | dictation | summarising
+@W 33
+C: Composition review: plan carefully, write a clear introduction, paragraphs with topic sentences, a strong conclusion, and manage time (plan 5 min, write 30 min, revise 5 min).
+E: Exam tip: spend the last minutes checking spelling and punctuation.
+M: Plan – draft – revise.
+M: Manage your time.
+M: Follow the required format.
+X: Suggest a time plan for a 40-minute composition. >> 5 min plan, 30 min write, 5 min check
+X: What makes a good conclusion? >> It sums up and leaves an impression
+X: Why check your work? >> To correct errors
+Q: The last step of writing is | revising | brainstorming | planning | outlining
+@W 34
+C: Oral review: pronunciation of vowels and clusters, stress, discussion and public speaking skills. Feedback helps improve delivery.
+E: Each student gives a one-minute talk and peers give feedback on clarity and eye contact.
+M: Speak clearly and confidently.
+M: Accept feedback positively.
+M: Practise pronunciation.
+X: Give one way to improve speaking. >> Practise aloud / record yourself
+X: Why is feedback useful? >> It shows what to improve
+X: Pronounce correctly: "desks" (how many consonants at the end?) >> Three (s-k-s)
+Q: Constructive feedback should be | helpful and specific | rude | vague | silent
+@W 35
+C: Year review: grammar (tenses, modals, clauses, sentences, voice, tags), reading (main idea, inference, summary, visual texts), writing (narrative, descriptive, letters, reports), speaking and vocabulary.
+E: Self-check: Which area is weakest — grammar, summary or composition? Set a holiday target.
+M: Revise grammar rules with examples.
+M: Read widely to build vocabulary.
+M: Practise writing regularly.
+X: What closes a formal letter to "Dear Sir"? >> Yours faithfully
+X: Give the passive of "They built the bridge." >> The bridge was built by them
+X: What is a phrasal verb meaning "continue"? >> Carry on
+Q: "Their/there/they're" are | homophones | antonyms | synonyms | prefixes
