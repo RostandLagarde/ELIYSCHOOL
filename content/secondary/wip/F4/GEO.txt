@@ -1,0 +1,331 @@
+# Form 4 Geography
+@W 1
+C: The GCE map paper uses a topographic extract (usually 1:50 000) with questions on map reading (grid references, bearings, distance, area), relief and drainage, settlement, communications and land use, plus a photograph or sketch section. Read the key and the marginal information before answering.
+E: The margin gives the scale, contour interval, grid system and sheet name.
+M: Read the key and margin first.
+M: Questions: measure, describe, explain.
+M: Use evidence from the map.
+X: Name two items found in the map margin. >> Scale and contour interval (also key, sheet name)
+X: What scale do GCE map extracts usually use? >> 1:50 000
+X: What should every map answer include? >> Evidence/examples from the map
+Q: The contour interval tells you | the height difference between contours | the map's age | the scale | grid size
+@W 2
+C: Distance: measure straight lines with a ruler; curved lines (roads, rivers) with a piece of string or paper edge marked along bends, then convert with the scale. Area: count full squares, add half squares (count partial squares as half), multiply by the area of one grid square (1 km² on 1:50 000 with 2 cm squares).
+E: A forest covers 6 full and 4 part squares: 6 + 2 = 8 km².
+M: String/paper edge for curves.
+M: Full squares + ½ partials.
+M: 1 grid square = 1 km² (1:50 000).
+X: A road measures 9 cm on a 1:50 000 map. Distance? >> 4.5 km
+X: An area has 10 full and 6 part squares. Estimate its area. >> 13 km²
+X: How do you measure a winding river? >> Use string/paper edge along bends
+Q: On a 1:50 000 map with 2 cm grid squares, one square is | 1 km² | 2 km² | 0.5 km² | 4 km²
+@W 3
+C: Describing relief: identify highest and lowest points (spot heights), general slope direction, landforms (hills, ridges, spurs, valleys, plateaus, scarps) and their locations with grid references. Describing drainage: name rivers, flow direction (from high to low), pattern, density, features (waterfalls, confluences, marshes).
+E: "Land rises from 200 m in the south-west to over 1 000 m at the peak in grid square 4523."
+M: Highest/lowest points with figures.
+M: Name landforms with locations.
+M: River flow direction and pattern.
+X: How do you find which way a river flows? >> From higher to lower contours/spot heights
+X: What is a confluence? >> Where two rivers meet
+X: Name two relief features to describe. >> Hills and valleys (also spurs, plateaus)
+Q: Rivers on a map flow | from high to low ground | from low to high | north always | randomly
+@W 4
+C: Settlement on maps: identify pattern (nucleated, linear, dispersed), site factors (water, flat land, routes, defence), and functions shown by buildings and services: administrative (offices), educational (schools), religious (churches, mosques), commercial (markets), health (hospitals), transport (stations). Land use: farming, forestry, settlement, mining, recreation.
+E: A town with a court, post office and several schools has administrative and educational functions.
+M: Pattern, site, function.
+M: Functions from symbols.
+M: Land use: farming, forest, settlement.
+X: What function does a hospital show? >> Health service function
+X: Give a map clue for commercial function. >> Market / shops / bank
+X: Name two land uses shown on maps. >> Farming and forestry
+Q: A settlement with many churches shows a | religious function | mining function | fishing function | military function
+@W 5
+C: Photographs: identify type (ground, oblique aerial, vertical aerial), describe foreground, middle ground and background, and match features to the map (orientation – which direction the camera faces). Sketch maps simplify a photo or map with a frame, title, key, north arrow and labelled main features.
+E: A photo showing a river bridge in the foreground with hills behind can be oriented using the river and road on the map.
+M: Foreground – middle – background.
+M: Orient using recognisable features.
+M: Sketch: frame, title, key, north.
+X: Name three types of photographs. >> Ground, oblique aerial, vertical aerial
+X: What does a sketch map need? >> Frame, title, key, north arrow
+X: How can you find the camera's direction? >> Match features in the photo to the map
+Q: The part of a photo nearest the camera is the | foreground | background | middle ground | horizon
+@W 6
+C: Map paper practice: work on a full extract under timed conditions; answer all parts with map evidence (grid references, figures, names); check units (km, km², m); keep answers concise.
+E: "The settlement is nucleated around the road junction at GR 345 678."
+M: Timed practice.
+M: Give grid references and figures.
+M: Units in every answer.
+X: What is the six-figure reference rule? >> Eastings then northings, each with three digits
+X: Find the bearing from point A to B when B is due south-east. >> 135°
+X: What unit is area given in? >> km²
+Q: Grid references give | eastings first | northings first | height first | bearings first
+@W 7
+C: Coastal processes: waves erode by hydraulic action, abrasion, attrition and solution; destructive waves erode, constructive waves deposit. Longshore drift moves sediment along the coast in the direction of the prevailing wind. Landforms: erosion – cliffs, wave-cut platforms, caves, arches, stacks; deposition – beaches, spits, bars, tombolos.
+E: Black sand beaches at Limbe come from volcanic rock of Mount Cameroon.
+M: Erosion: cliffs, caves, arches, stacks.
+M: Deposition: beaches, spits, bars.
+M: Longshore drift moves sediment along coast.
+X: Explain how a stack forms. >> Cave → arch; arch collapses leaving a stack
+X: What is longshore drift? >> Movement of sediment along the coast by waves
+X: Name a depositional coastal landform. >> Beach / spit / bar
+Q: A spit is formed by | deposition | erosion only | weathering | faulting
+@W 8
+C: Desert landforms result from wind and occasional water. Wind erosion (deflation, abrasion) forms rock pedestals, yardangs and zeugen; wind deposition forms dunes – barchans (crescent-shaped) and seif dunes (long ridges). Water forms wadis (dry valleys), alluvial fans and playas. Inselbergs are isolated residual hills.
+E: Barchan dunes in the Sahara move in the direction of the wind.
+M: Barchan: crescent dune.
+M: Wadi: dry river valley.
+M: Inselberg: isolated hill.
+X: What is a barchan? >> A crescent-shaped sand dune
+X: What is a wadi? >> A dry valley that floods after rain
+X: Name a wind erosion landform. >> Rock pedestal / yardang / zeugen
+Q: A crescent-shaped dune is a | barchan | seif | wadi | playa
+@W 9
+C: Limestone (karst) landscapes form by solution: rainwater with CO2 dissolves calcium carbonate. Surface features: limestone pavements (clints and grikes), sinkholes (swallow holes), dry valleys, gorges. Underground: caves, stalactites (hang from roof), stalagmites (rise from floor), pillars.
+E: Stalactites grow downward as drips evaporate, leaving calcite.
+M: Solution weathering by carbonic acid.
+M: Stalactites hang; stalagmites rise.
+M: Sinkholes swallow rivers.
+X: How does rainwater dissolve limestone? >> It contains carbonic acid
+X: Distinguish stalactite and stalagmite. >> Stalactite hangs from roof; stalagmite rises from floor
+X: What is a sinkhole? >> A hole where a river disappears underground
+Q: Karst landscapes form on | limestone | granite | basalt | sandstone
+@W 10
+C: Soil is a mixture of weathered rock, humus (decayed organic matter), water, air and organisms. A soil profile has horizons: O (litter), A (topsoil, humus-rich), B (subsoil, accumulation), C (weathered parent rock). Tropical laterite soils are red, leached and hard when exposed; volcanic soils (West Region, Mt Cameroon) are very fertile.
+E: Fertile volcanic soils support coffee and food crops around Bafoussam.
+M: Components: mineral, humus, water, air.
+M: Horizons O, A, B, C.
+M: Laterite: leached, red; volcanic: fertile.
+X: What is humus? >> Decayed organic matter
+X: Name the soil horizon rich in humus. >> A horizon (topsoil)
+X: Why are volcanic soils fertile? >> Rich in minerals from volcanic rock
+Q: Red, leached tropical soil is | laterite | podzol | chernozem | peat
+@W 11
+C: Soil erosion is the removal of topsoil by water and wind, increased by deforestation, overgrazing, bush burning and farming on slopes. Effects: loss of fertility, gullies, silting of rivers. Conservation: terracing, contour ploughing, cover crops, mulching, agroforestry, afforestation, controlled grazing.
+E: Farmers on the Bamenda highlands use contour ridges to slow run-off.
+M: Causes: deforestation, overgrazing, slopes.
+M: Terracing and contour ploughing.
+M: Cover crops and mulching.
+X: Give two causes of soil erosion. >> Deforestation and overgrazing
+X: What is contour ploughing? >> Ploughing along the contours, across the slope
+X: Give one effect of soil erosion. >> Loss of fertility / gullies / silting
+Q: Building steps on hillsides to reduce erosion is | terracing | mulching | irrigation | shifting cultivation
+@W 13
+C: Population growth = births − deaths ± migration. Birth rate and death rate are per 1 000 people per year; natural increase = birth rate − death rate. Growth rate (%) = natural increase ÷ 10. Cameroon's population (about 29 million) grows quickly due to high birth rates and falling death rates. The demographic transition model shows stages from high to low births and deaths.
+E: Birth rate 35‰, death rate 8‰ → natural increase 27‰ = 2.7% per year.
+M: Natural increase = BR − DR.
+M: Rates per 1 000.
+M: Demographic transition model.
+X: BR = 40‰, DR = 12‰. Find the growth rate. >> 2.8%
+X: Give one reason for high birth rates. >> Early marriage / children as labour / limited family planning
+X: Give one reason for falling death rates. >> Better healthcare / vaccination / clean water
+Q: Natural increase equals | birth rate minus death rate | births plus deaths | migration only | deaths minus births
+@W 14
+C: A population pyramid shows age and sex structure. A wide base (many children) shows high birth rate (developing countries like Cameroon); a narrow top shows low life expectancy. Dependency ratio = (young <15 + old ≥65) ÷ working age (15–64) × 100. High dependency strains services.
+E: Cameroon's pyramid has a wide base; Japan's is narrow at the base with many elderly.
+M: Wide base: high birth rate.
+M: Dependency ratio = dependants ÷ workers × 100.
+M: Pyramid shows age and sex.
+X: What does a wide base show? >> High birth rate (many young people)
+X: Calculate dependency ratio: 45 dependants per 55 workers. >> About 82
+X: Give one problem of a youthful population. >> Need for schools and jobs
+Q: People under 15 and over 65 are | dependants | workers | migrants | voters only
+@W 15
+C: Migration is movement of people. Push factors drive people away (poverty, conflict, drought, unemployment); pull factors attract them (jobs, schools, hospitals, security). Types: rural–urban, international, seasonal, forced (refugees, IDPs). Effects on origin (loss of youth, remittances) and destination (congestion, labour supply).
+E: Youths move from villages to Douala and Yaoundé seeking jobs.
+M: Push: poverty, conflict.
+M: Pull: jobs, services.
+M: Effects on origin and destination.
+X: Give two push factors. >> Poverty and insecurity
+X: Give two pull factors of towns. >> Jobs and better services
+X: Give one effect of migration on rural areas. >> Loss of young workers / remittances
+Q: Better schools in a city are a | pull factor | push factor | barrier | remittance
+@W 16
+C: Urbanisation is the growing proportion of people living in towns, caused by rural–urban migration and natural increase. Cameroon is over 55% urban. Benefits: jobs, services, innovation. Problems arise when growth outpaces planning: slums, unemployment, traffic, waste, crime. Solutions: urban planning, low-cost housing, transport, rural development.
+E: Douala and Yaoundé each have over 3 million people.
+M: Urbanisation: more people in towns.
+M: Causes: migration, natural increase.
+M: Needs planning.
+X: Define urbanisation. >> Increase in the proportion of people living in towns
+X: Give two causes of urbanisation. >> Rural–urban migration and natural increase
+X: Give one solution to slums. >> Low-cost housing / upgrading / planning
+Q: Unplanned settlements with poor housing are | slums | suburbs | CBDs | villages
+@W 17
+C: Urban problems in Cameroon: traffic congestion (narrow roads, many vehicles, poor public transport), housing shortages and slums, waste management (blocked drains, floods – HYSACAM collects waste), water and power shortages, unemployment and crime. Responses: road projects, councils' planning, waste recycling, community clean-ups.
+E: Blocked drains in Douala worsen floods during heavy rain.
+M: Congestion, housing, waste.
+M: Floods from blocked drains.
+M: Planning and clean-ups.
+X: Give two urban problems in Cameroon. >> Traffic congestion and waste disposal
+X: Which company collects waste in big Cameroonian towns? >> HYSACAM
+X: Suggest a solution to traffic congestion. >> Better public transport / wider roads
+Q: Floods in towns are worsened by | blocked drains | tree planting | good planning | wide roads
+@W 18
+C: Rural development improves living conditions in villages: roads, water, electricity, schools, health centres, credit and agricultural support. Programmes include farm-to-market roads, cooperatives, microfinance, PNDP (community development) and NGOs. It reduces rural–urban migration.
+E: A new farm-to-market road lets cocoa farmers sell at better prices.
+M: Infrastructure + services + credit.
+M: Reduces rural exodus.
+M: Community participation.
+X: Give two aims of rural development. >> Better infrastructure and higher incomes
+X: How can rural development reduce migration? >> Provides jobs and services in villages
+X: Give one example of a rural development project. >> Farm-to-market road / water scheme
+Q: A farm-to-market road helps farmers | sell produce | pay tax | migrate | stop farming
+@W 19
+C: Agriculture in other regions: commercial mechanised grain farming in the USA Prairies and Canada (large farms, machines, wheat), intensive rice cultivation in South-East Asia (paddy fields, irrigation, much labour), market gardening near European cities, and ranching in Argentina. Compare with Cameroon's mainly smallholder farming.
+E: A Canadian prairie farm may exceed 1 000 hectares, worked by a few people with combine harvesters.
+M: Prairies: mechanised wheat.
+M: Asia: intensive wet rice.
+M: Compare scale, inputs, technology.
+X: Give two features of prairie wheat farming. >> Large farms and mechanisation
+X: Why is rice farming in Asia labour-intensive? >> Small paddies, transplanting by hand
+X: Give one difference between prairie and Cameroonian farming. >> Scale/mechanisation vs smallholders
+Q: Wheat farming in the Canadian Prairies is | mechanised and extensive | shifting cultivation | nomadic | subsistence only
+@W 20
+C: Industrial regions develop where location factors combine: raw materials, power, labour, market, transport, capital and government policy. Examples: the Ruhr (Germany, coal and iron), north-east USA, the Pearl River Delta (China, cheap labour and exports). Industrial inertia keeps industries in place after original advantages fade.
+E: The Ruhr grew on coal and the Rhine waterway.
+M: Location factors decide.
+M: Examples: Ruhr, Pearl River Delta.
+M: Industrial inertia.
+X: Name one industrial region. >> Ruhr / Pearl River Delta / north-east USA
+X: Give three industrial location factors. >> Raw materials, labour, market
+X: What is industrial inertia? >> Industry stays after original advantages disappear
+Q: The Ruhr grew mainly because of | coal | cocoa | tourism | fishing
+@W 21
+C: Energy resources: non-renewable (oil, gas, coal, uranium) and renewable (hydro, solar, wind, geothermal, biomass). Consumption is highest in developed and fast-growing economies. Oil is concentrated in the Middle East, Nigeria, Venezuela. Concerns: depletion, pollution, climate change → shift to renewables.
+E: Solar panels are spreading rapidly in sunny countries.
+M: Non-renewable vs renewable.
+M: Oil: Middle East, Nigeria.
+M: Shift towards renewables.
+X: Name two renewable energy sources. >> Solar and wind
+X: Name a region rich in oil. >> Middle East
+X: Give one problem of fossil fuels. >> Pollution / climate change / depletion
+Q: Geothermal energy comes from | heat inside the Earth | the wind | the tides | coal
+@W 22
+C: Development indicators: economic – GDP per capita, GNI; social – literacy rate, life expectancy, infant mortality, access to water; composite – Human Development Index (HDI combines income, education and health, 0–1). Cameroon is a lower-middle-income country with medium HDI.
+E: Infant mortality falls as healthcare improves.
+M: GDP per capita: income.
+M: HDI: income + education + health.
+M: Social indicators: literacy, life expectancy.
+X: Name the three parts of HDI. >> Income, education, health (life expectancy)
+X: Give one social indicator of development. >> Literacy rate / life expectancy
+X: Why is GDP per capita alone not enough? >> It ignores inequality and quality of life
+Q: HDI ranges from | 0 to 1 | 0 to 100 | 1 to 10 | −1 to 1
+@W 23
+C: Globalisation is the growing interconnection of the world through trade, investment, communication, travel and culture. Multinational companies (MNCs) operate in many countries (e.g. oil, telecoms, brewing firms in Cameroon). Benefits: investment, jobs, technology; problems: profit outflow, exploitation, cultural loss, competition for local firms.
+E: Mobile phone networks owned by MNCs connect Cameroonians to the world.
+M: Interconnection of economies and cultures.
+M: MNCs operate in many countries.
+M: Benefits and costs.
+X: Define globalisation. >> Increasing interconnection of the world's economies and cultures
+X: Give one advantage of MNCs to Cameroon. >> Jobs / investment / technology
+X: Give one disadvantage of globalisation. >> Profit outflow / local firms struggle
+Q: A company operating in many countries is a | multinational | cooperative | sole trader | parastatal only
+@W 25
+C: Forest resources: Cameroon's rainforests in the South, East and Centre supply timber (sapele, iroko, ayous), non-timber products (njansang, bush mango, medicinal plants) and environmental services. Deforestation from logging, farming and settlement causes biodiversity loss and climate change. Sustainable forestry: selective logging, reforestation, community forests, certification.
+E: Timber is exported through Douala and Kribi ports.
+M: Timber + non-timber products.
+M: Deforestation threatens biodiversity.
+M: Sustainable: selective logging, replanting.
+X: Name two timber species of Cameroon. >> Sapele and iroko (also ayous)
+X: Give one non-timber forest product. >> Njansang / bush mango / medicinal plants
+X: Suggest one sustainable forestry practice. >> Reforestation / selective logging
+Q: Cutting only mature trees is | selective logging | clear felling | shifting cultivation | burning
+@W 26
+C: Water resources: rivers (Sanaga, Wouri, Benue), lakes, groundwater and rain supply drinking water, irrigation, HEP and fishing. Problems: unequal access, pollution, drought in the north, poor distribution networks. Management: dams and reservoirs, boreholes, rainwater harvesting, treatment plants (CAMWATER), conservation.
+E: Rainwater harvesting tanks supply schools in dry areas.
+M: Uses: drinking, irrigation, HEP.
+M: Problems: access, pollution, drought.
+M: Management: dams, boreholes, harvesting.
+X: Name two major rivers of Cameroon. >> Sanaga and Wouri
+X: Give one way to increase water supply in dry areas. >> Boreholes / rainwater harvesting
+X: Give one cause of water pollution. >> Sewage / industrial waste / fertilisers
+Q: Collecting rain from roofs is | rainwater harvesting | irrigation | drainage | desalination
+@W 27
+C: Fishing resources: marine fishing along the Atlantic coast (Limbe, Kribi, Idenau), inland fishing on Lake Chad, Lagdo reservoir and rivers, and aquaculture (fish farming of tilapia and catfish in ponds). Problems: overfishing, pollution, poor equipment, illegal foreign trawlers. Management: quotas, closed seasons, net size limits, aquaculture.
+E: Fish ponds in the West Region supply tilapia to local markets.
+M: Marine, inland and aquaculture.
+M: Overfishing reduces stocks.
+M: Quotas and net limits conserve fish.
+X: Name a fishing port in Cameroon. >> Limbe / Kribi / Idenau
+X: What is aquaculture? >> Fish farming
+X: Give one measure against overfishing. >> Quotas / closed seasons / net size limits
+Q: Limiting the amount of fish caught is | a quota | a tariff | aquaculture | trawling
+@W 28
+C: Mineral resources: Cameroon has oil (Rio del Rey basin, offshore), natural gas (Kribi), iron ore (Mbalam, Kribi area), bauxite (Minim-Martap, Ngaoundal), gold (East Region artisanal mining), cobalt-nickel (Lomié) and limestone (Figuil). Mining brings income and jobs but damages land and water; rehabilitation (refilling pits, replanting) is needed.
+E: Abandoned artisanal gold pits in the East Region fill with water and endanger children.
+M: Oil, gas, iron ore, bauxite, gold.
+M: Benefits: revenue, jobs.
+M: Rehabilitate mined land.
+X: Name two minerals found in Cameroon. >> Oil and bauxite (also gold, iron ore)
+X: Give one environmental impact of mining. >> Land degradation / water pollution
+X: What is land rehabilitation? >> Restoring mined land (refilling, replanting)
+Q: Bauxite is the ore of | aluminium | iron | gold | copper
+@W 29
+C: Sustainable development meets present needs without compromising future generations' ability to meet theirs. It balances economy, society and environment. The 17 SDGs guide action to 2030. Examples: renewable energy, conservation, recycling, family planning, education.
+E: Solar-powered irrigation reduces fuel use and helps farmers.
+M: Meet present needs; protect the future.
+M: Balance economy, society, environment.
+M: SDGs to 2030.
+X: Define sustainable development. >> Development meeting present needs without harming future generations
+X: Name the three pillars of sustainability. >> Economic, social, environmental
+X: Give one sustainable practice in your community. >> Recycling / tree planting / solar energy
+Q: The SDGs have a target date of | 2030 | 2020 | 2050 | 2100
+@W 30
+C: Environmental management plan: identify a local problem (e.g. waste in a market), its causes and effects, set objectives, propose solutions (bins, collection schedules, awareness), assign responsibilities, set a timeline and monitor results.
+E: Problem: plastic waste in a stream; plan: clean-ups, bins, recycling partner, monthly checks.
+M: Problem – causes – effects.
+M: Objectives and solutions.
+M: Monitor and evaluate.
+X: List the steps of an environmental management plan. >> Identify problem, causes, objectives, solutions, responsibilities, monitoring
+X: Suggest one solution to market waste. >> Provide bins and regular collection
+X: Why monitor a plan? >> To check if it works and improve it
+Q: Checking whether a plan works over time is | monitoring | planning | polluting | migrating
+@W 31
+C: Paper 1 practice: objective questions on map work, physical, human and economic geography. Read carefully, use knowledge of Cameroon examples, eliminate options and manage time.
+E: "Which of the following is a pull factor?" – check each against the definition.
+M: Read carefully.
+M: Eliminate options.
+M: Manage time.
+X: Name the dune shaped like a crescent. >> Barchan
+X: Give the formula for natural increase. >> Birth rate − death rate
+X: Name the soil horizon called subsoil. >> B horizon
+Q: A wadi is found in | deserts | rainforests | glaciers | coasts
+@W 32
+C: Paper 2 practice: structured and essay questions. Define terms, describe with examples, explain causes and effects, use sketches and diagrams, and give Cameroon or world examples. Match points to marks.
+E: "Explain three causes of urbanisation in Cameroon" – each with an explanation and example.
+M: Define, describe, explain.
+M: Diagrams and examples.
+M: Points match marks.
+X: Explain one cause of soil erosion. >> Deforestation removes cover so rain washes soil away
+X: Give one effect of globalisation on Cameroon. >> Foreign investment / imported goods compete with local
+X: Draw-and-label: what should a coastal arch diagram show? >> Headland, cave, arch, stack, sea
+Q: A good essay answer includes | examples | only definitions | no structure | copied text
+@W 33
+C: Map paper practice: complete a full map paper under exam time, including measurement, description, explanation and the photograph section. Check accuracy and units.
+E: Practise one full map paper per fortnight.
+M: Full timed papers.
+M: Check accuracy.
+M: Use evidence.
+X: On 1:50 000, 7 cm equals what distance? >> 3.5 km
+X: Give the six-figure reference format. >> Eastings (3 digits) then northings (3 digits)
+X: Name two map evidences of a tourist function. >> Hotel and campsite (also viewpoint)
+Q: A map symbol for a campsite suggests | tourism | mining | fishing | defence
+@W 34
+C: Error analysis: review errors in map measurement, vague descriptions, missing examples and weak explanations. Keep an error log; practise precise answers.
+E: Vague: "The area is hilly." Precise: "Land rises to 1 120 m at GR 412 556."
+M: Be precise with figures.
+M: Always give examples.
+M: Learn from mistakes.
+X: Improve: "Many people live here." >> Dense nucleated settlement at the road junction GR …
+X: What mistake loses marks in area questions? >> Forgetting units / wrong counting
+X: Why include examples? >> They support and prove points
+Q: Precise answers include | figures and locations | vague words | no evidence | opinions only
+@W 35
+C: Year review and GCE plan: identify weak areas in map work, physical, human and resource geography; set targets; practise past papers and map extracts regularly.
+E: Target: one map paper and one essay every two weeks.
+M: Map practice regularly.
+M: Past papers.
+M: Learn Cameroon examples.
+X: Give one Geography target for Form 5. >> Any specific target
+X: Define sustainable development. >> Meeting present needs without harming future generations
+X: Name one protected forest product. >> Timber / njansang
+Q: Regular practice with map extracts | improves map skills | is unnecessary | lowers marks | replaces theory

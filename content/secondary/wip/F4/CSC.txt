@@ -1,0 +1,331 @@
+# Form 4 Computer Science
+@W 1
+C: In the Von Neumann architecture, data and instructions are stored together in main memory and processed by a CPU. The CPU contains the control unit (CU), the arithmetic logic unit (ALU) and registers: program counter (PC – address of next instruction), memory address register (MAR), memory data register (MDR), current instruction register (CIR) and accumulator (ACC). Buses (address, data, control) connect CPU and memory.
+E: The PC holds 100; the instruction at address 100 is fetched next.
+M: Data and instructions share memory.
+M: CPU: CU, ALU, registers.
+M: Buses: address, data, control.
+X: What does the program counter hold? >> The address of the next instruction
+X: Which unit performs calculations and comparisons? >> ALU
+X: Name the three buses. >> Address, data and control
+Q: The register holding the result of ALU operations is the | accumulator | MAR | PC | CIR
+@W 2
+C: The fetch-decode-execute cycle: FETCH – the PC address is copied to the MAR, the instruction travels along the data bus to the MDR, then to the CIR; the PC increments. DECODE – the CU interprets the instruction. EXECUTE – the instruction is carried out (ALU calculation, data load/store, jump). The cycle repeats billions of times per second.
+E: Instruction ADD 20: fetch, decode as "add contents of address 20 to ACC", execute.
+M: Fetch – decode – execute.
+M: PC → MAR → memory → MDR → CIR.
+M: PC increments after fetch.
+X: Which register receives the address during fetch? >> MAR
+X: What happens to the PC after fetching? >> It is incremented
+X: Which unit decodes instructions? >> Control unit
+Q: During fetch, the instruction is copied into the | CIR | ACC | ALU | hard disk
+@W 3
+C: CPU performance depends on clock speed (cycles per second, GHz), number of cores (parallel processing) and cache size (fast memory close to the CPU holding frequently used data). Doubling cores does not always double speed because not all tasks can be split.
+E: A 3.2 GHz quad-core CPU performs 3.2 billion cycles per second per core.
+M: Clock speed in GHz.
+M: More cores: parallel tasks.
+M: Cache: fast, small memory near CPU.
+X: Name three factors affecting CPU performance. >> Clock speed, cores, cache size
+X: Why doesn't doubling cores always double speed? >> Some tasks cannot be split
+X: What is cache? >> Small fast memory near the CPU for frequently used data
+Q: Clock speed is measured in | GHz | GB | Mbps | dpi
+@W 4
+C: Logic gates combine binary inputs: AND (1 only if both 1), OR (1 if any 1), NOT (inverts), NAND (NOT AND), NOR (NOT OR), XOR (1 if inputs differ). Logic circuits join gates; a truth table lists outputs for all input combinations (2ⁿ rows for n inputs).
+E: XOR: 0,0→0; 0,1→1; 1,0→1; 1,1→0.
+M: AND, OR, NOT basic gates.
+M: XOR: 1 if inputs differ.
+M: Truth table rows = 2ⁿ.
+X: How many rows for a 3-input truth table? >> 8
+X: Output of NAND with inputs 1, 1? >> 0
+X: Output of XOR with inputs 1, 0? >> 1
+Q: A NOR gate outputs 1 only when | both inputs are 0 | both are 1 | inputs differ | any input is 1
+@W 5
+C: Boolean expressions describe logic circuits: A AND B (A·B), A OR B (A + B), NOT A (Ā). Write the expression from a circuit, or draw a circuit from an expression, and complete its truth table.
+E: Alarm sounds if (door open AND alarm set) OR panic pressed: X = (D AND S) OR P.
+M: AND · ; OR + ; NOT ¯.
+M: Brackets show order.
+M: Truth table checks the expression.
+X: Write an expression: light on if switch A AND NOT switch B. >> X = A AND NOT B
+X: Evaluate (1 AND 0) OR 1. >> 1
+X: Evaluate NOT (1 OR 0). >> 0
+Q: A + B in Boolean algebra means | A OR B | A AND B | NOT A | A XOR B
+@W 6
+C: An embedded system is a computer built into a larger device to perform a dedicated function, using a microcontroller with its own memory and inputs/outputs. Examples: washing machines, microwave ovens, traffic lights, car engine controls, digital watches, ATMs. They are reliable, small and cheap but hard to upgrade.
+E: A microwave's microcontroller reads the keypad and controls the timer and magnetron.
+M: Dedicated function inside a device.
+M: Uses a microcontroller.
+M: Examples: microwave, traffic lights.
+X: Define an embedded system. >> A computer inside a device performing a dedicated task
+X: Give two examples of embedded systems. >> Washing machine and traffic lights
+X: Give one disadvantage of embedded systems. >> Difficult to upgrade
+Q: A traffic light controller is | an embedded system | a general-purpose PC | a server | a network switch
+@W 7
+C: Pseudocode describes an algorithm in structured English, independent of any language. Common keywords: INPUT, OUTPUT, IF…THEN…ELSE…ENDIF, FOR…TO…NEXT, WHILE…DO…ENDWHILE, REPEAT…UNTIL, ← for assignment. Indentation shows structure.
+E: total ← 0; FOR i ← 1 TO 5; total ← total + i; NEXT i; OUTPUT total.
+M: Structured English for algorithms.
+M: ← means assignment.
+M: Indent blocks.
+X: Write pseudocode to output the larger of a and b. >> IF a > b THEN OUTPUT a ELSE OUTPUT b ENDIF
+X: What does count ← count + 1 do? >> Increases count by 1
+X: Which loop always runs at least once? >> REPEAT…UNTIL
+Q: In pseudocode, ← means | assignment | comparison | output | comment
+@W 8
+C: Linear search checks each item in a list from the start until the target is found or the list ends. It works on unsorted lists but is slow for large lists (up to n comparisons).
+E: Search 7 in [4, 9, 7, 2]: compare 4, 9, 7 → found at position 3 (index 2).
+M: Check items one by one.
+M: Works on unsorted data.
+M: Up to n comparisons.
+X: How many comparisons to find 2 in [4, 9, 7, 2]? >> 4
+X: Does linear search need a sorted list? >> No
+X: Write the condition to stop a linear search. >> Item found or end of list reached
+Q: Linear search is best described as | checking items in order | halving the list | sorting first | random guessing
+@W 9
+C: Binary search works on a sorted list: compare the target with the middle item; if smaller, search the left half; if larger, the right half; repeat until found or no items remain. It is much faster than linear search for large lists (about log₂ n comparisons).
+E: Find 23 in [3, 8, 15, 23, 42, 57, 61]: middle 23 → found in 1 comparison.
+M: List must be sorted.
+M: Compare with middle; discard half.
+M: ~log₂ n comparisons.
+X: What must be true before using binary search? >> The list is sorted
+X: Max comparisons for 1 000 items? >> About 10
+X: In [2, 5, 8, 12, 16, 23, 38], which item is compared first? >> 12
+Q: Binary search repeatedly | halves the search area | checks every item | sorts randomly | doubles the list
+@W 10
+C: Bubble sort repeatedly passes through a list comparing adjacent pairs and swapping them if out of order. After each pass the largest unsorted item "bubbles" to its place. Stop when a pass makes no swaps. Simple but slow for large lists.
+E: [5, 2, 4] → pass 1: [2, 5, 4] → [2, 4, 5]; pass 2: no swaps → sorted.
+M: Compare adjacent items; swap if needed.
+M: Largest moves to end each pass.
+M: Stop when no swaps.
+X: Show the list [4, 3, 1] after the first pass of bubble sort (ascending). >> [3, 1, 4]
+X: When does bubble sort stop? >> When a pass has no swaps
+X: Give one disadvantage of bubble sort. >> Slow for large lists
+Q: After the first pass of bubble sort (ascending), the last item is | the largest | the smallest | random | the first
+@W 11
+C: A trace table (dry run) records the values of variables and outputs line by line as an algorithm runs. It helps find logic errors and predict outputs. Columns: each variable, conditions, output.
+E: x ← 1; WHILE x < 8: x ← x × 2 → x: 1, 2, 4, 8; loop ends.
+M: One column per variable.
+M: Update row by row.
+M: Finds logic errors.
+X: Trace: a ← 3; b ← a + 2; a ← b × 2. Final a? >> 10
+X: Trace: n ← 0; FOR i ← 1 TO 3: n ← n + i. Final n? >> 6
+X: What is a dry run? >> Manually stepping through an algorithm
+Q: A trace table records | variable values step by step | file sizes | network speed | screen colour
+@W 13
+C: A list (array) stores many values under one name, accessed by index starting at 0 in Python. Operations: append, insert, remove, len(), loop through with for. A 2D list stores tables (rows and columns).
+E: marks = [12, 15, 9]; marks[1] → 15; marks.append(17).
+M: Index starts at 0.
+M: append, remove, len().
+M: Loop with for item in list.
+X: What is marks[0] if marks = [8, 5, 7]? >> 8
+X: Write code to add 10 to the end of list nums. >> nums.append(10)
+X: What does len([3, 4, 5, 6]) return? >> 4
+Q: In Python, the first list index is | 0 | 1 | −1 | any
+@W 14
+C: Strings are sequences of characters. Index and slice: s[0], s[1:4]. Methods: upper(), lower(), len(), find(), replace(), split(). Concatenate with +. Strings are immutable in Python.
+E: s = "Cameroon"; s[0:4] → "Came"; s.upper() → "CAMEROON".
+M: Slicing s[start:end] (end excluded).
+M: upper(), lower(), len().
+M: Join with +.
+X: What is "Buea"[1:3]? >> "ue"
+X: What does "hello".upper() give? >> "HELLO"
+X: What is len("Yaoundé")? >> 7
+Q: "abc" + "de" gives | "abcde" | "abc de" | 5 | error
+@W 15
+C: Functions are named blocks of reusable code. Defined with def, they take parameters and can return a value. Local variables exist only inside the function. Functions make programs modular, easier to test and to reuse.
+E: def area(l, w): return l * w; print(area(3, 4)) → 12.
+M: def name(parameters):
+M: return sends back a value.
+M: Local variables stay inside.
+X: Write a function that returns the square of n. >> def square(n): return n * n
+X: What is a parameter? >> A value passed into a function
+X: Give one advantage of functions. >> Reuse code / easier testing / modularity
+Q: The keyword to send a value back from a function is | return | print | def | input
+@W 16
+C: File handling lets programs keep data after they close. Open a file with open(name, mode): "r" read, "w" write (overwrites), "a" append. Read with read()/readline() or loop; write with write(). Close the file or use "with open(...) as f:".
+E: with open("names.txt", "a") as f: f.write("Awa\n")
+M: Modes: r, w, a.
+M: "w" overwrites; "a" adds.
+M: Use with to close automatically.
+X: Which mode adds to the end of a file? >> "a"
+X: What happens when you open an existing file with "w"? >> Its contents are erased
+X: Why store data in files? >> To keep it after the program ends
+Q: The file mode to read is | "r" | "w" | "a" | "x"
+@W 17
+C: Validation checks that input is sensible before processing: presence check (not empty), range check (between limits), type check (number vs text), length check, format check (pattern like a date), and lookup check. Verification checks data was entered correctly (double entry, visual check).
+E: Mark must be between 0 and 20: WHILE mark < 0 OR mark > 20: ask again.
+M: Presence, range, type, length, format.
+M: Validation ≠ verification.
+M: Re-ask on invalid input.
+X: Which check ensures age is 10–20? >> Range check
+X: Which check ensures a field is not empty? >> Presence check
+X: Distinguish validation and verification. >> Validation checks sensibility; verification checks accuracy of entry
+Q: Typing a password twice is an example of | verification | validation | encryption | compression
+@W 18
+C: Project: student records program – a menu (add student, list, search, average mark, quit) using lists or dictionaries, functions for each option, validation on inputs, and file storage so records persist. Test with normal, boundary and erroneous data.
+E: Menu loop: WHILE choice != "5": show menu; call function.
+M: Menu + functions.
+M: Validate inputs.
+M: Save to file.
+X: Name four menu options for a records program. >> Add, list, search, quit (also average)
+X: Why save records to a file? >> So data persists after closing
+X: Give an erroneous test value for a mark 0–20. >> 25 or "abc"
+Q: A loop that shows options until the user quits is a | menu loop | trace table | compiler | firewall
+@W 19
+C: HTML (HyperText Markup Language) structures web pages using tags: <html>, <head> (title, meta), <body> (visible content). Headings <h1>–<h6>, paragraphs <p>, lists <ul>/<ol> with <li>. Tags usually come in pairs: opening and closing.
+E: <h1>Welcome</h1><p>Our school website.</p>
+M: <head>: info; <body>: content.
+M: Headings h1–h6; paragraph <p>.
+M: Close tags with </...>.
+X: Which tag creates the largest heading? >> <h1>
+X: Which section holds the page title? >> <head>
+X: Write HTML for a bulleted list with "Maths". >> <ul><li>Maths</li></ul>
+Q: HTML stands for | HyperText Markup Language | High Text Machine Language | Home Tool Markup | Hyper Transfer Mode Language
+@W 20
+C: Links and images: <a href="url">text</a> creates a hyperlink; <img src="photo.jpg" alt="description"> inserts an image (alt text helps accessibility and shows if the image fails). Attributes give extra information inside the opening tag.
+E: <a href="https://www.example.cm">Visit</a>
+M: <a href> for links.
+M: <img src alt> for images.
+M: Attributes in opening tag.
+X: Write HTML to link to page2.html with text "Next". >> <a href="page2.html">Next</a>
+X: Why use alt text? >> Accessibility / shows if image fails
+X: Which attribute gives an image's file? >> src
+Q: The attribute that gives a link's destination is | href | src | alt | id
+@W 21
+C: Tables: <table>, rows <tr>, header cells <th>, data cells <td>. Forms collect input: <form>, <input type="text">, <input type="password">, radio buttons, checkboxes, <select> drop-downs, <textarea> and a submit button.
+E: <tr><th>Name</th><th>Mark</th></tr><tr><td>Awa</td><td>15</td></tr>
+M: table – tr – th/td.
+M: form with input elements.
+M: Submit button sends data.
+X: Which tag creates a table row? >> <tr>
+X: Which input type hides typed characters? >> password
+X: Which element gives a drop-down list? >> <select>
+Q: A data cell in a table uses | <td> | <tr> | <th> | <tb>
+@W 22
+C: CSS (Cascading Style Sheets) styles HTML: selector { property: value; }. Selectors: element (p), class (.note), id (#top). Properties: color, background-color, font-family, font-size, margin, padding, border. External style sheets keep style separate and consistent across pages.
+E: h1 { color: green; text-align: center; }
+M: selector { property: value; }
+M: .class and #id selectors.
+M: External CSS for consistency.
+X: Write CSS to make all paragraphs blue. >> p { color: blue; }
+X: Which symbol selects a class? >> . (full stop)
+X: Give one advantage of an external style sheet. >> Consistent style across pages / easier updates
+Q: CSS is used to | style web pages | store databases | compile code | send emails
+@W 23
+C: Project: school web page – plan pages (home, about, news, contact), sketch layout, write HTML structure, add text, links and images, style with CSS, test in different browsers and on phones, then publish or present.
+E: Home page with school logo, motto, navigation links and a news section.
+M: Plan and sketch first.
+M: HTML structure + CSS style.
+M: Test on several devices.
+X: Name three pages for a school site. >> Home, about, contact (also news)
+X: Why test on phones? >> Many users browse on phones
+X: What links pages together? >> Hyperlinks (navigation menu)
+Q: Checking a web page on different browsers is | testing | coding | hosting | encrypting
+@W 25
+C: An information system collects, processes, stores and outputs information to support decisions. Components: hardware, software, data, people, procedures. Input → process → output, with storage and feedback. Examples: school management system, hospital records, payroll.
+E: A school system takes marks (input), calculates averages (process), and prints report cards (output).
+M: Input – process – output – storage.
+M: Components: hardware, software, data, people, procedures.
+M: Supports decision making.
+X: Name the five components of an information system. >> Hardware, software, data, people, procedures
+X: Give an example of an information system. >> School management / payroll / hospital records
+X: What is feedback? >> Output used to adjust input/process
+Q: Report cards are the | output | input | process | storage
+@W 26
+C: The Systems Development Life Cycle (SDLC): analysis (study current system, requirements), design (inputs, outputs, files, interface), development (coding), testing (normal, boundary, erroneous data), implementation (direct, parallel, phased, pilot changeover), documentation and evaluation/maintenance.
+E: Parallel running: old and new payroll systems run together until the new one is trusted.
+M: Analysis → design → development → testing → implementation → evaluation.
+M: Changeover: direct, parallel, phased, pilot.
+M: Documentation: user and technical.
+X: Name the stage where requirements are gathered. >> Analysis
+X: Give one advantage of parallel running. >> Old system is a backup if new fails
+X: Name two types of documentation. >> User and technical
+Q: Introducing a new system in one branch first is | pilot changeover | direct | parallel | phased
+@W 27
+C: E-government delivers public services online (tax payment, exam results, business registration, ID appointments). E-commerce is buying and selling online, often with mobile money payments (MTN MoMo, Orange Money). Benefits: convenience, speed, less corruption; problems: internet access, fraud, digital skills.
+E: GCE results are published online and by SMS.
+M: E-government: public services online.
+M: E-commerce: online trade.
+M: Mobile money payments.
+X: Give an example of an e-government service. >> Online exam results / tax payment
+X: Give one advantage of e-commerce. >> Convenience / wider market
+X: Give one risk of online shopping. >> Fraud / scams
+Q: Paying school fees through Orange Money is an example of | mobile payment | barter | cheque | cash only
+@W 28
+C: Artificial intelligence (AI) lets computers perform tasks needing human-like intelligence: recognising speech and images, translating, recommending. Machine learning trains models on data to find patterns. Concerns: bias in training data, privacy, job changes, misinformation. Humans should check AI outputs.
+E: A translation app that converts English to French uses machine learning.
+M: AI: human-like tasks.
+M: Machine learning learns from data.
+M: Bias and privacy concerns.
+X: What is machine learning? >> Computers learning patterns from data
+X: Give one everyday use of AI. >> Voice assistants / translation / recommendations
+X: How can bias enter an AI system? >> Through unrepresentative training data
+Q: AI systems trained on unbalanced data may be | biased | faster | encrypted | compressed
+@W 29
+C: Careers in computing: software developer, web designer, network administrator, database administrator, systems analyst, cybersecurity analyst, IT technician, data scientist, teacher. Skills: problem solving, logic, teamwork, communication, continuous learning. Study paths: GCE A Level Computer Science, university, professional certificates.
+E: A network administrator keeps a bank's network running and secure.
+M: Many computing careers.
+M: Problem solving and communication.
+M: Lifelong learning.
+X: Name three computing careers. >> Developer, network administrator, data scientist
+X: What does a systems analyst do? >> Studies needs and designs systems
+X: Give one skill needed in computing. >> Problem solving / logic
+Q: A person who builds websites is a | web developer | mechanic | accountant | surveyor
+@W 30
+C: Ethics case studies: consider privacy (sharing others' photos), intellectual property (copying software), cyberbullying, hacking, AI misuse and environmental impact (e-waste). Ask: Who is affected? Is it legal? Is it fair? What would a responsible user do?
+E: Posting a classmate's photo without consent violates their privacy.
+M: Privacy, IP, cyberbullying.
+M: Ask who is affected and what is fair.
+M: Act responsibly online.
+X: Give one ethical issue in computing. >> Privacy / piracy / cyberbullying
+X: What is e-waste? >> Discarded electronic devices
+X: What should you do if you witness cyberbullying? >> Report it / support the victim
+Q: Copying paid software without licence is | piracy | encryption | backup | debugging
+@W 31
+C: Theory paper practice: answer short and structured questions on hardware, data representation, networks, security, systems and ethics. Use technical terms, match answer length to marks, and manage time.
+E: "Explain two benefits of cache" – faster access; reduces CPU waiting time.
+M: Use technical terms.
+M: Marks = points.
+M: Manage time.
+X: Convert 0101 1100 to hex. >> 5C
+X: Name the CPU register holding the next instruction address. >> Program counter
+X: Give one difference between RAM and ROM. >> RAM is volatile; ROM is non-volatile
+Q: Which memory loses data when power is off? | RAM | ROM | SSD | hard disk
+@W 32
+C: Programming practice: solve tasks with input, processing, output, selection, loops, lists, functions, files and validation. Plan first, code, test with test data and debug using error messages and trace tables.
+E: Task: input 10 marks, output the average and the highest.
+M: Plan → code → test → debug.
+M: Use functions.
+M: Test with varied data.
+X: Write Python to find the max of list m. >> max(m)
+X: Write a loop to print 1 to 5. >> for i in range(1, 6): print(i)
+X: What is a syntax error? >> Code breaks the language rules
+Q: An error where the program runs but gives wrong results is a | logic error | syntax error | runtime crash only | typo in comment
+@W 33
+C: Algorithms practice: write pseudocode or flowcharts for searching, sorting, totals, counting and validation; trace algorithms; identify and fix errors in given algorithms.
+E: Count marks ≥ 10: count ← 0; FOR each m: IF m >= 10 THEN count ← count + 1.
+M: Pseudocode and flowcharts.
+M: Trace to check.
+M: Fix logic errors.
+X: Which flowchart symbol is a decision? >> Diamond
+X: Trace: x ← 5; WHILE x > 0: x ← x − 2. Final x? >> −1
+X: Write pseudocode to total 5 inputs. >> total ← 0; FOR i ← 1 TO 5: INPUT n; total ← total + n; NEXT; OUTPUT total
+Q: A parallelogram in a flowchart represents | input/output | decision | process | start/stop
+@W 34
+C: Error analysis: review mistakes in theory (definitions, units), programming (syntax, indentation, off-by-one errors) and algorithms (wrong loop conditions). Keep an error log and practise similar questions.
+E: Off-by-one: range(1, 10) stops at 9, not 10.
+M: Check loop bounds.
+M: Indentation matters in Python.
+M: Learn precise definitions.
+X: What does range(0, 5) produce? >> 0, 1, 2, 3, 4
+X: Correct: if x = 5: >> if x == 5:
+X: What is an off-by-one error? >> A loop runs one time too many or too few
+Q: In Python, comparing equality uses | == | = | := | ===
+@W 35
+C: Year review and GCE plan: list strengths and weaknesses in theory, programming and algorithms; set targets; practise coding weekly and past papers.
+E: Target: one programming task and one past paper section every week.
+M: Weekly coding.
+M: Past papers.
+M: Focus on weak topics.
+X: Give one Computer Science target for Form 5. >> Any specific target
+X: Name the cycle the CPU repeats. >> Fetch-decode-execute
+X: What is required before a binary search? >> A sorted list
+Q: Regular coding practice | improves problem solving | is unnecessary | slows learning | replaces theory
