@@ -1,0 +1,331 @@
+# Form 5 Mathematics
+@W 1
+C: Laws of indices: a^m × a^n = a^(m+n), a^m ÷ a^n = a^(m−n), (a^m)^n = a^mn, a^0 = 1, a^(−n) = 1/a^n, a^(1/n) = nth root of a. Surds are irrational roots such as √2; simplify by taking out square factors and rationalise denominators. Logarithms: if a^x = N then log_a N = x; log(MN) = log M + log N, log(M/N) = log M − log N, log M^k = k log M.
+E: √50 = √25 × √2 = 5√2. log 2 + log 5 = log 10 = 1.
+M: a^(−n) = 1/a^n and a^0 = 1.
+M: √(ab) = √a × √b; rationalise by multiplying by the surd.
+M: log(MN) = log M + log N; log M^k = k log M.
+X: Evaluate 8^(2/3). >> 4
+X: Rationalise 6/√3. >> 2√3
+X: Find x if log_2 x = 5. >> 32
+Q: 27^(1/3) equals | 3 | 9 | 1/3 | 81
+@W 2
+C: Solve linear, simultaneous and quadratic equations. Quadratics: factorise, complete the square, or use x = [−b ± √(b² − 4ac)] / 2a. For inequalities, solve like equations but reverse the sign when multiplying or dividing by a negative number; show solutions on a number line. Simultaneous linear and quadratic equations are solved by substitution.
+E: x² − 5x + 6 = 0 → (x − 2)(x − 3) = 0 → x = 2 or 3.
+M: Quadratic formula: x = [−b ± √(b² − 4ac)] / 2a.
+M: Reverse the inequality when multiplying by a negative.
+M: Linear with quadratic: substitute.
+X: Solve 3 − 2x > 7. >> x < −2
+X: Solve x² − 9 = 0. >> x = 3 or x = −3
+X: Solve x + y = 5 and x − y = 1. >> x = 3, y = 2
+Q: The solutions of x² − 7x + 12 = 0 are | 3 and 4 | −3 and −4 | 2 and 6 | 1 and 12
+@W 3
+C: Direct variation: y ∝ x means y = kx. Inverse variation: y ∝ 1/x means y = k/x. Joint variation involves two or more variables (y = kxz), and partial variation is a sum (y = a + bx). Find k from given values, then use the equation. Changing the subject of a formula: undo operations in reverse order.
+E: y ∝ x², y = 12 when x = 2 → k = 3, so y = 3x²; when x = 5, y = 75.
+M: Direct: y = kx; inverse: y = k/x.
+M: Find k first, then use it.
+M: To change the subject, undo in reverse order.
+X: y ∝ x and y = 10 when x = 2. Find y when x = 7. >> 35
+X: y ∝ 1/x and y = 4 when x = 3. Find k. >> 12
+X: Make r the subject of A = πr². >> r = √(A/π)
+Q: If y varies inversely as x, then | y = k/x | y = kx | y = k + x | y = kx²
+@W 4
+C: An arithmetic progression (AP) has a common difference d: Tn = a + (n − 1)d and Sn = n/2 [2a + (n − 1)d]. A geometric progression (GP) has a common ratio r: Tn = ar^(n−1) and Sn = a(r^n − 1)/(r − 1). When −1 < r < 1 the GP has a sum to infinity S = a/(1 − r).
+E: 3, 7, 11, … : T10 = 3 + 9 × 4 = 39.
+M: AP: Tn = a + (n − 1)d.
+M: GP: Tn = ar^(n−1).
+M: Sum to infinity = a/(1 − r) when −1 < r < 1.
+X: Find the 20th term of 2, 5, 8, … >> 59
+X: Find the 6th term of 2, 6, 18, … >> 486
+X: Sum to infinity of 8, 4, 2, … >> 16
+Q: The common ratio of 5, 10, 20, … is | 2 | 5 | 10 | 1/2
+@W 5
+C: A set is a well-defined collection. Union A ∪ B has elements in A or B; intersection A ∩ B has elements in both; the complement A' is everything in the universal set not in A. n(A ∪ B) = n(A) + n(B) − n(A ∩ B). Venn diagrams solve problems with two or three sets. In logic, statements are true or false; the negation reverses truth, and "if p then q" has converse "if q then p".
+E: n(A) = 20, n(B) = 15, n(A ∩ B) = 5 → n(A ∪ B) = 30.
+M: n(A ∪ B) = n(A) + n(B) − n(A ∩ B).
+M: Complement = not in the set.
+M: Converse of p → q is q → p.
+X: n(A) = 12, n(B) = 9, n(A ∪ B) = 17. Find n(A ∩ B). >> 4
+X: Write the converse of "If it rains, the road is wet." >> If the road is wet, it rains
+X: A = {1, 2, 3}, B = {2, 3, 4}. Find A ∩ B. >> {2, 3}
+Q: The set of elements in A or B is | A ∪ B | A ∩ B | A' | the empty set
+@W 6
+C: In base b, place values are powers of b. Convert to base ten by multiplying digits by place values; convert from base ten by repeated division, reading remainders upwards. Modular arithmetic works with remainders: a ≡ b (mod n) when a and b leave the same remainder on division by n. Clock arithmetic is mod 12 or mod 24.
+E: 1011 in base two = 8 + 0 + 2 + 1 = 11. 17 ≡ 2 (mod 5).
+M: Base b places: 1, b, b², b³ …
+M: Convert from base ten by repeated division.
+M: a ≡ b (mod n) means same remainder.
+X: Convert 23 (base ten) to base two. >> 10111
+X: Convert 212 (base three) to base ten. >> 23
+X: Find 29 mod 6. >> 5
+Q: 25 in base ten written in base five is | 100 | 50 | 55 | 25
+@W 7
+C: Draw graphs of linear, quadratic, cubic and reciprocal functions from a table of values. The roots of f(x) = 0 are where the graph cuts the x-axis. A quadratic has one turning point (minimum if a > 0, maximum if a < 0). Solve f(x) = g(x) by reading where two graphs intersect. The gradient at a point is found by drawing a tangent.
+E: y = x² − 4 cuts the x-axis at x = −2 and x = 2; minimum point (0, −4).
+M: Roots = where the graph cuts the x-axis.
+M: a > 0 gives a minimum; a < 0 a maximum.
+M: Intersection of two graphs solves f(x) = g(x).
+X: Where does y = x² − 9 cut the x-axis? >> x = −3 and x = 3
+X: Is the turning point of y = −x² + 4 a maximum or minimum? >> Maximum
+X: What is the y-intercept of y = 2x² − 3x + 5? >> 5
+Q: The graph of y = 1/x is called a | hyperbola | parabola | straight line | circle
+@W 8
+C: The derivative dy/dx gives the gradient of a curve at any point. For y = ax^n, dy/dx = nax^(n−1). The derivative of a constant is 0; differentiate a sum term by term. Substitute x into dy/dx to find the gradient at a point. At a turning point dy/dx = 0.
+E: y = 3x² + 2x → dy/dx = 6x + 2; at x = 1 the gradient is 8.
+M: d/dx (ax^n) = nax^(n−1).
+M: Derivative of a constant = 0.
+M: Turning point: dy/dx = 0.
+X: Differentiate y = 5x³. >> 15x²
+X: Find the gradient of y = x² at x = 4. >> 8
+X: Find x at the turning point of y = x² − 6x. >> 3
+Q: The derivative of y = 7x is | 7 | 7x | x | 0
+@W 9
+C: The derivative measures a rate of change. Velocity v = ds/dt and acceleration a = dv/dt. The equation of the tangent at a point uses the gradient from dy/dx and y − y1 = m(x − x1). Use dy/dx = 0 to find maximum and minimum values in practical problems such as area.
+E: s = t³ − 2t → v = 3t² − 2; at t = 2, v = 10 m/s.
+M: v = ds/dt; a = dv/dt.
+M: Tangent: y − y1 = m(x − x1).
+M: Max or min: set dy/dx = 0.
+X: s = 4t². Find v at t = 3. >> 24
+X: v = 6t + 1. Find the acceleration. >> 6
+X: Gradient of the tangent to y = x³ at x = 1. >> 3
+Q: Acceleration is the rate of change of | velocity | distance | time | mass
+@W 10
+C: Linear programming finds the best (optimal) value of an objective, such as profit, under constraints written as linear inequalities. Draw each boundary line, shade the unwanted region, and identify the feasible region. The maximum or minimum occurs at a vertex of the feasible region; test each vertex in the objective function.
+E: Maximise P = 3x + 2y with x + y ≤ 4, x ≥ 0, y ≥ 0. Vertices (0,0), (4,0), (0,4): maximum P = 12 at (4, 0).
+M: Constraints are inequalities.
+M: Feasible region satisfies all constraints.
+M: Optimum is at a vertex.
+X: Is (1, 1) in the region x + y ≤ 3? >> Yes
+X: Evaluate P = 2x + 5y at (3, 2). >> 16
+X: Where does the optimum value occur? >> At a vertex of the feasible region
+Q: The region satisfying all constraints is the | feasible region | origin | gradient | axis
+@W 11
+C: On a distance–time graph the gradient is the speed. On a velocity–time graph the gradient is the acceleration and the area under the graph is the distance travelled. A horizontal line on a velocity–time graph means constant velocity; a negative gradient means deceleration.
+E: A car accelerates from 0 to 20 m/s in 10 s: a = 2 m/s²; distance = ½ × 10 × 20 = 100 m.
+M: Distance–time gradient = speed.
+M: Velocity–time gradient = acceleration.
+M: Area under velocity–time = distance.
+X: Velocity rises from 5 to 25 m/s in 4 s. Find a. >> 5 m/s²
+X: Constant 10 m/s for 6 s. Distance? >> 60 m
+X: What does a negative gradient on a v–t graph show? >> Deceleration
+Q: The area under a velocity–time graph gives | distance | speed | acceleration | time
+@W 13
+C: Circle theorems: the angle at the centre is twice the angle at the circumference; angles in the same segment are equal; the angle in a semicircle is 90°; opposite angles of a cyclic quadrilateral add to 180°; a tangent is perpendicular to the radius; tangents from an external point are equal; the alternate segment theorem. Always state the theorem as the reason.
+E: Angle at circumference 35° → angle at centre 70°.
+M: Angle at centre = 2 × angle at circumference.
+M: Cyclic quadrilateral: opposite angles sum to 180°.
+M: Tangent ⊥ radius.
+X: One angle of a cyclic quadrilateral is 110°. Find the opposite angle. >> 70°
+X: What is the angle in a semicircle? >> 90°
+X: Angle at centre 140°. Angle at circumference on the same arc? >> 70°
+Q: The angle between a tangent and a radius is | 90° | 180° | 45° | 60°
+@W 14
+C: Similar shapes have equal angles and proportional sides. If the length scale factor is k, the area scale factor is k² and the volume scale factor is k³. An enlargement has a centre and a scale factor; a negative scale factor puts the image on the opposite side of the centre, inverted.
+E: Two similar jugs with heights 10 cm and 20 cm: k = 2, volume ratio 1 : 8.
+M: Lengths × k.
+M: Areas × k².
+M: Volumes × k³.
+X: Length ratio 1 : 3. Area ratio? >> 1 : 9
+X: Area ratio 4 : 25. Length ratio? >> 2 : 5
+X: A small model has volume 50 cm³; scale factor 2. Large volume? >> 400 cm³
+Q: If lengths are doubled, volume is multiplied by | 8 | 2 | 4 | 6
+@W 15
+C: Volumes: cylinder πr²h, cone ⅓πr²h, sphere 4/3 πr³, pyramid ⅓ × base area × h. Surface areas: curved surface of a cylinder 2πrh, of a cone πrl, sphere 4πr². A frustum is a cone with its top cut off: its volume is the large cone minus the small cone (use similar triangles).
+E: Sphere of radius 3 cm: V = 4/3 × π × 27 = 36π cm³.
+M: Cone volume = ⅓πr²h.
+M: Sphere: V = 4/3 πr³, A = 4πr².
+M: Frustum = large cone − small cone.
+X: Volume of a cylinder r = 2, h = 5 (in terms of π). >> 20π
+X: Curved surface area of a cone r = 3, l = 5 (in terms of π). >> 15π
+X: Surface area of a sphere r = 5 (in terms of π). >> 100π
+Q: The volume of a cone is | one third of the cylinder with the same base and height | equal to the cylinder | half the cylinder | twice the cylinder
+@W 16
+C: The earth is treated as a sphere of radius about 6400 km. Lines of latitude are circles parallel to the equator; meridians (longitude) are great circles through the poles. The distance along a great circle = (θ/360) × 2πR. Along a parallel of latitude α, the radius is R cos α. One nautical mile is the length of arc subtending one minute at the centre; 60 nautical miles = 1°.
+E: Two places on the same meridian 30° apart: distance = 30/360 × 2π × 6400 ≈ 3351 km.
+M: Great circle distance = (θ/360) × 2πR.
+M: Radius of latitude α = R cos α.
+M: 1° of a great circle = 60 nautical miles.
+X: Radius of the circle of latitude 60° (R = 6400 km). >> 3200 km
+X: 5° along a great circle in nautical miles. >> 300
+X: What is the equator's latitude? >> 0°
+Q: The radius of a circle of latitude α is | R cos α | R sin α | R tan α | R
+@W 17
+C: Use ruler and compasses to construct perpendicular bisectors, angle bisectors and angles of 60°, 30°, 90° and 45°. A locus is a set of points obeying a rule: points a fixed distance from a point form a circle; points equidistant from two points lie on the perpendicular bisector; points equidistant from two lines lie on the angle bisector.
+E: Points 3 cm from A: a circle centre A, radius 3 cm.
+M: Equidistant from two points: perpendicular bisector.
+M: Equidistant from two lines: angle bisector.
+M: Fixed distance from a point: circle.
+X: Locus of points 5 cm from P? >> A circle centre P radius 5 cm
+X: How do you construct 30°? >> Construct 60° and bisect it
+X: Locus of points equidistant from A and B? >> The perpendicular bisector of AB
+Q: The locus of points equidistant from two intersecting lines is the | angle bisector | circle | tangent | radius
+@W 18
+C: Right-angled triangles use SOH CAH TOA and Pythagoras. For any triangle: sine rule a/sin A = b/sin B = c/sin C; cosine rule a² = b² + c² − 2bc cos A; area = ½ab sin C. Bearings are measured clockwise from north as three figures. Angles of elevation and depression are measured from the horizontal.
+E: Area with a = 5, b = 6, C = 30°: ½ × 5 × 6 × 0.5 = 7.5.
+M: Sine rule for side–angle pairs.
+M: Cosine rule for three sides or two sides and the included angle.
+M: Area = ½ab sin C.
+X: Write the bearing of due west. >> 270°
+X: Find the hypotenuse of a right triangle with legs 6 and 8. >> 10
+X: Which rule finds an angle from three sides? >> The cosine rule
+Q: Bearings are measured | clockwise from north | anticlockwise from east | from south | from the horizontal
+@W 19
+C: Cumulative frequency is a running total of frequencies. Plot it against the upper class boundaries and join with a smooth S-shaped curve (ogive). For n values, read the median at n/2, the lower quartile at n/4 and the upper quartile at 3n/4. Percentiles are read the same way.
+E: 80 students: median at 40th value, Q1 at 20th, Q3 at 60th.
+M: Plot against upper class boundaries.
+M: Median at n/2.
+M: Q1 at n/4, Q3 at 3n/4.
+X: For n = 200, where is the median read? >> At 100
+X: For n = 40, where is Q3 read? >> At 30
+X: What shape is an ogive? >> S-shaped
+Q: A cumulative frequency curve is called an | ogive | histogram | pie chart | bar chart
+@W 20
+C: Measures of spread show how varied data are. Range = largest − smallest. Interquartile range (IQR) = Q3 − Q1, covering the middle half of the data and not affected by extreme values. Semi-interquartile range = IQR ÷ 2. Smaller spread means more consistent data.
+E: Q1 = 24, Q3 = 40 → IQR = 16, semi-IQR = 8.
+M: IQR = Q3 − Q1.
+M: Semi-IQR = IQR ÷ 2.
+M: IQR ignores extreme values.
+X: Q1 = 15, Q3 = 33. Find the IQR. >> 18
+X: IQR = 12. Find the semi-interquartile range. >> 6
+X: Which is more affected by an extreme value, range or IQR? >> Range
+Q: The interquartile range is | Q3 − Q1 | Q3 + Q1 | median − Q1 | largest − smallest
+@W 21
+C: When class widths differ, a histogram plots frequency density = frequency ÷ class width on the vertical axis, so the area of each bar represents the frequency. Bars touch because data are continuous. To find a frequency from the histogram, multiply frequency density by class width.
+E: Class 10–30 with frequency 40: width 20, frequency density 2.
+M: Frequency density = frequency ÷ class width.
+M: Area of a bar = frequency.
+M: Bars touch for continuous data.
+X: Frequency 30, class width 5. Frequency density? >> 6
+X: Frequency density 4, width 10. Frequency? >> 40
+X: What does the area of each bar represent? >> The frequency
+Q: In a histogram with unequal widths, the height is | frequency density | frequency | class width | cumulative frequency
+@W 22
+C: A tree diagram shows successive events. Multiply along branches for "and"; add the results of different paths for "or". Without replacement, the probabilities on the second branches change. Probabilities on branches from one point add to 1.
+E: Bag of 3 red, 2 blue; two drawn without replacement: P(both red) = 3/5 × 2/4 = 3/10.
+M: Multiply along branches.
+M: Add between paths.
+M: Without replacement, second probabilities change.
+X: P(rain) = 0.3 on two days independently. P(rain both days)? >> 0.09
+X: A coin is tossed twice. P(two heads)? >> 1/4
+X: Branches from one point add up to what? >> 1
+Q: For "A and then B" on a tree diagram you | multiply | add | subtract | divide
+@W 23
+C: Mean = Σfx ÷ Σf; for grouped data use class mid-points. The median is the middle value; the mode is the most frequent. Probability = favourable outcomes ÷ total outcomes, between 0 and 1. P(not A) = 1 − P(A). Mutually exclusive events: P(A or B) = P(A) + P(B); independent events: P(A and B) = P(A) × P(B).
+E: Scores 2, 4, 4, 5, 10: mean 5, median 4, mode 4.
+M: Mean = Σfx ÷ Σf.
+M: P(not A) = 1 − P(A).
+M: Independent: multiply; exclusive: add.
+X: Mean of 3, 7, 8, 10, 12. >> 8
+X: P(A) = 0.35. Find P(not A). >> 0.65
+X: Median of 9, 2, 6, 4, 7. >> 6
+Q: Probability of an impossible event is | 0 | 1 | 0.5 | −1
+@W 25
+C: Algebra revision: indices and logs, factorisation, quadratic equations, simultaneous equations, inequalities, variation and changing the subject. In GCE questions show each step: marks are given for method even when the final answer is wrong. Check answers by substitution.
+E: Factorise 2x² + 7x + 3 = (2x + 1)(x + 3).
+M: Show every step to earn method marks.
+M: Check by substitution.
+M: Know the quadratic formula by heart.
+X: Factorise x² − 16. >> (x − 4)(x + 4)
+X: Solve 2^x = 16. >> 4
+X: Expand (x + 3)(x − 5). >> x² − 2x − 15
+Q: The factors of x² + 5x + 6 are | (x + 2)(x + 3) | (x + 1)(x + 6) | (x − 2)(x − 3) | (x + 5)(x + 1)
+@W 26
+C: Functions and graphs revision: a function maps each input to one output; f(x) notation; composite functions fg(x) = f(g(x)); inverse functions f⁻¹ undo f. Graph work: drawing curves accurately, reading roots, using intersecting graphs, finding gradients by tangents and by differentiation.
+E: f(x) = 2x + 1, g(x) = x² → fg(3) = f(9) = 19.
+M: fg(x) means apply g first, then f.
+M: To find f⁻¹, swap x and y and solve for y.
+M: Draw smooth curves, not straight segments.
+X: f(x) = 3x − 2. Find f(4). >> 10
+X: f(x) = x + 5. Find f⁻¹(x). >> x − 5
+X: f(x) = x², g(x) = x + 1. Find gf(2). >> 5
+Q: If f(x) = 2x, then f⁻¹(x) is | x/2 | 2x | x − 2 | x + 2
+@W 27
+C: Geometry revision: angle properties of parallel lines and polygons (interior angle sum (n − 2) × 180°), congruence and similarity, circle theorems, Pythagoras, mensuration of plane shapes and solids, constructions and loci. Give a reason for every angle you state.
+E: Interior angle sum of a hexagon = 4 × 180° = 720°.
+M: Polygon angle sum = (n − 2) × 180°.
+M: Exterior angles of a polygon sum to 360°.
+M: Give a reason for each angle.
+X: Each exterior angle of a regular octagon. >> 45°
+X: Interior angle sum of a pentagon. >> 540°
+X: Area of a circle radius 7 (π = 22/7). >> 154
+Q: The sum of exterior angles of any polygon is | 360° | 180° | 540° | 720°
+@W 28
+C: Trigonometry revision: SOH CAH TOA, sine and cosine rules, area ½ab sin C, angles of elevation and depression, bearings and three-figure notation, and exact values: sin 30° = 1/2, cos 60° = 1/2, tan 45° = 1, sin 60° = √3/2. Draw a clear diagram before calculating.
+E: Angle of elevation 30°, distance 20 m: height = 20 tan 30° ≈ 11.5 m.
+M: sin 30° = cos 60° = 1/2.
+M: tan 45° = 1.
+M: Always draw a labelled diagram.
+X: State sin 90°. >> 1
+X: State cos 0°. >> 1
+X: Opposite 5, hypotenuse 10. Find the angle. >> 30°
+Q: tan 45° equals | 1 | 0 | 1/2 | √3
+@W 29
+C: Vectors and matrices revision: column vectors, magnitude √(x² + y²), adding and scaling vectors, position vectors and proving points collinear. Matrices: addition, multiplication (row by column), the determinant ad − bc of a 2 × 2 matrix, the inverse, and transformations (reflection, rotation, enlargement) given by matrices.
+E: Determinant of (2 3 / 1 4) = 8 − 3 = 5.
+M: Magnitude = √(x² + y²).
+M: Determinant = ad − bc.
+M: Matrices multiply row by column.
+X: Magnitude of the vector (6, 8). >> 10
+X: Determinant of (5 2 / 3 1). >> −1
+X: Add (2, 3) and (4, −1). >> (6, 2)
+Q: A matrix with determinant 0 | has no inverse | is the identity | is a vector | is always zero
+@W 30
+C: Revision of this year's Terms 1–2 units: logarithms, sequences, sets and logic, number bases, differentiation, linear programming, kinematics, earth geometry and statistics (cumulative frequency, histograms, probability trees). Make a summary card of formulas for each unit and practise one past question per unit.
+E: Summary card: AP Tn = a + (n − 1)d; GP Tn = ar^(n−1); dy/dx of x^n = nx^(n−1).
+M: Keep a formula summary card.
+M: Do one past question per unit.
+M: Mark answers with a scheme.
+X: Sum of the first 10 natural numbers. >> 55
+X: Differentiate y = 4x² − 3x. >> 8x − 3
+X: Frequency density for frequency 12 and width 4. >> 3
+Q: The best way to revise is to | practise past questions and check with a mark scheme | only read notes | skip difficult topics | memorise answers
+@W 31
+C: Paper 1 is objective (multiple choice) questions covering the whole syllabus. Work steadily: about one minute per question. Use estimation and elimination of impossible options, substitute options back into the question, and never leave a question blank. Mark uncertain ones and return at the end.
+E: Which is √0.0009? Estimate: 0.03² = 0.0009, so 0.03.
+M: About one minute per question.
+M: Eliminate impossible options.
+M: Substitute options to check.
+X: Which is closest to √50: 6, 7, 8, 9? >> 7
+X: Find 15% of 80. >> 12
+X: What should you do with a question you cannot answer quickly? >> Mark it and return later
+Q: In an objective paper you should | answer every question | leave hard ones blank | spend 10 minutes on each | write long workings
+@W 32
+C: Paper 2 is structured questions. Read the whole question, note the marks for each part (they show how much work is needed), show full working, write units, and round only at the end to the accuracy asked. Later parts often use earlier answers, so attempt every part.
+E: "Give your answer to 3 significant figures": 12.346 → 12.3.
+M: Marks show how much working is needed.
+M: Round only at the end.
+M: Include units.
+X: Round 0.004567 to 2 significant figures. >> 0.0046
+X: Round 245.8 to the nearest ten. >> 250
+X: Why show working? >> To earn method marks
+Q: To earn method marks you should | show your working | give only the answer | use pencil | skip units
+@W 33
+C: The mock examination is done under real exam conditions: full papers, timed, no notes. It shows which topics are still weak and practises time management. Read instructions, choose questions carefully where there is a choice, and leave time to check.
+E: For a 2½-hour paper with 10 questions, plan about 14 minutes per question and 10 minutes to check.
+M: Work under timed conditions.
+M: Plan time per question.
+M: Leave time to check.
+X: 120 minutes, 8 questions, 8 minutes to check. Minutes per question? >> 14
+X: Why sit a mock? >> To find weak topics and practise timing
+X: Evaluate 3/4 + 2/3. >> 17/12
+Q: A mock exam is mainly used to | find weak topics and practise timing | replace revision | skip the GCE | learn new topics
+@W 34
+C: After the mock, study the feedback. List each mistake by type: careless slip, wrong method, unknown topic, or running out of time. Re-learn weak topics, redo the wrong questions without looking at the answers, and keep an error log to avoid repeating mistakes.
+E: Error: wrote 3² = 6. Correction: 3² = 9; check squares carefully.
+M: Classify each mistake.
+M: Redo questions you got wrong.
+M: Keep an error log.
+X: Correct the error: (x + 2)² = x² + 4. >> x² + 4x + 4
+X: Correct the error: −3 × −4 = −12. >> 12
+X: Correct the error: 2³ = 6. >> 8
+Q: An error log helps you to | avoid repeating mistakes | copy answers | finish faster | skip topics
+@W 35
+C: Final revision: review your formula card and error log, practise mixed past questions, rest well and prepare equipment (pens, pencil, ruler, compasses, protractor, calculator). In the exam, read carefully, start with questions you know, show working, and check answers against the question.
+E: Checklist: calculator in degree mode, spare pen, compasses, ruler, protractor.
+M: Check the calculator is in degree mode.
+M: Start with questions you know.
+M: Check answers make sense.
+X: Simplify 2√3 × 3√3. >> 18
+X: Solve 5x − 3 = 2x + 9. >> 4
+X: Find the gradient of the line joining (1, 2) and (3, 8). >> 3
+Q: Before a trigonometry paper, set your calculator to | degree mode | radian mode | statistics mode | off
