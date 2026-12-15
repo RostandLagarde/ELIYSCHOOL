@@ -1,0 +1,331 @@
+# Form 4 English Language
+@W 1
+C: Error identification questions give a sentence with underlined parts; you choose the part that contains an error. Common errors: subject–verb agreement, wrong tense, wrong preposition, pronoun case, wrong word form, double negatives and misplaced modifiers. Read the whole sentence, check each part against grammar rules and pick only one error.
+E: "Each of the boys (A) have (B) brought his book (C) to class (D)." Error: B – should be "has".
+M: Check agreement, tense, preposition, pronoun.
+M: "Each/every/either" take a singular verb.
+M: Only one part is wrong.
+X: Find the error: "Neither of them are coming." >> are → is
+X: Find the error: "He is senior than me." >> than → to (senior to)
+X: Find the error: "Between you and I, he is wrong." >> I → me
+Q: Which is correct? | Everyone has done his or her work | Everyone have done their works | Everyone are done | Everyone doing
+@W 2
+C: Sentence transformation asks you to rewrite a sentence using a given word or structure without changing the meaning: active ↔ passive, direct ↔ reported speech, "too…to" ↔ "so…that", "although" ↔ "despite", joining sentences with relative pronouns, and comparatives.
+E: "The box is too heavy for me to lift." → "The box is so heavy that I cannot lift it."
+M: Keep the meaning the same.
+M: Too…to ↔ so…that…not.
+M: Although + clause; despite + noun/-ing.
+X: Rewrite with "despite": Although it rained, we played. >> Despite the rain, we played
+X: Rewrite in the passive: The teacher marked the scripts. >> The scripts were marked by the teacher
+X: Rewrite with "so…that": He is too weak to walk. >> He is so weak that he cannot walk
+Q: "Despite" is followed by | a noun or -ing form | a full clause | an infinitive | nothing
+@W 3
+C: The third conditional talks about unreal past situations and regrets: If + past perfect, would have + past participle. It can be inverted without "if": Had I known…, I would have… "I wish + past perfect" also expresses regret about the past.
+E: If she had studied, she would have passed. → Had she studied, she would have passed.
+M: If + had + pp, would have + pp.
+M: Inversion: Had I known…
+M: Regret: I wish I had…
+X: Complete: If you ___ (come) earlier, you would have met him. >> had come
+X: Invert: If I had known, I would have helped. >> Had I known, I would have helped
+X: Express regret: I didn't revise. >> I wish I had revised
+Q: "If he ___ the bus, he would have arrived on time." | had not missed | did not miss | has not missed | does not miss
+@W 4
+C: Inversion puts the auxiliary before the subject after negative or restrictive adverbials at the start of a sentence for emphasis: Never, Seldom, Rarely, Hardly…when, No sooner…than, Not only…but also, Only then, Under no circumstances. Cleft sentences also add emphasis: It was John who…, What I need is…
+E: I have never seen such rain. → Never have I seen such rain.
+M: Negative adverbial + auxiliary + subject.
+M: No sooner…than; hardly…when.
+M: Cleft: It was … who/that…
+X: Rewrite starting "Never": I have never been so happy. >> Never have I been so happy
+X: Complete: No sooner had he arrived ___ it started to rain. >> than
+X: Rewrite starting "Not only": He sings and he dances. >> Not only does he sing but he also dances
+Q: "Hardly had we sat down ___ the lights went out." | when | than | then | that
+@W 5
+C: Participle clauses make writing concise. Present participle (-ing) shows actions at the same time or cause; past participle (-ed) shows passive meaning; perfect participle (having + pp) shows an earlier action. The subject of the participle must be the subject of the main clause (avoid dangling participles).
+E: Having finished his work, he went home. Written in 1958, the novel is still popular.
+M: -ing: active/same time.
+M: -ed: passive meaning.
+M: Having + pp: earlier action.
+X: Combine: He finished the test. He left the hall. >> Having finished the test, he left the hall
+X: Correct: "Walking to school, the rain started." >> Walking to school, I was caught in the rain
+X: Combine: The letter was written in haste. It had errors. >> Written in haste, the letter had errors
+Q: A participle whose subject is unclear is | dangling | perfect | finite | relative
+@W 6
+C: Lexis and structure (Paper 1) tests vocabulary and grammar in multiple choice: synonyms, antonyms, idioms, phrasal verbs, collocations, prepositions, word forms and register. Strategy: read the whole sentence, predict the answer, eliminate wrong options and check the choice in context.
+E: "He ___ his promise." Options: broke/cut/split/tore → broke (collocation "break a promise").
+M: Read the whole sentence first.
+M: Eliminate impossible options.
+M: Learn collocations and idioms.
+X: Give the meaning of "call off". >> Cancel
+X: Choose the antonym of "scarce": abundant/rare/few. >> abundant
+X: Complete the collocation: ___ a decision. >> make
+Q: "To put up with" means | to tolerate | to build | to raise | to stop
+@W 7
+C: Literal comprehension questions ask for information stated in the passage. Locate the relevant paragraph, read around the key words, and answer in your own words unless told to quote. Answer exactly what is asked and in complete sentences where required.
+E: Q: "Why did the villagers leave?" Passage: "…because the river had dried up." Answer: They left because their water source had dried up.
+M: Locate the key words.
+M: Use your own words.
+M: Answer exactly what is asked.
+X: What does "in your own words" require? >> Paraphrasing, not copying the text
+X: Where do you look first to answer? >> The paragraph containing the key words
+X: Should you add outside information? >> No
+Q: Literal questions ask for information that is | stated in the passage | guessed | from outside | the writer's age
+@W 8
+C: Inferential questions ask what the writer implies but does not state. Use clues: actions, tone, word choice, consequences. Make a reasonable deduction and justify it with evidence from the text ("I know this because…").
+E: "She slammed the door and threw her bag down." Inference: she was angry.
+M: Infer from clues.
+M: Justify with evidence.
+M: Don't invent beyond the text.
+X: Infer: "His hands shook as he opened the results." >> He was nervous
+X: What must you add to an inference answer? >> Evidence/justification from the text
+X: Distinguish literal and inferential questions. >> Literal: stated; inferential: implied
+Q: To infer means to | deduce from clues | copy directly | summarise | translate
+@W 9
+C: Figurative language questions ask you to identify and explain images: simile, metaphor, personification, hyperbole, irony. Explain the comparison (what is compared to what), the meaning in context and the effect on the reader.
+E: "The classroom was a beehive." Metaphor: the class was full of busy noise like bees.
+M: Name the figure.
+M: Explain the comparison.
+M: State the effect.
+X: Explain: "The news hit him like a thunderbolt." >> Simile: the news was sudden and shocking
+X: Identify: "I've told you a million times." >> Hyperbole
+X: Explain the effect of personification in "the angry sea". >> It makes the sea seem violent and threatening
+Q: "Time is a thief" is a | metaphor | simile | hyperbole | pun
+@W 10
+C: Vocabulary replacement questions ask for a word or phrase that could replace a word in the passage without changing meaning. Find the word, read the sentence, work out its meaning in context, and test your replacement by substituting it. Match the part of speech and tense.
+E: "The rains abated in October." Replacement: lessened / reduced.
+M: Meaning in context, not dictionary only.
+M: Match part of speech.
+M: Substitute to test.
+X: Give a word to replace "abandoned" in "an abandoned house". >> deserted
+X: Give a word to replace "commenced" in "the meeting commenced". >> began
+X: Why must the part of speech match? >> So the sentence remains grammatical
+Q: Replace "diligent" in "a diligent student" with | hardworking | lazy | clever only | rich
+@W 11
+C: Timed comprehension: skim the passage first (2–3 min), read the questions, then scan for answers. Note marks per question to judge length. Budget time and leave none blank. Check spellings and grammar at the end.
+E: For a 30-minute section: 5 min reading, 20 min answering, 5 min checking.
+M: Skim, then read questions.
+M: Marks guide length.
+M: Leave time to check.
+X: What does skimming mean? >> Reading quickly for general idea
+X: What does a 2-mark question usually require? >> Two points
+X: What should you do with a hard question? >> Move on and return later
+Q: Reading quickly to find a specific fact is | scanning | skimming | dictation | summarising
+@W 13
+C: In summary, first identify exactly what the question asks (e.g. "the problems faced by farmers"). Underline only relevant points in the passage; ignore examples, repetitions, figures and illustrations. List the points briefly before writing.
+E: Question: "the advantages of mobile phones" – skip the paragraph about their history.
+M: Read the question carefully.
+M: Underline relevant points only.
+M: Leave out examples and repetition.
+X: What should you leave out of a summary? >> Examples, repetition, illustrations
+X: What is the first step in summary writing? >> Understand the question
+X: Why list points first? >> To organise before writing
+Q: Summary points should be | relevant to the question | all examples | copied entire paragraphs | personal opinions
+@W 14
+C: Rewriting in your own words (paraphrasing) shows understanding. Replace words with synonyms, change structures, and combine ideas, while keeping the meaning. Technical words without equivalents may be kept. Avoid lifting whole sentences.
+E: "Many youths migrate to urban areas in search of employment" → Many young people move to towns to find jobs.
+M: Change words and structure.
+M: Keep the meaning.
+M: Avoid copying whole sentences.
+X: Paraphrase: "The project was abandoned due to lack of funds." >> The project was stopped because there was no money
+X: Why avoid lifting? >> It loses marks; it doesn't show understanding
+X: Paraphrase: "He was exhausted." >> He was very tired
+Q: Paraphrasing means | rewriting in your own words | copying | translating | quoting
+@W 15
+C: A summary paragraph must be fluent, not a list. Link points with connectives: firstly, in addition, moreover, also, furthermore, however, as a result, finally. Combine related points in one sentence where possible.
+E: Farmers lack fertilisers; moreover, poor roads prevent them from selling produce.
+M: Use connectives.
+M: Combine related points.
+M: Write one fluent paragraph.
+X: Give three addition connectives. >> In addition, moreover, furthermore
+X: Give a contrast connective. >> However
+X: Combine: Prices are high. Wages are low. >> Prices are high while wages are low
+Q: "As a result" shows | consequence | contrast | addition | time
+@W 16
+C: Respect word limits: count your words and stay within the limit (e.g. not more than 80 words). Extra words may not be marked. Be concise: remove unnecessary words, use one word for many ("in spite of the fact that" → "although").
+E: "At this point in time" → "now".
+M: Count words.
+M: Cut wordy phrases.
+M: Content beyond the limit may be ignored.
+X: Shorten: "due to the fact that" >> because
+X: Shorten: "in the event that" >> if
+X: What happens to points beyond the word limit? >> They may not be credited
+Q: A concise answer is | brief but complete | very long | repetitive | off topic
+@W 17
+C: Summary practice 1: apply the steps on a passage – read the question, underline points, list them, rewrite in your own words, link them in a paragraph, count words and check. Compare with a mark scheme to see which points you missed.
+E: Passage on deforestation: points – soil erosion, loss of wildlife, climate change, loss of income.
+M: Question → points → own words → link → count.
+M: Check against the mark scheme.
+M: Learn from missed points.
+X: List the six steps of summary writing. >> Read question, underline, list, paraphrase, link, count/check
+X: Why compare with a mark scheme? >> To see missed points
+X: Name one effect of deforestation. >> Soil erosion / loss of wildlife
+Q: Most marks in summary come from | correct relevant points | long sentences | quotations | the title
+@W 18
+C: Summary practice 2: time yourself (about 25 minutes). Watch for points hidden in the middle of long sentences and points expressed negatively. Use peer feedback to improve accuracy and language.
+E: A point hidden in a clause: "Although roads were built, maintenance was neglected" – point: poor maintenance.
+M: Time yourself.
+M: Find hidden points.
+M: Use feedback.
+X: About how long should a summary question take? >> About 25 minutes
+X: Why read every sentence carefully? >> Points may be hidden within clauses
+X: Give one benefit of peer feedback. >> Spotting missed points / errors
+Q: In timed summaries you should | manage your time | ignore the question | write without plan | copy text
+@W 19
+C: A GCE narrative needs an engaging opening, clear plot with conflict and rising tension, vivid details, dialogue, a climax and a satisfying ending. Use past tenses correctly and vary sentence length for effect.
+E: Opening: "The scream came at midnight." – starts in the action.
+M: Hook the reader.
+M: Build tension to a climax.
+M: End satisfyingly.
+X: Give one way to open a story. >> Dialogue / action / question
+X: What is the climax? >> The point of highest tension
+X: How can short sentences help? >> Create suspense
+Q: The turning point of a story is the | climax | introduction | title | moral only
+@W 20
+C: Descriptive writing paints a picture with sensory details (sight, sound, smell, touch, taste), precise vocabulary, figurative language and an organised order (spatial or general to specific). Create atmosphere – the mood of the scene.
+E: "The market smelled of dried fish and ripe mangoes; traders' voices rose like a song."
+M: Use all five senses.
+M: Precise adjectives and verbs.
+M: Create atmosphere.
+X: Name the five senses. >> Sight, hearing, smell, touch, taste
+X: What is atmosphere? >> The mood of a scene
+X: Give a precise verb for "walked slowly". >> strolled / trudged
+Q: Descriptive writing mainly uses | sensory details | statistics | dialogue only | instructions
+@W 21
+C: An argumentative essay takes a clear stand. Introduction: state the topic and your position. Body: 3–4 paragraphs each with a point, evidence and explanation; acknowledge and rebut the opposing view. Conclusion: restate your position. Use formal language and connectives (firstly, furthermore, however, therefore).
+E: Topic: "Mobile phones should be banned in schools." Position: agree, with three reasons.
+M: Clear position.
+M: Point – evidence – explanation.
+M: Address counter-arguments.
+X: What should the introduction contain? >> Topic and your position
+X: What is a counter-argument? >> The opposing view
+X: Give two formal connectives. >> Furthermore, therefore
+Q: An argumentative essay must | take a clear position | avoid opinions | tell a story | describe a place
+@W 22
+C: Letters for GCE: informal (to friends: address, date, Dear…, friendly tone, Yours sincerely/Your friend) and formal (to officials: two addresses, date, salutation, title/subject line, formal tone, Yours faithfully if "Dear Sir", Yours sincerely if named). Register must suit the reader.
+E: Formal: "Dear Sir, APPLICATION FOR THE POST OF LIBRARY ASSISTANT"
+M: Informal: one address, friendly tone.
+M: Formal: two addresses, title, formal tone.
+M: Dear Sir → Yours faithfully.
+X: How should a letter beginning "Dear Sir" end? >> Yours faithfully
+X: Name two features of a formal letter. >> Two addresses and a subject line
+X: What is register? >> Level of formality suited to the reader
+Q: A letter to the Principal should be | formal | slangy | informal | poetic
+@W 23
+C: Compositions are marked for content (relevance, ideas), organisation (paragraphs, sequence, linking) and expression (grammar, vocabulary, spelling, punctuation). Plan to cover all three; check your work at the end.
+E: A good idea poorly paragraphed loses organisation marks.
+M: Content – Organisation – Expression.
+M: Paragraph and link ideas.
+M: Proofread for errors.
+X: Name the three marking areas. >> Content, organisation, expression
+X: Which area covers grammar? >> Expression
+X: Why proofread? >> To correct errors
+Q: Paragraphing is assessed under | organisation | content | expression only | handwriting
+@W 25
+C: Listening for gist means getting the general idea; listening for detail means noting specific facts (names, numbers, places). Read questions before listening, predict answers, note key words and check on the second hearing.
+E: Gist: "The talk is about road safety." Detail: "Accidents rose by 15%."
+M: Gist = general idea.
+M: Detail = specific facts.
+M: Read questions first.
+X: What is gist? >> The general idea
+X: Give one strategy for listening tests. >> Read questions first / note key words
+X: Is a phone number gist or detail? >> Detail
+Q: Listening for the main idea is listening for | gist | detail | rhyme | stress
+@W 26
+C: Phonetics review: English has 12 pure vowels (e.g. /iː/ seat, /ɪ/ sit, /æ/ cat, /ʌ/ cup), 8 diphthongs (/eɪ/ day, /aɪ/ my, /ɔɪ/ boy, /əʊ/ go, /aʊ/ now, /ɪə/ here, /eə/ hair, /ʊə/ tour) and 24 consonants (e.g. /θ/ think, /ð/ this, /ʃ/ shoe, /ʒ/ measure, /tʃ/ church, /dʒ/ judge).
+E: "Ship" /ʃɪp/ vs "sheep" /ʃiːp/ – vowel length changes meaning.
+M: 12 vowels, 8 diphthongs, 24 consonants.
+M: /θ/ think vs /ð/ this.
+M: /ɪ/ ship vs /iː/ sheep.
+X: Which word has /ʃ/: chair, shoe, judge? >> shoe
+X: Give a word with the diphthong /ɔɪ/. >> boy
+X: How many consonant sounds are in English? >> 24
+Q: The vowel sound in "cup" is | /ʌ/ | /ɒ/ | /uː/ | /ə/
+@W 27
+C: Stress in compound words: compound nouns usually stress the first part (BLACKboard, CLASSroom, GREENhouse). Compound adjectives and many phrasal verbs stress the second part (bad-TEMpered, give UP). Stress can change meaning: a GREENhouse (building) vs a green HOUSE (house painted green).
+E: WHITE House (president's home) vs white HOUSE (any house painted white).
+M: Compound nouns: stress first part.
+M: Compound adjectives: often second.
+M: Stress can change meaning.
+X: Mark the stress: classroom. >> CLASSroom
+X: Mark the stress: bad-tempered. >> bad-TEMpered
+X: What is the difference between a BLACKbird and a black BIRD? >> A species of bird vs any bird that is black
+Q: In "football", the stress is on | the first part | the second part | both equally | neither
+@W 28
+C: Rhymes and sounds questions ask which word rhymes with or has the same vowel/consonant sound as a given word. Say the words silently by sound, not spelling: "though" rhymes with "go", not "tough". Watch silent letters (knife, honest) and different spellings of one sound.
+E: "Weight" rhymes with "late"; "height" rhymes with "bite".
+M: Judge by sound, not spelling.
+M: Watch silent letters.
+M: Same spelling can have different sounds.
+X: Which word rhymes with "though": through, go, tough? >> go
+X: Which has a silent letter: knife, kite, nine? >> knife
+X: Which rhymes with "height": weight, bite, eight? >> bite
+Q: "Blood" has the same vowel sound as | cup | food | good | road
+@W 29
+C: Interview skills: prepare by learning about the organisation and likely questions; dress neatly; greet politely; listen carefully; answer clearly with examples; ask a sensible question at the end; thank the panel. Body language: eye contact, sit upright, no fidgeting.
+E: "Tell us about yourself": name, school, strengths, interests related to the role.
+M: Prepare and research.
+M: Answer clearly with examples.
+M: Good body language and politeness.
+X: Give two ways to prepare for an interview. >> Research the organisation and practise answers
+X: Give one sign of good body language. >> Eye contact / upright posture
+X: What should you do at the end of an interview? >> Thank the panel / ask a question
+Q: Good eye contact in an interview shows | confidence | rudeness | fear | boredom
+@W 30
+C: A presentation has an introduction (topic, purpose, outline), a body with clear points and examples, and a conclusion summarising key points. Know your audience, use visual aids, speak clearly at a steady pace, and invite questions.
+E: "Today I will talk about three ways to save water: …"
+M: Intro – body – conclusion.
+M: Know your audience.
+M: Clear voice; visual aids.
+X: What should a presentation's introduction include? >> Topic, purpose and outline
+X: Give one example of a visual aid. >> Chart / slides / poster
+X: Why consider your audience? >> To choose suitable language and content
+Q: Ending with a summary helps the audience | remember key points | forget | sleep | leave early
+@W 31
+C: Paper 1 practice: multiple-choice on lexis, structure, error identification, sentence completion and sounds. Work steadily, do easy items first, eliminate options, and never leave blanks if there is no penalty for guessing.
+E: 50 items in 60 minutes – about one minute each.
+M: Easy items first.
+M: Eliminate wrong options.
+M: Answer every item.
+X: About how long per item in a 50-item, 60-minute paper? >> About one minute
+X: What should you do with a hard item? >> Mark it and return later
+X: Correct: "The news are good." >> The news is good
+Q: "Mathematics ___ my favourite subject." | is | are | were | be
+@W 32
+C: Paper 2 practice: comprehension and summary under timed conditions. Read instructions, manage time per section, answer in your own words, keep to word limits and proofread.
+E: Plan: comprehension 40 min, summary 30 min, checking 5 min.
+M: Timed practice.
+M: Own words.
+M: Proofread.
+X: Why practise under timed conditions? >> To build speed and manage time
+X: What should you do in the last minutes? >> Check answers
+X: Give one common error in comprehension answers. >> Copying / not answering the question
+Q: Lifting whole sentences in summary leads to | loss of marks | extra marks | no effect | bonus
+@W 33
+C: Composition practice: choose a topic you understand, plan for 5 minutes (outline paragraphs), write about 450 words within the time, and leave time to check. Keep to the type: narrative, descriptive, argumentative or letter.
+E: Plan: Intro (hook) – 3 body paragraphs – conclusion.
+M: Choose wisely.
+M: Plan first.
+M: Keep to the type.
+X: Why choose a topic you understand well? >> To write relevant, well-developed ideas
+X: How many minutes should planning take? >> About 5
+X: Name the four main composition types. >> Narrative, descriptive, argumentative, letter
+Q: A composition that tells a story is | narrative | argumentative | expository | formal letter
+@W 34
+C: Error analysis: list the mistakes you make often (agreement, tenses, spelling, punctuation, prepositions), find their rules, practise corrections and set targets to avoid them. Keep a personal error log.
+E: Error log: "I write 'informations' – rule: information is uncountable."
+M: Keep an error log.
+M: Learn the rule behind each error.
+M: Practise corrections.
+X: Correct: "He gave me many advices." >> He gave me a lot of advice
+X: Correct: "I am going to the market since morning." >> I have been at the market since morning / I went to the market in the morning
+X: What is an error log? >> A record of your frequent mistakes and corrections
+Q: Which noun is uncountable? | information | book | chair | pen
+@W 35
+C: Year review and GCE plan: identify weak papers or skills, set specific targets, make a weekly study timetable for Form 5, read widely (newspapers, novels) and practise past papers regularly.
+E: Target: one summary and one composition each week.
+M: Set specific targets.
+M: Weekly timetable.
+M: Practise past papers.
+X: Give one specific English target for Form 5. >> One summary and one composition per week
+X: Why read widely? >> To improve vocabulary and expression
+X: Correct: "Me and him went." >> He and I went
+Q: The best GCE preparation is | regular practice with past papers | last-minute cramming | ignoring weak areas | memorising essays
