@@ -1,0 +1,331 @@
+# Form 4 Chemistry
+@W 1
+C: Periodic trends: across a period atomic radius decreases (more protons pull electrons closer) and metals give way to non-metals. Down Group 1, reactivity increases (outer electron further from nucleus, lost more easily). Down Group 7, reactivity decreases (harder to gain an electron). Noble gases are unreactive (full outer shells).
+E: Potassium reacts more violently with water than sodium; chlorine displaces bromine from bromides.
+M: Across a period: radius decreases.
+M: Group 1 reactivity increases down.
+M: Group 7 reactivity decreases down.
+X: Which is more reactive: lithium or potassium? >> Potassium
+X: Which is more reactive: chlorine or iodine? >> Chlorine
+X: Why are noble gases unreactive? >> Full outer electron shells
+Q: Down Group 1, reactivity | increases | decreases | stays the same | disappears
+@W 2
+C: Transition metals (e.g. iron, copper, nickel, chromium) lie between Groups 2 and 3. Properties: high melting points and densities, form coloured compounds, have variable oxidation states (Fe²⁺, Fe³⁺), and act as catalysts (iron in the Haber process, nickel in hydrogenation).
+E: Copper(II) sulphate is blue; iron(III) compounds are orange-brown.
+M: Coloured compounds.
+M: Variable oxidation states.
+M: Good catalysts.
+X: Give two properties of transition metals. >> Coloured compounds and catalytic activity
+X: Name the catalyst in the Haber process. >> Iron
+X: Give two ions formed by iron. >> Fe²⁺ and Fe³⁺
+Q: Transition metal compounds are often | coloured | white only | gases | non-conductors
+@W 3
+C: Giant structures have many atoms or ions held by strong bonds throughout. Giant ionic (NaCl): high melting point, conduct when molten or dissolved. Giant covalent (diamond, graphite, silicon dioxide): very high melting points, insoluble, usually non-conductors (graphite conducts). Giant metallic: lattice of positive ions in a sea of delocalised electrons – conduct electricity.
+E: Sand (SiO2) has a giant covalent structure, so it melts at about 1 700 °C.
+M: Giant ionic: conduct when molten/aqueous.
+M: Giant covalent: very high m.p.
+M: Metallic: delocalised electrons conduct.
+X: Why does molten NaCl conduct? >> Ions are free to move
+X: Why does diamond have a high melting point? >> Many strong covalent bonds must break
+X: Why do metals conduct electricity? >> Delocalised electrons move
+Q: Silicon dioxide has a | giant covalent structure | simple molecular structure | metallic structure | ionic structure
+@W 4
+C: Simple molecular substances (H2O, CO2, I2, CH4) have strong covalent bonds within molecules but weak intermolecular forces between them. So they have low melting and boiling points, are often gases or liquids (volatile), and do not conduct electricity.
+E: Methane boils at −162 °C because little energy breaks the weak forces between molecules.
+M: Strong bonds within, weak forces between.
+M: Low melting/boiling points.
+M: Non-conductors.
+X: Why does water boil at a low temperature compared to salt? >> Weak intermolecular forces vs strong ionic bonds
+X: Do simple molecular substances conduct? >> No
+X: Give an example of a simple molecular solid. >> Iodine / sugar
+Q: When water boils, the bonds broken are | intermolecular forces | covalent O–H bonds | ionic bonds | metallic bonds
+@W 5
+C: Molecular shapes depend on electron pairs around the central atom repelling as far apart as possible (VSEPR). 2 pairs: linear (180°, CO2, BeCl2); 3: trigonal planar (120°, BF3); 4: tetrahedral (109.5°, CH4). Lone pairs repel more: NH3 is pyramidal (107°), H2O bent (104.5°).
+E: CH4 has 4 bonding pairs → tetrahedral, 109.5°.
+M: Electron pairs repel.
+M: 4 pairs: tetrahedral 109.5°.
+M: Lone pairs reduce angles.
+X: State the shape of CO2. >> Linear
+X: Give the bond angle in methane. >> 109.5°
+X: Why is the angle in water less than 109.5°? >> Lone pairs repel more strongly
+Q: BF3 is | trigonal planar | tetrahedral | linear | bent
+@W 6
+C: Allotropes are different structural forms of the same element in the same state. Carbon: diamond (each C bonded to 4 others; hard; non-conductor; used in cutting tools and jewellery), graphite (layers of hexagons, each C bonded to 3, free electrons; soft, slippery, conducts; used in pencils, lubricants, electrodes), and fullerenes. Sulphur also has allotropes (rhombic, monoclinic).
+E: Graphite electrodes are used in electrolysis because graphite conducts and is inert.
+M: Allotropes: same element, different structures.
+M: Diamond: hard, non-conductor.
+M: Graphite: layers, conducts, lubricant.
+X: Define allotropy. >> Existence of an element in different structural forms in the same state
+X: Why does graphite conduct electricity? >> Each carbon has one free (delocalised) electron
+X: Give one use of diamond. >> Cutting tools / jewellery
+Q: Graphite is used in pencils because its layers | slide over each other | are very hard | are magnetic | dissolve
+@W 7
+C: Metals are shiny, malleable, ductile, good conductors of heat and electricity, and usually have high melting points. Chemically they form positive ions and basic oxides. The reactivity series (K, Na, Ca, Mg, Al, Zn, Fe, Pb, (H), Cu, Ag, Au) predicts reactions with water, acids and displacement.
+E: Zinc displaces copper from copper(II) sulphate solution: Zn + CuSO4 → ZnSO4 + Cu.
+M: Malleable, ductile, conductors.
+M: Reactivity series predicts reactions.
+M: More reactive displaces less reactive.
+X: Will iron displace copper from copper sulphate? >> Yes
+X: Will copper react with dilute hydrochloric acid? >> No – copper is below hydrogen
+X: Give two physical properties of metals. >> Malleable and good conductors
+Q: The most reactive metal listed is | potassium | zinc | iron | copper
+@W 8
+C: Iron is extracted from haematite (Fe2O3) in the blast furnace using coke and limestone. Coke burns to CO2, which forms carbon monoxide; CO reduces iron(III) oxide: Fe2O3 + 3CO → 2Fe + 3CO2. Limestone decomposes to CaO, which removes silica impurities as slag (CaSiO3). Molten iron and slag are tapped off.
+E: Hot air blown in keeps the coke burning at about 1 500 °C.
+M: Ore: haematite Fe2O3.
+M: CO reduces the ore.
+M: Limestone removes impurities as slag.
+X: Name the ore of iron. >> Haematite
+X: Write the equation for reduction of Fe2O3 by CO. >> Fe2O3 + 3CO → 2Fe + 3CO2
+X: What is the role of limestone? >> Removes silica as slag
+Q: The reducing agent in the blast furnace is | carbon monoxide | oxygen | limestone | slag
+@W 9
+C: Aluminium is too reactive to be reduced by carbon, so it is extracted by electrolysis of purified bauxite (alumina, Al2O3) dissolved in molten cryolite (lowers melting point). Al³⁺ is reduced at the carbon cathode; oxygen forms at the carbon anodes, which burn away. It needs much electricity – ALUCAM at Edéa uses hydroelectric power.
+E: Cathode: Al³⁺ + 3e⁻ → Al. Anode: 2O²⁻ → O2 + 4e⁻.
+M: Ore: bauxite (Al2O3).
+M: Electrolysis with cryolite.
+M: ALUCAM at Edéa uses HEP.
+X: Why is cryolite used? >> To lower the melting point of alumina
+X: Why are anodes replaced regularly? >> They burn in oxygen to form CO2
+X: Why is ALUCAM located at Edéa? >> Cheap hydroelectric power
+Q: Aluminium is extracted by | electrolysis | heating with carbon | filtration | distillation
+@W 10
+C: Alloys are mixtures of a metal with other elements. Different-sized atoms disrupt layers, making alloys harder and stronger than pure metals. Examples: steel (iron + carbon) for construction, stainless steel (iron + chromium + nickel) for cutlery, brass (copper + zinc) for fittings, bronze (copper + tin), solder (tin + lead).
+E: Stainless steel resists rust, so it is used for kitchen sinks.
+M: Alloy: metal mixture.
+M: Harder because layers can't slide.
+M: Steel, brass, bronze.
+X: What is brass made of? >> Copper and zinc
+X: Why are alloys harder than pure metals? >> Different-sized atoms stop layers sliding
+X: Give one use of stainless steel. >> Cutlery / sinks / surgical tools
+Q: Steel is iron mixed mainly with | carbon | copper | tin | zinc
+@W 11
+C: Rusting is the corrosion of iron needing both water and oxygen; it forms hydrated iron(III) oxide. Salt water and acids speed it up. Prevention: barriers (paint, oil, grease, plastic coating), galvanising (zinc coating), sacrificial protection (attach a more reactive metal like magnesium or zinc), and alloying (stainless steel).
+E: Zinc on galvanised roofing sheets corrodes first, protecting the iron even if scratched.
+M: Rusting needs water and oxygen.
+M: Barrier methods: paint, oil.
+M: Sacrificial: more reactive metal corrodes.
+X: Name the two conditions needed for rusting. >> Water and oxygen
+X: What is galvanising? >> Coating iron with zinc
+X: Why does magnesium protect a ship's hull? >> It is more reactive and corrodes instead
+Q: Galvanising coats iron with | zinc | tin | copper | lead
+@W 13
+C: Ammonia is made by the Haber process: N2 + 3H2 ⇌ 2NH3 at about 450 °C, 200 atm, with an iron catalyst; unreacted gases are recycled. Ammonia is alkaline, very soluble, and turns damp red litmus blue. It is used to make fertilisers and nitric acid.
+E: Nitrogen comes from the air; hydrogen from natural gas.
+M: N2 + 3H2 ⇌ 2NH3.
+M: 450 °C, 200 atm, iron catalyst.
+M: Used for fertilisers.
+X: Name the catalyst in the Haber process. >> Iron
+X: Give the source of nitrogen. >> The air
+X: Give a test for ammonia. >> Turns damp red litmus blue
+Q: The Haber process makes | ammonia | sulphuric acid | chlorine | ethanol
+@W 14
+C: Sulphuric acid is made by the Contact process: sulphur burns to SO2; 2SO2 + O2 ⇌ 2SO3 at about 450 °C, 1–2 atm with vanadium(V) oxide catalyst; SO3 is absorbed in concentrated H2SO4 to make oleum, which is diluted. Uses: fertilisers, detergents, car batteries, paints. Concentrated H2SO4 is a dehydrating agent.
+E: Concentrated sulphuric acid turns sugar into black carbon by removing water.
+M: SO2 + O2 → SO3 (V2O5 catalyst).
+M: SO3 absorbed into conc. acid (oleum).
+M: Dehydrating agent.
+X: Name the catalyst in the Contact process. >> Vanadium(V) oxide
+X: Why is SO3 not dissolved directly in water? >> It forms a dangerous acid mist
+X: Give two uses of sulphuric acid. >> Fertilisers and car batteries
+Q: The Contact process catalyst is | vanadium(V) oxide | iron | nickel | platinum only
+@W 15
+C: Chlorine is a green-yellow poisonous gas made by electrolysis of brine. It bleaches damp litmus (turns red then white). Uses: water treatment (kills bacteria), bleach (sodium hypochlorite), PVC plastics, disinfectants, HCl manufacture.
+E: Chlorine added to tap water at treatment plants prevents cholera.
+M: Green-yellow, poisonous.
+M: Bleaches damp litmus.
+M: Used for water treatment and bleach.
+X: Give the test for chlorine. >> Bleaches damp blue litmus (red then white)
+X: Give one use of chlorine. >> Water treatment / bleach / PVC
+X: How is chlorine produced industrially? >> Electrolysis of brine
+Q: Chlorine is added to water to | kill bacteria | add colour | make it sweet | remove salt
+@W 16
+C: Carbon forms CO2 (complete combustion) and CO (incomplete combustion, limited oxygen). CO is colourless, odourless and poisonous – it binds haemoglobin. CO2 turns limewater milky, is used in fire extinguishers and fizzy drinks. Limestone (CaCO3) decomposes on heating: CaCO3 → CaO + CO2; used for cement, lime and in the blast furnace.
+E: Burning charcoal in a closed room can kill by carbon monoxide poisoning.
+M: Complete: CO2; incomplete: CO.
+M: CO poisonous – binds haemoglobin.
+M: CaCO3 → CaO + CO2 on heating.
+X: Why is carbon monoxide dangerous? >> It binds to haemoglobin and stops oxygen transport
+X: Give the test for CO2. >> Turns limewater milky
+X: Write the equation for heating limestone. >> CaCO3 → CaO + CO2
+Q: Limewater turns milky with | carbon dioxide | oxygen | hydrogen | nitrogen
+@W 17
+C: Plants need nitrogen (N, leaf growth), phosphorus (P, roots) and potassium (K, flowers and fruits). Fertilisers supply these: ammonium nitrate, urea, ammonium sulphate, NPK compounds. Percentage of nitrogen = (mass of N ÷ Mr) × 100. Overuse causes eutrophication.
+E: NH4NO3: Mr = 80; mass N = 28; %N = 35%.
+M: N: leaves; P: roots; K: fruits.
+M: %N = mass N ÷ Mr × 100.
+M: Overuse → eutrophication.
+X: Calculate %N in urea CO(NH2)2 (Mr = 60). >> 46.7%
+X: Which nutrient helps root growth? >> Phosphorus
+X: Give one environmental problem of fertiliser overuse. >> Eutrophication
+Q: NPK stands for nitrogen, phosphorus and | potassium | phosphate | protein | lead
+@W 18
+C: Environmental chemistry: SO2 (from burning fuels) and NOx (from car engines) dissolve in rain to form acid rain, damaging buildings, trees and lakes. CO2 and methane are greenhouse gases causing global warming. Solutions: catalytic converters, desulphurisation, renewable energy, reduced burning, tree planting.
+E: Catalytic converters change CO and NOx into CO2 and N2.
+M: SO2 and NOx → acid rain.
+M: CO2, CH4 → global warming.
+M: Catalytic converters reduce pollution.
+X: Name two gases causing acid rain. >> Sulphur dioxide and nitrogen oxides
+X: Name two greenhouse gases. >> Carbon dioxide and methane
+X: Give one effect of acid rain. >> Damages buildings / kills fish / harms trees
+Q: A catalytic converter changes NOx into | nitrogen | ozone | sulphur | carbon
+@W 19
+C: Crude oil is a mixture of hydrocarbons (compounds of hydrogen and carbon only). It is separated by fractional distillation: heated and vaporised, the vapours rise in a column and condense at different heights according to boiling point. Fractions: refinery gas, petrol, naphtha, kerosene, diesel, fuel oil, bitumen. SONARA at Limbe refines crude oil. Cracking breaks long chains into useful shorter ones.
+E: Kerosene is used as aviation fuel and in lamps.
+M: Hydrocarbons: H and C only.
+M: Fractional distillation by boiling point.
+M: Cracking: long → short chains.
+X: Define a hydrocarbon. >> A compound of hydrogen and carbon only
+X: Where is crude oil refined in Cameroon? >> SONARA, Limbe
+X: Why is cracking done? >> To make more useful short-chain fuels and alkenes
+Q: Fractions with the lowest boiling points collect | at the top | at the bottom | in the middle | outside
+@W 20
+C: Alkanes are saturated hydrocarbons (only C–C single bonds) with general formula CnH2n+2: methane CH4, ethane C2H6, propane C3H8, butane C4H10. They form a homologous series (same general formula, similar chemistry, gradual change in physical properties). They burn and undergo substitution with halogens in UV light.
+E: CH4 + Cl2 → CH3Cl + HCl (UV light).
+M: CnH2n+2; single bonds only.
+M: Homologous series.
+M: Combustion and substitution.
+X: Give the formula of propane. >> C3H8
+X: What is a homologous series? >> Family of compounds with same general formula and similar properties
+X: Write the formula of the alkane with 5 carbons. >> C5H12
+Q: The general formula of alkanes is | CnH2n+2 | CnH2n | CnH2n−2 | CnH2n+1OH
+@W 21
+C: Alkenes are unsaturated hydrocarbons with a C=C double bond; general formula CnH2n: ethene C2H4, propene C3H6. Test: they decolourise bromine water (orange → colourless). They undergo addition reactions (hydrogen, bromine, steam) and polymerisation (ethene → poly(ethene)).
+E: C2H4 + Br2 → C2H4Br2 (bromine water decolourised).
+M: CnH2n; C=C double bond.
+M: Decolourise bromine water.
+M: Addition and polymerisation.
+X: Give a test to distinguish ethane from ethene. >> Bromine water: ethene decolourises it
+X: What polymer is made from ethene? >> Poly(ethene)
+X: Write the formula of butene. >> C4H8
+Q: Alkenes decolourise | bromine water | limewater | litmus | iodine solution
+@W 22
+C: Alcohols contain the –OH group; general formula CnH2n+1OH. Ethanol C2H5OH is made by fermentation of sugars with yeast (anaerobic, ~30 °C) or by hydration of ethene with steam (phosphoric acid catalyst). Uses: drinks, solvent, fuel, antiseptic. It burns cleanly; excess drinking harms health.
+E: C6H12O6 → 2C2H5OH + 2CO2 (yeast).
+M: Functional group –OH.
+M: Fermentation or ethene + steam.
+M: Uses: fuel, solvent, drinks.
+X: Name the functional group of alcohols. >> Hydroxyl (–OH)
+X: Write the equation for fermentation of glucose. >> C6H12O6 → 2C2H5OH + 2CO2
+X: Give two uses of ethanol. >> Fuel and solvent
+Q: The formula of ethanol is | C2H5OH | CH3OH | C2H4 | CH3COOH
+@W 23
+C: Carboxylic acids contain –COOH; ethanoic acid (CH3COOH) is in vinegar. They are weak acids that react with carbonates (giving CO2), metals and bases. Alcohols react with carboxylic acids (conc. H2SO4 catalyst) to form esters and water – esters have fruity smells and are used in flavourings and perfumes.
+E: Ethanol + ethanoic acid ⇌ ethyl ethanoate + water.
+M: –COOH group; weak acids.
+M: Acid + alcohol → ester + water.
+M: Esters: fruity smells.
+X: Name the acid in vinegar. >> Ethanoic acid
+X: What is formed when ethanol reacts with ethanoic acid? >> Ethyl ethanoate (an ester) and water
+X: Give one use of esters. >> Flavourings / perfumes
+Q: Esters are known for their | fruity smell | blue colour | high acidity | metallic shine
+@W 25
+C: Tests for cations use sodium hydroxide (and ammonia) solution: Cu²⁺ – blue precipitate; Fe²⁺ – green precipitate; Fe³⁺ – red-brown precipitate; Zn²⁺ – white precipitate soluble in excess NaOH and excess NH3; Al³⁺ – white precipitate soluble in excess NaOH but not NH3; Ca²⁺ – white precipitate insoluble in excess; NH4⁺ – ammonia gas on warming.
+E: Adding NaOH to iron(III) chloride gives a red-brown precipitate.
+M: Cu²⁺ blue; Fe²⁺ green; Fe³⁺ red-brown.
+M: Zn²⁺ and Al³⁺ white, dissolve in excess NaOH.
+M: NH4⁺: ammonia on warming.
+X: What colour precipitate does Fe²⁺ give with NaOH? >> Green
+X: How do you distinguish Zn²⁺ from Al³⁺? >> Excess ammonia: Zn(OH)2 dissolves, Al(OH)3 does not
+X: Which ion gives a blue precipitate? >> Cu²⁺
+Q: A red-brown precipitate with NaOH shows | Fe³⁺ | Fe²⁺ | Cu²⁺ | Zn²⁺
+@W 26
+C: Tests for anions: carbonate (CO3²⁻) – add dilute acid, effervescence, gas turns limewater milky; sulphate (SO4²⁻) – acidify, add barium chloride/nitrate → white precipitate; chloride (Cl⁻) – acidify with nitric acid, add silver nitrate → white precipitate; nitrate – warm with NaOH and aluminium → ammonia.
+E: Sea water + nitric acid + silver nitrate → white precipitate (chloride present).
+M: Carbonate: fizz, CO2.
+M: Sulphate: white ppt with BaCl2.
+M: Chloride: white ppt with AgNO3.
+X: Give the test for a sulphate. >> Acidify, add barium chloride: white precipitate
+X: Give the test for a carbonate. >> Add acid: CO2 turns limewater milky
+X: Which reagent tests for chloride ions? >> Silver nitrate (with nitric acid)
+Q: Silver nitrate gives a white precipitate with | chloride | sulphate | carbonate | nitrate
+@W 27
+C: Gas tests: hydrogen – lighted splint gives a squeaky pop; oxygen – relights a glowing splint; carbon dioxide – limewater milky; ammonia – damp red litmus turns blue; chlorine – bleaches damp litmus; sulphur dioxide – turns acidified potassium dichromate from orange to green.
+E: Zinc + acid: the gas pops with a lighted splint → hydrogen.
+M: H2: squeaky pop.
+M: O2: relights glowing splint.
+M: CO2: limewater milky.
+X: Give the test for oxygen. >> Relights a glowing splint
+X: Give the test for ammonia. >> Turns damp red litmus blue
+X: Which gas turns acidified dichromate green? >> Sulphur dioxide
+Q: A squeaky pop with a lighted splint shows | hydrogen | oxygen | carbon dioxide | nitrogen
+@W 28
+C: Flame tests identify metal ions: dip a clean nichrome or platinum wire (cleaned with conc. HCl) in the sample and hold in a blue flame. Colours: lithium – red; sodium – yellow/orange; potassium – lilac; calcium – brick red; copper – blue-green.
+E: Table salt gives a persistent yellow flame (sodium).
+M: Li red; Na yellow.
+M: K lilac; Ca brick red.
+M: Cu blue-green.
+X: What colour flame does potassium give? >> Lilac
+X: Which ion gives a brick-red flame? >> Calcium
+X: Why clean the wire with acid first? >> To remove contamination from earlier samples
+Q: A yellow flame indicates | sodium | potassium | copper | calcium
+@W 29
+C: Identifying unknowns: combine tests systematically – appearance, flame test, NaOH test for cations, acid/BaCl2/AgNO3 tests for anions, gas tests. Record test, observation and inference. Conclude with the formula of the compound.
+E: Green flame-free solution: NaOH → blue precipitate (Cu²⁺); BaCl2 → white precipitate (SO4²⁻) → CuSO4.
+M: Systematic tests.
+M: Test – observation – inference.
+M: Combine cation and anion.
+X: Unknown gives yellow flame and white ppt with AgNO3. Identify it. >> Sodium chloride
+X: Unknown gives red-brown ppt with NaOH and white ppt with BaCl2. Identify it. >> Iron(III) sulphate
+X: What is an inference? >> A conclusion drawn from an observation
+Q: Blue ppt with NaOH and white ppt with BaCl2 indicate | copper(II) sulphate | iron sulphate | sodium chloride | zinc carbonate
+@W 30
+C: Recording observations: write exactly what you see (colour change, precipitate, effervescence, gas test result) – not what you conclude. Inferences go in a separate column. Use correct terms: "white precipitate", "effervescence", "solution turns from blue to colourless".
+E: Observation: "Effervescence; gas turned limewater milky." Inference: "CO2 given off; carbonate present."
+M: Observation = what you see.
+M: Inference = what it means.
+M: Use precise terms.
+X: Is "carbonate present" an observation or inference? >> Inference
+X: What is effervescence? >> Fizzing/bubbles of gas
+X: Write an observation for adding NaOH to CuSO4. >> Blue precipitate formed
+Q: "A white precipitate forms" is | an observation | an inference | a hypothesis | a conclusion only
+@W 31
+C: Paper 1 practice: objective questions on all topics – structure, bonding, periodic table, metals, non-metals, organic chemistry, qualitative analysis, calculations. Use the periodic table provided, read carefully and eliminate options.
+E: Mr of CaCO3 = 40 + 12 + 48 = 100.
+M: Use the periodic table.
+M: Read carefully.
+M: Eliminate options.
+X: Find Mr of H2SO4 (H = 1, S = 32, O = 16). >> 98
+X: Which alkane has formula C2H6? >> Ethane
+X: Name the ore of aluminium. >> Bauxite
+Q: The number of moles in 50 g of CaCO3 (Mr 100) is | 0.5 | 2 | 50 | 5
+@W 32
+C: Paper 2 practice: structured questions with equations and calculations (moles, masses, gas volumes, concentrations). Show working, include units and balanced equations with state symbols.
+E: Mass of CO2 from 10 g CaCO3: moles = 0.1 → 0.1 × 44 = 4.4 g.
+M: Show all working.
+M: Balanced equations with state symbols.
+M: Units in answers.
+X: How many moles in 4 g of NaOH (Mr 40)? >> 0.1
+X: Volume of 0.5 mol of gas at r.t.p. (24 dm³/mol)? >> 12 dm³
+X: Concentration of 0.2 mol in 500 cm³? >> 0.4 mol/dm³
+Q: At r.t.p., 1 mole of gas occupies | 24 dm³ | 22.4 cm³ | 1 dm³ | 100 dm³
+@W 33
+C: Practical paper: titration – rinse burette with acid and pipette with alkali, use indicator, add acid until colour change, read the bottom of the meniscus, repeat until concordant titres (within 0.10 cm³), and calculate the mean. Also qualitative analysis tests.
+E: Titres 24.50, 24.40, 24.45 → mean 24.45 cm³.
+M: Read bottom of meniscus.
+M: Concordant within 0.10 cm³.
+M: Average concordant titres.
+X: What are concordant titres? >> Titres within 0.10 cm³ of each other
+X: Why rinse the burette with the acid? >> To avoid dilution by water
+X: Name an indicator for strong acid–strong base titration. >> Phenolphthalein / methyl orange
+Q: Burette readings are taken at the | bottom of the meniscus | top of the meniscus | side of the burette | tap
+@W 34
+C: Error analysis: review errors in equations (unbalanced, wrong formulae), calculations (moles, units), and practical answers (observations vs inferences). Keep an error log and practise similar questions.
+E: Error: "NaCl2". Correction: NaCl (Na⁺ and Cl⁻ are 1:1).
+M: Check formulae and balancing.
+M: Check units.
+M: Log and redo errors.
+X: Correct the formula "MgCl". >> MgCl2
+X: Balance: H2 + O2 → H2O. >> 2H2 + O2 → 2H2O
+X: Correct: "Ammonia turns blue litmus red." >> Ammonia turns red litmus blue
+Q: The correct formula of aluminium oxide is | Al2O3 | AlO | Al3O2 | AlO2
+@W 35
+C: Year review and GCE plan: list strong and weak areas, set targets, memorise test results and industrial processes, practise calculations weekly and do past papers.
+E: Make a chart of all ion, gas and flame tests.
+M: Chart of tests.
+M: Weekly calculations.
+M: Past papers.
+X: Give one Chemistry target for Form 5. >> Any specific target
+X: Name the process for making ammonia. >> Haber process
+X: Give the colour of Cu²⁺ precipitate with NaOH. >> Blue
+Q: Regular practice of mole calculations | improves accuracy | is unnecessary | lowers marks | wastes time

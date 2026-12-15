@@ -1,0 +1,331 @@
+# Form 4 Biology
+@W 1
+C: DNA (deoxyribonucleic acid) is a double helix made of nucleotides; each has a sugar, a phosphate and one of four bases: A, T, C, G. Bases pair A–T and C–G. A gene is a section of DNA that codes for a protein. DNA is coiled into chromosomes in the nucleus; humans have 46 (23 pairs).
+E: If one strand reads ATCG, the complementary strand reads TAGC.
+M: DNA: double helix; A–T, C–G.
+M: Gene: DNA section coding for a protein.
+M: Humans: 46 chromosomes (23 pairs).
+X: Give the complementary strand to AAGCT. >> TTCGA
+X: What is a gene? >> A section of DNA coding for a protein
+X: How many chromosomes are in a human body cell? >> 46
+Q: In DNA, adenine pairs with | thymine | cytosine | guanine | uracil
+@W 2
+C: Meiosis is cell division that produces gametes (sex cells) with half the chromosome number (haploid, n). One diploid (2n) cell divides twice to give four genetically different haploid cells. It happens in testes and ovaries. Variation comes from crossing over and independent assortment. Fertilisation restores the diploid number.
+E: Human sperm and eggs each carry 23 chromosomes; the zygote has 46.
+M: Meiosis: 4 haploid, different cells.
+M: Occurs in sex organs.
+M: Mitosis: 2 identical diploid cells.
+X: How many chromosomes in a human gamete? >> 23
+X: Give two differences between mitosis and meiosis. >> Meiosis gives 4 cells, mitosis 2; meiosis cells haploid and varied
+X: Where does meiosis occur in humans? >> Testes and ovaries
+Q: Meiosis produces cells that are | haploid | diploid | identical | triploid
+@W 3
+C: Alleles are different forms of a gene. A dominant allele (T) shows whenever present; a recessive allele (t) shows only when homozygous (tt). Genotype is the allele combination; phenotype is the observable trait. Homozygous: TT or tt; heterozygous: Tt. Use a Punnett square to predict offspring.
+E: Tt × Tt → TT, Tt, Tt, tt: ratio 3 tall : 1 short.
+M: Dominant shows; recessive needs two copies.
+M: Genotype vs phenotype.
+M: Tt × Tt → 3:1.
+X: What ratio results from Tt × tt? >> 1 tall : 1 short
+X: Define phenotype. >> The observable characteristic
+X: What genotype is a short (recessive) plant? >> tt
+Q: A heterozygous genotype is | Tt | TT | tt | T
+@W 4
+C: Sex is determined by sex chromosomes: females XX, males XY. Sperm carry X or Y, so the father's sperm decides the sex, with 50% chance each. Sex-linked genes are on the X chromosome (e.g. colour blindness, haemophilia); males need only one recessive allele to be affected; heterozygous females are carriers.
+E: Carrier mother (XᴴXʰ) × normal father (XᴴY): half of sons may have haemophilia.
+M: XX female; XY male.
+M: Father determines sex.
+M: Sex-linked traits more common in males.
+X: What are the sex chromosomes of a male? >> XY
+X: What is the chance of a baby being a boy? >> 50%
+X: Why are more males colour-blind? >> They have only one X chromosome
+Q: A woman with one recessive sex-linked allele is a | carrier | sufferer | male | homozygote
+@W 5
+C: Codominance: both alleles show in the heterozygote. ABO blood groups have three alleles: Iᴬ and Iᴮ are codominant, i is recessive; groups A (IᴬIᴬ/Iᴬi), B, AB (IᴬIᴮ), O (ii). Sickle cell anaemia: HbS HbS sufferers; HbA HbS have sickle cell trait, mild and resistant to malaria – common in malaria areas like Cameroon.
+E: AB parent × O parent → children A or B only.
+M: Codominance: both alleles show.
+M: Blood group O = ii.
+M: Sickle cell trait protects against malaria.
+X: What genotype gives blood group AB? >> IᴬIᴮ
+X: Why is sickle cell trait common in malaria areas? >> Carriers resist malaria
+X: Can two group O parents have a group A child? >> No
+Q: Blood group O has genotype | ii | IᴬIᴮ | Iᴬi | IᴮIᴮ
+@W 6
+C: Variation is differences between individuals. Continuous variation shows a range (height, mass) – graph is a bell curve; caused by many genes and environment. Discontinuous variation has distinct groups (blood group, tongue rolling) – bar chart; mostly genetic. Mutations are random changes in DNA, the source of new variation; radiation and chemicals increase them.
+E: Heights in a class vary continuously; blood groups vary discontinuously.
+M: Continuous: range, many genes + environment.
+M: Discontinuous: distinct categories.
+M: Mutation: change in DNA.
+X: Classify blood group variation. >> Discontinuous
+X: Give one cause of mutation. >> Radiation / certain chemicals
+X: Which graph shows continuous variation? >> Histogram / bell curve
+Q: Height is an example of | continuous variation | discontinuous variation | mutation | codominance
+@W 7
+C: Natural selection (Darwin): individuals vary; more offspring are produced than can survive; there is competition; those best adapted survive and reproduce, passing on favourable alleles; over many generations the population changes (evolution).
+E: Mosquitoes resistant to insecticide survive spraying and breed, so resistance spreads.
+M: Variation → competition → survival of the fittest.
+M: Adapted individuals reproduce more.
+M: Over time: evolution.
+X: Who proposed natural selection? >> Charles Darwin
+X: Explain why antibiotic resistance spreads. >> Resistant bacteria survive and reproduce
+X: What is an adaptation? >> A feature that helps survival in an environment
+Q: Natural selection favours individuals that are | best adapted | largest only | oldest | weakest
+@W 8
+C: Evidence for evolution: fossils show changes over time and extinct forms; comparative anatomy – homologous structures (e.g. pentadactyl limb) show common ancestry; embryology; molecular evidence – similar DNA in related species; observed evolution (resistance).
+E: The forelimbs of humans, bats and whales share the same bone pattern.
+M: Fossils.
+M: Homologous structures.
+M: DNA similarities.
+X: What are fossils? >> Preserved remains or traces of ancient organisms
+X: What are homologous structures? >> Similar structures from a common ancestor with different functions
+X: Give one molecular evidence for evolution. >> Similar DNA sequences in related species
+Q: The pentadactyl limb is evidence from | comparative anatomy | fossils only | weather | farming
+@W 9
+C: Selective breeding (artificial selection) is choosing parents with desired traits and breeding them over many generations. Examples: high-yield maize, disease-resistant cassava, cattle for more milk or meat, fast-growing chickens. Disadvantages: reduced genetic variety, inbreeding problems.
+E: IRAD in Cameroon develops improved cassava and maize varieties.
+M: Humans choose the parents.
+M: Many generations needed.
+M: Reduces genetic variety.
+X: Define selective breeding. >> Choosing parents with desired traits to breed
+X: Give one example of selective breeding in agriculture. >> High-yield maize / dairy cattle
+X: Give one disadvantage of selective breeding. >> Loss of variety / inbreeding defects
+Q: Selective breeding is also called | artificial selection | natural selection | mutation | cloning
+@W 10
+C: Genetic engineering transfers a gene from one organism to another. Example: the human insulin gene is cut with enzymes and inserted into bacterial plasmids; the bacteria then produce insulin for diabetics. GM crops may resist pests or drought. Concerns: safety, effects on wild plants, ethics, cost to farmers.
+E: Bt crops contain a bacterial gene that makes them resistant to insect pests.
+M: Gene moved between organisms.
+M: Bacteria make human insulin.
+M: GMOs: benefits and concerns.
+X: What is a GMO? >> A genetically modified organism
+X: Name one product made by genetically engineered bacteria. >> Insulin
+X: Give one concern about GM crops. >> Safety / spread of genes / farmer dependency
+Q: Human insulin can be made by | genetically engineered bacteria | yeast fermentation of beer | plants only | viruses
+@W 11
+C: Biotechnology uses living organisms to make products. Yeast ferments sugar to ethanol and carbon dioxide (anaerobic respiration): used in brewing and bread-making (CO2 makes dough rise). Bacteria make yoghurt (lactic acid) and cheese. Local examples: palm wine, corn beer (sha'a), fermented cassava (garri, bobolo).
+E: Glucose → ethanol + carbon dioxide (yeast, no oxygen).
+M: Yeast: ethanol + CO2.
+M: Bacteria: yoghurt, cheese.
+M: Fermentation is anaerobic.
+X: Why does bread dough rise? >> Yeast produces carbon dioxide
+X: Which microorganism is used to make yoghurt? >> Bacteria (lactic acid bacteria)
+X: Name a local fermented food. >> Garri / bobolo / palm wine
+Q: Yeast fermentation produces ethanol and | carbon dioxide | oxygen | lactic acid | water only
+@W 13
+C: Male reproductive system: testes (make sperm and testosterone) in the scrotum, sperm ducts, prostate and seminal vesicles (fluid), urethra, penis. Female: ovaries (eggs, oestrogen, progesterone), oviducts (fertilisation site), uterus (where the embryo develops), cervix, vagina.
+E: Fertilisation normally takes place in the oviduct.
+M: Testes: sperm + testosterone.
+M: Ovaries: eggs + oestrogen.
+M: Uterus: embryo develops.
+X: Where are sperm produced? >> Testes
+X: Where does fertilisation take place? >> Oviduct
+X: Name the organ where a fetus develops. >> Uterus
+Q: Eggs are produced in the | ovaries | uterus | cervix | vagina
+@W 14
+C: The menstrual cycle lasts about 28 days. Days 1–5: menstruation (uterus lining shed). Oestrogen rebuilds the lining; FSH and LH from the pituitary cause an egg to mature and be released (ovulation, about day 14). Progesterone maintains the lining; if no fertilisation, progesterone falls and menstruation begins again.
+E: Ovulation around day 14 of a 28-day cycle.
+M: Menstruation: days 1–5.
+M: Ovulation: about day 14.
+M: Hormones: FSH, LH, oestrogen, progesterone.
+X: What happens during menstruation? >> The uterus lining breaks down and is shed
+X: What is ovulation? >> Release of an egg from the ovary
+X: Which hormone maintains the uterus lining? >> Progesterone
+Q: Ovulation in a 28-day cycle occurs about day | 14 | 1 | 28 | 5
+@W 15
+C: At fertilisation a sperm nucleus fuses with an egg nucleus to form a zygote, which divides by mitosis into an embryo and implants in the uterus lining. The placenta allows exchange: oxygen and nutrients pass to the fetus; carbon dioxide and urea pass to the mother. The umbilical cord connects fetus and placenta; amniotic fluid protects the fetus. Pregnancy lasts about 9 months (40 weeks).
+E: Alcohol, nicotine and some viruses can cross the placenta and harm the baby.
+M: Zygote → embryo → fetus.
+M: Placenta: exchange of materials.
+M: Amniotic fluid protects.
+X: What is a zygote? >> A fertilised egg
+X: Give two substances passing from mother to fetus. >> Oxygen and glucose (nutrients)
+X: What is the role of amniotic fluid? >> Protects the fetus from shock
+Q: The organ for exchange between mother and fetus is the | placenta | ovary | cervix | oviduct
+@W 16
+C: Antenatal care: regular clinic visits, balanced diet with iron and folic acid, avoiding alcohol and smoking, malaria prevention (treated nets) and HIV testing. At birth, uterine muscles contract, the cervix widens, the baby is pushed out, then the placenta (afterbirth). Breastfeeding provides nutrients and antibodies; exclusive breastfeeding for 6 months is recommended.
+E: Breast milk contains antibodies that protect the baby from infection.
+M: Antenatal clinic visits.
+M: Avoid alcohol, smoking; sleep under nets.
+M: Exclusive breastfeeding: 6 months.
+X: Give two antenatal care practices. >> Clinic visits and iron supplements (also nets, no alcohol)
+X: Give one advantage of breastfeeding. >> Antibodies / correct nutrients / bonding
+X: What is the afterbirth? >> The placenta expelled after the baby
+Q: Exclusive breastfeeding is recommended for | 6 months | 1 month | 2 years | 1 week
+@W 17
+C: Family planning lets couples decide the number and spacing of children, improving health of mothers and children and family welfare. Methods include natural methods, barrier methods (condoms, which also protect against STIs) and hormonal methods prescribed by health workers. For young people, abstinence is the safest choice; responsible decisions and accurate information from health workers matter.
+E: Spacing births by at least two years improves mother and child health.
+M: Planning number and spacing of children.
+M: Condoms also prevent STIs.
+M: Abstinence: safest for youth.
+X: Give one benefit of family planning. >> Better maternal health / adequate care for children
+X: Which method also protects against STIs? >> Condom
+X: What is abstinence? >> Choosing not to have sexual intercourse
+Q: The only method that prevents both pregnancy and STIs completely is | abstinence | the pill | rhythm method | injection
+@W 18
+C: STIs are infections spread through sexual contact: gonorrhoea and syphilis (bacteria, treatable with antibiotics), HIV and herpes (viruses). HIV attacks white blood cells (CD4), weakening immunity and leading to AIDS. HIV spreads by unprotected sex, infected blood, shared sharp objects and mother-to-child. Prevention: abstinence, faithfulness, condoms, testing; ARVs control HIV.
+E: ARV treatment lets people with HIV live long, healthy lives and reduces transmission.
+M: HIV attacks immune cells.
+M: Spread: sex, blood, mother-to-child.
+M: ABC: abstain, be faithful, condom.
+X: Name a bacterial STI. >> Gonorrhoea / syphilis
+X: Give two ways HIV spreads. >> Unprotected sex and infected blood
+X: What do ARVs do? >> Control HIV and slow its progress
+Q: HIV weakens the body's | immune system | digestive system | skeleton | muscles
+@W 19
+C: Energy flows through ecosystems from the sun to producers then consumers. At each trophic level about 90% of energy is lost (respiration, heat, waste, uneaten parts); only about 10% passes on. Pyramids of numbers, biomass and energy show this; food chains are therefore short.
+E: 10 000 kJ in grass → about 1 000 kJ in grasshoppers → about 100 kJ in birds.
+M: Energy source: sun.
+M: ~10% passes to next level.
+M: Lost as heat and waste.
+X: If producers have 5 000 kJ, about how much reaches primary consumers? >> 500 kJ
+X: Give two ways energy is lost between trophic levels. >> Respiration (heat) and waste
+X: Why are food chains short? >> Energy runs out after a few levels
+Q: The first trophic level is made of | producers | herbivores | carnivores | decomposers
+@W 20
+C: Nitrogen cycle: nitrogen-fixing bacteria (in legume root nodules and soil) and lightning convert N2 to nitrates/ammonium; plants absorb nitrates to make proteins; animals eat plants; decomposers turn dead matter and waste into ammonium (putrefaction); nitrifying bacteria convert ammonium → nitrite → nitrate; denitrifying bacteria return nitrogen gas to the air (waterlogged soils).
+E: Planting beans improves soil because of nitrogen-fixing bacteria in root nodules.
+M: Fixation: N2 → nitrogen compounds.
+M: Nitrification: ammonium → nitrate.
+M: Denitrification: nitrate → N2.
+X: Where do nitrogen-fixing bacteria live? >> Root nodules of legumes (and soil)
+X: What do nitrifying bacteria produce? >> Nitrates
+X: Why are legumes good for crop rotation? >> They add nitrogen to the soil
+Q: Converting nitrates back to nitrogen gas is | denitrification | nitrification | fixation | decay
+@W 21
+C: Water cycle: water evaporates from seas, lakes and soil and transpires from plants; vapour rises, cools and condenses into clouds; precipitation (rain) falls; water runs off into rivers or infiltrates the soil as groundwater, and returns to the sea. Forests increase transpiration and rainfall.
+E: Deforestation reduces transpiration and can reduce local rainfall.
+M: Evaporation and transpiration.
+M: Condensation forms clouds.
+M: Precipitation, run-off, infiltration.
+X: What is transpiration? >> Loss of water vapour from plant leaves
+X: What process forms clouds? >> Condensation
+X: How does deforestation affect the water cycle? >> Less transpiration, less rainfall, more run-off
+Q: Rain falling is | precipitation | evaporation | condensation | transpiration
+@W 22
+C: Pollution harms living things. Water: sewage and fertiliser run-off cause eutrophication (algae bloom, decomposers use up oxygen, fish die). Air: sulphur dioxide and nitrogen oxides cause acid rain; carbon monoxide is poisonous; CO2 and methane add to the greenhouse effect. Land: plastics, pesticides, oil spills.
+E: Fertiliser washed into a lake causes green algae and fish deaths.
+M: Eutrophication: nutrients → algae → low oxygen.
+M: SO2 and NOx → acid rain.
+M: Plastics persist in the environment.
+X: Explain eutrophication. >> Nutrients cause algal growth; decomposers use oxygen; fish die
+X: Name a gas causing acid rain. >> Sulphur dioxide (or nitrogen oxides)
+X: Give one way to reduce plastic pollution. >> Reuse/recycle / use cloth bags
+Q: Eutrophication is caused by excess | nutrients | oxygen | sunlight | fish
+@W 23
+C: Conservation protects species and habitats. Cameroon's protected areas include Korup National Park (rainforest, South West), Dja Faunal Reserve (UNESCO World Heritage), Waza (savanna, Far North), Campo Ma'an and Lobeke. Threats: poaching, logging, farming, mining. Methods: parks, laws, community forestry, ecotourism, education, seed banks.
+E: Dja Reserve protects gorillas, chimpanzees and forest elephants.
+M: Korup, Dja, Waza national parks.
+M: Threats: poaching, logging.
+M: Conservation: laws, parks, education.
+X: Name two protected areas in Cameroon. >> Korup and Dja
+X: Give two threats to wildlife. >> Poaching and deforestation
+X: Give one conservation method. >> National parks / laws / education
+Q: The Dja Faunal Reserve is a | UNESCO World Heritage site | city | mine | farm
+@W 25
+C: Planning experiments: state a hypothesis; identify independent (changed), dependent (measured) and controlled (kept constant) variables; include a control; repeat for reliability; list apparatus, method and safety.
+E: Effect of temperature on enzyme activity: independent = temperature; dependent = time for starch to disappear; controlled = enzyme volume, pH.
+M: Independent: what you change.
+M: Dependent: what you measure.
+M: Control variables kept constant.
+X: In an experiment on light and photosynthesis, what is the independent variable? >> Light intensity
+X: Why repeat experiments? >> To improve reliability
+X: What is a control experiment? >> A set-up without the factor, for comparison
+Q: The variable you measure is the | dependent variable | independent variable | controlled variable | hypothesis
+@W 26
+C: Recording data: use tables with headings and units in the header (e.g. Time / s), independent variable in the first column, consistent decimal places matching instrument precision, and repeats with mean values.
+E: Temperature / °C | Time 1 / s | Time 2 / s | Mean / s
+M: Units in column headings.
+M: Independent variable first.
+M: Consistent decimal places.
+X: Where should units appear in a table? >> In the column headings
+X: Calculate the mean of 12 s, 14 s and 13 s. >> 13 s
+X: Why use consistent decimal places? >> Shows instrument precision
+Q: In a results table the first column usually holds the | independent variable | dependent variable | conclusion | apparatus
+@W 27
+C: Graphs: independent variable on the x-axis, dependent on the y-axis; label axes with units; choose a scale using more than half the grid; plot points accurately (× or ⊙); draw a smooth curve or best-fit line; use a bar chart for categories.
+E: Plot rate of photosynthesis (y) against light intensity (x).
+M: Independent on x-axis.
+M: Label axes with units.
+M: Best-fit line or smooth curve.
+X: On which axis is the independent variable? >> x-axis
+X: When is a bar chart used? >> For categories (discontinuous data)
+X: What should a scale do? >> Use over half the grid with even intervals
+Q: A graph's axes must have | labels and units | colours only | no scale | titles only
+@W 28
+C: Biological drawings: use a sharp pencil, clear continuous lines, no shading, proportions correct, a large size, label lines ruled and not crossing, a title and magnification. Magnification = drawing size ÷ actual size.
+E: A leaf 5 cm long drawn 10 cm → magnification ×2.
+M: Pencil, clear lines, no shading.
+M: Ruled label lines.
+M: Magnification = drawing ÷ actual.
+X: A specimen 4 cm long is drawn 12 cm. Find magnification. >> ×3
+X: Should biological drawings be shaded? >> No
+X: Give two rules for label lines. >> Ruled and not crossing
+Q: Magnification equals | drawing size ÷ actual size | actual ÷ drawing | drawing × actual | drawing + actual
+@W 29
+C: Identifying specimens: use observable features and dichotomous keys (pairs of statements leading to names). Common GCE specimens: flowers, fruits, seeds, insects, bones, leaves. State features that are visible and relevant to function or classification.
+E: Key: 1a. Has six legs → insect; 1b. Has eight legs → spider.
+M: Dichotomous key: two choices each step.
+M: Use visible features.
+M: Link features to function.
+X: What is a dichotomous key? >> A key with two choices at each step
+X: Give one feature to identify an insect. >> Six legs / three body parts
+X: State a feature of a wind-pollinated flower. >> Feathery stigma / no bright petals
+Q: An organism with eight legs is | an arachnid | an insect | a bird | a fish
+@W 30
+C: Evaluating experiments: identify limitations (small sample, uncontrolled variables, measurement errors, human reaction time) and suggest specific improvements (repeat, larger sample, use a water bath, use a data logger). Judge reliability and validity of conclusions.
+E: Limitation: temperature varied; improvement: use a thermostatically controlled water bath.
+M: Identify limitations.
+M: Suggest specific improvements.
+M: Judge reliability.
+X: Give a limitation of timing a colour change by eye. >> Human judgement/reaction time error
+X: Suggest an improvement for a small sample size. >> Use more samples/repeats
+X: What does "reliable" mean? >> Results are consistent when repeated
+Q: Repeating an experiment improves | reliability | bias | errors | cost
+@W 31
+C: Paper 1 practice: objective questions on all topics. Read stems carefully, look for keywords (NOT, EXCEPT), eliminate wrong options, and manage time.
+E: "All of the following are produced by the pancreas EXCEPT…"
+M: Watch for NOT/EXCEPT.
+M: Eliminate options.
+M: Manage time.
+X: Name the site of fertilisation. >> Oviduct
+X: Name the base that pairs with cytosine. >> Guanine
+X: What does the pancreas secrete into the blood? >> Insulin (and glucagon)
+Q: The genetic material is | DNA | ATP | starch | protein only
+@W 32
+C: Paper 2 practice: structured and essay questions. Use biological terms, answer with the number of points indicated by marks, draw labelled diagrams where useful and explain processes step by step.
+E: "Explain how the placenta is adapted" – large surface area, thin barrier, rich blood supply.
+M: Marks = number of points.
+M: Use correct terms.
+M: Step-by-step explanations.
+X: Give three adaptations of the placenta. >> Large surface area, thin membranes, rich blood supply
+X: Explain why genetic engineering is useful in medicine. >> Produces insulin and other proteins cheaply
+X: Name the process by which nitrates form from ammonium. >> Nitrification
+Q: A 3-mark question usually needs | three points | one word | ten lines always | a drawing only
+@W 33
+C: Practical paper: follow instructions exactly, observe carefully, record observations precisely, draw specimens, carry out food tests and calculate results. Tests: iodine (starch – blue-black), Benedict's (reducing sugar – brick red), biuret (protein – purple), ethanol emulsion (fat – milky).
+E: Benedict's test: heat in a water bath; positive = green → yellow → brick-red.
+M: Iodine: starch blue-black.
+M: Benedict's: brick red (heat).
+M: Biuret: purple (protein).
+X: What is the positive result for starch? >> Blue-black colour with iodine
+X: Which test requires heating? >> Benedict's test
+X: What is the positive result for protein? >> Purple with biuret
+Q: The emulsion test detects | fats | starch | protein | sugar
+@W 34
+C: Error analysis: review your mistakes in tests and past papers – wrong terms, incomplete answers, poor diagrams, misread questions – and plan corrections with a personal error log.
+E: Error: "Mitosis makes gametes." Correction: meiosis makes gametes.
+M: Keep an error log.
+M: Learn the correct terms.
+M: Re-attempt corrected questions.
+X: Correct: "Plants respire only at night." >> Plants respire all the time
+X: Correct: "Arteries carry blood to the heart." >> Arteries carry blood away from the heart
+X: Correct: "Meiosis produces identical cells." >> Meiosis produces genetically different cells
+Q: Gametes are produced by | meiosis | mitosis | fission | budding
+@W 35
+C: Year review and GCE plan: identify weak topics, set targets, revise regularly with summaries, diagrams and past questions, and practise practical skills.
+E: Plan: one genetics problem and one diagram per day.
+M: Know weak topics.
+M: Practise diagrams and genetics.
+M: Use past papers.
+X: Give one Biology target for Form 5. >> Any specific target
+X: Give the ratio from Tt × Tt. >> 3:1
+X: What does a dichotomous key do? >> Helps identify organisms by paired choices
+Q: The best revision includes | past papers and diagrams | ignoring practicals | only reading | last-minute study
