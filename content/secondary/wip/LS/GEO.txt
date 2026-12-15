@@ -1,0 +1,331 @@
+# Lower Sixth Geography
+@W 1
+C: The earth has concentric layers: the crust (oceanic: thin, dense basalt; continental: thick, less dense granite), the mantle (with the semi-molten asthenosphere), the liquid outer core and the solid inner core (iron and nickel). The lithosphere is the crust plus the rigid upper mantle. Heat from radioactive decay drives convection currents in the mantle.
+E: Oceanic crust is about 7 km thick; continental crust can exceed 35 km under mountains.
+M: Crust, mantle, outer core, inner core.
+M: Lithosphere = crust + upper mantle.
+M: Radioactive decay heats the interior.
+X: Which core layer is liquid? >> The outer core
+X: Which crust is denser? >> Oceanic crust
+X: What is the asthenosphere? >> The weak, partly molten layer of the upper mantle
+Q: The rigid outer layer of the earth including the crust is the | lithosphere | asthenosphere | outer core | mesosphere
+@W 2
+C: Plate tectonics: the lithosphere is divided into plates moved by mantle convection, ridge push and slab pull. Evidence: continental fit, fossils, palaeomagnetism and sea-floor spreading. Margins: constructive (divergent: ocean ridges, rift valleys), destructive (convergent: subduction, trenches, fold mountains, volcanic arcs), collision (fold mountains like the Himalayas) and conservative (transform faults, earthquakes).
+E: The Mid-Atlantic Ridge is a constructive margin where new crust forms.
+M: Convection, ridge push, slab pull.
+M: Palaeomagnetic stripes support sea-floor spreading.
+M: Four types of margin.
+X: Landform at a subduction zone in the ocean. >> Ocean trench
+X: Example of a conservative margin. >> San Andreas Fault
+X: Who proposed continental drift? >> Alfred Wegener
+Q: At a constructive margin plates | move apart | collide | slide past | stay still
+@W 3
+C: Volcanism: magma rises at plate margins and hotspots. Basaltic magma (low silica, runny) gives effusive eruptions and shield volcanoes; andesitic or rhyolitic magma (high silica, viscous, gassy) gives explosive eruptions and composite cones. Products: lava, pyroclastic flows, ash, gases, lahars. Intrusive features: batholiths, dykes, sills.
+E: Hawaii's shield volcanoes form over a hotspot with runny basaltic lava.
+M: Low silica: effusive; high silica: explosive.
+M: Shield vs composite volcanoes.
+M: Intrusive features: dykes and sills.
+X: Which magma is more viscous? >> High-silica (rhyolitic)
+X: What is a lahar? >> A volcanic mudflow
+X: Name an intrusive feature. >> Batholith, dyke or sill
+Q: Shield volcanoes are formed by | runny basaltic lava | viscous rhyolite | ash only | glaciers
+@W 4
+C: Earthquakes occur when stress along faults is released suddenly; energy spreads from the focus (hypocentre) as P-, S- and surface waves; the epicentre is directly above. Magnitude is measured on the moment magnitude (or Richter) scale (logarithmic); intensity by the Mercalli scale. Effects: ground shaking, liquefaction, landslides, tsunamis. Management: building design, land-use planning, preparedness and warning systems.
+E: Each whole number on the magnitude scale represents about 32 times more energy.
+M: Focus vs epicentre.
+M: Logarithmic magnitude scale.
+M: Prepare: building codes and drills.
+X: Point on the surface above the focus. >> Epicentre
+X: Which waves arrive first? >> P-waves
+X: What is liquefaction? >> Saturated soil behaving like a liquid during shaking
+Q: The Mercalli scale measures earthquake | intensity of effects | magnitude of energy | depth | duration
+@W 5
+C: The Cameroon Volcanic Line is a 1600 km chain of volcanoes from the Atlantic islands (Bioko, São Tomé) to the mainland (Mount Cameroon, Manengouba, Bamboutos, Oku, Adamawa). It is not at a plate margin; its origin is debated (hotspot or lithospheric weakness). Mount Cameroon (about 4040 m) last erupted in 2000. Crater lakes Nyos and Monoun released CO₂ (1986, 1984).
+E: Fertile volcanic soils on the line support dense farming populations in the West and North West.
+M: Chain from ocean to continent.
+M: Mount Cameroon is active (2000 eruption).
+M: Lake Nyos CO₂ disaster 1986.
+X: Highest volcano on the line. >> Mount Cameroon
+X: Year of the Lake Monoun gas release. >> 1984
+X: Give one benefit of the volcanic line. >> Fertile soils or tourism
+Q: The Lake Nyos disaster was caused by | carbon dioxide release | lava flows | an earthquake | a tsunami
+@W 6
+C: Rocks are igneous (cooled magma: granite, basalt), sedimentary (deposited and compacted: sandstone, limestone) and metamorphic (altered by heat and pressure: marble, slate). Weathering breaks rocks in place: physical (freeze-thaw, exfoliation, salt crystallisation), chemical (hydrolysis, oxidation, carbonation, solution) and biological. Chemical weathering is intense in hot wet climates, giving deep regoliths.
+E: Granite in humid tropics weathers by hydrolysis into clay, forming deep weathering profiles.
+M: Three rock types.
+M: Physical, chemical, biological weathering.
+M: Chemical weathering is fastest in hot humid climates.
+X: Weathering that dominates in the equatorial zone. >> Chemical weathering
+X: Metamorphic form of limestone. >> Marble
+X: What is exfoliation? >> Peeling of rock layers due to heating and cooling
+Q: Hydrolysis is a form of | chemical weathering | physical weathering | erosion | deposition
+@W 7
+C: Slope processes (mass movement) move material downslope under gravity: soil creep (slow), solifluction, flows (mudflows), slides (landslides, rotational slumps), falls. Factors: slope angle, water content, vegetation, rock type and human activity. Mass movements cause loss of life and property in Cameroon's highlands during heavy rain.
+E: Heavy rains triggered landslides in Bafoussam (2019) and Limbe (2001).
+M: Gravity drives mass movement.
+M: Water and steep slopes increase risk.
+M: Vegetation stabilises slopes.
+X: Slowest form of mass movement. >> Soil creep
+X: Give one human cause of landslides. >> Deforestation or road cutting
+X: Give one way to stabilise a slope. >> Planting vegetation or retaining walls
+Q: A rotational slide along a curved surface is a | slump | creep | rockfall | flow
+@W 8
+C: Fluvial processes: erosion (hydraulic action, abrasion, attrition, solution), transport (traction, saltation, suspension, solution) and deposition when velocity falls. The Hjulström curve shows velocities for erosion, transport and deposition of particle sizes. Landforms: V-shaped valleys, waterfalls, gorges, meanders, ox-bow lakes, floodplains, levees, deltas.
+E: Sand is the easiest size to erode; clay needs higher velocity because it is cohesive.
+M: Four erosion processes.
+M: Hjulström curve.
+M: Landforms from upper to lower course.
+X: Transport of particles bouncing along the bed. >> Saltation
+X: Why do levees form? >> Deposition of coarse material during floods near the channel
+X: Name a waterfall in Cameroon. >> Ekom-Nkam or Lobé Falls
+Q: The Hjulström curve relates particle size to | velocity for erosion, transport and deposition | rainfall | temperature | gradient only
+@W 9
+C: The drainage basin system: inputs (precipitation), stores (interception, surface, soil, groundwater, channel), flows (throughfall, infiltration, percolation, throughflow, overland flow, baseflow) and outputs (evaporation, transpiration, runoff). Storm hydrographs show lag time and peak discharge; flashy rivers have short lag times. Factors: basin size, shape, slope, geology, soil, land use and urbanisation.
+E: Urbanisation increases impermeable surfaces, shortening lag time and raising peak discharge.
+M: Inputs, stores, flows, outputs.
+M: Hydrograph: lag time, peak.
+M: Urbanisation increases flood risk.
+X: Define discharge. >> Volume of water passing a point per second
+X: What is lag time? >> Time between peak rainfall and peak discharge
+X: Effect of deforestation on lag time. >> Shortens it
+Q: Water soaking into the soil is | infiltration | percolation | evaporation | runoff
+@W 10
+C: Coastal processes: waves (constructive with strong swash; destructive with strong backwash), erosion (hydraulic action, abrasion, attrition, solution), longshore drift, and deposition. Landforms: cliffs, wave-cut platforms, headlands and bays, caves, arches, stacks; beaches, spits, bars, tombolos. Coastal management: hard (sea walls, groynes) and soft engineering (beach nourishment, mangroves).
+E: Mangroves along the Cameroon coast reduce erosion and shelter fish nurseries.
+M: Constructive vs destructive waves.
+M: Longshore drift moves sediment.
+M: Hard vs soft engineering.
+X: Feature formed when a cave breaks through a headland. >> Arch
+X: What do groynes do? >> Trap sediment moved by longshore drift
+X: Example of soft engineering. >> Beach nourishment or mangrove planting
+Q: Sediment moved along the coast by waves is | longshore drift | backwash only | saltation | deposition
+@W 11
+C: Arid and semi-arid areas receive less than 250 mm and 250–500 mm of rain a year. Processes: mechanical weathering, wind erosion (deflation, abrasion), and occasional flash floods. Landforms: sand dunes (barchans, seif), yardangs, zeugen, inselbergs, pediments, wadis and alluvial fans. Northern Cameroon has semi-arid Sahelian landscapes.
+E: Barchan dunes are crescent-shaped with horns pointing downwind.
+M: Wind and water both shape deserts.
+M: Dunes, yardangs, wadis.
+M: Flash floods are powerful.
+X: Removal of loose particles by wind. >> Deflation
+X: Dry valley in a desert. >> Wadi
+X: Isolated steep hill on a plain. >> Inselberg
+Q: A crescent-shaped dune is a | barchan | seif | yardang | wadi
+@W 13
+C: The earth's energy budget balances incoming solar (shortwave) radiation and outgoing terrestrial (longwave) radiation. Albedo is the proportion reflected. There is a surplus at low latitudes and a deficit at high latitudes, so heat is transferred by winds and ocean currents. The greenhouse effect keeps the earth warm by trapping longwave radiation.
+E: Fresh snow has an albedo of about 0.8; forest about 0.15.
+M: Shortwave in, longwave out.
+M: Albedo = reflected fraction.
+M: Surplus at the equator, deficit at the poles.
+X: Define albedo. >> Proportion of solar radiation reflected
+X: Which latitudes have an energy surplus? >> Low latitudes
+X: How is heat moved poleward? >> By winds and ocean currents
+Q: Outgoing terrestrial radiation is mainly | longwave | shortwave | ultraviolet | X-rays
+@W 14
+C: Atmospheric circulation: the three-cell model (Hadley, Ferrel, Polar cells) with the ITCZ (low pressure, rising air) near the equator, subtropical highs around 30°, and the polar front. Trade winds blow towards the ITCZ, deflected by the Coriolis effect. The ITCZ moves seasonally with the overhead sun, bringing rainy seasons.
+E: In July the ITCZ is north of Cameroon, bringing rain to the north.
+M: Hadley, Ferrel and Polar cells.
+M: ITCZ: low pressure, rising air.
+M: Coriolis deflects winds.
+X: What happens at the ITCZ? >> Air rises, causing rain
+X: Pressure at 30° latitude. >> High (subtropical high)
+X: Which force deflects winds? >> Coriolis force
+Q: The trade winds blow towards the | ITCZ | poles | subtropical highs | polar front
+@W 15
+C: Moisture in the atmosphere: humidity (absolute and relative), dew point, condensation when air cools to dew point (adiabatic cooling). Stability: stable air resists uplift; unstable air rises freely forming cumulonimbus. Precipitation types: convectional (common in the tropics), orographic (relief), frontal/cyclonic. Rain forms by collision–coalescence in warm clouds.
+E: Debundscha gets extreme orographic rain where moist monsoon winds meet Mount Cameroon.
+M: Condensation at dew point.
+M: Convectional, orographic, frontal rain.
+M: Unstable air forms cumulonimbus.
+X: Rain caused by air forced over mountains. >> Orographic (relief) rain
+X: Define relative humidity. >> Water vapour present as a % of what air could hold
+X: Most common rain type in the equatorial zone. >> Convectional
+Q: Rain shadow areas are found | on the leeward side of mountains | on the windward side | at the equator only | over oceans
+@W 16
+C: Tropical climates: equatorial (rain all year, over 2000 mm, temperatures about 27 °C, small range), tropical wet-and-dry (savanna: wet summer, dry winter), tropical monsoon, and semi-arid (Sahel). Seasonality follows the ITCZ. Climographs show temperature and rainfall patterns.
+E: Yaoundé has two rainy and two dry seasons; Garoua one rainy and one dry season.
+M: Equatorial: wet all year.
+M: Savanna: wet and dry seasons.
+M: ITCZ drives seasonality.
+X: Annual temperature range in equatorial climates. >> Small (about 2–3 °C)
+X: Why does the Sahel have one rainy season? >> The ITCZ reaches it only once a year
+X: What does a climograph show? >> Monthly temperature and rainfall
+Q: Equatorial climates have | rain throughout the year | a long dry season | snow | cold winters
+@W 17
+C: Cameroon's climates: equatorial in the south (Guinean type with two rainy seasons), Cameroonian (monsoon) type on the coast and South West (very heavy rain), Sudanian in the north (one rainy season), Sahelian in the Far North (short rains), and cooler mountain climates in the Western Highlands. Controls: latitude, ITCZ, monsoon and Harmattan winds, relief and the ocean.
+E: The Harmattan blows dry dusty air from the Sahara over northern Cameroon from November to March.
+M: Equatorial south, Sudano-Sahelian north.
+M: Monsoon brings rain; Harmattan brings dry dust.
+M: Relief cools the highlands.
+X: Wind bringing moist air from the Atlantic. >> South-west monsoon
+X: Climate type of the Far North. >> Sahelian (semi-arid)
+X: Why are the Western Highlands cooler? >> Higher altitude
+Q: The Harmattan is a | dry north-east wind from the Sahara | wet monsoon | sea breeze | cyclone
+@W 18
+C: Climate change is long-term change in climate, currently driven mainly by human greenhouse gas emissions (CO₂, methane, nitrous oxide) from fossil fuels, deforestation and agriculture. Effects: rising temperatures, sea-level rise, changing rainfall, droughts and floods; Lake Chad has shrunk dramatically since the 1960s. Responses: mitigation (renewables, reforestation) and adaptation (drought-resistant crops, flood defences). The Paris Agreement (2015) aims to keep warming well below 2 °C.
+E: Farmers in the Far North adapt with drought-resistant sorghum and water harvesting.
+M: Enhanced greenhouse effect.
+M: Mitigation vs adaptation.
+M: Paris Agreement 2015.
+X: Main greenhouse gas from burning fuels. >> Carbon dioxide
+X: Example of adaptation. >> Drought-resistant crops
+X: Example of mitigation. >> Using renewable energy
+Q: Planting trees to absorb CO₂ is an example of | mitigation | adaptation | weathering | erosion
+@W 19
+C: Soil formation depends on parent material, climate, organisms, relief and time (CLORPT). Processes: weathering, humification, leaching, laterisation, podzolisation, calcification and gleying. A soil profile has horizons O, A, E, B, C. Soil texture (sand, silt, clay), structure, pH and organic matter affect fertility.
+E: In hot humid climates, laterisation removes silica and leaves iron and aluminium oxides.
+M: CLORPT factors.
+M: Horizons O, A, E, B, C.
+M: Laterisation in humid tropics.
+X: Process forming waterlogged grey soils. >> Gleying
+X: Horizon from which minerals are leached. >> E horizon
+X: Give one factor of soil formation. >> Climate or parent material
+Q: The process common in hot, humid tropical soils is | laterisation | podzolisation | calcification | gleying only
+@W 20
+C: Tropical soil types: ferrallitic (laterite) soils in the humid south (red, deep, leached, low fertility); ferruginous soils in the savanna; volcanic andosols in the highlands (very fertile); hydromorphic soils in floodplains; and vertisols (black cracking clays) in the north. Soil management: crop rotation, fallowing, terracing, manure and agroforestry.
+E: Andosols around Bamenda and Dschang support intensive market gardening.
+M: Laterites: leached, low fertility.
+M: Volcanic soils: very fertile.
+M: Manage soils to keep fertility.
+X: Fertile soils of the Western Highlands. >> Volcanic (andosols)
+X: Black cracking clay soils. >> Vertisols
+X: Why are laterites poor? >> Nutrients leached by heavy rain
+Q: Soils formed in waterlogged floodplains are | hydromorphic | volcanic | desert | ferrallitic
+@W 21
+C: An ecosystem includes living (biotic) and non-living (abiotic) components linked by energy flow and nutrient cycling. Trophic levels: producers, consumers, decomposers; food chains and webs. Biomes are large ecosystems shaped by climate. Succession leads to a climax community (e.g. tropical rainforest); human activity creates plagioclimax communities (e.g. grassland maintained by fire).
+E: Savanna kept open by regular burning is a plagioclimax.
+M: Biotic and abiotic components.
+M: Energy flows; nutrients cycle.
+M: Succession to climax.
+X: Define a biome. >> A large ecosystem defined by climate and vegetation
+X: What is a plagioclimax? >> A community held by human activity
+X: Role of decomposers. >> Break down dead matter and recycle nutrients
+Q: The final stable community in succession is the | climax community | pioneer community | plagioclimax | food web
+@W 22
+C: Tropical rainforest: hot, wet climate; very high biodiversity; layered structure (emergents, canopy, understorey, shrub, ground); buttress roots, drip-tip leaves, lianas and epiphytes; rapid nutrient cycling with most nutrients in the biomass and poor soils. Threats: logging, agriculture, mining, roads. Cameroon's Dja Faunal Reserve is a UNESCO World Heritage Site.
+E: When rainforest is cleared, heavy rain leaches the thin soil quickly.
+M: Layered structure.
+M: Nutrients stored in biomass.
+M: Dja Reserve protects rainforest.
+X: Why do rainforest trees have buttress roots? >> Support in shallow soils
+X: Purpose of drip-tip leaves. >> Shed heavy rain
+X: Name a protected rainforest in Cameroon. >> Dja Faunal Reserve (or Korup)
+Q: In rainforests most nutrients are stored in the | biomass | soil | litter only | rocks
+@W 23
+C: Savanna ecosystems: wet-and-dry climate; grasses with scattered drought-resistant trees (baobab, acacia); adaptations to fire and drought (deep roots, thick bark, deciduousness); large herbivores and predators. Human use: grazing, farming, burning. Problems: overgrazing, desertification. Waza and Bénoué National Parks protect savanna wildlife.
+E: Baobab trees store water in their trunks for the dry season.
+M: Grass with scattered trees.
+M: Fire and drought adaptations.
+M: Waza and Bénoué parks.
+X: Give one savanna tree adaptation. >> Deep roots or thick bark
+X: Name a savanna national park in Cameroon. >> Waza or Bénoué
+X: Main threat to savanna. >> Overgrazing or desertification
+Q: The baobab survives the dry season by | storing water in its trunk | growing leaves all year | living in water | having no roots
+@W 25
+C: Map interpretation at A level uses topographic maps (1:50 000 and 1:200 000) to analyse relief, drainage patterns (dendritic, trellis, radial), settlement patterns and functions, communication networks and land use, explaining relationships between physical and human features. Use grid references, measurements and annotated sketch sections.
+E: A radial drainage pattern around a volcanic cone on the map suggests a volcano.
+M: Drainage patterns reveal structure.
+M: Relate human to physical features.
+M: Use precise evidence.
+X: Drainage pattern around a volcano. >> Radial
+X: Drainage pattern on uniform rock. >> Dendritic
+X: Pattern of a settlement along a ridge. >> Linear
+Q: A tree-like drainage pattern is | dendritic | radial | trellis | rectangular
+@W 26
+C: Statistical techniques: measures of central tendency (mean, median, mode), dispersion (range, interquartile range, standard deviation), and graphs (dispersion diagrams, histograms, scatter graphs, choropleth maps, flow lines). Use them to describe and compare data sets from fieldwork.
+E: Standard deviation shows how spread out river velocities are around the mean.
+M: Mean, median, mode.
+M: IQR and standard deviation.
+M: Choose suitable graphs.
+X: Median of 4, 7, 9, 12, 20. >> 9
+X: IQR when Q1 = 10, Q3 = 18. >> 8
+X: Graph for two related variables. >> Scatter graph
+Q: A measure of spread around the mean is | standard deviation | mode | median | total
+@W 27
+C: Correlation measures the strength of relationship between two variables. Spearman's rank correlation coefficient rₛ = 1 − 6Σd²/[n(n² − 1)], from −1 (perfect negative) to +1 (perfect positive). Test significance with critical values at 0.05; correlation does not prove causation.
+E: Distance downstream vs channel width: rₛ = 0.85, a strong positive correlation.
+M: rₛ = 1 − 6Σd²/[n(n² − 1)].
+M: −1 to +1.
+M: Test significance.
+X: n = 10, Σd² = 33. rₛ? >> 0.8
+X: What does rₛ = −0.9 show? >> Strong negative correlation
+X: Does correlation prove causation? >> No
+Q: A Spearman's value close to 0 shows | no correlation | strong positive | strong negative | perfect correlation
+@W 28
+C: Fieldwork design: choose a clear, testable aim or hypothesis (e.g. "Channel width increases downstream"), select a suitable site, plan sampling (random, systematic, stratified), choose equipment and methods, consider risk assessment and ethics. Include a null hypothesis for statistical testing.
+E: Null hypothesis: "There is no significant relationship between distance downstream and width."
+M: Testable hypothesis.
+M: Sampling strategy.
+M: Risk assessment.
+X: Give one sampling method. >> Random, systematic or stratified
+X: Why do a risk assessment? >> To keep everyone safe
+X: Write a null hypothesis for traffic and distance from the CBD. >> There is no significant relationship between traffic and distance from the CBD
+Q: Sampling at regular intervals is | systematic sampling | random sampling | stratified sampling | opportunistic sampling
+@W 29
+C: Fieldwork data collection: primary data (measurements, questionnaires, counts, photographs) and secondary data (census, maps, reports). Record carefully in tables with units, take repeat readings, and note conditions. River studies use tape measures, metre rules, floats and flow meters; urban studies use pedestrian counts and land-use surveys.
+E: River velocity: time a float over 10 m, repeat three times, and average.
+M: Primary vs secondary data.
+M: Repeat measurements.
+M: Record units and conditions.
+X: Give an example of secondary data. >> Census data
+X: How to measure river velocity simply. >> Time a float over a measured distance
+X: Why repeat readings? >> To improve reliability
+Q: Data you collect yourself are | primary data | secondary data | census data | model data
+@W 30
+C: The fieldwork report has an introduction (aim, hypothesis, location map), methodology (methods and justification), results (tables, graphs, maps), analysis (statistics, explanation using theory), conclusion (accept or reject hypothesis) and evaluation (limitations and improvements).
+E: Conclusion: "rₛ = 0.85 > critical value 0.65 at 0.05, so reject the null hypothesis."
+M: Clear structure.
+M: Analysis with theory.
+M: Evaluate limitations.
+X: Which section justifies methods? >> Methodology
+X: What is evaluated? >> Limitations and improvements
+X: When do you reject the null hypothesis? >> When the statistic exceeds the critical value
+Q: The section that discusses weaknesses of the study is the | evaluation | introduction | results | aim
+@W 31
+C: Physical review: earth structure, tectonics, volcanoes, earthquakes, the Cameroon Volcanic Line, rocks and weathering, slopes, rivers, drainage basins, coasts, arid landforms, climate, soils and ecosystems. Practise annotated diagrams and case studies.
+E: Annotated diagram: subduction zone with trench, volcanic arc and Benioff zone.
+M: Annotated diagrams.
+M: Named case studies.
+M: Explain processes.
+X: Name a constructive margin feature. >> Ocean ridge
+X: Weathering by freezing and thawing. >> Freeze-thaw
+X: Climate of southern Cameroon. >> Equatorial
+Q: The zone of earthquakes along a subducting plate is the | Benioff zone | ITCZ | rift | delta
+@W 32
+C: Practical review: map interpretation, statistical techniques, correlation tests and fieldwork skills. Practise calculations and interpretations within time limits.
+E: Calculate rₛ and interpret significance from tables.
+M: Practise calculations.
+M: Interpret results.
+M: Use map evidence.
+X: n = 8, Σd² = 21. rₛ? >> 0.75
+X: Mean of 12, 15, 18, 21. >> 16.5
+X: Gradient: rise 150 m over 3 km. >> 1 : 20
+Q: A null hypothesis states | there is no relationship | there is a strong relationship | results are perfect | the sample is large
+@W 33
+C: Essay practice: analyse command words (discuss, assess, evaluate), plan with an introduction, structured paragraphs with named case studies and diagrams, and a conclusion with a judgement. Balance physical processes and human impacts.
+E: "Assess the hazards posed by the Cameroon Volcanic Line" – volcanic, gas and landslide hazards with examples.
+M: Command words.
+M: Case studies and diagrams.
+M: Judgement.
+X: What does "assess" require? >> Weigh up and judge importance
+X: Why include diagrams? >> To explain processes clearly
+X: What makes a conclusion strong? >> A clear supported judgement
+Q: An A-level geography essay should include | case studies, diagrams and evaluation | only facts | no structure | opinions only
+@W 34
+C: Error analysis of common mistakes: confusing weathering and erosion, mixing up focus and epicentre, wrong rₛ calculation, unlabelled diagrams and missing case studies. Keep an error log.
+E: Error: "Weathering moves rock away." Correction: weathering breaks rock in place; erosion removes it.
+M: Weathering ≠ erosion.
+M: Check calculations.
+M: Label diagrams.
+X: Correct: "The epicentre is underground." >> The focus is underground; the epicentre is on the surface above it
+X: Correct: "Albedo is heat absorbed." >> Albedo is radiation reflected
+X: Correct: "Laterites are very fertile." >> Laterites are leached and poor
+Q: Breaking down of rocks in place is | weathering | erosion | transport | deposition
+@W 35
+C: Year review: geomorphology, climatology, soils, ecosystems, map work, statistics and fieldwork. Build a glossary and case-study bank; practise past papers.
+E: Case-study bank: Lake Nyos, Mount Cameroon 2000, Limbe landslides, Dja Reserve, Waza Park.
+M: Glossary.
+M: Case-study bank.
+M: Past papers.
+X: Define the ITCZ. >> Zone of low pressure where trade winds converge near the equator
+X: Define lag time. >> Time between peak rainfall and peak discharge
+X: Define a biome. >> A large ecosystem defined by climate and vegetation
+Q: Where trade winds converge near the equator is the | ITCZ | polar front | subtropical high | jet stream
