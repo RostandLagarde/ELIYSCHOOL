@@ -1,0 +1,331 @@
+# Form 5 History
+@W 1
+C: Precolonial Cameroon had many societies: centralised states such as the Bamum kingdom (capital Foumban; King Njoya invented the Shümom script), the Bali, Nso and Bafut Fondoms in the Grassfields, the Fulani Lamidates of Adamawa after Usman dan Fodio's jihad (Modibo Adama), and decentralised (segmentary) societies such as the Bakweri and Beti. The Duala traded with Europeans on the coast.
+E: King Njoya of Bamum created a writing system and a palace school around 1900.
+M: Bamum: King Njoya, Foumban.
+M: Fulani jihad created Adamawa Lamidates.
+M: Coastal Duala were middlemen traders.
+X: Who led the jihad in Adamawa? >> Modibo Adama
+X: Capital of the Bamum kingdom. >> Foumban
+X: What is a segmentary society? >> One without a central ruler, organised by lineages
+Q: King Njoya ruled the | Bamum | Bali | Duala | Bakweri
+@W 2
+C: Germany annexed Cameroon on 14 July 1884 after the Germano-Duala Treaty signed by Kings Bell and Akwa with Gustav Nachtigal. German rule (1884–1916) built plantations (on Mount Cameroon lands), roads, railways and ports, and used forced labour and heavy taxes. Resistance included Rudolf Duala Manga Bell (hanged 1914), the Bakweri under Kuva Likenye, and Martin-Paul Samba. Germany lost Cameroon during World War I.
+E: The Germano-Duala Treaty of 12 July 1884 led to the annexation on 14 July 1884.
+M: Annexation: 14 July 1884.
+M: Nachtigal signed for Germany.
+M: Duala Manga Bell was hanged in 1914.
+X: Year of German annexation. >> 1884
+X: Name a Cameroonian who resisted the Germans. >> Rudolf Duala Manga Bell or Martin-Paul Samba
+X: When did German rule end in Cameroon? >> 1916
+Q: The German explorer who signed the 1884 treaty was | Gustav Nachtigal | Otto von Bismarck | Eugen Zintgraff | Jesko von Puttkamer
+@W 3
+C: After World War I, Cameroon was partitioned between Britain (one fifth, in the west) and France (four fifths). In 1922 the League of Nations made them Mandated Territories; in 1946 the United Nations made them Trust Territories with the duty to lead them towards self-government. British Cameroons was administered as part of Nigeria (indirect rule); French Cameroun used direct rule and assimilation.
+E: The Milner–Simon Agreement of 1919 fixed the boundary between British and French Cameroons.
+M: Partition 1916/1919: Britain 1/5, France 4/5.
+M: Mandate 1922; Trusteeship 1946.
+M: British Cameroons ruled with Nigeria.
+X: Which body created the mandates? >> The League of Nations
+X: Which body supervised Trust Territories? >> The United Nations
+X: How was British Cameroons governed? >> As part of Nigeria, by indirect rule
+Q: Trusteeship began in | 1946 | 1922 | 1884 | 1961
+@W 4
+C: Nationalism grew after World War II. In French Cameroun the UPC (founded 1948, led by Ruben Um Nyobè) demanded independence and reunification; it was banned in 1955 and fought an armed struggle. In British Cameroons, the KNC (Emmanuel Endeley) and KNDP (John Ngu Foncha, 1955) campaigned for separation from Nigeria; the CPNC (Endeley) favoured integration with Nigeria. Other groups included the French Cameroons Welfare Union.
+E: The UPC was the first party to demand both independence and reunification.
+M: UPC founded 1948, Um Nyobè.
+M: KNDP (Foncha) favoured reunification.
+M: CPNC (Endeley) favoured Nigeria.
+X: Who led the UPC? >> Ruben Um Nyobè
+X: Which party did Foncha found? >> KNDP
+X: When was the UPC banned? >> 1955
+Q: The UPC was founded in | 1948 | 1955 | 1960 | 1972
+@W 5
+C: French Cameroun became independent on 1 January 1960 under Ahmadou Ahidjo. In the UN plebiscite of 11 February 1961, Southern Cameroons voted to join La République du Cameroun, while Northern Cameroons voted to join Nigeria. The Foumban Conference (July 1961) prepared a federal constitution; on 1 October 1961 the Federal Republic of Cameroon was born, with Ahidjo as President and Foncha as Vice-President.
+E: The two plebiscite options were to achieve independence by joining Nigeria or by joining the Republic of Cameroon.
+M: Independence of French Cameroun: 1 January 1960.
+M: Plebiscite: 11 February 1961.
+M: Reunification: 1 October 1961.
+X: Where was the constitutional conference held in July 1961? >> Foumban
+X: Who was the first Vice-President of the Federation? >> John Ngu Foncha
+X: What did Northern Cameroons choose? >> To join Nigeria
+Q: Reunification of Cameroon took place on | 1 October 1961 | 1 January 1960 | 20 May 1972 | 11 February 1961
+@W 6
+C: After the referendum of 20 May 1972 the federation became the United Republic of Cameroon. Ahidjo resigned in November 1982 and Paul Biya became President; the country was renamed the Republic of Cameroon in 1984. A failed coup occurred in April 1984. Multiparty politics returned in 1990; economic crisis in the late 1980s led to structural adjustment. The 1996 constitution created regions and a senate.
+E: 20 May (National Day) marks the 1972 referendum creating the unitary state.
+M: Unitary state: 20 May 1972.
+M: Paul Biya: President from 1982.
+M: Multiparty law: 1990.
+X: Who succeeded Ahidjo? >> Paul Biya
+X: Year multiparty politics returned. >> 1990
+X: Name of the country after 1984. >> Republic of Cameroon
+Q: The unitary state was created in | 1972 | 1961 | 1984 | 1990
+@W 7
+C: West African empires: Ghana (gold and salt trade, capital Kumbi Saleh), Mali (Sundiata Keita; Mansa Musa's pilgrimage to Mecca in 1324 showed its wealth; Timbuktu as a centre of learning) and Songhai (Sunni Ali, Askia Muhammad; fell after the Moroccan invasion of 1591). The trans-Saharan trade brought wealth and Islam. Kanem-Bornu around Lake Chad also influenced northern Cameroon.
+E: Mansa Musa's journey to Mecca with large quantities of gold made Mali famous.
+M: Ghana, Mali, Songhai.
+M: Trans-Saharan trade: gold and salt.
+M: Songhai fell in 1591.
+X: Famous ruler of Mali who went to Mecca. >> Mansa Musa
+X: City of learning in Mali and Songhai. >> Timbuktu
+X: Which empire was near Lake Chad? >> Kanem-Bornu
+Q: Sundiata Keita founded the empire of | Mali | Ghana | Songhai | Bornu
+@W 8
+C: European contact with Africa began with Portuguese explorers in the 15th century (Fernando Po reached the Cameroon coast in 1472 and named the Wouri "Rio dos Camarões"). The Atlantic slave trade took millions of Africans to the Americas, causing depopulation and wars. Its abolition (Britain 1807) was followed by "legitimate trade", missionaries (Alfred Saker founded Victoria in 1858) and explorers.
+E: Portuguese sailors saw many prawns in the Wouri and named it "River of Prawns".
+M: Portuguese arrived in 1472.
+M: Britain abolished the slave trade in 1807.
+M: Saker founded Victoria (Limbe) in 1858.
+X: Origin of the name Cameroon. >> Portuguese "Rio dos Camarões" (river of prawns)
+X: Who founded Victoria? >> Alfred Saker
+X: Give one effect of the slave trade on Africa. >> Depopulation or wars
+Q: The Portuguese reached the Cameroon coast in | 1472 | 1884 | 1807 | 1958
+@W 9
+C: Colonial systems: Britain used indirect rule through traditional rulers (Lugard in Nigeria); France used direct rule and assimilation (making Africans "French"), later association; Germany used direct, often harsh rule; Belgium practised paternalism; Portugal used assimilation with forced labour. Each system affected local institutions differently.
+E: In British Cameroons, chiefs collected taxes and judged cases under British supervision (indirect rule).
+M: Britain: indirect rule.
+M: France: assimilation and direct rule.
+M: Belgium: paternalism.
+X: Who is linked with indirect rule? >> Lord Lugard
+X: What was assimilation? >> Making Africans culturally French
+X: Give one advantage of indirect rule for Britain. >> It was cheap and used existing rulers
+Q: Indirect rule used | traditional rulers | French officials only | soldiers only | missionaries only
+@W 10
+C: Decolonisation after 1945 was caused by World War II's effects, educated nationalists, the UN Charter, the Atlantic Charter, weakened European powers and support from the USA and USSR. Methods varied: peaceful negotiation (Ghana 1957 under Nkrumah), armed struggle (Algeria 1954–1962, Kenya's Mau Mau), and long liberation wars in Portuguese colonies (to 1975).
+E: Ghana was the first sub-Saharan colony to gain independence, on 6 March 1957.
+M: World War II weakened colonial powers.
+M: Ghana independent in 1957.
+M: Algeria won by armed struggle (1962).
+X: Who led Ghana to independence? >> Kwame Nkrumah
+X: Name a country that won independence by armed struggle. >> Algeria
+X: Give one cause of decolonisation. >> World War II or nationalism
+Q: Ghana became independent in | 1957 | 1960 | 1962 | 1975
+@W 11
+C: Independent Africa faced problems: artificial borders, ethnic conflict, military coups, civil wars (Nigeria 1967–70, Congo), one-party states, debt and poverty, apartheid in South Africa (ended 1994 with Nelson Mandela as President). Pan-Africanism led to the OAU (1963, Addis Ababa), replaced by the African Union (2002).
+E: The OAU was founded on 25 May 1963 in Addis Ababa.
+M: OAU 1963; AU 2002.
+M: Apartheid ended in 1994.
+M: Coups and civil wars were common.
+X: Who became South Africa's first black President? >> Nelson Mandela
+X: Where was the OAU founded? >> Addis Ababa
+X: Name the Nigerian civil war. >> The Biafran War (1967–1970)
+Q: The African Union replaced the OAU in | 2002 | 1963 | 1994 | 1975
+@W 13
+C: World War I (1914–1918) was caused by alliances (Triple Alliance and Triple Entente), militarism, imperialism, nationalism, and the assassination of Archduke Franz Ferdinand at Sarajevo (June 1914). It ended with Germany's defeat and the Treaty of Versailles (1919), which took Germany's colonies, limited its army and imposed reparations, and created the League of Nations.
+E: German colonies such as Cameroon and Togo were shared between Britain and France.
+M: Trigger: assassination at Sarajevo, 1914.
+M: Treaty of Versailles, 1919.
+M: League of Nations created.
+X: Who was assassinated in 1914? >> Archduke Franz Ferdinand
+X: Treaty that ended WWI with Germany. >> Treaty of Versailles
+X: Give one long-term cause of WWI. >> Alliances, militarism, imperialism or nationalism
+Q: World War I began in | 1914 | 1918 | 1939 | 1945
+@W 14
+C: World War II (1939–1945) was caused by the harsh Treaty of Versailles, the Great Depression, the rise of Hitler and fascism, appeasement and the failure of the League; it began with the German invasion of Poland. Africans served as soldiers and produced raw materials. Results: Allied victory, the United Nations (1945), the Cold War and the rise of independence movements.
+E: Germany invaded Poland on 1 September 1939; Britain and France declared war.
+M: Began with invasion of Poland, 1939.
+M: Ended in 1945.
+M: UN created in 1945.
+X: Who led Nazi Germany? >> Adolf Hitler
+X: Year the UN was created. >> 1945
+X: Give one effect of WWII on Africa. >> Rise of nationalism
+Q: World War II ended in | 1945 | 1939 | 1918 | 1950
+@W 15
+C: The Cold War (1945–1991) was a rivalry between the USA (capitalism, NATO) and the USSR (communism, Warsaw Pact) without direct war between them. Events: the Berlin Blockade (1948–49), the Korean War, the Cuban Missile Crisis (1962), the arms and space race, and proxy conflicts in Africa (Angola, Congo). It ended with the fall of the Berlin Wall (1989) and the break-up of the USSR (1991).
+E: In the Cuban Missile Crisis the USSR removed missiles from Cuba after a US blockade.
+M: USA vs USSR.
+M: NATO vs Warsaw Pact.
+M: Ended 1989–1991.
+X: Military alliance of the West. >> NATO
+X: When did the Berlin Wall fall? >> 1989
+X: Name a Cold War crisis. >> Cuban Missile Crisis or Berlin Blockade
+Q: The Cold War ended with the collapse of the | USSR | USA | UN | OAU
+@W 16
+C: International organisations: the United Nations (1945; General Assembly, Security Council with 5 permanent members holding veto, Secretariat, ICJ; agencies such as UNESCO, WHO, UNICEF, FAO), the African Union, ECOWAS, CEMAC, and the Commonwealth (Cameroon joined in 1995) and La Francophonie. They promote peace, development and cooperation.
+E: The 5 permanent members of the Security Council are the USA, Russia, China, the UK and France.
+M: UN Security Council: 5 permanent members.
+M: Cameroon joined the Commonwealth in 1995.
+M: CEMAC is Central African.
+X: UN agency for health. >> WHO
+X: UN agency for children. >> UNICEF
+X: Where is the UN headquarters? >> New York
+Q: The UN agency for education, science and culture is | UNESCO | WHO | FAO | UNICEF
+@W 17
+C: Globalisation is the growing interconnection of the world through trade, technology, communication, migration and culture. Effects: more investment and access to goods and information, but also inequality, loss of local cultures, dependence and brain drain. Institutions: the WTO, IMF and World Bank; multinational companies.
+E: Mobile phones and the internet link Cameroonian traders to world markets.
+M: Globalisation connects economies and cultures.
+M: Benefits and drawbacks.
+M: IMF and World Bank lend to countries.
+X: Give one benefit of globalisation. >> Access to goods, technology or investment
+X: Give one disadvantage. >> Loss of local culture or inequality
+X: Name an international trade body. >> WTO
+Q: The movement of skilled workers abroad is called | brain drain | globalisation | assimilation | apartheid
+@W 18
+C: Comparative questions ask for similarities and differences, e.g. British and French colonial rule in Cameroon, or the UPC and the KNDP. Use a point-by-point structure: take each aspect (aims, methods, results) and compare both sides, rather than describing one then the other.
+E: Both the UPC and KNDP wanted reunification; the UPC used armed struggle after 1955 while the KNDP used peaceful means.
+M: Compare point by point.
+M: Use "both", "whereas", "however".
+M: Give a judgement.
+X: One similarity between British and French rule. >> Both exploited resources
+X: One difference. >> Britain used indirect rule; France used direct rule
+X: Linking word for difference. >> Whereas or however
+Q: A good comparative essay is organised | point by point | one side only | as a list of dates | without examples
+@W 19
+C: Analysing questions means identifying the command word (describe, explain, assess, to what extent, compare), the topic, and the dates or limits. "To what extent" needs both sides and a judgement. "Explain why" needs reasons. Underline key words before planning.
+E: "To what extent was the UPC responsible for independence in 1960?" – give UPC's role, other factors, and judge.
+M: Identify the command word.
+M: Note dates and limits.
+M: "To what extent" needs a judgement.
+X: What does "assess" require? >> Weighing evidence to make a judgement
+X: What does "explain why" require? >> Reasons
+X: Why underline key words? >> To focus on what the question asks
+Q: A "to what extent" question needs | a balanced argument and judgement | a list of dates | one side only | no conclusion
+@W 20
+C: Planning essays: spend about five minutes writing a short plan with the introduction's main argument, three to five main points with evidence (names, dates, events), and the conclusion. Each paragraph starts with a clear point linked to the question.
+E: Plan: Intro → causes of reunification: UPC, KNDP, UN, plebiscite → conclusion.
+M: Plan for about five minutes.
+M: One point per paragraph.
+M: Evidence with names and dates.
+X: How long should you plan? >> About five minutes
+X: What starts a paragraph? >> A clear point linked to the question
+X: What evidence makes history answers strong? >> Names, dates and events
+Q: A plan helps you | organise points logically | write less | avoid the question | copy answers
+@W 21
+C: The introduction defines key terms, gives background and states your line of argument. The conclusion sums up the main points and gives a final judgement that answers the question directly, without adding new evidence.
+E: Conclusion: "Therefore, although the UN played a role, the KNDP's campaign was the main reason Southern Cameroons voted for reunification."
+M: Introduction: background and argument.
+M: Conclusion: final judgement.
+M: No new evidence in the conclusion.
+X: What should an introduction include? >> Background and the line of argument
+X: Should a conclusion add new facts? >> No
+X: What must a conclusion do? >> Answer the question with a judgement
+Q: A conclusion should | give a final judgement | introduce new facts | repeat the question only | be the longest part
+@W 22
+C: Source evaluation asks about origin (who, when), purpose (why it was made), content (what it says) and reliability (bias, accuracy). Primary sources come from the time (letters, treaties, photos); secondary sources are later accounts (textbooks). Compare sources with your own knowledge.
+E: A German officer's report praising German rule may be biased because he wanted to justify colonialism.
+M: Primary vs secondary sources.
+M: Check origin and purpose.
+M: Watch for bias.
+X: Is a 1961 plebiscite ballot paper primary or secondary? >> Primary
+X: What is bias? >> One-sided view
+X: Give one question to test reliability. >> Who wrote it and why
+Q: A modern history textbook is a | secondary source | primary source | biased always | treaty
+@W 23
+C: The timed essay practises writing a full history essay in about 40 minutes: 5 minutes planning, 30 minutes writing, 5 minutes checking. Keep the argument focused on the question, use evidence, and finish with a judgement.
+E: Time plan: 5 plan + 30 write + 5 check = 40 minutes.
+M: Plan, write, check.
+M: Stay focused on the question.
+M: Always conclude.
+X: Minutes for planning in a 40-minute essay. >> About 5
+X: Why check your essay? >> To correct errors and dates
+X: What should every paragraph link to? >> The question
+Q: In a timed essay you should | plan, write and check | write without planning | stop before the conclusion | write only dates
+@W 25
+C: Nationalism in Cameroon revision: causes (colonial grievances, WWII, education, UN Trusteeship), parties (UPC, KNC, KNDP, CPNC, BDC, Union Camerounaise), leaders (Um Nyobè, Moumié, Ouandié, Endeley, Foncha, Ahidjo) and the path to independence.
+E: The Union Camerounaise of Ahidjo won power in French Cameroun and led it to independence.
+M: Know parties and leaders.
+M: UN Trusteeship encouraged nationalism.
+M: UPC banned 1955.
+X: Ahidjo's party. >> Union Camerounaise
+X: Leader of the KNC. >> Emmanuel Endeley
+X: A UPC leader after Um Nyobè. >> Félix Moumié or Ernest Ouandié
+Q: The first Premier of Southern Cameroons was | Emmanuel Endeley | Ahmadou Ahidjo | Paul Biya | Um Nyobè
+@W 26
+C: Plebiscite and reunification revision: reasons for the plebiscite, campaign issues, results (Southern Cameroons for reunification; Northern Cameroons for Nigeria), the Foumban Conference, the federal constitution and its institutions (two federated states, federal government).
+E: Southern Cameroons results: about 233 000 votes for Cameroon and 97 000 for Nigeria.
+M: Plebiscite: 11 February 1961.
+M: Foumban Conference, July 1961.
+M: Federation: two federated states.
+X: Who organised the plebiscite? >> The United Nations
+X: Federated states' names. >> West Cameroon and East Cameroon
+X: Who was the first Prime Minister of West Cameroon? >> John Ngu Foncha
+Q: The Federal Republic of Cameroon had | two federated states | ten regions | one state | four provinces
+@W 27
+C: Post-independence Cameroon revision: the federation (1961–72), the unitary state (1972), transition to Biya (1982), the 1984 coup attempt, economic crisis and structural adjustment, the return of multiparty politics (1990), the 1996 constitution and decentralisation, and the Bakassi Peninsula settlement (ICJ 2002; handed over 2008).
+E: The Green Tree Agreement (2006) led Nigeria to hand Bakassi to Cameroon in 2008.
+M: Unitary state 1972.
+M: Multiparty politics 1990.
+M: Bakassi returned 2008.
+X: Court that ruled on Bakassi. >> International Court of Justice
+X: Year of the Green Tree Agreement. >> 2006
+X: Year of the new constitution creating regions. >> 1996
+Q: The Bakassi Peninsula was handed over to Cameroon in | 2008 | 1996 | 1984 | 1961
+@W 28
+C: Africa since 1945 revision: decolonisation, independence leaders (Nkrumah, Kenyatta, Nyerere, Senghor), the OAU and AU, apartheid and its end, civil wars and coups, economic problems and regional cooperation (ECOWAS, CEMAC, SADC).
+E: Julius Nyerere led Tanganyika (Tanzania) to independence in 1961.
+M: Know key leaders and countries.
+M: OAU 1963, AU 2002.
+M: Apartheid ended 1994.
+X: First President of Kenya. >> Jomo Kenyatta
+X: First President of Senegal. >> Léopold Sédar Senghor
+X: Regional economic group in West Africa. >> ECOWAS
+Q: Kwame Nkrumah led | Ghana | Kenya | Tanzania | Senegal
+@W 29
+C: World history since 1945 revision: the United Nations, the Cold War, decolonisation in Asia (India 1947) and Africa, the Non-Aligned Movement, the end of the Cold War, globalisation and international cooperation.
+E: India gained independence from Britain in 1947.
+M: UN founded 1945.
+M: India independent 1947.
+M: Cold War ended 1991.
+X: Year of India's independence. >> 1947
+X: What is the Non-Aligned Movement? >> Countries that did not join either Cold War bloc
+X: Year the USSR broke up. >> 1991
+Q: The Non-Aligned Movement stayed out of | the Cold War blocs | the UN | Africa | trade
+@W 30
+C: Revision of this year's Terms 1–2 units: Cameroon from precolonial times to today, African empires, European contact, colonial systems, decolonisation, independent Africa, the world wars, the Cold War, international organisations and globalisation. Build a timeline and practise essays.
+E: Timeline: 1884 annexation → 1916 partition → 1922 mandate → 1946 trusteeship → 1960 independence → 1961 reunification → 1972 unitary state.
+M: Build a timeline.
+M: Learn key dates.
+M: Practise essays.
+X: Year of the League of Nations mandate. >> 1922
+X: Year of Cameroon's unitary state. >> 1972
+X: Year of German annexation. >> 1884
+Q: The correct order is | annexation, mandate, trusteeship, independence | independence, annexation, mandate | trusteeship, annexation, mandate | mandate, annexation
+@W 31
+C: Paper 1 is objective questions on dates, people, events and causes. Use your timeline, eliminate options that are out of period, and answer every question.
+E: An option dated after the event asked about can be eliminated.
+M: Use dates to eliminate.
+M: Answer every question.
+M: Keep a steady pace.
+X: Who was Cameroon's first President? >> Ahmadou Ahidjo
+X: Which country ruled Cameroon before 1916? >> Germany
+X: Year of the plebiscite. >> 1961
+Q: Cameroon's first President was | Ahmadou Ahidjo | Paul Biya | John Ngu Foncha | Um Nyobè
+@W 32
+C: Paper 2 (essays) needs planned, argued answers with evidence and judgement. Read each question, choose those you know best, divide time equally, and keep every paragraph relevant.
+E: "Explain why the UPC was banned in 1955" → riots of May 1955, radical demands, French fear, accusations of communism.
+M: Choose questions you know best.
+M: Divide time equally.
+M: Evidence and judgement.
+X: What makes a paragraph relevant? >> It links back to the question
+X: How should time be shared between essays? >> Equally
+X: What evidence is strongest? >> Specific names, dates and events
+Q: In Paper 2 you should | choose questions you know well | answer the first ones only | write plans only | skip conclusions
+@W 33
+C: The mock examination is done under exam conditions. It shows weak topics and builds timing. Plan, write and check within time.
+E: 2 hours for 3 essays: about 40 minutes each.
+M: Timed conditions.
+M: Plan each essay.
+M: Check at the end.
+X: 2 hours for 3 essays. Minutes each? >> 40
+X: Why sit a mock? >> To find weak topics and practise timing
+X: Year of reunification. >> 1961
+Q: A mock exam is best done | under exam conditions | with notes | in groups | without timing
+@W 34
+C: After the mock, classify mistakes: wrong dates, narrative instead of analysis, no conclusion, irrelevance. Rewrite weak paragraphs and keep an error log.
+E: Error: "Reunification happened in 1972." Correction: reunification 1961; unitary state 1972.
+M: Classify mistakes.
+M: Rewrite weak paragraphs.
+M: Keep an error log.
+X: Correct: "Britain annexed Cameroon in 1884." >> Germany annexed Cameroon in 1884
+X: Correct: "The UPC was founded in 1960." >> The UPC was founded in 1948
+X: Correct: "The OAU was founded in 2002." >> The OAU was founded in 1963
+Q: An error log helps you | avoid repeating mistakes | memorise wrong answers | skip revision | finish early
+@W 35
+C: Final revision: timeline, key people, causes and results of major events, and essay technique. Rest well. In the exam: read carefully, plan, argue with evidence and conclude.
+E: Final check: introduction with argument, evidence paragraphs, conclusion with judgement.
+M: Learn the timeline.
+M: Plan every essay.
+M: Conclude with a judgement.
+X: Who was President after 1982? >> Paul Biya
+X: Year French Cameroun became independent. >> 1960
+X: Year of the Treaty of Versailles. >> 1919
+Q: The Treaty of Versailles was signed in | 1919 | 1914 | 1945 | 1884
