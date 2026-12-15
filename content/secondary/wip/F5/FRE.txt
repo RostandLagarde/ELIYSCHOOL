@@ -1,0 +1,331 @@
+# Form 5 French
+@W 1
+C: Analyser un sujet: lis le sujet deux fois, souligne les mots-clés, repère le type de texte demandé (lettre, récit, argumentation, description), le destinataire, le registre (familier ou soutenu) et la longueur. Un sujet mal compris donne une copie hors sujet, même si la langue est bonne.
+E: « Écris une lettre à ton ami pour le convaincre de ne pas abandonner l'école » : lettre amicale, registre familier, texte argumentatif.
+M: Souligne les mots-clés.
+M: Repère le type de texte et le destinataire.
+M: Respecte la longueur demandée.
+X: Quel registre pour une lettre à un ami? >> Le registre familier
+X: Que veut dire « hors sujet »? >> Ne pas traiter le sujet demandé
+X: Quel type de texte pour « convaincre »? >> Le texte argumentatif
+Q: Avant d'écrire, il faut d'abord | analyser le sujet | écrire la conclusion | compter les mots | recopier un modèle
+@W 2
+C: Le plan de rédaction organise les idées: une introduction (présenter le sujet), un développement en deux ou trois paragraphes (une idée principale par paragraphe avec un exemple), et une conclusion (bilan et ouverture). Utilise des mots de liaison: d'abord, ensuite, de plus, cependant, enfin, en conclusion.
+E: Plan: Introduction → 1. avantages du téléphone → 2. inconvénients → Conclusion.
+M: Introduction, développement, conclusion.
+M: Une idée par paragraphe.
+M: Utilise des mots de liaison.
+X: Donne trois mots de liaison. >> d'abord, ensuite, enfin
+X: Que contient la conclusion? >> Un bilan et une ouverture
+X: Combien d'idées principales par paragraphe? >> Une
+Q: « Cependant » exprime | l'opposition | l'addition | la cause | le temps
+@W 3
+C: La lettre: la lettre amicale commence par le lieu et la date (Buea, le 15 mars 2026), une formule d'appel (Cher Paul,), le corps de la lettre, une formule finale (Je t'embrasse, Amicalement) et la signature. La lettre formelle ajoute l'expéditeur, le destinataire, l'objet, « Monsieur, » et « Veuillez agréer, Monsieur, l'expression de mes salutations distinguées ».
+E: Lettre formelle: « Objet: Demande de stage ».
+M: Lieu et date en haut à droite.
+M: Tutoiement dans la lettre amicale; vouvoiement dans la lettre formelle.
+M: Formule finale adaptée.
+X: Formule d'appel pour un directeur. >> Monsieur le Directeur,
+X: Formule finale pour un ami. >> Amicalement / Je t'embrasse
+X: Que met-on après « Objet: »? >> Le motif de la lettre
+Q: Dans une lettre formelle on utilise | le vouvoiement | le tutoiement | l'argot | des abréviations
+@W 4
+C: Le texte argumentatif défend une thèse avec des arguments et des exemples. Structure: introduction avec la question posée; arguments classés du plus faible au plus fort; exemples concrets; éventuellement une concession (certes…, mais…); conclusion qui confirme la thèse. Connecteurs: en effet, par exemple, car, donc, certes, toutefois.
+E: « Certes, Internet comporte des dangers, mais il est un outil précieux pour apprendre. »
+M: Thèse + arguments + exemples.
+M: Concession: certes… mais…
+M: Du plus faible au plus fort.
+X: Qu'est-ce qu'une thèse? >> L'opinion que l'on défend
+X: Donne un connecteur de conséquence. >> donc / par conséquent
+X: Complète: « Certes…, … » >> mais
+Q: « En effet » sert à | expliquer | opposer | conclure | énumérer
+@W 5
+C: Le récit raconte des événements: situation initiale, élément perturbateur, péripéties, élément de résolution, situation finale. On utilise le passé simple ou le passé composé pour les actions et l'imparfait pour la description. La description présente un lieu ou une personne avec des adjectifs, des comparaisons et un ordre (du général au particulier).
+E: « Il faisait nuit (imparfait) quand soudain un bruit retentit (passé simple). »
+M: Imparfait pour décrire, passé simple pour les actions.
+M: Schéma narratif en cinq étapes.
+M: Décrire avec ordre et adjectifs.
+X: Quel temps pour une action soudaine dans un récit? >> Le passé simple (ou passé composé)
+X: Quel temps pour décrire le décor? >> L'imparfait
+X: Nomme l'étape qui lance l'histoire. >> L'élément perturbateur
+Q: Dans un récit, la description du décor est surtout à | l'imparfait | au futur | au présent de l'impératif | au conditionnel
+@W 6
+C: Corriger les erreurs fréquentes: accords sujet-verbe, accord de l'adjectif, confusion a/à, et/est, son/sont, ces/ses, ou/où, participe passé en -é ou infinitif en -er. Relis ta copie à la fin en cherchant ces erreurs une par une.
+E: « Il est allé à l'école » (est = verbe être; à = préposition).
+M: a (avoir) ≠ à (préposition).
+M: et (addition) ≠ est (être).
+M: Remplace par « vendre/vendu » pour -er/-é.
+X: Corrige: « Il a aller au marché. » >> Il est allé au marché
+X: Choisis: « Ils (son/sont) partis. » >> sont
+X: Choisis: « (Ces/Ses) livres sont à lui. » >> Ses
+Q: « Où » avec accent indique | le lieu | le choix | l'addition | la négation
+@W 7
+C: Les temps de l'indicatif: présent, passé composé (avoir/être + participe), imparfait (-ais, -ais, -ait, -ions, -iez, -aient), plus-que-parfait (imparfait de avoir/être + participe), futur simple (infinitif + -ai, -as, -a, -ons, -ez, -ont), passé simple (surtout à l'écrit). Avec « être », le participe s'accorde avec le sujet.
+E: « Quand je suis arrivé, le film avait déjà commencé » (plus-que-parfait = antériorité).
+M: Plus-que-parfait = action antérieure.
+M: Futur: infinitif + terminaisons.
+M: Avec être, accord du participe.
+X: Conjugue « finir » au futur (nous). >> nous finirons
+X: Conjugue « aller » au passé composé (elles). >> elles sont allées
+X: Conjugue « parler » à l'imparfait (je). >> je parlais
+Q: « J'avais mangé » est au | plus-que-parfait | passé composé | futur | présent
+@W 8
+C: Le subjonctif présent s'emploie après les expressions de volonté, d'obligation, de sentiment et de doute: il faut que, je veux que, bien que, pour que, avant que. Formation: radical de « ils » au présent + -e, -es, -e, -ions, -iez, -ent. Irréguliers: être (que je sois), avoir (que j'aie), faire (que je fasse), aller (que j'aille).
+E: « Il faut que tu fasses tes devoirs. »
+M: Il faut que + subjonctif.
+M: Radical de « ils » + -e, -es, -e.
+M: Être: que je sois; avoir: que j'aie.
+X: Complète: « Il faut que nous (partir). » >> partions
+X: Complète: « Je veux que tu (être) à l'heure. » >> sois
+X: Complète: « Bien qu'il (avoir) faim… » >> ait
+Q: « Il faut que tu … attentif. » | sois | es | seras | étais
+@W 9
+C: Le conditionnel présent exprime un souhait, une politesse ou une hypothèse: radical du futur + terminaisons de l'imparfait (je parlerais, nous ferions). Hypothèses: Si + imparfait → conditionnel présent (« Si j'avais de l'argent, j'achèterais un livre »). Si + présent → futur.
+E: « Je voudrais un renseignement, s'il vous plaît. »
+M: Radical du futur + -ais, -ait…
+M: Si + imparfait → conditionnel.
+M: Si + présent → futur.
+X: Complète: « Si j'étais riche, je (voyager). » >> voyagerais
+X: Complète: « S'il pleut, nous (rester) à la maison. » >> resterons
+X: Forme polie de « je veux ». >> je voudrais
+Q: « Si tu travaillais, tu … » | réussirais | réussis | réussiras | réussisses
+@W 10
+C: Les pronoms remplacent des noms: pronoms COD (le, la, les), COI (lui, leur), « y » (lieu ou à + chose), « en » (de + nom, quantité), pronoms relatifs (qui, que, dont, où), pronoms démonstratifs (celui, celle) et possessifs (le mien, la tienne). Ils se placent avant le verbe conjugué.
+E: « Tu parles à Marie? Oui, je lui parle. » « Tu bois du lait? Oui, j'en bois. »
+M: lui/leur remplacent à + personne.
+M: en remplace de + nom.
+M: dont remplace de + nom (relatif).
+X: Remplace: « Je donne le livre à Paul. » >> Je le lui donne
+X: Remplace: « Je vais au marché. » >> J'y vais
+X: Complète: « Le livre … je parle est intéressant. » >> dont
+Q: « J'ai trois frères » devient | J'en ai trois | Je les ai trois | J'y ai trois | Je lui ai trois
+@W 11
+C: Les accords: l'adjectif s'accorde en genre et en nombre avec le nom; le verbe avec son sujet; le participe passé avec « être » s'accorde avec le sujet, avec « avoir » il s'accorde avec le COD placé avant. Attention aux pluriels irréguliers (un cheval, des chevaux) et aux adjectifs comme « beau/belle ».
+E: « Les lettres que j'ai écrites » (COD « que » = lettres, placé avant).
+M: Adjectif: genre et nombre.
+M: Être: accord avec le sujet.
+M: Avoir: accord avec le COD placé avant.
+X: Accorde: « Les filles sont (parti). » >> parties
+X: Accorde: « une (beau) maison » >> belle
+X: Pluriel de « un journal ». >> des journaux
+Q: « La robe que j'ai … » | achetée | acheté | achetés | achetées
+@W 13
+C: Les textes de presse: article, éditorial, fait divers, interview, publicité. Repère le titre, le chapeau (résumé en tête), les questions Qui? Quoi? Où? Quand? Comment? Pourquoi? et distingue les faits des opinions. Le journaliste emploie souvent le présent et la troisième personne.
+E: Fait divers: « Douala: un incendie détruit un marché, aucune victime. »
+M: Titre, chapeau, corps.
+M: Les 5 W: qui, quoi, où, quand, pourquoi.
+M: Fait ≠ opinion.
+X: Qu'est-ce qu'un chapeau? >> Le court résumé au début d'un article
+X: Qu'est-ce qu'un éditorial? >> Un article qui donne l'opinion du journal
+X: Donne une question clé d'un article. >> Qui? Quoi? Où? Quand? Pourquoi?
+Q: Un court événement de la vie quotidienne dans le journal est un | fait divers | éditorial | roman | poème
+@W 14
+C: Les textes littéraires (extraits de romans, poèmes, contes) demandent de comprendre le sens, les personnages, les sentiments et les procédés: comparaison, métaphore, personnification, répétition, champ lexical. Réponds en citant le texte entre guillemets et en expliquant.
+E: « La ville dormait » est une personnification.
+M: Cite le texte entre guillemets.
+M: Identifie les procédés.
+M: Explique l'effet.
+X: Qu'est-ce qu'une comparaison? >> Rapprochement avec « comme » ou « tel »
+X: Qu'est-ce qu'un champ lexical? >> L'ensemble des mots liés à un même thème
+X: « Le soleil souriait » est quel procédé? >> Une personnification
+Q: « Il est fort comme un lion » contient une | comparaison | métaphore | personnification | répétition
+@W 15
+C: Questions à choix multiple (QCM): lis la question, puis toutes les propositions; élimine celles qui sont fausses; fais attention aux mots « sauf », « ne… pas », aux accords et au sens du contexte. Ne laisse aucune question sans réponse.
+E: « Il faut que tu (viens / viennes / venais) »: viennes (subjonctif).
+M: Lis toutes les propositions.
+M: Élimine les mauvaises réponses.
+M: Attention aux négations.
+X: Choisis: « Nous (allons / allez) au marché. » >> allons
+X: Choisis: « Elle s'est (lavé / lavée). » >> lavée
+X: Choisis: « Si j'avais le temps, je (viendrai / viendrais). » >> viendrais
+Q: « Les enfants … dans la cour. » | jouent | joue | jouons | jouez
+@W 16
+C: La compréhension orale: écoute d'abord pour le sens général, puis pour les détails (noms, chiffres, lieux, heures). Lis les questions avant l'écoute, prends des notes rapides et vérifie à la deuxième écoute.
+E: Note les chiffres en chiffres (15 h 30) pour aller vite.
+M: Lis les questions avant d'écouter.
+M: Note les mots-clés et chiffres.
+M: Vérifie à la deuxième écoute.
+X: Que faire avant l'écoute? >> Lire les questions
+X: Écris « quinze heures trente » en chiffres. >> 15 h 30
+X: Comment prendre des notes rapides? >> Mots-clés et abréviations
+Q: Pendant la première écoute on cherche surtout | le sens général | chaque mot | l'orthographe | la ponctuation
+@W 17
+C: Le lexique thématique pour l'examen: l'école, la famille, la santé, l'environnement, les médias et les technologies, le travail, les loisirs, les voyages, la ville et la campagne. Apprends dix mots par thème avec des expressions utiles.
+E: Environnement: la pollution, le recyclage, la déforestation, protéger, gaspiller.
+M: Dix mots par thème.
+M: Apprends des expressions utiles.
+M: Réemploie-les dans tes rédactions.
+X: Traduis « unemployment ». >> le chômage
+X: Traduis « to recycle ». >> recycler
+X: Traduis « a hospital ». >> un hôpital
+Q: « Le chômage » veut dire | unemployment | holidays | health | pollution
+@W 18
+C: L'épreuve chronométrée: répartis ton temps entre compréhension, grammaire et production écrite selon les points. Commence par ce que tu sais faire, garde dix minutes pour relire l'orthographe, les accords et la ponctuation.
+E: 2 heures: 40 min compréhension, 30 min grammaire, 40 min rédaction, 10 min relecture.
+M: Répartis le temps selon les points.
+M: Commence par ce que tu sais.
+M: Garde du temps pour relire.
+X: Combien de minutes pour relire dans l'exemple? >> 10
+X: Que vérifier à la relecture? >> L'orthographe, les accords et la ponctuation
+X: Pourquoi commencer par ce que tu sais? >> Pour gagner du temps et des points
+Q: À la fin de l'épreuve il faut | relire sa copie | partir tôt | effacer tout | changer de sujet
+@W 19
+C: La présentation personnelle à l'oral: nom, âge, ville, famille, école, matières préférées, loisirs et projets d'avenir. Parle clairement, fais des phrases complètes et utilise différents temps (présent, passé composé, futur).
+E: « Je m'appelle Aïcha, j'ai seize ans, j'habite à Bamenda. Plus tard, je voudrais devenir médecin. »
+M: Phrases complètes.
+M: Varie les temps.
+M: Parle de tes projets.
+X: Dis ton âge en français (16). >> J'ai seize ans
+X: Comment dire ton futur métier? >> Plus tard, je voudrais devenir…
+X: Donne une matière scolaire en français. >> les mathématiques / la biologie
+Q: Pour parler de projets futurs on utilise | le futur ou le conditionnel | l'imparfait seulement | le subjonctif | le passé simple
+@W 20
+C: La description d'image: présente l'image (une photo de…), décris le lieu, les personnes, les actions (au présent), les couleurs et l'atmosphère; utilise au premier plan, à l'arrière-plan, à gauche, à droite; donne ton opinion et fais une hypothèse (peut-être, il semble que).
+E: « Au premier plan, une femme vend des fruits; à l'arrière-plan, on voit des taxis jaunes. »
+M: Premier plan / arrière-plan.
+M: Actions au présent.
+M: Donne ton opinion.
+X: Traduis « in the background ». >> à l'arrière-plan
+X: Comment exprimer une hypothèse? >> Peut-être… / Il semble que…
+X: Quel temps pour décrire les actions sur l'image? >> Le présent
+Q: « À gauche » signifie | on the left | on the right | in front | behind
+@W 21
+C: La conversation: écoute bien la question, réponds en développant (pourquoi? un exemple), demande de répéter si nécessaire (« Pouvez-vous répéter, s'il vous plaît? ») et exprime ton opinion (à mon avis, je pense que, je ne suis pas d'accord parce que).
+E: « À mon avis, le sport est important parce qu'il garde en bonne santé. »
+M: Développe tes réponses.
+M: Exprime ton opinion.
+M: Demande poliment de répéter.
+X: Comment demander de répéter poliment? >> Pouvez-vous répéter, s'il vous plaît?
+X: Donne une expression d'opinion. >> À mon avis / Je pense que
+X: Traduis « I disagree ». >> Je ne suis pas d'accord
+Q: « À mon avis » sert à | donner son opinion | saluer | s'excuser | compter
+@W 22
+C: Les jeux de rôle simulent des situations: au marché, à la gare, chez le médecin, à la banque, au téléphone. Utilise les formules de politesse, pose des questions (Combien coûte…? À quelle heure…?) et réponds de manière naturelle.
+E: Au marché: « Combien coûtent ces tomates? – Cinq cents francs le tas. »
+M: Formules de politesse.
+M: Questions pratiques.
+M: Réponses naturelles.
+X: Demande le prix d'un sac. >> Combien coûte ce sac?
+X: Demande l'heure du départ du bus. >> À quelle heure part le bus?
+X: Chez le médecin, dis que tu as mal à la tête. >> J'ai mal à la tête
+Q: « Combien ça coûte? » demande | le prix | l'heure | le lieu | le nom
+@W 23
+C: L'oral blanc reproduit l'épreuve orale: présentation, description d'image, conversation et jeu de rôle. Prépare des phrases clés, parle à voix claire, et corrige-toi calmement si tu te trompes.
+E: Si tu oublies un mot, explique-le: « c'est un objet pour… ».
+M: Prépare des phrases clés.
+M: Parle clairement.
+M: Contourne les mots oubliés.
+X: Comment contourner un mot oublié? >> L'expliquer avec d'autres mots
+X: Donne une formule pour saluer l'examinateur. >> Bonjour Monsieur / Madame
+X: Que faire si tu ne comprends pas? >> Demander de répéter
+Q: À l'oral, si tu oublies un mot, tu peux | l'expliquer autrement | te taire | parler anglais | quitter la salle
+@W 25
+C: Révision: la vie sociale – famille, école, loisirs, santé, environnement, médias et technologies, citoyenneté. Révise le vocabulaire et prépare une opinion argumentée pour chaque thème.
+E: « Les réseaux sociaux rapprochent les gens, mais ils peuvent aussi isoler. »
+M: Vocabulaire par thème.
+M: Une opinion argumentée par thème.
+M: Exemples concrets.
+X: Traduis « social networks ». >> les réseaux sociaux
+X: Donne un avantage du sport. >> Il garde en bonne santé
+X: Traduis « pollution ». >> la pollution
+Q: « Les loisirs » sont | les activités de temps libre | les devoirs | les repas | les examens
+@W 26
+C: Révision: grammaire avancée – temps de l'indicatif, subjonctif, conditionnel et hypothèses, pronoms, accords, voix passive (être + participe) et discours indirect (il dit que…).
+E: Discours indirect: « Je suis malade » → Il dit qu'il est malade.
+M: Passif: être + participe passé.
+M: Discours indirect: changement de pronoms.
+M: Si + imparfait → conditionnel.
+X: Mets au passif: « Le chat mange la souris. » >> La souris est mangée par le chat
+X: Discours indirect: « Je viendrai », dit-elle. >> Elle dit qu'elle viendra
+X: Complète: « Il faut que vous (finir). » >> finissiez
+Q: « La lettre est écrite par Paul » est à la | voix passive | voix active | forme négative | forme interrogative
+@W 27
+C: Révision: compréhension et lecture – lire le texte deux fois, répondre avec ses propres mots quand c'est demandé, citer le texte quand c'est demandé, expliquer le vocabulaire en contexte, et trouver l'idée principale.
+E: « Relève une phrase qui montre… » → recopie la phrase exacte entre guillemets.
+M: « Relève » = recopie.
+M: « Explique » = avec tes mots.
+M: Trouve l'idée principale.
+X: Que signifie « relève »? >> Recopie le passage exact
+X: Que signifie « avec tes propres mots »? >> Reformuler sans recopier
+X: Qu'est-ce que l'idée principale? >> Le message essentiel du texte
+Q: Pour répondre « avec tes propres mots », il faut | reformuler | recopier | traduire en anglais | ne rien écrire
+@W 28
+C: Révision: production écrite – lettre, récit, description, texte argumentatif. Respecte le sujet, le plan, la longueur, le registre et soigne la langue. Relis-toi.
+E: Plan rapide en 5 minutes avant d'écrire.
+M: Respecte le type de texte.
+M: Fais un plan.
+M: Relis-toi.
+X: Quelle partie présente le sujet? >> L'introduction
+X: Quel registre dans une lettre à un directeur? >> Soutenu (formel)
+X: Pourquoi faire un plan? >> Pour organiser ses idées
+Q: Une rédaction bien organisée a | une introduction, un développement et une conclusion | seulement une conclusion | aucun paragraphe | une liste de mots
+@W 29
+C: Révision: expression orale – présentation, description d'image, conversation, jeux de rôle. Entraîne-toi à voix haute avec un camarade et chronomètre-toi.
+E: Entraîne-toi à parler deux minutes sans t'arrêter sur un thème.
+M: Entraîne-toi à voix haute.
+M: Chronomètre-toi.
+M: Varie le vocabulaire.
+X: Traduis « I agree ». >> Je suis d'accord
+X: Traduis « I would like ». >> Je voudrais
+X: Donne une formule pour terminer poliment. >> Merci, au revoir
+Q: Pour progresser à l'oral, il faut | s'entraîner à voix haute | rester silencieux | apprendre seulement l'écrit | éviter les camarades
+@W 30
+C: Révision des unités des 1er et 2e trimestres: analyse de sujets, plans, lettre, argumentation, récit et description, temps verbaux, subjonctif, conditionnel, pronoms, accords, presse, textes littéraires, QCM, compréhension orale et expression orale. Fais une fiche par unité.
+E: Fiche: Si + imparfait → conditionnel; il faut que + subjonctif.
+M: Une fiche par unité.
+M: Révise les conjugaisons.
+M: Entraîne-toi avec les annales.
+X: Conjugue « être » au subjonctif (nous). >> que nous soyons
+X: Conjugue « faire » au futur (je). >> je ferai
+X: Complète: « Si nous partions tôt, nous (arriver) à l'heure. » >> arriverions
+Q: « Que j'aie » est le subjonctif de | avoir | être | aller | faire
+@W 31
+C: L'épreuve 1 (questions objectives) teste la grammaire, le vocabulaire et la compréhension. Lis toutes les propositions, élimine les fausses, et réponds à toutes les questions.
+E: « Ils se sont (parlé / parlés) »: parlé (se = COI).
+M: Lis tout.
+M: Élimine.
+M: Réponds à tout.
+X: Choisis: « Je (suis / ai) né à Garoua. » >> suis
+X: Choisis: « C'est la ville (que / où) je suis né. » >> où
+X: Choisis: « Elle (veut / veux) partir. » >> veut
+Q: « Les maisons … ont été construites » | qui | que | dont | où
+@W 32
+C: L'épreuve 2 (structurée / rédaction) demande compréhension écrite et production écrite. Analyse le sujet, fais un plan, rédige avec des connecteurs et relis pour corriger les erreurs.
+E: Rédaction: 200 mots environ; compte les lignes (environ 10 mots par ligne).
+M: Analyse le sujet.
+M: Connecteurs logiques.
+M: Relecture finale.
+X: Donne un connecteur d'addition. >> de plus / en outre
+X: Donne un connecteur de conclusion. >> en conclusion / enfin
+X: Environ combien de mots dans 20 lignes de 10 mots? >> 200
+Q: « En outre » exprime | l'addition | l'opposition | la cause | le but
+@W 33
+C: L'examen blanc se fait dans les conditions réelles. Gère ton temps, réponds à toutes les parties et relis ta copie.
+E: Prévois 10 minutes de relecture à la fin.
+M: Conditions réelles.
+M: Gère ton temps.
+M: Relis-toi.
+X: 120 minutes, 10 minutes de relecture: temps de travail? >> 110 minutes
+X: Pourquoi un examen blanc? >> Pour trouver ses points faibles et gérer le temps
+X: Conjugue « venir » au passé composé (il). >> il est venu
+Q: L'examen blanc se fait | dans les conditions de l'examen | avec le livre ouvert | en groupe | sans limite de temps
+@W 34
+C: Après l'examen blanc, classe tes erreurs: conjugaison, accords, homophones, hors sujet, manque de plan. Refais les exercices ratés et tiens un carnet d'erreurs.
+E: Erreur: « Il faut que tu vas ». Correction: « Il faut que tu ailles ».
+M: Classe tes erreurs.
+M: Refais les exercices.
+M: Tiens un carnet d'erreurs.
+X: Corrige: « Si j'aurais su… » >> Si j'avais su…
+X: Corrige: « Les enfant jouent. » >> Les enfants jouent
+X: Corrige: « Elle est allé. » >> Elle est allée
+Q: Un carnet d'erreurs sert à | ne plus répéter ses erreurs | mémoriser des fautes | perdre du temps | copier
+@W 35
+C: Révision finale: fiches de grammaire, lexique thématique, modèles de lettres et plans, phrases utiles pour l'oral. Repose-toi. À l'examen: lis bien, organise, écris clairement et relis-toi.
+E: Liste finale: accords, subjonctif, conditionnel, a/à, et/est, ses/ces.
+M: Révise tes fiches.
+M: Organise tes réponses.
+M: Relis-toi.
+X: Choisis: « Il (a / à) faim. » >> a
+X: Choisis: « Il va (a / à) Yaoundé. » >> à
+X: Choisis: « Le ciel (et / est) bleu. » >> est
+Q: « À » avec accent est | une préposition | le verbe avoir | un article | un adjectif
