@@ -1,0 +1,331 @@
+# Lower Sixth Pure Mathematics with Statistics
+@W 1
+C: Laws of indices hold for rational powers: a^(m/n) = (ⁿ√a)^m and a^(−n) = 1/aⁿ. Surds are simplified by extracting square factors and rationalised using the conjugate: 1/(√a + √b) × (√a − √b)/(√a − √b). Logarithms: log_a x = y ⇔ aʸ = x; laws log(xy) = log x + log y, log(x/y) = log x − log y, log xᵏ = k log x; change of base log_a x = log_b x / log_b a. Solve aˣ = b by taking logs.
+E: Solve 2ˣ = 10: x = log 10 / log 2 ≈ 3.32.
+M: a^(m/n) = (ⁿ√a)^m.
+M: Rationalise using the conjugate.
+M: log_a x = log_b x / log_b a.
+X: Simplify √72. >> 6√2
+X: Rationalise 1/(√3 − 1). >> (√3 + 1)/2
+X: Solve 3^(x+1) = 27. >> 2
+Q: log₂ 8 equals | 3 | 4 | 2 | 8
+@W 2
+C: A polynomial in x has non-negative integer powers. Divide polynomials by long division or synthetic division. Remainder theorem: when f(x) is divided by (x − a), the remainder is f(a); by (ax − b), the remainder is f(b/a). Factor theorem: (x − a) is a factor if f(a) = 0. Use these to factorise cubics and solve polynomial equations.
+E: f(x) = x³ − 6x² + 11x − 6: f(1) = 0, so (x − 1) is a factor; f(x) = (x − 1)(x − 2)(x − 3).
+M: Remainder = f(a).
+M: f(a) = 0 ⇒ (x − a) is a factor.
+M: Divide by (ax − b): remainder f(b/a).
+X: Remainder when x³ + 2x − 5 is divided by (x − 1). >> −2
+X: Is (x + 2) a factor of x³ + 8? >> Yes
+X: Find k if (x − 2) is a factor of x² + kx − 6. >> 1
+Q: If f(3) = 0 then a factor of f(x) is | x − 3 | x + 3 | 3x | x − 1/3
+@W 3
+C: For ax² + bx + c = 0, the discriminant Δ = b² − 4ac decides the roots: Δ > 0 two distinct real roots, Δ = 0 one repeated root, Δ < 0 no real roots. Completing the square: ax² + bx + c = a(x + p)² + q gives the vertex (−p, q). If α and β are roots, α + β = −b/a and αβ = c/a.
+E: x² − 4x + 7 = (x − 2)² + 3: minimum point (2, 3), so no real roots.
+M: Δ = b² − 4ac.
+M: Sum of roots −b/a; product c/a.
+M: Complete the square for the vertex.
+X: Δ for x² + 2x + 5. >> −16
+X: Find k for equal roots of x² + kx + 9 = 0. >> k = ±6
+X: Write x² + 6x + 1 in completed-square form. >> (x + 3)² − 8
+Q: If b² − 4ac < 0 the equation has | no real roots | two real roots | one repeated root | infinite roots
+@W 4
+C: Linear inequalities are solved like equations, reversing the sign when multiplying or dividing by a negative. For quadratic inequalities, find the critical values, sketch the parabola, and choose the regions above or below the x-axis. Modulus inequalities: modulus of x less than a means −a < x < a.
+E: x² − 5x + 6 < 0 ⇒ (x − 2)(x − 3) < 0 ⇒ 2 < x < 3.
+M: Reverse the sign with negatives.
+M: Sketch for quadratic inequalities.
+M: Modulus of x < a ⇔ −a < x < a.
+X: Solve 5 − 2x ≥ 1. >> x ≤ 2
+X: Solve x² − 9 > 0. >> x < −3 or x > 3
+X: Solve: modulus of (x − 1) < 3. >> −2 < x < 4
+Q: The solution of x² < 4 is | −2 < x < 2 | x < 2 | x > 2 | x < −2 or x > 2
+@W 5
+C: A function maps each element of the domain to exactly one element of the range. One-one functions have inverses: f⁻¹ undoes f, and the graph of f⁻¹ is the reflection of f in y = x. Composite fg(x) = f(g(x)). Domain restrictions may be needed to make a function one-one. Odd functions satisfy f(−x) = −f(x); even functions f(−x) = f(x).
+E: f(x) = 3x − 2: f⁻¹(x) = (x + 2)/3.
+M: f⁻¹ exists only for one-one functions.
+M: fg means g first.
+M: f⁻¹ is the reflection in y = x.
+X: f(x) = x², g(x) = x + 3. Find fg(1). >> 16
+X: Find f⁻¹(x) for f(x) = (x − 5)/2. >> 2x + 5
+X: Is f(x) = x³ odd or even? >> Odd
+Q: The graph of f⁻¹ is the reflection of f in | y = x | the x-axis | the y-axis | the origin
+@W 6
+C: Graph transformations: y = f(x) + a moves up a; y = f(x + a) moves left a; y = af(x) stretches vertically by factor a; y = f(ax) stretches horizontally by factor 1/a; y = −f(x) reflects in the x-axis; y = f(−x) reflects in the y-axis. The modulus graph y = modulus of f(x) reflects negative parts upwards.
+E: y = (x − 2)² + 1 is y = x² moved 2 right and 1 up.
+M: f(x) + a: up a.
+M: f(x + a): left a.
+M: f(ax): horizontal stretch factor 1/a.
+X: Describe y = f(x − 3). >> Translation 3 units right
+X: Describe y = 2f(x). >> Vertical stretch, factor 2
+X: Describe y = f(−x). >> Reflection in the y-axis
+Q: y = f(x) − 4 is a translation of | 4 units down | 4 units up | 4 units right | 4 units left
+@W 7
+C: The gradient of the line through (x₁, y₁) and (x₂, y₂) is m = (y₂ − y₁)/(x₂ − x₁). Equation: y − y₁ = m(x − x₁). Parallel lines have equal gradients; perpendicular lines have m₁m₂ = −1. Midpoint ((x₁ + x₂)/2, (y₁ + y₂)/2); distance √[(x₂ − x₁)² + (y₂ − y₁)²].
+E: Line through (1, 2) with gradient 3: y = 3x − 1.
+M: m = Δy/Δx.
+M: Perpendicular: m₁m₂ = −1.
+M: Distance formula from Pythagoras.
+X: Gradient through (2, 5) and (4, 11). >> 3
+X: Gradient perpendicular to y = 4x + 1. >> −1/4
+X: Distance between (0, 0) and (5, 12). >> 13
+Q: Parallel lines have | equal gradients | product of gradients −1 | equal intercepts | zero gradients
+@W 8
+C: The circle with centre (a, b) and radius r is (x − a)² + (y − b)² = r². The general form x² + y² + 2gx + 2fy + c = 0 has centre (−g, −f) and radius √(g² + f² − c). A tangent is perpendicular to the radius at the point of contact. A line meets a circle where solving simultaneously gives real roots.
+E: x² + y² − 4x + 6y − 12 = 0: centre (2, −3), radius √(4 + 9 + 12) = 5.
+M: (x − a)² + (y − b)² = r².
+M: Centre (−g, −f).
+M: Tangent ⊥ radius.
+X: Centre and radius of (x − 1)² + (y + 2)² = 9. >> (1, −2), 3
+X: Equation of the circle centre (0, 0) radius 4. >> x² + y² = 16
+X: Centre of x² + y² + 6x − 2y = 0. >> (−3, 1)
+Q: The tangent to a circle is perpendicular to the | radius at the point of contact | diameter always | chord | x-axis
+@W 9
+C: An arithmetic series has first term a and common difference d: uₙ = a + (n − 1)d, Sₙ = n/2[2a + (n − 1)d] = n/2(a + l). Sigma notation Σ writes sums compactly; Σ r from 1 to n = n(n + 1)/2. Use simultaneous equations when two terms or sums are given.
+E: Sum of 1 to 100 = 100 × 101 / 2 = 5050.
+M: uₙ = a + (n − 1)d.
+M: Sₙ = n/2(a + l).
+M: Σr = n(n + 1)/2.
+X: Find u₁₅ of 7, 11, 15, … >> 63
+X: Sum of the first 30 terms of 2, 4, 6, … >> 930
+X: u₃ = 10, u₇ = 22. Find d. >> 3
+Q: The sum of the first n natural numbers is | n(n + 1)/2 | n² | 2n | n(n − 1)
+@W 10
+C: A geometric series has first term a and common ratio r: uₙ = arⁿ⁻¹, Sₙ = a(1 − rⁿ)/(1 − r). If the modulus of r is less than 1, the sum to infinity is S∞ = a/(1 − r). Applications include compound interest, depreciation and population growth.
+E: 1000 FCFA at 5% compound interest for 3 years: 1000 × 1.05³ ≈ 1157.6 FCFA.
+M: uₙ = arⁿ⁻¹.
+M: S∞ = a/(1 − r) when −1 < r < 1.
+M: Growth factor = 1 + rate.
+X: Find u₆ of 3, 6, 12, … >> 96
+X: S∞ of 12 + 6 + 3 + … >> 24
+X: Sum of the first 5 terms of 1, 2, 4, … >> 31
+Q: A geometric series converges when | −1 < r < 1 | r > 1 | r = 1 | r = −2
+@W 11
+C: Binomial expansion for positive integer n: (a + b)ⁿ = Σ ⁿCᵣ aⁿ⁻ʳ bʳ, with ⁿCᵣ = n!/[r!(n − r)!]. The general term is ⁿCᵣ aⁿ⁻ʳ bʳ. For (1 + x)ⁿ with any rational n, the series 1 + nx + n(n − 1)x²/2! + … is valid for modulus of x less than 1. Use it for approximations.
+E: (1 + 2x)⁴ = 1 + 8x + 24x² + 32x³ + 16x⁴.
+M: ⁿCᵣ = n!/[r!(n − r)!].
+M: General term ⁿCᵣ aⁿ⁻ʳ bʳ.
+M: Rational n: valid for small x.
+X: Evaluate ⁵C₂. >> 10
+X: Coefficient of x³ in (1 + x)⁶. >> 20
+X: First two terms of (1 + x)^(1/2). >> 1 + x/2
+Q: The number of terms in (a + b)⁷ is | 8 | 7 | 6 | 14
+@W 13
+C: π radians = 180°. Arc length s = rθ and sector area A = ½r²θ (θ in radians). Segment area = ½r²(θ − sin θ). Small-angle approximations: sin θ ≈ θ, tan θ ≈ θ, cos θ ≈ 1 − θ²/2.
+E: r = 10 cm, θ = 0.5 rad: arc = 5 cm; sector area = 25 cm².
+M: s = rθ; A = ½r²θ.
+M: Segment = ½r²(θ − sin θ).
+M: Small angles: sin θ ≈ θ.
+X: Convert 150° to radians. >> 5π/6
+X: Sector area for r = 4, θ = π/4. >> 2π
+X: Approximate cos 0.1. >> 0.995
+Q: An angle of π/6 radians equals | 30° | 60° | 45° | 90°
+@W 14
+C: y = sin x and y = cos x have period 2π (360°) and range from −1 to 1; y = tan x has period π with asymptotes at x = π/2 + nπ. For y = a sin(bx + c) + d: amplitude a, period 2π/b, phase shift and vertical shift d. Inverse functions arcsin, arccos, arctan have restricted domains.
+E: y = 3 sin 2x has amplitude 3 and period π.
+M: sin and cos: period 2π.
+M: tan: period π.
+M: Period of sin bx is 2π/b.
+X: Period of y = cos 3x. >> 2π/3
+X: Amplitude of y = 5 sin x. >> 5
+X: Range of arcsin x. >> −π/2 to π/2
+Q: The period of y = tan x is | π | 2π | π/2 | 4π
+@W 15
+C: Identities: sin²θ + cos²θ = 1; 1 + tan²θ = sec²θ; 1 + cot²θ = cosec²θ. Prove identities by working from one side, converting to sin and cos, using common denominators and factorising. An identity is true for all values; an equation only for some.
+E: (1 + tan²θ)cos²θ = sec²θ cos²θ = 1.
+M: sin²θ + cos²θ = 1.
+M: Convert to sin and cos.
+M: Work on one side only.
+X: Simplify cosec²θ − cot²θ. >> 1
+X: Simplify sin θ cot θ. >> cos θ
+X: Express tan²θ in terms of sec θ. >> sec²θ − 1
+Q: cosec θ equals | 1/sin θ | 1/cos θ | 1/tan θ | sin θ
+@W 16
+C: Solving trigonometric equations: rearrange to a single ratio, find the principal value, then use symmetry (CAST) for all solutions in the interval. For sin 2x = k, solve for 2x over the doubled interval first. Use identities to form quadratics in one ratio and reject impossible values (sin θ cannot exceed 1).
+E: 2cos²θ − cos θ − 1 = 0 ⇒ (2cos θ + 1)(cos θ − 1) = 0 ⇒ θ = 0°, 120°, 240°, 360°.
+M: One ratio at a time.
+M: Double the interval for 2x.
+M: Reject sin or cos beyond ±1.
+X: Solve tan θ = √3, 0 ≤ θ ≤ 2π. >> π/3, 4π/3
+X: Solve sin 2x = 0, 0° ≤ x ≤ 180°. >> 0°, 90°, 180°
+X: Can sin θ = 2? >> No
+Q: The solutions of cos θ = 0 in 0° to 360° are | 90° and 270° | 0° and 180° | 45° and 135° | 180° only
+@W 17
+C: Compound angles: sin(A ± B) = sin A cos B ± cos A sin B; cos(A ± B) = cos A cos B ∓ sin A sin B; tan(A ± B) = (tan A ± tan B)/(1 ∓ tan A tan B). Double angles: sin 2A = 2 sin A cos A; cos 2A = 2cos²A − 1 = 1 − 2sin²A; tan 2A = 2tan A/(1 − tan²A). Use them to find exact values and simplify.
+E: cos 15° = cos(45° − 30°) = (√6 + √2)/4.
+M: sin(A + B) formula.
+M: cos 2A: three forms.
+M: Exact values from known angles.
+X: Express sin²A in terms of cos 2A. >> (1 − cos 2A)/2
+X: tan A = 1/2. Find tan 2A. >> 4/3
+X: Exact value of sin 15°. >> (√6 − √2)/4
+Q: cos 2A equals | 1 − 2sin²A | 2sin²A − 1 | 2 sin A cos A | sin²A − cos²A
+@W 18
+C: a sin θ + b cos θ can be written as R sin(θ + α) where R = √(a² + b²) and tan α = b/a (similar forms R cos(θ ∓ α)). This gives the maximum value R and minimum −R, and solves equations like a sin θ + b cos θ = c.
+E: 3 sin θ + 4 cos θ = 5 sin(θ + 53.1°); maximum 5.
+M: R = √(a² + b²).
+M: tan α = b/a.
+M: Max R, min −R.
+X: R for 5 sin θ + 12 cos θ. >> 13
+X: Maximum of sin θ + cos θ. >> √2
+X: Minimum of 6 sin θ − 8 cos θ. >> −10
+Q: The maximum value of 3 sin θ + 4 cos θ is | 5 | 7 | 1 | 12
+@W 19
+C: Differentiation from first principles: f'(x) = lim (h → 0) [f(x + h) − f(x)]/h. It defines the gradient of the tangent as the limit of chord gradients. For f(x) = x², the limit gives 2x.
+E: f(x) = x²: [(x + h)² − x²]/h = 2x + h → 2x.
+M: f'(x) = lim [f(x + h) − f(x)]/h.
+M: Chord gradient → tangent gradient.
+M: Expand, simplify, cancel h, let h → 0.
+X: From first principles, derivative of 3x. >> 3
+X: Derivative of x³ from first principles. >> 3x²
+X: What does f'(x) represent? >> The gradient of the tangent
+Q: In first principles we let | h tend to 0 | h tend to infinity | x tend to 0 | f tend to 0
+@W 20
+C: Standard derivatives: d/dx xⁿ = nxⁿ⁻¹; d/dx eˣ = eˣ; d/dx ln x = 1/x; d/dx sin x = cos x; d/dx cos x = −sin x; d/dx tan x = sec²x (radians). Differentiate sums term by term and constants give zero.
+E: y = 4x³ − 2 ln x + eˣ: dy/dx = 12x² − 2/x + eˣ.
+M: (xⁿ)' = nxⁿ⁻¹.
+M: (ln x)' = 1/x.
+M: (tan x)' = sec²x.
+X: Differentiate 2√x. >> 1/√x
+X: Differentiate 5/x². >> −10/x³
+X: Differentiate 3 sin x − cos x. >> 3 cos x + sin x
+Q: d/dx (eˣ) equals | eˣ | xeˣ⁻¹ | ln x | 1/x
+@W 21
+C: Chain rule: dy/dx = dy/du × du/dx. Product rule: (uv)' = uv' + vu'. Quotient rule: (u/v)' = (vu' − uv')/v². Implicit differentiation treats y as a function of x: d/dx(y²) = 2y dy/dx. Parametric: dy/dx = (dy/dt)/(dx/dt).
+E: y = sin(x²): dy/dx = 2x cos(x²).
+M: Chain: outside × inside.
+M: Product and quotient rules.
+M: Parametric: (dy/dt)/(dx/dt).
+X: Differentiate e^(x²). >> 2xe^(x²)
+X: Differentiate x ln x. >> ln x + 1
+X: x = t², y = 2t. Find dy/dx. >> 1/t
+Q: The derivative of sin 3x is | 3 cos 3x | cos 3x | −3 cos 3x | 3 sin 3x
+@W 22
+C: Stationary points occur where dy/dx = 0. The second derivative test: d²y/dx² > 0 minimum, < 0 maximum, = 0 investigate further. Curve sketching uses intercepts, stationary points, behaviour as x → ±∞ and asymptotes. Increasing functions have f'(x) > 0.
+E: y = x³ − 12x: dy/dx = 3x² − 12 = 0 ⇒ x = ±2; maximum at (−2, 16), minimum at (2, −16).
+M: Stationary: dy/dx = 0.
+M: Second derivative tells the nature.
+M: Sketch with intercepts and asymptotes.
+X: Stationary point of y = x² − 4x + 1. >> (2, −3)
+X: Nature of it. >> Minimum
+X: For what x is y = x² increasing? >> x > 0
+Q: If dy/dx > 0 the function is | increasing | decreasing | stationary | constant
+@W 23
+C: Applications of differentiation: equations of tangents and normals, rates of change and connected rates (dV/dt = dV/dr × dr/dt), small changes (δy ≈ dy/dx × δx), and optimisation problems (maximum area, minimum cost) where you form an equation in one variable, differentiate and test.
+E: A square of side x has area x²; if x increases at 0.1 cm/s, dA/dt = 2x × 0.1; at x = 5, 1 cm²/s.
+M: Tangent and normal equations.
+M: Connected rates by the chain rule.
+M: Optimise: one variable, differentiate, test.
+X: Gradient of the normal to y = x² at x = 1. >> −1/2
+X: r increases at 2 cm/s. Rate of change of circumference? >> 4π cm/s
+X: Maximum of A = x(10 − x). >> 25 (at x = 5)
+Q: Normal gradient is | −1/(tangent gradient) | tangent gradient | 0 | 1
+@W 25
+C: Data can be presented with stem-and-leaf diagrams, box plots, histograms (frequency density = frequency ÷ class width) and cumulative frequency curves. Choose a diagram suited to the data type: discrete or continuous, grouped or ungrouped. Back-to-back stem-and-leaf and box plots compare two sets.
+E: A box plot shows minimum, Q1, median, Q3 and maximum.
+M: Histogram area = frequency.
+M: Box plot: five-number summary.
+M: Choose diagrams by data type.
+X: Frequency 24 in a class of width 4. Frequency density? >> 6
+X: What five values does a box plot show? >> Min, Q1, median, Q3, max
+X: Which diagram keeps the raw data? >> Stem-and-leaf
+Q: In a histogram, frequency is proportional to | area | height only | width only | colour
+@W 26
+C: Measures of location: mean x̄ = Σx/n (or Σfx/Σf), median, mode. Measures of spread: range, interquartile range, variance s² = Σx²/n − x̄² and standard deviation s. Coding: if y = (x − a)/b, then ȳ = (x̄ − a)/b and s_y = s_x/b.
+E: Data 2, 4, 6, 8: x̄ = 5, Σx² = 120, variance = 30 − 25 = 5.
+M: Variance = Σx²/n − x̄².
+M: SD = √variance.
+M: Coding changes mean and SD predictably.
+X: Mean of 3, 5, 7, 9, 11. >> 7
+X: n = 10, Σx = 50, Σx² = 290. Variance? >> 4
+X: If y = x − 100, how does the SD change? >> It does not change
+Q: Standard deviation is the square root of the | variance | mean | median | range
+@W 27
+C: Probability laws: 0 ≤ P(A) ≤ 1; P(A') = 1 − P(A); P(A ∪ B) = P(A) + P(B) − P(A ∩ B). Mutually exclusive: P(A ∩ B) = 0. Independent: P(A ∩ B) = P(A)P(B). Use Venn diagrams, tree diagrams and sample spaces.
+E: P(A) = 0.5, P(B) = 0.3, independent: P(A ∪ B) = 0.5 + 0.3 − 0.15 = 0.65.
+M: Addition rule.
+M: Independent: multiply.
+M: Exclusive: intersection is 0.
+X: P(A) = 0.4, P(B) = 0.5, P(A ∩ B) = 0.2. P(A ∪ B)? >> 0.7
+X: Are those A and B independent? >> Yes (0.4 × 0.5 = 0.2)
+X: P(A) = 0.35. P(A')? >> 0.65
+Q: For mutually exclusive events P(A ∩ B) equals | 0 | 1 | P(A)P(B) | P(A) + P(B)
+@W 28
+C: Conditional probability: P(A given B) = P(A ∩ B)/P(B). Tree diagrams show conditional probabilities on later branches. A and B are independent if P(A given B) = P(A). Bayes-type questions reverse the condition using the tree.
+E: P(B) = 0.4, P(A ∩ B) = 0.1: P(A given B) = 0.25.
+M: P(A given B) = P(A ∩ B)/P(B).
+M: Trees: multiply along branches.
+M: Independence: P(A given B) = P(A).
+X: P(A ∩ B) = 0.12, P(B) = 0.3. P(A given B)? >> 0.4
+X: Two cards drawn without replacement from 4 red and 6 black. P(both red)? >> 2/15
+X: P(A given B) = P(A). What does this mean? >> A and B are independent
+Q: Conditional probability uses the formula | P(A ∩ B)/P(B) | P(A) + P(B) | P(A)P(B) | 1 − P(A)
+@W 29
+C: Arrangements of n different objects: n!. Permutations of r from n: ⁿPᵣ = n!/(n − r)!. Combinations (order unimportant): ⁿCᵣ = n!/[r!(n − r)!]. With repeated objects divide by the factorials of repeats. Restrictions: treat items together as one block or place restricted items first.
+E: Arrangements of LEVEL: 5!/(2!2!) = 30.
+M: Order matters: permutation.
+M: Order doesn't matter: combination.
+M: Divide by repeats.
+X: Ways to arrange 5 books on a shelf. >> 120
+X: Choose 3 from 7. >> 35
+X: Arrangements of the letters of APPLE. >> 60
+Q: The number of ways to choose 2 from 5 is | 10 | 20 | 5 | 25
+@W 30
+C: Outliers are values far from the rest: commonly below Q1 − 1.5 × IQR or above Q3 + 1.5 × IQR. Skewness describes asymmetry: positive skew (tail to the right, mean > median), negative skew (tail to the left, mean < median), symmetric (mean ≈ median ≈ mode). Pearson's skewness = (mean − mode)/SD or 3(mean − median)/SD.
+E: Q1 = 20, Q3 = 30: IQR = 10; outliers below 5 or above 45.
+M: Outlier fences: Q1 − 1.5 IQR, Q3 + 1.5 IQR.
+M: Positive skew: mean > median.
+M: Skewness formula with SD.
+X: Q1 = 12, Q3 = 18. Upper fence? >> 27
+X: Mean 50, median 45. Skew? >> Positive
+X: Mean 40, median 43, SD 6. Pearson's skewness 3(mean − median)/SD? >> −1.5
+Q: When mean > median the distribution is | positively skewed | negatively skewed | symmetric | uniform
+@W 31
+C: A discrete random variable X has a probability distribution with ΣP = 1. E(X) = Σx P(X = x); E(X²) = Σx² P(X = x); Var(X) = E(X²) − [E(X)]². E(aX + b) = aE(X) + b; Var(aX + b) = a²Var(X). The cumulative distribution F(x) = P(X ≤ x).
+E: X takes 1, 2, 3 with P 0.2, 0.5, 0.3: E(X) = 2.1; E(X²) = 4.9; Var = 0.49.
+M: ΣP = 1.
+M: Var = E(X²) − [E(X)]².
+M: Var(aX + b) = a²Var(X).
+X: P(X = 0) = 0.3, P(X = 1) = k, P(X = 2) = 0.2. k? >> 0.5
+X: E(X) = 4. E(3X − 2)? >> 10
+X: Var(X) = 2. Var(5X + 1)? >> 50
+Q: The sum of all probabilities in a distribution is | 1 | 0 | 100 | the mean
+@W 32
+C: Binomial distribution B(n, p): n independent trials, two outcomes, constant probability p. P(X = r) = ⁿCᵣ pʳ(1 − p)ⁿ⁻ʳ. E(X) = np, Var(X) = np(1 − p). Use tables or calculators for cumulative probabilities: P(X ≥ r) = 1 − P(X ≤ r − 1).
+E: X ~ B(5, 0.2): P(X = 0) = 0.8⁵ ≈ 0.328.
+M: Four conditions.
+M: E = np; Var = np(1 − p).
+M: P(X ≥ r) = 1 − P(X ≤ r − 1).
+X: X ~ B(8, 0.25). E(X)? >> 2
+X: X ~ B(8, 0.25). Var(X)? >> 1.5
+X: X ~ B(4, 0.5). P(X = 1)? >> 0.25
+Q: In B(n, p), n is the | number of trials | probability | mean | variance
+@W 33
+C: Geometric distribution Geo(p): X is the number of trials up to and including the first success. P(X = r) = (1 − p)ʳ⁻¹p; P(X > r) = (1 − p)ʳ. E(X) = 1/p. It assumes independent trials with constant p.
+E: Rolling a die until a six: P(first six on 3rd roll) = (5/6)² × 1/6 = 25/216.
+M: P(X = r) = qʳ⁻¹p.
+M: P(X > r) = qʳ.
+M: E(X) = 1/p.
+X: p = 0.2. P(X = 2)? >> 0.16
+X: p = 0.25. E(X)? >> 4
+X: p = 0.5. P(X > 3)? >> 0.125
+Q: The mean of a geometric distribution is | 1/p | p | np | p/(1 − p)
+@W 34
+C: The Poisson distribution Po(λ) models the number of random events in a fixed interval of time or space, occurring independently at a constant average rate. P(X = r) = e^(−λ)λʳ/r!. E(X) = Var(X) = λ. Scale λ for different intervals. It approximates B(n, p) when n is large and p is small (λ = np).
+E: Calls arrive at 3 per hour: P(no calls in an hour) = e^(−3) ≈ 0.0498.
+M: P(X = r) = e^(−λ)λʳ/r!.
+M: Mean = variance = λ.
+M: Scale λ with the interval.
+X: λ = 2. P(X = 0)? >> e^(−2) ≈ 0.135
+X: 4 per hour; λ for 30 minutes? >> 2
+X: Approximate B(200, 0.01) by Poisson. λ? >> 2
+Q: For a Poisson distribution, the mean equals the | variance | standard deviation | range | sample size
+@W 35
+C: Year review: pure topics (algebra, functions, coordinate geometry, series, trigonometry, differentiation) and statistics (data presentation, location and spread, probability, combinatorics, discrete distributions: binomial, geometric, Poisson). Make a formula sheet and practise mixed questions.
+E: Formula sheet: Var = Σx²/n − x̄², ⁿCᵣ, B(n, p), Geo(p), Po(λ).
+M: Formula sheet.
+M: Identify the right distribution.
+M: Mixed practice.
+X: ⁶C₂. >> 15
+X: X ~ Po(3). Var(X)? >> 3
+X: Differentiate ln(5x). >> 1/x
+Q: Counting arrivals per hour is best modelled by | Poisson | binomial | geometric | normal
