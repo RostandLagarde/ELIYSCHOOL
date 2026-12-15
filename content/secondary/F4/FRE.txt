@@ -1,0 +1,331 @@
+# Form 4 French
+@W 1
+C: Les relations familiales: les parents, les frères et sœurs, les grands-parents, la famille élargie. Vocabulaire: s'entendre bien/mal avec, se disputer, respecter, obéir, faire confiance, un conflit, la communication. Les verbes pronominaux: je m'entends, tu te disputes, il se dispute.
+E: Je m'entends bien avec ma mère, mais je me dispute parfois avec mon frère.
+M: s'entendre bien avec = to get on well with.
+M: se disputer = to argue.
+M: Verbes pronominaux: je me, tu te, il se.
+X: Traduis: "I get on well with my sister." >> Je m'entends bien avec ma sœur
+X: Conjugue « se disputer » (nous). >> nous nous disputons
+X: Donne un mot pour "trust". >> la confiance
+Q: « Se disputer » veut dire | to argue | to rest | to visit | to dress
+@W 2
+C: Les jeunes et la société: problèmes – le chômage, la drogue, l'alcool, la violence, la délinquance, les grossesses précoces, l'abandon scolaire; solutions – l'éducation, la formation professionnelle, le sport, les associations de jeunes, le dialogue avec les parents.
+E: Beaucoup de jeunes diplômés sont au chômage; la formation professionnelle peut les aider.
+M: le chômage = unemployment.
+M: la drogue, la délinquance.
+M: Solutions: éducation, formation.
+X: Traduis: "unemployment" >> le chômage
+X: Donne deux problèmes des jeunes. >> Le chômage et la drogue
+X: Propose une solution au chômage des jeunes. >> La formation professionnelle
+Q: « L'abandon scolaire » signifie | dropping out of school | school holiday | new school | homework
+@W 3
+C: Exprimer son opinion: à mon avis, selon moi, je pense que, je crois que, il me semble que + indicatif; je ne pense pas que + subjonctif. Nuancer: cependant, pourtant, par contre, d'un côté… de l'autre. Exprimer l'accord/désaccord: je suis d'accord, je ne suis pas d'accord.
+E: À mon avis, le téléphone est utile; cependant, il peut distraire les élèves.
+M: À mon avis / Je pense que + indicatif.
+M: Cependant / pourtant = however.
+M: Je (ne) suis (pas) d'accord.
+X: Traduis: "In my opinion, sport is important." >> À mon avis, le sport est important
+X: Traduis: "I disagree." >> Je ne suis pas d'accord
+X: Donne deux connecteurs de nuance. >> Cependant, pourtant
+Q: « Selon moi » signifie | in my opinion | according to them | without me | for me only
+@W 4
+C: Les connecteurs logiques organisent un texte: addition (de plus, en outre, aussi), cause (parce que, car, puisque, à cause de), conséquence (donc, alors, c'est pourquoi, par conséquent), opposition (mais, cependant, pourtant, alors que), but (pour, afin de), conclusion (enfin, en conclusion, bref).
+E: Il pleuvait, c'est pourquoi le match a été annulé.
+M: Cause: parce que, car.
+M: Conséquence: donc, par conséquent.
+M: Opposition: mais, cependant.
+X: Donne un connecteur de conséquence. >> donc / par conséquent
+X: Complète: Il est malade ___ il ne vient pas. (consequence) >> donc
+X: Donne un connecteur de but. >> afin de / pour
+Q: « Car » exprime | la cause | la conséquence | l'opposition | le but
+@W 5
+C: Le subjonctif présent: radical de « ils » au présent + -e, -es, -e, -ions, -iez, -ent. Emplois: après il faut que, je veux que, il est important que, bien que, pour que, avant que. Irréguliers: être (que je sois), avoir (que j'aie), faire (que je fasse), aller (que j'aille), pouvoir (que je puisse).
+E: Il faut que tu finisses tes devoirs. Je veux que vous soyez à l'heure.
+M: Radical de « ils » + -e, -es, -e, -ions, -iez, -ent.
+M: Il faut que + subjonctif.
+M: être → sois; avoir → aie; faire → fasse.
+X: Conjugue « parler » au subjonctif (que je). >> que je parle
+X: Complète: Il faut que nous ___ (être) prudents. >> soyons
+X: Complète: Je veux que tu ___ (faire) attention. >> fasses
+Q: « Il faut que je ___ » (aller) | aille | vais | irai | allais
+@W 6
+C: La rédaction argumentative: introduction (présenter le sujet et la thèse), développement (2–3 arguments, chacun avec exemple et explication; éventuellement un contre-argument), conclusion (résumer et donner un avis final). Utilise les connecteurs et l'expression de l'opinion.
+E: Sujet: « Faut-il interdire le portable à l'école? » – thèse: oui, mais avec des exceptions.
+M: Introduction – arguments – conclusion.
+M: Argument + exemple + explication.
+M: Connecteurs logiques.
+X: Que contient une introduction argumentative? >> Le sujet et la thèse
+X: Qu'est-ce qu'un contre-argument? >> Un argument de l'opinion opposée
+X: Donne un connecteur pour conclure. >> En conclusion / Bref
+Q: La position défendue dans une rédaction est | la thèse | l'exemple | le titre | la signature
+@W 7
+C: Les pronoms relatifs relient deux phrases: qui (sujet), que (COD), où (lieu ou temps), dont (remplace « de + nom »: parler de, avoir besoin de). Lequel/laquelle après préposition.
+E: Le livre dont je parle est intéressant. La ville où j'habite est Bamenda.
+M: qui = sujet; que = COD.
+M: où = lieu/temps.
+M: dont = de + nom.
+X: Complète: C'est le professeur ___ enseigne les maths. >> qui
+X: Complète: Voici le stylo ___ j'ai besoin. >> dont
+X: Complète: L'école ___ j'étudie est grande. >> où
+Q: « La fille ___ je connais » | que | qui | dont | où
+@W 8
+C: Le pronom y remplace « à + chose » ou un lieu (à, en, dans, chez): J'y vais. Le pronom en remplace « de + nom », un partitif (du, de la, des) ou une quantité: J'en mange; J'en ai trois. Ils se placent avant le verbe.
+E: Tu vas au marché? — Oui, j'y vais. Tu veux du pain? — Oui, j'en veux.
+M: y = lieu / à + chose.
+M: en = de + nom / quantité.
+M: Avant le verbe.
+X: Remplace: Je pense à mon examen. >> J'y pense
+X: Remplace: Il a deux frères. >> Il en a deux
+X: Remplace: Nous allons à Douala. >> Nous y allons
+Q: « Je bois de l'eau » → Je ___ bois. | en | y | la | le
+@W 9
+C: Le plus-que-parfait exprime une action antérieure à une autre action passée: avoir/être à l'imparfait + participe passé. Accord avec être comme au passé composé.
+E: Quand je suis arrivé, le film avait déjà commencé. Elle était partie avant moi.
+M: avais/étais + participe passé.
+M: Action avant une autre action passée.
+M: Accord avec être.
+X: Conjugue « finir » au plus-que-parfait (je). >> j'avais fini
+X: Conjugue « partir » au plus-que-parfait (elles). >> elles étaient parties
+X: Complète: Il ___ (manger) quand je suis venu. >> avait mangé
+Q: « J'avais fini » est au | plus-que-parfait | passé composé | futur antérieur | imparfait
+@W 10
+C: La voix passive: le complément devient sujet; être (au temps du verbe actif) + participe passé accordé avec le sujet + par + agent. Ex.: Le professeur corrige les copies → Les copies sont corrigées par le professeur.
+E: La route a été construite par l'État.
+M: être + participe passé (accordé).
+M: L'agent introduit par « par ».
+M: Le temps est porté par « être ».
+X: Mets au passif: Le maire ouvre le marché. >> Le marché est ouvert par le maire
+X: Mets au passif: Les élèves ont planté les arbres. >> Les arbres ont été plantés par les élèves
+X: Quel mot introduit l'agent? >> par
+Q: « La lettre est écrite par Marie » est à la voix | passive | active | pronominale | impérative
+@W 11
+C: Le discours indirect rapporte des paroles: il dit que…, il demande si…, il demande ce que… Les pronoms et les temps changent si le verbe introducteur est au passé: présent → imparfait, passé composé → plus-que-parfait, futur → conditionnel.
+E: Paul dit: « Je suis fatigué. » → Paul a dit qu'il était fatigué.
+M: dire que / demander si.
+M: Présent → imparfait (au passé).
+M: Futur → conditionnel.
+X: Rapporte: Elle dit: « J'aime la musique. » >> Elle dit qu'elle aime la musique
+X: Rapporte au passé: Il a dit: « Je viendrai. » >> Il a dit qu'il viendrait
+X: Rapporte: Il demande: « Tu viens? » >> Il demande si je viens
+Q: Au discours indirect passé, le futur devient | le conditionnel | l'imparfait | le présent | le subjonctif
+@W 13
+C: Stratégies de lecture: survoler le texte (titre, images, premières lignes) pour l'idée générale; repérer les mots-clés et informations précises; deviner le sens des mots inconnus par le contexte, les mots apparentés (information/information) et la formation des mots.
+E: « Déforestation » ressemble à l'anglais "deforestation" – mot apparenté.
+M: Survoler pour l'idée générale.
+M: Repérer les détails.
+M: Deviner par le contexte.
+X: Qu'est-ce qu'un mot apparenté? >> Un mot qui ressemble à un mot anglais de même sens
+X: Comment deviner un mot inconnu? >> Par le contexte
+X: Que regarde-t-on en survolant? >> Titre, images, premières lignes
+Q: « Survoler » un texte signifie | le lire rapidement | le traduire | le copier | l'apprendre par cœur
+@W 14
+C: Questions de compréhension: lis la question, trouve la partie du texte, réponds par une phrase complète avec tes propres mots; justifie avec une citation si demandé. Respecte le temps de la question.
+E: — Pourquoi Awa est-elle partie? — Elle est partie parce qu'elle voulait trouver du travail.
+M: Phrase complète.
+M: Tes propres mots.
+M: Justifie avec le texte.
+X: Réponds: Où habite Paul? (texte: « Paul vit à Kribi ») >> Paul habite à Kribi
+X: Que signifie « justifier »? >> Donner une preuve tirée du texte
+X: Pourquoi utiliser tes propres mots? >> Pour montrer que tu as compris
+Q: « Justifiez votre réponse » demande | une citation ou une preuve | un dessin | une traduction | rien
+@W 15
+C: Questions vrai ou faux: lis l'affirmation, cherche l'information précise dans le texte, réponds « vrai » ou « faux » et justifie en citant la phrase exacte. Attention aux négations et aux mots comme « toujours », « jamais ».
+E: Affirmation: « Le marché ouvre le dimanche. » Texte: « Le marché est fermé le dimanche. » → Faux.
+M: Cherche la phrase exacte.
+M: Attention aux négations.
+M: Justifie par une citation.
+X: Que faut-il ajouter à « vrai » ou « faux »? >> Une justification tirée du texte
+X: Pourquoi faire attention à « jamais »? >> Il change complètement le sens
+X: Traduis: "always" >> toujours
+Q: Une justification doit venir | du texte | de ton imagination | d'un dictionnaire | d'un ami
+@W 16
+C: Vocabulaire en contexte: trouver un synonyme ou expliquer un mot selon le contexte; respecter la nature du mot (nom, verbe, adjectif) et le temps. Vérifie en remplaçant le mot dans la phrase.
+E: « Il a quitté son village » → quitté = abandonné / laissé.
+M: Synonyme de même nature.
+M: Sens selon le contexte.
+M: Vérifie par remplacement.
+X: Donne un synonyme de « commencer ». >> débuter
+X: Donne un synonyme de « content ». >> heureux
+X: Donne le contraire de « riche ». >> pauvre
+Q: Un synonyme de « rapide » est | vite/prompt | lent | grand | faible
+@W 17
+C: Textes littéraires: un extrait de roman, de conte, de poème ou de théâtre. Identifie l'auteur, le genre, le narrateur, les personnages, le thème, le ton et les procédés (comparaison, métaphore, répétition). Explique l'effet produit.
+E: Dans un extrait d'Une vie de boy de Ferdinand Oyono, le journal intime de Toundi révèle l'injustice coloniale.
+M: Genre, narrateur, thème.
+M: Procédés: comparaison, métaphore.
+M: Effet sur le lecteur.
+X: Qu'est-ce qu'une comparaison? >> Rapprochement avec « comme »
+X: Nomme un écrivain camerounais. >> Ferdinand Oyono / Mongo Beti
+X: Qu'est-ce que le thème d'un texte? >> Le sujet principal
+Q: « Il est fort comme un lion » est | une comparaison | une métaphore | une répétition | une rime
+@W 18
+C: Textes informatifs: articles de presse, affiches, notices, publicités. Repère la source, la date, le but (informer, persuader), les faits et les chiffres. Distingue fait et opinion.
+E: « Le taux de chômage a baissé de 2 % » est un fait; « C'est une excellente nouvelle » est une opinion.
+M: Source, date, but.
+M: Fait ≠ opinion.
+M: Repère les chiffres.
+X: Donne un exemple de texte informatif. >> Un article de presse
+X: Distingue un fait d'une opinion. >> Le fait est vérifiable; l'opinion est un avis
+X: Quel est le but d'une publicité? >> Persuader d'acheter
+Q: « Il fait 30 degrés à Garoua » est | un fait | une opinion | un conte | une rime
+@W 19
+C: La lettre formelle: expéditeur (en haut à gauche), destinataire (à droite), lieu et date, objet, formule d'appel (Monsieur le Directeur,), corps (raison, demande, détails), formule de politesse (Veuillez agréer, Monsieur, l'expression de mes salutations distinguées.), signature.
+E: Objet: Demande de stage. Monsieur le Directeur, j'ai l'honneur de solliciter…
+M: Objet clair.
+M: Formule d'appel: Monsieur/Madame.
+M: Veuillez agréer… salutations distinguées.
+X: Écris une formule d'appel formelle. >> Monsieur le Directeur,
+X: Que contient l'objet? >> Le sujet de la lettre
+X: Écris une formule de politesse finale. >> Veuillez agréer, Monsieur, l'expression de mes salutations distinguées
+Q: « J'ai l'honneur de solliciter » s'emploie dans une lettre | formelle | amicale | d'amour | familière
+@W 20
+C: La lettre amicale: lieu et date, formule d'appel (Cher Paul, Chère Awa,), nouvelles, questions, projets, formule finale (Amitiés, Bisous, À bientôt), signature. Registre familier, tutoiement.
+E: Chère Awa, comment vas-tu? Ici, tout va bien. Je voulais te raconter…
+M: Cher/Chère + prénom.
+M: Tutoiement, ton familier.
+M: Amitiés / À bientôt.
+X: Écris une formule d'appel amicale pour Marie. >> Chère Marie,
+X: Donne une formule finale amicale. >> Amitiés / À bientôt
+X: Quel pronom utilise-t-on avec un ami? >> tu
+Q: Une lettre amicale utilise souvent | le tutoiement | le vouvoiement formel | des formules administratives | un objet
+@W 21
+C: Le récit raconte des événements passés: situation initiale, élément perturbateur, péripéties, dénouement, situation finale. Temps: passé composé (ou passé simple à l'écrit) pour les actions, imparfait pour les descriptions. Connecteurs temporels: d'abord, puis, soudain, ensuite, enfin.
+E: Il faisait nuit (imparfait). Soudain, un bruit a retenti (passé composé).
+M: Schéma narratif en 5 étapes.
+M: Imparfait (description) + passé composé (actions).
+M: Connecteurs de temps.
+X: Nomme les étapes du schéma narratif. >> Situation initiale, élément perturbateur, péripéties, dénouement, situation finale
+X: Donne trois connecteurs temporels. >> d'abord, puis, enfin
+X: Quel temps pour décrire le décor? >> L'imparfait
+Q: L'événement qui déclenche l'histoire est | l'élément perturbateur | le dénouement | la situation finale | la morale
+@W 22
+C: La description: organise du général au particulier ou de près à loin; utilise des adjectifs précis, des comparaisons, les cinq sens et des verbes de perception (voir, entendre, sentir). Pour une personne: portrait physique et moral.
+E: Le marché était bruyant; on sentait l'odeur du poisson fumé et des épices.
+M: Ordre logique.
+M: Adjectifs précis et cinq sens.
+M: Portrait physique et moral.
+X: Donne deux adjectifs pour décrire un marché. >> bruyant, animé
+X: Qu'est-ce qu'un portrait moral? >> Description du caractère
+X: Donne un verbe de perception. >> entendre / voir / sentir
+Q: Le portrait physique décrit | l'apparence | le caractère | l'histoire | le métier
+@W 23
+C: Le dialogue: guillemets « » ou tirets (—) pour chaque réplique, verbes introducteurs (dire, répondre, demander, s'écrier, murmurer), ponctuation (? !). Le dialogue rend le récit vivant et révèle les personnages.
+E: — Où vas-tu? demanda Paul. — Au marché, répondit Awa.
+M: Tirets pour chaque réplique.
+M: Verbes introducteurs variés.
+M: Ponctuation expressive.
+X: Donne trois verbes introducteurs. >> dire, répondre, demander
+X: Quel signe introduit une nouvelle réplique? >> Un tiret (—)
+X: Pourquoi utiliser des dialogues dans un récit? >> Le rendre vivant / révéler les personnages
+Q: « s'écria-t-il » montre | une forte émotion | un murmure | une question calme | le silence
+@W 25
+C: Se présenter à l'oral: nom, âge, classe, école, famille, loisirs, matières préférées, projets d'avenir. Parle clairement, donne des détails et des raisons, et utilise différents temps (présent, passé composé, futur, conditionnel).
+E: Je m'appelle Ngum, j'ai seize ans, je suis en Form 4 au lycée de Kumba. Plus tard, je voudrais devenir ingénieur.
+M: Infos personnelles + détails.
+M: Varie les temps.
+M: Donne des raisons.
+X: Présente ton école en une phrase. >> J'étudie au lycée de …
+X: Dis ton projet d'avenir au conditionnel. >> Je voudrais devenir …
+X: Donne une raison pour ta matière préférée. >> J'aime les maths parce que c'est logique
+Q: « Plus tard, je voudrais… » exprime | un projet | un souvenir | un ordre | un regret
+@W 26
+C: Décrire une image: au premier plan, à l'arrière-plan, au centre, à gauche, à droite, en haut, en bas. Décris les personnes (âge, vêtements, actions), le lieu, l'ambiance, puis donne une interprétation ou ton opinion.
+E: Au premier plan, une femme vend des fruits; à l'arrière-plan, on voit des taxis jaunes.
+M: Premier plan / arrière-plan.
+M: Personnes, lieu, actions.
+M: Interprétation finale.
+X: Traduis: "in the background" >> à l'arrière-plan
+X: Traduis: "on the left" >> à gauche
+X: Commence la description d'une photo de classe. >> Au premier plan, il y a des élèves assis…
+Q: « Au premier plan » signifie | in the foreground | in the background | at the top | outside
+@W 27
+C: Jeu de rôle: une situation (au marché, à la pharmacie, à la gare, à un entretien), deux rôles. Utilise les formules de politesse (Bonjour, s'il vous plaît, merci), pose des questions et réagis. Vouvoiement avec un inconnu.
+E: — Bonjour Madame, combien coûtent les tomates? — Cinq cents francs le tas.
+M: Formules de politesse.
+M: Questions et réponses.
+M: Vouvoiement avec un inconnu.
+X: Demande poliment le prix d'un article. >> Combien coûte cet article, s'il vous plaît?
+X: Comment demander le chemin de la gare? >> Excusez-moi, où est la gare, s'il vous plaît?
+X: Quel pronom utilises-tu avec un vendeur inconnu? >> vous
+Q: « Combien ça coûte? » demande | le prix | l'heure | le chemin | le nom
+@W 28
+C: L'exposé: introduction (présenter le sujet et le plan), développement en 2–3 parties avec exemples, conclusion (résumé et ouverture). Utilise des notes, regarde le public, parle lentement, utilise des connecteurs (premièrement, deuxièmement, pour conclure).
+E: « Je vais vous parler de la pollution plastique. D'abord les causes, ensuite les conséquences, enfin les solutions. »
+M: Annonce du plan.
+M: 2–3 parties avec exemples.
+M: Conclusion avec ouverture.
+X: Que doit annoncer l'introduction? >> Le sujet et le plan
+X: Donne deux connecteurs pour structurer un exposé. >> Premièrement, deuxièmement
+X: Qu'est-ce qu'une ouverture en conclusion? >> Une question ou idée pour élargir le sujet
+Q: Annoncer le plan se fait dans | l'introduction | la conclusion | le titre | les questions
+@W 29
+C: Le débat: chaque participant défend un point de vue avec des arguments et des exemples, écoute les autres et réfute poliment (Je comprends votre point de vue, mais…; Au contraire…). Respecte le temps de parole et le modérateur.
+E: « Je ne suis pas d'accord, car les réseaux sociaux aident aussi à apprendre. »
+M: Arguments + exemples.
+M: Réfuter poliment.
+M: Respecter le temps.
+X: Donne une formule pour réfuter poliment. >> Je comprends votre point de vue, mais…
+X: Qu'est-ce que réfuter? >> Contredire un argument avec des raisons
+X: Quel est le rôle du modérateur? >> Donner la parole et garder l'ordre
+Q: « Au contraire » sert à | s'opposer | approuver | conclure | saluer
+@W 30
+C: Prononciation: voyelles nasales (an/en [ɑ̃], on [ɔ̃], in/un [ɛ̃]), le son [y] (tu) vs [u] (tout), le e muet, les liaisons obligatoires (les‿enfants, nous‿avons) et interdites (après « et »). Le h muet permet la liaison (les‿hommes).
+E: « vin » [vɛ̃], « vent » [vɑ̃], « vont » [vɔ̃] – trois nasales différentes.
+M: Nasales: an, on, in.
+M: [y] tu vs [u] tout.
+M: Liaisons obligatoires.
+X: Quelle nasale entend-on dans « pont »? >> [ɔ̃] (on)
+X: Fait-on la liaison dans « les amis »? >> Oui: les‿amis
+X: Fait-on la liaison après « et »? >> Non
+Q: Le mot « tu » contient le son | [y] | [u] | [i] | [o]
+@W 31
+C: Révision grammaticale: temps (présent, passé composé, imparfait, plus-que-parfait, futur, conditionnel, subjonctif), pronoms (COD, COI, y, en, relatifs), voix passive et discours indirect. Fais des exercices variés et corrige tes erreurs.
+E: Il faut que tu viennes (subjonctif); je lui ai parlé (COI); j'en ai deux (en).
+M: Tous les temps.
+M: Tous les pronoms.
+M: Passif et discours indirect.
+X: Conjugue « venir » au subjonctif (que tu). >> que tu viennes
+X: Remplace: J'ai parlé à mes parents. >> Je leur ai parlé
+X: Mets au passif: On a fermé la porte. >> La porte a été fermée
+Q: « Je lui ai donné » : « lui » est un pronom | COI | COD | relatif | tonique
+@W 32
+C: Épreuve de compréhension: gère ton temps, lis les questions avant le texte, souligne les mots-clés, réponds en phrases complètes et justifie. Relis tes réponses.
+E: 45 minutes: 10 min lecture, 30 min réponses, 5 min relecture.
+M: Questions d'abord.
+M: Phrases complètes + justification.
+M: Relecture finale.
+X: Pourquoi lire les questions avant le texte? >> Pour savoir quoi chercher
+X: Combien de temps garder pour relire? >> Environ 5 minutes
+X: Que faut-il faire pour un vrai/faux? >> Justifier par une citation
+Q: Il est conseillé de lire | les questions avant le texte | seulement le titre | la fin seulement | rien
+@W 33
+C: Épreuve d'écriture: choisis le sujet que tu maîtrises, fais un plan, respecte le type de texte (lettre, récit, argumentation, description), le nombre de mots, et relis pour l'orthographe, les accords et la conjugaison.
+E: Plan d'une lettre formelle: objet, introduction, demande, remerciement, formule de politesse.
+M: Choisis bien le sujet.
+M: Plan + type de texte.
+M: Relis accords et conjugaison.
+X: Que faut-il faire avant d'écrire? >> Un plan
+X: Que faut-il vérifier à la relecture? >> Orthographe, accords, conjugaison
+X: Pourquoi respecter le nombre de mots? >> C'est une consigne notée
+Q: Respecter le type de texte demandé est | essentiel | facultatif | interdit | sans importance
+@W 34
+C: Épreuve orale: lecture à haute voix, conversation, description d'image ou exposé. Parle clairement, articule, fais les liaisons, réponds avec des phrases complètes et développe. Si tu ne comprends pas, demande de répéter.
+E: Examinateur: « Parlez-moi de votre ville. » — J'habite à Limbe, une ville côtière…
+M: Articuler et développer.
+M: Phrases complètes.
+M: Demander de répéter si besoin.
+X: Demande poliment de répéter. >> Pouvez-vous répéter, s'il vous plaît?
+X: Parle de ta ville en une phrase. >> J'habite à …, c'est une ville …
+X: Pourquoi développer ses réponses? >> Pour montrer son niveau de langue
+Q: À l'oral, il faut répondre | en phrases complètes | par oui ou non seulement | en anglais | par gestes
+@W 35
+C: Bilan de l'année et préparation au GCE: identifie tes forces et faiblesses (grammaire, compréhension, écriture, oral), fixe des objectifs, lis et écoute du français chaque semaine et fais des épreuves passées.
+E: Objectif: une rédaction et une compréhension par semaine en Form 5.
+M: Forces et faiblesses.
+M: Objectifs précis.
+M: Pratique régulière.
+X: Écris un objectif pour la Form 5. >> Je ferai une rédaction par semaine
+X: Donne un moyen d'améliorer la compréhension orale. >> Écouter la radio en français
+X: Conjugue « réussir » au futur (je). >> je réussirai
+Q: La pratique régulière | améliore le niveau | ne sert à rien | fait oublier | est interdite

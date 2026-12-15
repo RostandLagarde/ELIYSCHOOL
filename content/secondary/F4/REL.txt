@@ -1,0 +1,331 @@
+# Form 4 Religious Studies
+@W 1
+C: Mark's Gospel is the shortest and probably the earliest Gospel (about AD 65–70), traditionally written by John Mark, a companion of Peter, for Gentile Christians in Rome facing persecution. It is fast-moving ("immediately"), explains Jewish customs, presents Jesus as the suffering Son of God and stresses discipleship and the cross.
+E: Mark explains Jewish hand-washing customs for non-Jewish readers (Mark 7:3–4).
+M: Earliest, shortest Gospel.
+M: Written for Gentile Christians in Rome.
+M: Jesus: suffering Son of God.
+X: Who traditionally wrote Mark's Gospel? >> John Mark, companion of Peter
+X: For whom was Mark written? >> Gentile Christians in Rome
+X: Give one feature of Mark's style. >> Fast-moving / uses "immediately" / explains Jewish customs
+Q: Mark's Gospel was written mainly for | Gentile Christians | Jewish priests | Pharisees | Samaritans
+@W 2
+C: The Messianic secret: in Mark, Jesus often commands silence about his identity – to demons, to people he healed and to disciples after Peter's confession at Caesarea Philippi ("You are the Christ", 8:29). Reasons: to avoid being seen as a political, military Messiah and because his messiahship would be revealed through suffering, death and resurrection.
+E: After healing a leper, Jesus said, "See that you say nothing to anyone" (1:44).
+M: Jesus hid his identity.
+M: Peter's confession at Caesarea Philippi.
+M: Messiah must suffer.
+X: Where did Peter confess Jesus as the Christ? >> Caesarea Philippi
+X: Give one reason for the Messianic secret. >> To avoid a political/military misunderstanding
+X: To whom did Jesus give commands of silence? >> Demons, people healed, disciples
+Q: Peter said "You are the Christ" at | Caesarea Philippi | Jerusalem | Nazareth | Capernaum
+@W 3
+C: Discipleship in Mark: Jesus called fishermen (Simon, Andrew, James, John) and Levi the tax collector. True disciples must deny themselves, take up their cross and follow him (8:34), put God before wealth (rich young man, 10:17–31) and serve others: "whoever would be great among you must be your servant" (10:43). The disciples often misunderstood him.
+E: The rich man went away sad because he had great possessions.
+M: Deny self, take up the cross.
+M: Wealth can hinder discipleship.
+M: Greatness through service.
+X: Name two fishermen Jesus called. >> Simon (Peter) and Andrew (also James, John)
+X: What did Jesus ask the rich young man to do? >> Sell his possessions, give to the poor, follow him
+X: What is the cost of discipleship? >> Self-denial, suffering, putting Jesus first
+Q: Jesus said the greatest must be | the servant of all | the richest | the oldest | a priest
+@W 4
+C: Jesus came into conflict with religious authorities (Pharisees, scribes, chief priests) over forgiving sins (healing the paralytic, 2:1–12), eating with tax collectors and sinners, fasting, the Sabbath ("The Sabbath was made for man", 2:27; healing the man with a withered hand, 3:1–6), cleansing the Temple and paying taxes to Caesar (12:13–17). These conflicts led to plots against him.
+E: Jesus asked, "Is it lawful on the Sabbath to do good or to do harm?"
+M: Conflicts over sins, Sabbath, Temple.
+M: "The Sabbath was made for man."
+M: Conflicts led to his death.
+X: Why did the scribes object when Jesus healed the paralytic? >> He forgave sins, which they said only God can do
+X: What did Jesus teach about the Sabbath? >> It was made for man, not man for the Sabbath
+X: How did Jesus answer about taxes? >> Give to Caesar what is Caesar's and to God what is God's
+Q: Healing on the Sabbath angered the | Pharisees | Romans | disciples | Samaritans
+@W 5
+C: Miracles in Mark show God's kingdom breaking in and Jesus' authority over sickness (Jairus' daughter, the woman with a flow of blood), nature (calming the storm, feeding the 5 000), and evil spirits (the Gerasene demoniac). Faith is often required ("Your faith has made you well"); lack of faith limited miracles in Nazareth.
+E: Jesus calmed the storm and asked, "Why are you afraid? Have you still no faith?"
+M: Healing, nature, exorcism miracles.
+M: Signs of the kingdom.
+M: Faith is important.
+X: Name a nature miracle in Mark. >> Calming the storm / feeding the 5 000
+X: What did Jesus say to the woman healed of bleeding? >> Your faith has made you well
+X: Why did Jesus do few miracles in Nazareth? >> Because of their unbelief
+Q: The Gerasene demoniac was healed by | exorcism | surgery | medicine | sacrifice
+@W 6
+C: The Passion narrative: the Last Supper (bread and wine as body and blood), prayer in Gethsemane, betrayal by Judas, Peter's denial, trial before the Sanhedrin and Pilate, mockery, crucifixion at Golgotha, Jesus' cry "My God, my God, why have you forsaken me?", the torn temple curtain and the centurion's confession: "Truly this man was the Son of God" (15:39). The women found the empty tomb.
+E: A Roman centurion, a Gentile, recognised Jesus as Son of God at the cross.
+M: Last Supper, Gethsemane, trial, cross.
+M: Centurion's confession.
+M: Empty tomb.
+X: Who betrayed Jesus? >> Judas Iscariot
+X: What did the centurion say? >> Truly this man was the Son of God
+X: Who discovered the empty tomb in Mark? >> The women (Mary Magdalene, Mary, Salome)
+Q: Jesus prayed before his arrest in | Gethsemane | Bethany | Galilee | the Temple
+@W 7
+C: Paul's first missionary journey (Acts 13–14) with Barnabas (and John Mark at first) from Antioch in Syria: Cyprus (the sorcerer Elymas was blinded; the proconsul Sergius Paulus believed), Perga (Mark left), Pisidian Antioch (Paul preached in the synagogue, then turned to the Gentiles), Iconium, Lystra (a lame man healed; crowds called them gods; Paul stoned) and Derbe, then back.
+E: At Lystra people called Barnabas Zeus and Paul Hermes.
+M: Paul and Barnabas from Antioch.
+M: Cyprus, Pisidian Antioch, Lystra.
+M: Turned to the Gentiles.
+X: Who accompanied Paul on the first journey? >> Barnabas (and John Mark at first)
+X: What happened at Lystra? >> Paul healed a lame man, was called a god, then stoned
+X: Who believed in Cyprus? >> The proconsul Sergius Paulus
+Q: Paul's first journey began from | Antioch in Syria | Jerusalem | Rome | Athens
+@W 8
+C: The Council of Jerusalem (Acts 15, about AD 49) met because some taught that Gentile believers must be circumcised and keep the Law of Moses. Peter, Paul, Barnabas and James spoke. Decision: Gentiles need not be circumcised, but should avoid food offered to idols, blood, strangled animals and sexual immorality. Salvation is by grace through faith.
+E: James said, "We should not trouble those of the Gentiles who turn to God."
+M: Issue: circumcision of Gentiles.
+M: Decision: no circumcision required.
+M: Unity of Jewish and Gentile believers.
+X: What issue led to the Council? >> Whether Gentile converts must be circumcised
+X: Who presided/summed up the Council's decision? >> James
+X: Give one thing Gentiles were asked to avoid. >> Food offered to idols / blood / sexual immorality
+Q: The Council of Jerusalem decided Gentiles | need not be circumcised | must become Jews | cannot be Christians | must fast
+@W 9
+C: Paul's second journey (Acts 15:36–18:22): Paul took Silas after disagreeing with Barnabas over Mark; Timothy joined at Lystra. A vision called them to Macedonia. At Philippi Lydia was converted, Paul and Silas were jailed and the jailer believed after an earthquake. They visited Thessalonica, Berea, Athens (sermon at the Areopagus on the "unknown god") and Corinth (18 months with Aquila and Priscilla).
+E: Paul and Silas sang hymns at midnight in the Philippian jail.
+M: Paul and Silas; Timothy joined.
+M: Philippi: Lydia and the jailer.
+M: Athens: the unknown god.
+X: Why did Paul and Barnabas separate? >> They disagreed about taking John Mark
+X: Who was the first convert in Philippi? >> Lydia
+X: What did Paul preach about in Athens? >> The "unknown god" – the true God
+Q: The vision that called Paul to Europe showed a man of | Macedonia | Egypt | Rome | Syria
+@W 10
+C: Paul's third journey (Acts 18:23–21:16): he spent over two years at Ephesus, teaching in the hall of Tyrannus; extraordinary miracles happened; the seven sons of Sceva failed to cast out a demon; magic books were burned. A riot was started by Demetrius the silversmith, whose trade in shrines of Artemis suffered. At Troas Eutychus fell from a window and was restored. Paul gave a farewell speech to the Ephesian elders at Miletus.
+E: Converts at Ephesus burned magic books worth 50 000 pieces of silver.
+M: Ephesus: over two years.
+M: Riot of Demetrius (Artemis).
+M: Farewell at Miletus.
+X: Who started the riot in Ephesus? >> Demetrius the silversmith
+X: Why did he start it? >> Paul's preaching hurt the trade in Artemis shrines
+X: What happened to Eutychus? >> He fell from a window and was restored to life
+Q: The goddess worshipped at Ephesus was | Artemis | Zeus | Baal | Isis
+@W 11
+C: Paul was arrested in the Jerusalem Temple after a riot (Acts 21), defended himself before the crowd and the Sanhedrin, and escaped a plot when he was sent to Caesarea. He was held two years under Felix, then tried by Festus, appealed to Caesar as a Roman citizen and spoke before King Agrippa. On the voyage to Rome he was shipwrecked at Malta. In Rome he preached for two years under house arrest.
+E: Paul declared, "I appeal to Caesar" (Acts 25:11).
+M: Arrested in Jerusalem.
+M: Felix, Festus, Agrippa.
+M: Shipwreck at Malta; house arrest in Rome.
+X: Why could Paul appeal to Caesar? >> He was a Roman citizen
+X: Where was Paul shipwrecked? >> Malta
+X: What did Paul do in Rome? >> Preached under house arrest for two years
+Q: Paul was held for two years in Caesarea under | Felix | Pilate | Herod | Gallio
+@W 13
+C: The epistles are letters in the New Testament written to churches or individuals to teach doctrine, correct errors, encourage and guide Christian living. Pauline epistles include Romans, 1 and 2 Corinthians, Galatians, Ephesians, Philippians; general epistles include James, 1 and 2 Peter, 1–3 John and Jude. They usually open with greeting and thanksgiving and close with greetings.
+E: Paul wrote 1 Corinthians to correct divisions and disorder in the Corinthian church.
+M: Epistle = letter.
+M: Pauline and general epistles.
+M: Teach, correct, encourage.
+X: Define an epistle. >> A letter in the New Testament
+X: Name two Pauline epistles. >> Romans and Galatians
+X: Give one purpose of the epistles. >> Teach doctrine / correct errors / encourage
+Q: The letter of James is a | general epistle | Gospel | Pauline epistle | prophecy
+@W 14
+C: Faith and works: Paul teaches that people are justified (made right with God) by faith, not by works of the Law (Romans 3:28; Galatians 2:16). James teaches that "faith without works is dead" (James 2:26) – true faith shows itself in good deeds (Abraham, Rahab). They agree: saving faith produces works.
+E: James asks what use it is to wish a hungry brother well without giving him food.
+M: Paul: justified by faith.
+M: James: faith without works is dead.
+M: True faith produces good works.
+X: What does "justified" mean? >> Declared right with God
+X: Quote James on faith and works. >> Faith without works is dead
+X: How do Paul and James agree? >> Genuine faith leads to good works
+Q: "Faith without works is dead" is found in | James | Romans | Mark | Acts
+@W 15
+C: 1 Corinthians 13 is the "hymn of love". Without love, gifts and sacrifices are worthless. Love is patient and kind; it is not jealous, boastful, arrogant or rude; it does not insist on its own way; it rejoices in the truth; it bears, believes, hopes and endures all things. Faith, hope and love abide, "but the greatest of these is love."
+E: Paul wrote to Corinthians divided by pride over spiritual gifts.
+M: Without love, gifts are nothing.
+M: Love is patient and kind.
+M: The greatest is love.
+X: Give three qualities of love from 1 Corinthians 13. >> Patient, kind, not jealous
+X: What are the three things that remain? >> Faith, hope and love
+X: Why did Paul write this to the Corinthians? >> They were proud and divided over spiritual gifts
+Q: According to Paul, the greatest of faith, hope and love is | love | faith | hope | knowledge
+@W 16
+C: Christian freedom: Christ frees believers from the burden of the Law and sin (Galatians 5:1). Freedom is not a licence to sin but an opportunity to serve one another in love (Galatians 5:13). Believers should not use freedom to cause others to stumble (1 Corinthians 8 – food offered to idols). The fruit of the Spirit shows true freedom.
+E: Paul would avoid meat if it made a weaker brother fall.
+M: Freed by grace.
+M: Freedom ≠ licence.
+M: Serve one another in love.
+X: Quote Galatians 5:1 in your own words. >> Christ has set us free, so stand firm
+X: Why should freedom be limited by love? >> Not to cause others to stumble
+X: Name two fruits of the Spirit. >> Love and joy (also peace, patience, kindness)
+Q: Christian freedom is | an opportunity to serve in love | a licence to sin | rejection of God | anarchy
+@W 17
+C: Romans 12 on Christian living: present your bodies as a living sacrifice; do not conform to the world but be transformed by renewing your mind; use your gifts humbly; let love be genuine; hate evil, hold to good; bless persecutors; live in harmony; do not repay evil for evil but overcome evil with good.
+E: "If your enemy is hungry, feed him."
+M: Living sacrifice.
+M: Renewed mind.
+M: Overcome evil with good.
+X: What does "living sacrifice" mean? >> Offering one's whole life to God
+X: How should Christians treat enemies? >> Bless them and overcome evil with good
+X: Give one gift mentioned in Romans 12. >> Prophecy / service / teaching / giving
+Q: Romans 12 says do not be conformed to | this world | the church | your family | the law of love
+@W 18
+C: Church and state: Romans 13:1–7 teaches submission to governing authorities, which are instituted by God; Christians should pay taxes and respect rulers (also 1 Peter 2:13–17). Yet when authorities command what God forbids, "We must obey God rather than men" (Acts 5:29). Christians should pray for leaders and promote justice.
+E: Jesus: "Render to Caesar the things that are Caesar's."
+M: Respect and obey authorities.
+M: Pay taxes.
+M: Obey God when laws conflict with His will.
+X: What does Romans 13 teach about taxes? >> Christians should pay them
+X: When may Christians disobey authorities? >> When commanded to disobey God
+X: Give one Christian duty towards leaders. >> Pray for them / respect them
+Q: Acts 5:29 says we must obey | God rather than men | men rather than God | only kings | no one
+@W 19
+C: A covenant is a solemn agreement between God and people. Covenant with Noah: never again to destroy the earth by flood (sign: rainbow). With Abraham: land, descendants, blessing (sign: circumcision). At Sinai with Israel through Moses: the Ten Commandments; Israel to obey and be God's people. With David: an everlasting dynasty. The new covenant (Jeremiah 31) is fulfilled in Christ.
+E: God set the rainbow in the clouds as a sign of the covenant with Noah.
+M: Noah: rainbow.
+M: Abraham: circumcision.
+M: Sinai: Ten Commandments.
+X: Define covenant. >> A solemn agreement between God and people
+X: What was the sign of God's covenant with Abraham? >> Circumcision
+X: Where was the Law given? >> Mount Sinai
+Q: The sign of the covenant with Noah was the | rainbow | circumcision | Sabbath | ark
+@W 20
+C: Biblical leadership: Moses was called at the burning bush, felt inadequate, yet led Israel out of Egypt, received the Law and interceded for the people; he was humble and patient but once disobeyed. David, the shepherd boy anointed by Samuel, trusted God against Goliath, united Israel and planned the Temple, but sinned with Bathsheba and repented. Good leaders depend on God, serve, and admit faults.
+E: Nathan confronted David with a parable and David repented (Psalm 51).
+M: Moses: called, humble, intercessor.
+M: David: faith, sin, repentance.
+M: Leaders serve and depend on God.
+X: Where was Moses called? >> At the burning bush
+X: Who rebuked David for his sin? >> The prophet Nathan
+X: Give one lesson from David's life. >> Repent when you sin / trust God
+Q: David defeated Goliath because he | trusted God | had armour | was older | had an army
+@W 21
+C: Justice in the prophets: Amos condemned oppression of the poor and corrupt courts; Micah summarised God's requirement: "do justice, love kindness, walk humbly" (6:8); Isaiah urged "seek justice, correct oppression, defend the fatherless, plead for the widow" (1:17). True worship includes justice for the weak.
+E: Micah condemned rulers who "hate the good and love the evil."
+M: Amos, Micah, Isaiah on justice.
+M: Defend the poor, widow, orphan.
+M: Worship and justice together.
+X: Name two prophets who preached justice. >> Amos and Micah
+X: State Micah 6:8. >> Do justice, love kindness, walk humbly with God
+X: Give one modern example of injustice. >> Corruption / exploitation of workers
+Q: "Defend the fatherless, plead for the widow" is from | Isaiah | Mark | Acts | Proverbs
+@W 22
+C: Worship in Israel centred on the tabernacle and later Solomon's Temple: sacrifices (burnt, sin, peace offerings), festivals (Passover, Pentecost/Weeks, Tabernacles, Day of Atonement), psalms and prayer. Prophets criticised empty ritual without obedience. Jesus taught worship "in spirit and truth" (John 4:24); Christians worship through prayer, praise, the Word and sacraments.
+E: On the Day of Atonement the high priest entered the Most Holy Place.
+M: Temple, sacrifices, festivals.
+M: Ritual without obedience is empty.
+M: Worship in spirit and truth.
+X: Name two Jewish festivals. >> Passover and Tabernacles (also Pentecost, Day of Atonement)
+X: What did prophets criticise about worship? >> Ritual without obedience/justice
+X: How did Jesus describe true worship? >> In spirit and truth
+Q: The festival remembering the Exodus is | Passover | Pentecost | Tabernacles | Purim
+@W 23
+C: Wisdom literature (Job, Proverbs, Ecclesiastes, some Psalms) teaches how to live well. Proverbs gives practical advice: "The fear of the LORD is the beginning of knowledge" (1:7); on work, speech, honesty and friendship. Job explores why the righteous suffer and ends with trust in God's wisdom. Ecclesiastes reflects on the vanity of life without God.
+E: "A soft answer turns away wrath" (Proverbs 15:1).
+M: Proverbs: practical wisdom.
+M: Job: suffering of the righteous.
+M: Fear of the LORD = beginning of wisdom.
+X: Name two books of wisdom literature. >> Proverbs and Job
+X: What is the main question of Job? >> Why do righteous people suffer?
+X: Give one teaching from Proverbs. >> Fear of the LORD is the beginning of knowledge / a soft answer turns away wrath
+Q: The book about a righteous man's suffering is | Job | Proverbs | Ruth | Amos
+@W 25
+C: Religion and politics in Cameroon: the constitution declares a secular state with freedom of religion and worship; no state religion. Religious bodies contribute by promoting peace, justice and good governance, speaking against corruption and violence, and observing elections, while avoiding partisan politics and respecting others' beliefs.
+E: Church leaders have called for dialogue to end the crisis in the North West and South West.
+M: Secular state; freedom of worship.
+M: Religion promotes peace and justice.
+M: Avoid partisan politics.
+X: What is a secular state? >> A state with no official religion, neutral to all
+X: Give one role of religion in politics. >> Promoting peace / justice / speaking against corruption
+X: Why should religious leaders avoid partisanship? >> To serve all members fairly and keep unity
+Q: Cameroon's constitution guarantees | freedom of worship | one state religion | banning religion | forced conversion
+@W 26
+C: Religion and health: following Jesus' healing ministry, missions built hospitals and health centres – e.g. Shisong Catholic hospital (with its cardiac centre), Banso and Mbingo Baptist hospitals, Presbyterian hospitals at Acha-Tugi and Manyemen – and train nurses. Religious bodies run HIV, nutrition and leprosy programmes. Faith and medicine should work together; harmful practices like refusing treatment should be avoided.
+E: Mbingo Baptist Hospital is known for surgery and training doctors.
+M: Mission hospitals serve communities.
+M: Training of health workers.
+M: Faith and medicine together.
+X: Name two mission hospitals in Cameroon. >> Shisong and Mbingo (also Banso, Acha-Tugi, Manyemen)
+X: Why did missions build hospitals? >> To follow Jesus' healing ministry and serve people
+X: Give one danger in faith healing. >> Refusing medical treatment
+Q: Christian health care follows the example of | Jesus' healing ministry | the Pharisees | Pilate | Herod
+@W 27
+C: Religion and education: missions founded many schools and colleges in Cameroon (e.g. St Joseph's College Sasse, Saker Baptist College, PSS Mankon, Sacred Heart Mankon, Our Lady of Lourdes Mankon), and universities; Islamic schools teach Arabic and the Qur'an. Contributions: literacy, moral education, leadership training, girls' education.
+E: Many early leaders of Southern Cameroons studied at Sasse College.
+M: Mission schools across Cameroon.
+M: Literacy and moral education.
+M: Leaders trained.
+X: Name two mission secondary schools. >> Sasse College and Saker Baptist College
+X: Give two contributions of religion to education. >> Literacy and moral training
+X: Give one challenge facing mission schools. >> High fees / lack of funds / insecurity
+Q: St Joseph's College Sasse was founded by the | Catholic Church | government | UN | Germans
+@W 28
+C: Religious extremism is holding extreme views and using violence or coercion in the name of religion. Example: Boko Haram attacks in the Far North (killings, kidnappings, destruction of schools). Causes: misinterpretation of scripture, poverty, unemployment, manipulation, injustice. Responses: education, dialogue, security, development, rejecting hate.
+E: Muslim and Christian leaders jointly condemn Boko Haram's violence.
+M: Extremism uses violence in God's name.
+M: Causes: manipulation, poverty, ignorance.
+M: Responses: education, dialogue, development.
+X: Define religious extremism. >> Extreme religious views leading to violence or coercion
+X: Give one cause of extremism. >> Poverty / manipulation / ignorance
+X: Give one way to prevent extremism. >> Education / interfaith dialogue / job creation
+Q: Violence in the name of religion is | extremism | tolerance | dialogue | worship
+@W 29
+C: Freedom of religion allows people to choose and practise their faith, including new religious movements and sects. Christians are told to "test the spirits" (1 John 4:1). Warning signs of harmful groups: manipulation, demands for money, isolating members from family, promises of instant wealth, discouraging medical treatment. Respect freedom while exercising discernment.
+E: A group demanding all a member's salary and cutting ties with family shows warning signs.
+M: Freedom to choose religion.
+M: Test the spirits (discernment).
+M: Watch for manipulation and exploitation.
+X: What does "test the spirits" mean? >> Examine teachings carefully before accepting them
+X: Give two warning signs of a harmful sect. >> Manipulation and demands for money
+X: Why should freedom of religion be respected? >> It is a human right
+Q: 1 John 4:1 urges believers to | test the spirits | follow every preacher | stop praying | leave the church
+@W 30
+C: Social justice means fairness in society – fair wages, access to education and health, protection of the weak, and equal treatment. Biblical basis: the prophets, Jesus' care for the poor (Luke 4:18), the early church's sharing. Churches act through advocacy, Justice and Peace commissions, charity, and empowering the poor.
+E: Justice and Peace commissions monitor human rights and help the vulnerable.
+M: Fairness for all.
+M: Bible: prophets, Jesus, early church.
+M: Advocacy and empowerment.
+X: Define social justice. >> Fair treatment and opportunity for all in society
+X: Give one biblical basis for social justice. >> Amos / Micah 6:8 / Luke 4:18
+X: Give one way churches promote social justice. >> Advocacy / charity / Justice and Peace commissions
+Q: Speaking up for the poor is | advocacy | extremism | tax collection | idolatry
+@W 31
+C: Paper 1 practice: objective questions on Mark, Acts (Paul's journeys), epistles, Old Testament themes and religion in society. Know names, places and references; eliminate options.
+E: "Who was the first convert in Europe?" – Lydia.
+M: Learn names and places.
+M: Read carefully.
+M: Eliminate options.
+X: Where was Paul shipwrecked? >> Malta
+X: Who confessed Jesus at the cross in Mark? >> The centurion
+X: Who wrote "faith without works is dead"? >> James
+Q: The Council of Jerusalem is in | Acts 15 | Mark 15 | Romans 13 | Genesis 9
+@W 32
+C: Paper 2 practice: essays often ask you to narrate a passage and draw lessons, or discuss an issue with biblical teaching. Narrate accurately in sequence, explain meaning, apply to today and use references.
+E: "Describe Paul's experiences at Philippi and state three lessons for Christians today."
+M: Accurate narration.
+M: Explanation and application.
+M: Use references.
+X: Give two lessons from Paul and Silas in prison. >> Praise God in hardship / God delivers
+X: Give one lesson from 1 Corinthians 13 for school life. >> Be patient and kind to others
+X: Give one lesson from the rich young man. >> Do not let wealth hinder following God
+Q: In Paper 2 essays, lessons should be | applied to today | copied from the Bible | omitted | unrelated
+@W 33
+C: Bible passage questions: read the passage, identify context (book, speaker, situation), explain key words and phrases, state the main teaching and its relevance today. Answer precisely.
+E: Passage: Mark 10:43–45 – context: disciples arguing about greatness; teaching: servant leadership.
+M: Identify the context.
+M: Explain key phrases.
+M: Relevance today.
+X: What is the context of "The Sabbath was made for man"? >> Pharisees criticised disciples plucking grain on the Sabbath
+X: Explain "take up his cross". >> Be willing to suffer for following Jesus
+X: Give the relevance of Romans 13 today. >> Obey laws and pay taxes
+Q: Passage questions first require identifying the | context | author's salary | publisher | colour
+@W 34
+C: Error analysis: common errors include confusing Paul's journeys, mixing up Gospel accounts, vague lessons and missing references. Keep an error log and revise with maps and tables.
+E: Confusion: Lydia (Philippi, 2nd journey) vs Demetrius (Ephesus, 3rd journey).
+M: Use journey maps.
+M: Specific lessons.
+M: Correct references.
+X: On which journey did Paul visit Athens? >> Second
+X: On which journey was the Ephesus riot? >> Third
+X: Correct: "Barnabas went with Paul on the second journey." >> Silas went with Paul on the second journey
+Q: Paul's companion on the second journey was | Silas | Barnabas | Mark | Peter
+@W 35
+C: Year review and GCE plan: list strong and weak areas in Mark, Acts, epistles, Old Testament themes and religion in society; set targets; read passages regularly; practise essays and passage questions.
+E: Target: read one chapter of Mark or Acts daily and write one essay a week.
+M: Daily Bible reading.
+M: Weekly essays.
+M: Revise weak topics.
+X: Give one Religious Studies target for Form 5. >> Any specific target
+X: Name the shortest Gospel. >> Mark
+X: Where did Paul preach about the unknown god? >> Athens (Areopagus)
+Q: Regular reading of set passages | improves recall | is unnecessary | wastes time | confuses
