@@ -1,0 +1,331 @@
+# Upper Sixth French
+@W 1
+C: La grammaire de l'examen revoit les points les plus testés : accord du participe passé, concordance des temps, subjonctif, discours indirect, pronoms relatifs composés (lequel, auquel, duquel), pronoms personnels compléments (ordre : me/te/se/nous/vous + le/la/les + lui/leur + y + en) et voix passive.
+E: Je le lui ai donné. Il m'en a parlé.
+M: Ordre des pronoms : me, le, lui, y, en.
+M: Discours indirect : changer temps et pronoms.
+M: Voix passive : être + participe passé.
+X: Remplacez : Je donne le livre à Marie. >> Je le lui donne
+X: Mettez au passif : Le professeur corrige les copies. >> Les copies sont corrigées par le professeur
+X: Discours indirect : Il dit : « Je viendrai. » (passé) >> Il a dit qu'il viendrait
+Q: « La maison ___ je pense est à Kribi. » | à laquelle | laquelle | que | dont
+@W 2
+C: Le lexique avancé permet une expression précise : synonymes nuancés (dire, affirmer, prétendre, souligner), expressions idiomatiques (avoir du pain sur la planche, tomber dans les pommes), mots de liaison variés (néanmoins, par ailleurs, en revanche) et vocabulaire abstrait (enjeu, défi, essor, déclin).
+E: « Le numérique connaît un essor considérable au Cameroun. »
+M: Choisir le mot juste.
+M: Varier les connecteurs.
+M: Connaître des expressions idiomatiques.
+X: Que signifie « avoir du pain sur la planche » ? >> Avoir beaucoup de travail
+X: Donnez un synonyme de « cependant ». >> néanmoins
+X: Antonyme de « essor » ? >> déclin
+Q: « En revanche » exprime | l'opposition | la cause | le but | le temps
+@W 3
+C: La traduction au niveau A Level exige fidélité au sens, au registre et au style. On repère les structures difficiles (voix passive anglaise, gérondif, phrasal verbs), les faux amis et les expressions figées. On relit la traduction en français pour vérifier qu'elle est naturelle.
+E: « He was given a prize » → On lui a donné un prix / Il a reçu un prix.
+M: Rendre le sens et le registre.
+M: Adapter la voix passive.
+M: Relire pour la fluidité.
+X: Traduisez « to give up ». >> abandonner, renoncer
+X: Traduisez « She has just arrived. » >> Elle vient d'arriver
+X: Traduisez « sensible ». >> raisonnable
+Q: « Sensible » en anglais se traduit par | raisonnable | sensible | sensitif | sensuel
+@W 4
+C: Résumé et contraction : réduire un texte au nombre de mots demandé (souvent un quart), garder l'ordre et la logique de l'argumentation, reformuler sans citer, sans commenter et sans changer l'énonciation. Indiquer le nombre de mots à la fin.
+E: Texte de 600 mots → résumé de 150 mots (± 10 %).
+M: Respecter le nombre de mots.
+M: Garder la logique.
+M: Ne pas commenter.
+X: Combien de mots pour résumer au quart un texte de 800 mots ? >> 200
+X: Peut-on garder les exemples ? >> Seulement s'ils sont essentiels
+X: Quelle marge est tolérée ? >> Environ 10 %
+Q: Dans un résumé, on garde | l'ordre des idées | ses opinions | les citations | toutes les données
+@W 5
+C: La stylistique analyse les procédés d'écriture : figures de style (métaphore, oxymore, chiasme, gradation, hyperbole, litote), rythme (phrases courtes ou longues, ternaire), sonorités (allitération, assonance), registres (lyrique, tragique, comique, épique, satirique) et leurs effets.
+E: « Cette obscure clarté » (Corneille) : oxymore.
+M: Identifier puis interpréter.
+M: Registres littéraires.
+M: Rythme et sonorités.
+X: Qu'est-ce qu'un oxymore ? >> Deux termes contradictoires rapprochés
+X: Qu'est-ce qu'une gradation ? >> Une progression d'intensité
+X: Quel registre exprime les sentiments personnels ? >> Le registre lyrique
+Q: « Je me meurs, je suis mort, je suis enterré » est une | gradation | litote | antithèse | métonymie
+@W 6
+C: La correction linguistique : revoir l'orthographe d'usage et grammaticale, les accords, la conjugaison, la ponctuation et les anglicismes. Relire avec méthode : d'abord les verbes, puis les accords, puis la ponctuation.
+E: Corriger : « Les élèves qu'on a vu » → « Les élèves qu'on a vus ».
+M: Relire par étapes.
+M: Vérifier verbes et accords.
+M: Éviter les anglicismes.
+X: Corrigez : « Ils se sont lavés les mains. » >> Ils se sont lavé les mains
+X: Corrigez : « Je m'excuse pour mon retard. » (soutenu) >> Je vous prie d'excuser mon retard
+X: Corrigez : « Elle a prit le bus. » >> Elle a pris le bus
+Q: « Ils se sont ___ les mains » | lavé | lavés | laver | lavait
+@W 7
+C: Œuvre 3, contexte et thèmes : situer l'auteur et l'époque, le genre et le mouvement, puis dégager les thèmes principaux avec citations (pouvoir, identité, condition féminine, tradition et modernité, exil, corruption).
+E: Un roman de Calixthe Beyala traite souvent de la condition féminine en ville.
+M: Situer l'œuvre.
+M: Dégager les thèmes.
+M: Citations pour chaque thème.
+X: Pourquoi situer l'œuvre ? >> Pour comprendre ses enjeux
+X: Citez un thème fréquent de la littérature africaine. >> La tradition et la modernité
+X: Que faut-il associer à chaque thème ? >> Des citations
+Q: Le courant littéraire d'une œuvre fait partie de son | contexte | dénouement | intrigue | vocabulaire
+@W 8
+C: Œuvre 3, écriture : étudier la structure (chapitres, chronologie, retours en arrière), la narration (point de vue, focalisation), le style (registre, figures, ironie), les dialogues et les symboles. Montrer comment l'écriture sert le sens.
+E: La focalisation interne permet au lecteur de partager les doutes du personnage.
+M: Structure et chronologie.
+M: Focalisation interne, externe, zéro.
+M: L'écriture sert le sens.
+X: Qu'est-ce que la focalisation zéro ? >> Narrateur omniscient
+X: Qu'est-ce qu'un retour en arrière ? >> Une analepse
+X: À quoi sert l'ironie ? >> À critiquer indirectement
+Q: Un retour en arrière dans le récit s'appelle une | analepse | prolepse | ellipse | métaphore
+@W 9
+C: La poésie francophone : Négritude (Senghor, Césaire, Damas), poésie de la libération et de l'identité (David Diop, Tchicaya U Tam'si), poètes camerounais (Fernando d'Almeida, Paul Dakeyo). Étudier versification (vers libre, alexandrin), images, rythme et thèmes (Afrique, révolte, exil, amour).
+E: David Diop, « Afrique » : « Afrique mon Afrique » exprime l'attachement et la révolte.
+M: Négritude : Senghor, Césaire, Damas.
+M: Vers libre fréquent.
+M: Thèmes : identité, révolte.
+X: Qui a écrit le Cahier d'un retour au pays natal ? >> Aimé Césaire
+X: Combien de syllabes dans un alexandrin ? >> 12
+X: Citez un thème de la Négritude. >> La fierté d'être africain
+Q: Un vers de douze syllabes est un | alexandrin | décasyllabe | octosyllabe | hexasyllabe
+@W 10
+C: Le théâtre francophone : Guillaume Oyônô Mbia (Trois prétendants… un mari), Bernard Dadié, Aimé Césaire (La Tragédie du roi Christophe), Werewere Liking. Thèmes : mariage forcé, dot, pouvoir, colonisation. Procédés : comique, satire, dialogue, didascalies.
+E: Trois prétendants… un mari ridiculise la course à la dot dans un village bulu.
+M: Oyônô Mbia : comédie sociale.
+M: Satire et comique.
+M: Didascalies : indications scéniques.
+X: Qui a écrit Trois prétendants… un mari ? >> Guillaume Oyônô Mbia
+X: Que sont les didascalies ? >> Les indications scéniques
+X: Thème principal de cette pièce ? >> Le mariage forcé et la dot
+Q: Les indications de jeu dans une pièce sont les | didascalies | répliques | tirades | apartés
+@W 11
+C: La dissertation littéraire discute une citation ou une question sur la littérature. Méthode : analyser le sujet, trouver la problématique, plan dialectique ou thématique, arguments illustrés par des exemples précis tirés des œuvres, transitions et conclusion avec ouverture.
+E: Sujet : « Le roman doit-il refléter la réalité ? »
+M: Analyser les mots-clés.
+M: Exemples tirés des œuvres.
+M: Transitions entre parties.
+X: Que faut-il pour illustrer un argument ? >> Un exemple précis d'une œuvre
+X: À quoi sert une transition ? >> À relier deux parties
+X: Que contient l'ouverture ? >> Une nouvelle piste de réflexion
+Q: Une dissertation littéraire s'appuie surtout sur des | exemples tirés des œuvres | opinions sans preuve | statistiques | dessins
+@W 13
+C: Le commentaire composé présente une analyse organisée d'un texte en deux ou trois axes, sans suivre le texte ligne à ligne. Chaque axe contient des sous-parties avec citations et analyse des procédés. L'introduction présente le texte, la problématique et le plan.
+E: Axe 1 : un portrait satirique du chef ; axe 2 : une dénonciation du pouvoir.
+M: Deux ou trois axes.
+M: Citations analysées.
+M: Pas de linéarité.
+X: Le commentaire suit-il le texte ligne par ligne ? >> Non, il est organisé par axes
+X: Que présente l'introduction ? >> Le texte, la problématique et le plan
+X: Que faut-il après une citation ? >> Une analyse du procédé et de l'effet
+Q: Le commentaire composé est organisé en | axes | chapitres | strophes | scènes
+@W 14
+C: L'essai argumentatif au niveau terminal : thèse nuancée, arguments hiérarchisés, exemples variés (actualité, histoire, littérature, vie camerounaise), réfutation et conclusion. Le style doit être soutenu et clair.
+E: Thèse : « Les réseaux sociaux renforcent la démocratie, à condition de lutter contre la désinformation. »
+M: Thèse nuancée.
+M: Exemples variés.
+M: Style soutenu.
+X: Donnez un exemple d'actualité possible. >> L'usage du mobile money au Cameroun
+X: Pourquoi nuancer sa thèse ? >> Pour montrer une réflexion équilibrée
+X: Citez un connecteur de concession. >> certes
+Q: « Certes… mais » sert à | concéder puis s'opposer | conclure | expliquer | énumérer
+@W 15
+C: L'épreuve de compréhension : lire le texte deux fois, répondre aux questions avec ses propres mots, citer quand c'est demandé, expliquer le vocabulaire en contexte et justifier ses réponses. Attention aux questions d'inférence (ce que le texte suggère).
+E: Question : « Que suggère l'auteur par "la ville dévore ses enfants" ? » (inférence).
+M: Lire deux fois.
+M: Répondre avec ses mots.
+M: Justifier par le texte.
+X: Qu'est-ce qu'une inférence ? >> Une idée suggérée mais non dite
+X: Faut-il recopier le texte ? >> Non, il faut reformuler
+X: Comment expliquer un mot ? >> D'après son contexte
+Q: Une question d'inférence porte sur ce que le texte | suggère | dit mot pour mot | ignore | copie
+@W 16
+C: La gestion du temps à l'examen : lire tout le sujet, répartir le temps selon les points, commencer par l'exercice le mieux maîtrisé, garder du temps pour relire. Utiliser un brouillon organisé.
+E: Pour 3 heures : 15 min de lecture, 2 h 25 de rédaction, 20 min de relecture.
+M: Répartir selon les points.
+M: Commencer par le plus sûr.
+M: Garder du temps pour relire.
+X: Pourquoi commencer par l'exercice maîtrisé ? >> Pour gagner des points et confiance
+X: Combien de temps garder pour relire ? >> Environ 15 à 20 minutes
+X: À quoi sert le brouillon ? >> À organiser ses idées
+Q: Le temps doit être réparti selon | les points | la longueur du texte | l'humeur | l'ordre alphabétique
+@W 17
+C: L'oral (commentaire et entretien) : préparer en temps limité, lire l'extrait de façon expressive, présenter un plan clair, analyser avec citations, puis dialoguer avec l'examinateur en argumentant et en nuançant.
+E: « Pour conclure, cet extrait montre que l'auteur dénonce l'injustice sociale. »
+M: Lecture expressive.
+M: Plan clair.
+M: Dialogue argumenté.
+X: Comment commencer l'oral ? >> Par une lecture expressive et une présentation
+X: Que faire si on ne comprend pas une question ? >> Demander poliment de reformuler
+X: Comment terminer ? >> Par une conclusion claire
+Q: Pendant l'entretien, il faut | argumenter et nuancer | réciter | se taire | lire ses notes
+@W 18
+C: L'oral blanc : simulation complète de l'épreuve orale (préparation, présentation, entretien) avec retour du professeur sur la langue, la prononciation, l'organisation et l'aisance.
+E: Préparation de 20 minutes puis présentation de 10 minutes et entretien de 10 minutes.
+M: Simulation complète.
+M: Retour sur la langue et l'aisance.
+M: Corriger ses défauts.
+X: Pourquoi faire un oral blanc ? >> Pour s'entraîner aux conditions réelles
+X: Citez un critère d'évaluation. >> La prononciation
+X: Que faire après le retour ? >> Travailler ses points faibles
+Q: L'oral blanc permet surtout de | s'entraîner | être noté officiellement | éviter l'examen | lire un roman
+@W 19
+C: Révision littérature : revoir les trois œuvres étudiées (contexte, résumé, personnages, thèmes, écriture), les mouvements (Négritude, roman colonial et postcolonial) et les citations clés. Préparer des fiches et des plans de dissertation.
+E: Fiche : œuvre, auteur, date, thèmes, trois citations, personnages.
+M: Fiches par œuvre.
+M: Citations clés.
+M: Plans de dissertation.
+X: Que met-on sur une fiche d'œuvre ? >> Auteur, date, thèmes, citations
+X: Citez un mouvement étudié. >> La Négritude
+X: Pourquoi préparer des plans ? >> Pour gagner du temps à l'examen
+Q: Une fiche de révision doit être | synthétique | très longue | sans titre | illisible
+@W 20
+C: Révision langue : grammaire (temps, modes, accords, pronoms), lexique, traduction, résumé et stylistique. Refaire des exercices variés et noter ses erreurs fréquentes.
+E: Refaire dix phrases au subjonctif et cinq traductions courtes.
+M: Revoir temps et modes.
+M: Exercices variés.
+M: Noter ses erreurs.
+X: Mettez au subjonctif : Il faut que tu (être) prêt. >> sois
+X: Conjuguez « pouvoir » au conditionnel, je. >> je pourrais
+X: Traduisez « however ». >> cependant
+Q: « Il faut que vous ___ attentifs. » | soyez | êtes | serez | étiez
+@W 21
+C: Épreuve écrite chronométrée : traiter un sujet complet dans le temps réel (résumé, questions, essai ou dissertation). Respecter les consignes, gérer le temps et relire.
+E: Sujet blanc de 3 heures corrigé selon le barème officiel.
+M: Conditions réelles.
+M: Respecter les consignes.
+M: Relire.
+X: Que faut-il lire en premier ? >> Les consignes
+X: Pourquoi chronométrer ? >> Pour habituer au temps de l'examen
+X: Que vérifier en relisant ? >> L'orthographe et les accords
+Q: Une épreuve chronométrée se fait | dans le temps réel | sans limite | à la maison | en groupe
+@W 22
+C: Analyse des erreurs : classer les fautes (orthographe, grammaire, vocabulaire, méthode), comprendre leur cause, les corriger et créer une liste personnelle de pièges à éviter.
+E: Piège : « malgré que » est à éviter ; dire « bien que ».
+M: Classer les fautes.
+M: Comprendre la cause.
+M: Liste personnelle de pièges.
+X: Corrigez « malgré que ». >> bien que
+X: Corrigez « Si j'aurais su ». >> Si j'avais su
+X: Corrigez « au jour d'aujourd'hui ». >> aujourd'hui
+Q: « Si j'___ su, je serais venu. » | avais | aurais | ai | aurai
+@W 23
+C: Fiches finales : préparer des fiches courtes pour chaque méthode (résumé, commentaire, dissertation, essai, lettre), chaque œuvre et la grammaire essentielle. Les relire régulièrement jusqu'à l'examen.
+E: Fiche dissertation : introduction (amorce, sujet, problématique, plan), développement, conclusion.
+M: Une fiche par méthode.
+M: Une fiche par œuvre.
+M: Relire régulièrement.
+X: Étapes de l'introduction de dissertation ? >> Amorce, sujet, problématique, annonce du plan
+X: Pourquoi des fiches courtes ? >> Pour réviser vite
+X: Quand les relire ? >> Régulièrement jusqu'à l'examen
+Q: L'introduction d'une dissertation commence par | l'amorce | la conclusion | l'ouverture | le plan détaillé
+@W 25
+C: Révision : langue et grammaire avancées. Revoir les temps du récit, le subjonctif et la concordance, les propositions subordonnées, le discours indirect, les pronoms et la voix passive, avec exercices d'application.
+E: « Il voulait que nous partions » (subjonctif présent après un verbe de volonté au passé, usage courant).
+M: Concordance des temps.
+M: Subjonctif après volonté.
+M: Discours indirect.
+X: Discours indirect : Elle demande : « Où vas-tu ? » >> Elle demande où il va
+X: Passif : On a construit ce pont en 2010. >> Ce pont a été construit en 2010
+X: Pronom relatif : le stylo avec ___ j'écris. >> lequel
+Q: « Elle demande où tu vas » est au discours | indirect | direct | libre | théâtral
+@W 26
+C: Révision : compréhension et résumé. Lire activement, repérer idées principales et connecteurs, répondre avec ses propres mots, résumer au nombre de mots demandé en gardant la logique du texte.
+E: Souligner les connecteurs : d'abord, cependant, ainsi, donc.
+M: Repérer idées et connecteurs.
+M: Reformuler.
+M: Respecter le nombre de mots.
+X: Que souligne-t-on en lisant ? >> Les idées principales et les connecteurs
+X: Peut-on ajouter son avis dans un résumé ? >> Non
+X: « Ainsi » exprime ? >> La conséquence
+Q: Un résumé doit respecter | le nombre de mots | la mise en page du texte | les citations | les exemples
+@W 27
+C: Révision : expression écrite. Essai argumentatif, lettre officielle, compte rendu, discours, article. Respecter la forme de chaque type de texte, le registre et l'organisation.
+E: Un article de journal a un titre accrocheur, un chapeau et des paragraphes courts.
+M: Forme propre à chaque texte.
+M: Registre adapté.
+M: Organisation claire.
+X: Que contient un article ? >> Un titre, un chapeau et un développement
+X: Quel registre pour une lettre officielle ? >> Soutenu
+X: Comment commence un discours ? >> Par une adresse au public
+Q: Le court texte sous le titre d'un article est le | chapeau | pied | titre | paragraphe final
+@W 28
+C: Révision : littérature. Revoir les œuvres des deux années, les auteurs et mouvements, les thèmes et les procédés d'écriture. S'entraîner aux questions sur extraits et à la dissertation.
+E: Comparer Une vie de boy et Ville cruelle sur le thème de la colonisation.
+M: Œuvres des deux années.
+M: Thèmes et procédés.
+M: Questions sur extraits.
+X: Qui a écrit Ville cruelle ? >> Mongo Beti (Eza Boto)
+X: Citez un procédé d'écriture. >> L'ironie
+X: Sur quel thème comparer Oyono et Beti ? >> La colonisation
+Q: Une vie de boy est un roman de | Ferdinand Oyono | Mongo Beti | Camara Laye | Senghor
+@W 29
+C: Révision : expression orale. Exposé, débat, commentaire oral, entretien, prononciation. S'entraîner à parler avec aisance, à structurer ses idées et à répondre aux questions.
+E: S'enregistrer pendant un exposé pour corriger sa prononciation.
+M: Structurer ses idées.
+M: Parler avec aisance.
+M: S'entraîner régulièrement.
+X: Comment améliorer sa prononciation ? >> S'enregistrer et écouter
+X: Que faut-il pour un bon exposé ? >> Un plan clair
+X: Comment nuancer à l'oral ? >> Certes… mais
+Q: Pour progresser à l'oral, il faut | s'entraîner régulièrement | lire en silence | écrire seulement | éviter de parler
+@W 30
+C: Révision des unités des trimestres 1 et 2 : grammaire de l'examen, lexique, traduction, résumé, stylistique, œuvre 3, poésie et théâtre francophones, dissertation, commentaire, essai, compréhension et oral.
+E: Faire un sujet complet par semaine jusqu'à l'examen.
+M: Tout revoir.
+M: Un sujet par semaine.
+M: Fiches finales.
+X: Qui a écrit La Tragédie du roi Christophe ? >> Aimé Césaire
+X: Qu'est-ce qu'une analepse ? >> Un retour en arrière
+X: Traduisez « to give up ». >> abandonner
+Q: Le Cahier d'un retour au pays natal est de | Aimé Césaire | Senghor | Oyono | Beyala
+@W 31
+C: Épreuve 1 (questions objectives) : lire chaque question attentivement, éliminer les réponses impossibles, faire attention aux pièges grammaticaux et aux faux amis, et répondre à toutes les questions.
+E: « Actuellement » signifie « en ce moment », pas « actually ».
+M: Lire attentivement.
+M: Éliminer les mauvaises réponses.
+M: Répondre à tout.
+X: Sens de « actuellement » ? >> En ce moment
+X: Sens de « éventuellement » ? >> Peut-être, le cas échéant
+X: Pourquoi éliminer ? >> Pour augmenter ses chances
+Q: « Actuellement » signifie | en ce moment | en fait | finalement | rarement
+@W 32
+C: Épreuve 2 (structurée / rédaction) : respecter les consignes, faire un plan, rédiger avec un style soutenu, illustrer ses arguments, soigner les transitions et relire attentivement.
+E: Une copie propre et bien organisée facilite la lecture du correcteur.
+M: Plan au brouillon.
+M: Style soutenu.
+M: Relecture attentive.
+X: Pourquoi soigner la présentation ? >> Pour faciliter la lecture
+X: Que faut-il entre les parties ? >> Des transitions
+X: Quel style utiliser ? >> Soutenu
+Q: Entre deux parties d'une rédaction, on place une | transition | citation | liste | question
+@W 33
+C: Examen blanc : passer toutes les épreuves de français dans les conditions réelles (écrit et oral), sans notes, avec gestion du temps et relecture.
+E: Examen blanc complet un samedi matin, corrigé la semaine suivante.
+M: Conditions réelles.
+M: Gérer le temps.
+M: Relire.
+X: Pourquoi un examen blanc ? >> Pour s'habituer aux conditions de l'examen
+X: Que faut-il éviter ? >> D'utiliser des notes
+X: Que faire à la fin ? >> Relire sa copie
+Q: Pendant l'examen blanc, les notes sont | interdites | obligatoires | conseillées | notées
+@W 34
+C: Retour sur l'examen blanc : analyser la copie corrigée, comprendre les erreurs, refaire les parties faibles et reprendre les leçons mal maîtrisées avec le professeur.
+E: Refaire l'introduction de la dissertation après correction.
+M: Analyser les erreurs.
+M: Refaire les parties faibles.
+M: Reprendre les leçons.
+X: Que faire avec une partie faible ? >> La refaire
+X: Pourquoi analyser ses erreurs ? >> Pour ne plus les répéter
+X: Avec qui reprendre les leçons ? >> Avec le professeur
+Q: Après un examen blanc, il faut | analyser ses erreurs | oublier la copie | arrêter de réviser | changer de matière
+@W 35
+C: Révision finale et technique d'examen : relire ses fiches, se reposer, préparer son matériel, lire attentivement les sujets, gérer son temps et rester calme. Bonne chance pour le GCE A Level !
+E: La veille : relecture légère des fiches et nuit de sommeil complète.
+M: Relire les fiches.
+M: Se reposer.
+M: Gérer son temps.
+X: Que faire la veille de l'examen ? >> Relire légèrement et bien dormir
+X: Que faut-il lire attentivement ? >> Les sujets et les consignes
+X: Pourquoi rester calme ? >> Pour bien réfléchir
+Q: La veille de l'examen, il vaut mieux | bien dormir | réviser toute la nuit | ne pas manger | sortir tard
