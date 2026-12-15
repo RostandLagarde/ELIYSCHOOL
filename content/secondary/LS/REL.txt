@@ -1,0 +1,331 @@
+# Lower Sixth Religious Studies
+@W 1
+C: Religion is a system of beliefs and practices concerning the sacred or the divine, usually including beliefs, rituals, moral codes, sacred texts and a community. Scholars define it substantively (what religion is: belief in God or spirits) or functionally (what religion does: gives meaning, unity and moral order). Ninian Smart named seven dimensions: ritual, narrative, experiential, social, ethical, doctrinal and material.
+E: A Sunday service shows the ritual, social and doctrinal dimensions of Christianity.
+M: Religion: beliefs, rituals, ethics, community.
+M: Substantive vs functional definitions.
+M: Smart's seven dimensions.
+X: Give two of Smart's dimensions. >> Ritual and ethical
+X: What does a functional definition focus on? >> What religion does for people
+X: Name one element common to most religions. >> Sacred texts or rituals
+Q: Defining religion by what it does for society is a | functional definition | substantive definition | literal reading | creed
+@W 2
+C: Biblical criticism studies the Bible using scholarly methods. Textual criticism seeks the most original wording from manuscripts. Source criticism looks for earlier written sources. Form criticism studies small units (parables, miracle stories) and their setting in community life. Redaction criticism studies how editors shaped material. Historical criticism places texts in their historical context.
+E: Comparing the Dead Sea Scrolls with later Hebrew manuscripts is textual criticism.
+M: Textual: original wording.
+M: Source: earlier written sources.
+M: Redaction: the editor's purpose.
+X: Which method studies parables as small units? >> Form criticism
+X: What does redaction criticism study? >> How editors shaped the material
+X: What does textual criticism seek? >> The most original wording
+Q: Seeking the written sources behind a text is | source criticism | form criticism | redaction criticism | textual criticism
+@W 3
+C: Revelation is God making himself known. General revelation comes through nature, conscience and history; special revelation through specific events, prophets, Scripture and, for Christians, Jesus Christ. Inspiration is the belief that God guided the human writers of Scripture. Views range from verbal (every word) to dynamic (ideas inspired, words human).
+E: Psalm 19:1 "The heavens declare the glory of God" is an example of general revelation.
+M: General revelation: nature, conscience.
+M: Special revelation: Scripture, prophets, Christ.
+M: Inspiration: God guided the writers.
+X: Give an example of special revelation. >> The giving of the Law at Sinai
+X: What is verbal inspiration? >> Belief that every word is inspired
+X: What is general revelation? >> God known through nature and conscience
+Q: God made known through nature is | general revelation | special revelation | prophecy | canon
+@W 4
+C: Cameroon is religiously diverse: Christianity (Catholic, Presbyterian, Baptist, Pentecostal and others), Islam (strong in the North and among the Bamum), and African Traditional Religion, often practised alongside the other two. The constitution makes Cameroon a secular state with freedom of worship. Religious bodies run many schools and hospitals.
+E: The Presbyterian Church in Cameroon grew from the Basel Mission, which took over from the Baptists after 1886.
+M: Christianity, Islam and ATR coexist.
+M: Cameroon is a secular state.
+M: Churches run schools and hospitals.
+X: Which religion is strongest in northern Cameroon? >> Islam
+X: Does the state have an official religion? >> No, it is secular
+X: Give one social contribution of churches. >> Running schools or hospitals
+Q: Cameroon's constitution guarantees freedom of | worship | trade only | movement only | the press only
+@W 5
+C: African Traditional Religion (ATR) believes in a Supreme Being (Nyambe, Nwi, Si), divinities, ancestors (the living dead) and spirits. It is practised through prayer, sacrifice, libation, divination and festivals, and is closely tied to community, land and morality. It has no single founder or written scripture and is passed on orally.
+E: Pouring palm wine as a libation to ancestors before an important family meeting.
+M: Supreme Being, divinities, ancestors, spirits.
+M: Practices: sacrifice, libation, divination.
+M: Oral, community-based, no founder.
+X: Who are the "living dead"? >> The ancestors
+X: What is a libation? >> Pouring a drink as an offering
+X: How is ATR passed on? >> Orally through elders and practice
+Q: In ATR, the ancestors are often called the | living dead | prophets | apostles | priests
+@W 6
+C: Religion and culture shape each other. Inculturation (or contextualisation) expresses the Christian message in local forms: music, drums, dance, language and symbols. Syncretism mixes elements of different religions, sometimes in ways leaders reject. Religion also influences marriage, naming, funerals and moral values.
+E: Using drums and Bakweri songs in Catholic Mass is inculturation.
+M: Inculturation: faith in local cultural forms.
+M: Syncretism: mixing religions.
+M: Religion shapes rites of passage.
+X: Give an example of inculturation. >> Local drums in church worship
+X: What is syncretism? >> Mixing elements of different religions
+X: Name a rite of passage. >> Marriage or funeral
+Q: Expressing faith through local culture is | inculturation | syncretism | secularism | atheism
+@W 7
+C: Tradition says Moses wrote the Pentateuch (Genesis to Deuteronomy). Scholars note repetitions, different names for God and differing styles. The Documentary Hypothesis (Wellhausen) proposes four sources: J (Yahwist), E (Elohist), D (Deuteronomist) and P (Priestly), combined over centuries. Other scholars favour fragment or supplement models.
+E: Two creation accounts (Genesis 1 and Genesis 2) differ in style and in the name for God.
+M: Pentateuch = first five books.
+M: JEDP sources (Wellhausen).
+M: Evidence: doublets, divine names, style.
+X: What do J, E, D and P stand for? >> Yahwist, Elohist, Deuteronomist, Priestly
+X: Who proposed the Documentary Hypothesis? >> Julius Wellhausen
+X: Give one piece of evidence for sources. >> Repeated stories or different names for God
+Q: The first five books of the Bible are the | Pentateuch | Gospels | Prophets | Epistles
+@W 8
+C: Genesis 1–2 presents creation by one God, orderly and good. Humans are made in God's image (imago Dei), given dominion and stewardship over creation, and created male and female for relationship. Genesis 3 tells of the Fall: disobedience leading to broken relationships with God, each other and creation.
+E: Genesis 1:27: "God created man in his own image... male and female he created them."
+M: Creation is orderly and good.
+M: Humans in God's image; stewards.
+M: The Fall breaks relationships.
+X: What does imago Dei mean? >> Image of God
+X: What is stewardship? >> Responsible care of creation
+X: What did the Fall cause? >> Broken relationships with God and others
+Q: The account of human disobedience in Genesis 3 is the | Fall | Exodus | Flood | Covenant
+@W 9
+C: The patriarchs are Abraham, Isaac, Jacob and Joseph (Genesis 12–50). God calls Abraham and promises land, descendants and blessing to the nations. Themes: faith, obedience, covenant, election and God's providence. Jacob is renamed Israel; Joseph's story shows God bringing good from evil.
+E: Genesis 50:20: "You intended to harm me, but God intended it for good."
+M: Abraham, Isaac, Jacob, Joseph.
+M: Promise: land, descendants, blessing.
+M: Themes: faith, covenant, providence.
+X: What three things did God promise Abraham? >> Land, descendants and blessing
+X: What new name was Jacob given? >> Israel
+X: What does Joseph's story show? >> God brings good out of evil
+Q: The patriarch called to leave Ur and Haran was | Abraham | Moses | David | Joseph
+@W 10
+C: The Exodus is Israel's escape from slavery in Egypt led by Moses. Key events: the call at the burning bush and the name YHWH, the ten plagues, the Passover, crossing the Sea and journey to Sinai. It reveals God as liberator and is remembered at Passover; it inspires liberation theology.
+E: The Passover lamb's blood on doorposts protected Israelite homes (Exodus 12).
+M: Moses leads Israel out of Egypt.
+M: Passover remembers the deliverance.
+M: God is revealed as liberator.
+X: Where did God call Moses? >> At the burning bush
+X: What festival remembers the Exodus? >> Passover
+X: What theology draws on the Exodus? >> Liberation theology
+Q: The divine name revealed to Moses is | YHWH | Elohim only | Baal | Adonai Melech
+@W 11
+C: At Sinai God made a covenant with Israel: "I will be your God and you will be my people." The Ten Commandments (Decalogue) summarise duties to God and to neighbour. Covenant law includes moral, civil and ritual laws. Obedience brings blessing; disobedience brings curse (Deuteronomy 28).
+E: The first four commandments concern God; the last six concern neighbours.
+M: Covenant at Sinai.
+M: Decalogue: duties to God and neighbour.
+M: Moral, civil and ritual laws.
+X: Where was the covenant made? >> Mount Sinai
+X: How many commandments are in the Decalogue? >> Ten
+X: Give one type of covenant law. >> Ritual law
+Q: The Ten Commandments are also called the | Decalogue | Pentateuch | Torah scroll | Talmud
+@W 13
+C: A prophet is a spokesperson for God who calls people back to the covenant, condemns injustice and idolatry, and announces judgment and hope. Prophets received God's word by visions, dreams and inspiration, and used symbolic actions. Classical (writing) prophets include Amos, Hosea, Isaiah, Jeremiah and Ezekiel.
+E: "Thus says the LORD" is the typical prophetic formula.
+M: Prophet: God's spokesperson.
+M: Message: covenant, justice, judgment, hope.
+M: Used visions and symbolic actions.
+X: What formula do prophets use? >> Thus says the LORD
+X: Name one prophetic symbolic action. >> Jeremiah wearing a yoke
+X: Give two themes of prophecy. >> Justice and judgment
+Q: A prophet is primarily | a spokesperson for God | a king | a priest only | a scribe
+@W 14
+C: Eighth-century prophets: Amos (social justice: "let justice roll down like waters"), Hosea (God's faithful love despite Israel's unfaithfulness, shown in his marriage to Gomer), Micah ("do justice, love mercy, walk humbly") and Isaiah. They condemned oppression of the poor, empty ritual and idolatry before the Assyrian threat.
+E: Amos condemned those who "sell the needy for a pair of sandals" (Amos 2:6).
+M: Amos: social justice.
+M: Hosea: God's faithful love.
+M: Micah 6:8: justice, mercy, humility.
+X: Which prophet married Gomer? >> Hosea
+X: What did Amos mainly condemn? >> Injustice to the poor
+X: Quote Micah 6:8 briefly. >> Do justice, love mercy, walk humbly with God
+Q: "Let justice roll down like waters" was said by | Amos | Hosea | Jeremiah | Ezekiel
+@W 15
+C: Isaiah of Jerusalem (chapters 1–39) was called in a temple vision of God's holiness (Isaiah 6). He stressed God as "the Holy One of Israel", called kings to trust God rather than foreign alliances, and gave messianic prophecies (Immanuel, the child born to rule, the shoot from Jesse). Scholars see chapters 40–55 as later (Second Isaiah).
+E: Isaiah 6:8: "Here am I. Send me!"
+M: Call vision in the temple (Isaiah 6).
+M: God is the Holy One of Israel.
+M: Messianic prophecies: Immanuel.
+X: Where did Isaiah receive his call? >> In the temple
+X: What title for God does Isaiah stress? >> The Holy One of Israel
+X: Name one messianic prophecy. >> Immanuel
+Q: Isaiah's call vision is in chapter | 6 | 1 | 40 | 53
+@W 16
+C: Jeremiah prophesied before and during the fall of Jerusalem (587/586 BC). He was called young, suffered rejection and imprisonment, and lamented in his "confessions". He used symbolic acts (the potter, the yoke, buying a field) and promised a New Covenant written on hearts (Jeremiah 31:31–34).
+E: Buying a field during the siege showed hope that land would again be bought and sold.
+M: Prophet of Jerusalem's fall.
+M: Symbolic acts: potter, yoke, field.
+M: New Covenant on the heart.
+X: What did Jeremiah promise in chapter 31? >> A New Covenant written on hearts
+X: Name one symbolic act of Jeremiah. >> Visiting the potter
+X: When did Jerusalem fall? >> 587/586 BC
+Q: The New Covenant is promised in | Jeremiah 31 | Genesis 1 | Amos 5 | Isaiah 6
+@W 17
+C: Exilic prophets addressed Judah in Babylonian exile. Ezekiel saw God's glory leave the temple and promised restoration (valley of dry bones, new heart, new spirit). Second Isaiah (Isaiah 40–55) offered comfort, announced Cyrus as God's instrument and described the Suffering Servant (Isaiah 53).
+E: Ezekiel 37: dry bones come to life, symbolising Israel's restoration.
+M: Ezekiel: dry bones, new heart.
+M: Second Isaiah: comfort, Cyrus.
+M: Suffering Servant: Isaiah 53.
+X: What did the dry bones symbolise? >> Israel's restoration
+X: Which Persian king is named in Isaiah 45? >> Cyrus
+X: Where is the Suffering Servant described? >> Isaiah 53
+Q: "Comfort, comfort my people" opens | Isaiah 40 | Ezekiel 1 | Jeremiah 1 | Amos 1
+@W 18
+C: Prophecy today: many Christians see prophets' calls for justice as relevant to corruption, poverty and human rights. Church leaders and religious bodies may speak prophetically to governments. Some churches claim present-day prophets; Deuteronomy 18 and 1 John 4 give tests: fulfilment and faithfulness to God's word.
+E: Church leaders issuing a statement against corruption act in the prophetic tradition.
+M: Prophetic voice against injustice.
+M: Test prophets by fulfilment and faithfulness.
+M: Relevance to corruption and human rights.
+X: Give a modern prophetic issue. >> Corruption
+X: Name one test of a true prophet. >> Whether the prophecy comes true
+X: Which book gives a test of prophets? >> Deuteronomy 18
+Q: A sign of a false prophet in Deuteronomy 18 is a prophecy that | does not come true | is in a dream | is written | is short
+@W 19
+C: Matthew, Mark and Luke are the Synoptic Gospels ("seen together") because they share much material. The Synoptic Problem asks how they are related. The most common answer is Markan priority with the Two-Source Hypothesis: Matthew and Luke used Mark and a sayings source "Q", plus their own material (M and L).
+E: The feeding of the 5,000 appears in all three Synoptics in similar wording.
+M: Synoptic = Matthew, Mark, Luke.
+M: Mark written first (Markan priority).
+M: Q = sayings source.
+X: Which Gospel is usually thought earliest? >> Mark
+X: What is Q? >> A hypothetical sayings source
+X: What is L? >> Material found only in Luke
+Q: The Gospel not counted among the Synoptics is | John | Mark | Luke | Matthew
+@W 20
+C: The Kingdom of God is the central theme of Jesus' teaching: God's reign, both present (in Jesus' ministry) and future (to come in fullness). It is taught in parables (mustard seed, yeast, sower), and is for the poor, the humble and repentant. Entry requires repentance and faith.
+E: The mustard seed parable shows the Kingdom growing from small beginnings.
+M: Kingdom = God's reign.
+M: Both present and future.
+M: Taught through parables.
+X: What does the mustard seed show? >> Growth from small beginnings
+X: Is the Kingdom only future? >> No, it is present and future
+X: What is required to enter it? >> Repentance and faith
+Q: Jesus mainly taught about the Kingdom through | parables | laws | psalms | letters
+@W 21
+C: Titles of Jesus: Messiah/Christ (anointed one), Son of Man (Jesus' preferred title, from Daniel 7, linked with suffering and glory), Son of God, Lord, Son of David and Servant. Mark's "Messianic Secret" shows Jesus telling people not to reveal who he was.
+E: Peter's confession at Caesarea Philippi: "You are the Christ" (Mark 8:29).
+M: Christ = anointed one.
+M: Son of Man: Jesus' favourite title.
+M: Messianic Secret in Mark.
+X: What does "Christ" mean? >> Anointed one
+X: Which title did Jesus use most of himself? >> Son of Man
+X: Where did Peter confess Jesus as Christ? >> Caesarea Philippi
+Q: The title "Son of Man" comes from | Daniel 7 | Genesis 1 | Exodus 3 | Psalm 23
+@W 22
+C: Jesus' miracles include healings, exorcisms, nature miracles and raising the dead. They are signs of the Kingdom, show compassion and authority, and call for faith. Interpretations range from literal events to symbolic stories; critics discuss historical evidence and the meaning for early believers.
+E: The healing of the paralysed man (Mark 2) shows Jesus' authority to forgive sins.
+M: Types: healing, exorcism, nature, raising the dead.
+M: Signs of the Kingdom.
+M: Linked with faith.
+X: Give an example of a nature miracle. >> Calming the storm
+X: What do miracles show about the Kingdom? >> It is breaking in
+X: What did the paralysed man's healing show? >> Authority to forgive sins
+Q: Calming the storm is a | nature miracle | healing | exorcism | parable
+@W 23
+C: Discipleship means following Jesus: leaving old ways, learning from him, self-denial ("take up your cross"), service, humility and willingness to suffer. The Twelve were called to be with him and to be sent out. Women such as Mary Magdalene also followed and served. Failure (Peter's denial) and restoration are part of the story.
+E: Mark 8:34: "Whoever wants to be my disciple must deny themselves and take up their cross."
+M: Follow, learn, serve.
+M: Cost: self-denial and suffering.
+M: Failure and restoration (Peter).
+X: What does "take up your cross" mean? >> Accept self-denial and suffering
+X: Name a woman disciple. >> Mary Magdalene
+X: Which disciple denied Jesus three times? >> Peter
+Q: The number of apostles chosen by Jesus was | twelve | seven | seventy | three
+@W 25
+C: Ethical theories: deontology (Kant: duty and universal rules), utilitarianism (Bentham, Mill: greatest happiness for the greatest number), virtue ethics (Aristotle: good character), natural law (Aquinas: reason discovers God's purposes), and situation ethics (Fletcher: do the most loving thing).
+E: A utilitarian might support a policy if it benefits most people overall.
+M: Deontology: duty (Kant).
+M: Utilitarianism: greatest happiness.
+M: Situation ethics: agape love.
+X: Who is linked with natural law? >> Thomas Aquinas
+X: What does virtue ethics focus on? >> Good character
+X: Who developed situation ethics? >> Joseph Fletcher
+Q: "The greatest happiness for the greatest number" is | utilitarianism | deontology | virtue ethics | natural law
+@W 26
+C: Religious teaching on family values faithfulness, mutual respect and responsibility. Christianity and Islam teach marriage as a lifelong covenant; ATR sees marriage as uniting families. Issues discussed include the age and consent for marriage, polygamy, bride price, responsible parenthood, domestic violence and the dignity of every person.
+E: Most churches teach that free consent of both partners is required for a valid marriage.
+M: Marriage as covenant and commitment.
+M: Consent and respect are essential.
+M: Family brings mutual responsibility.
+X: Why is consent important in marriage? >> Marriage must be freely chosen
+X: Name one family issue debated in Cameroon. >> Bride price or polygamy
+X: How does ATR view marriage? >> As a union of families
+Q: Religions generally teach that domestic violence is | wrong | acceptable | private | traditional
+@W 27
+C: Medical ethics covers abortion, euthanasia, organ donation, IVF and genetic engineering. Key principles: sanctity of life (life is sacred, given by God), quality of life, autonomy, beneficence and non-maleficence ("do no harm"). Religions often stress sanctity of life while also valuing compassion.
+E: Most churches oppose euthanasia but support palliative care for the dying.
+M: Sanctity vs quality of life.
+M: Do no harm.
+M: Respect autonomy.
+X: What does "sanctity of life" mean? >> Life is sacred and God-given
+X: What is euthanasia? >> Ending life to relieve suffering
+X: What is palliative care? >> Care that relieves pain at the end of life
+Q: The principle "do no harm" is | non-maleficence | autonomy | utility | justice
+@W 28
+C: Economic ethics: religions teach honest work, fair wages, generosity to the poor and stewardship of wealth. The Bible warns against greed and exploitation; Islam forbids usury (riba) and requires zakat (almsgiving). Issues include corruption, bribery, unemployment, fair trade and debt.
+E: Amos condemned merchants with "dishonest scales" (Amos 8:5).
+M: Honest work and fair wages.
+M: Generosity to the poor.
+M: Corruption and greed condemned.
+X: What is zakat? >> Compulsory almsgiving in Islam
+X: Give one economic sin condemned by prophets. >> Dishonest trading
+X: What is riba? >> Charging interest (usury)
+Q: Compulsory almsgiving in Islam is | zakat | hajj | salat | sawm
+@W 29
+C: Religions teach about war and peace. Pacifism rejects all violence (Quakers, many early Christians). Just War theory (Augustine, Aquinas) sets conditions: just cause, legitimate authority, right intention, last resort, proportionality and protection of civilians. Religions also promote reconciliation and peacebuilding.
+E: Churches in Cameroon have called for dialogue to end the crisis in the North West and South West.
+M: Pacifism: no violence.
+M: Just War conditions.
+M: Reconciliation and peacebuilding.
+X: Who developed Just War theory? >> Augustine and Aquinas
+X: Give two Just War conditions. >> Just cause and last resort
+X: What is pacifism? >> Refusal of all violence
+Q: A war fought only after all else fails meets the condition of | last resort | proportionality | authority | intention
+@W 30
+C: Environmental ethics: Genesis gives humans stewardship, not exploitation. Religions teach care for creation, respect for life and justice for future generations. Issues: deforestation, pollution, climate change, waste and wildlife protection. ATR links sacred forests and taboos to conservation.
+E: Sacred forests protected by tradition in parts of the North West help conserve trees.
+M: Stewardship, not exploitation.
+M: Care for future generations.
+M: ATR sacred groves aid conservation.
+X: What is stewardship? >> Caring for creation on God's behalf
+X: Give one environmental issue. >> Deforestation
+X: How do sacred forests help? >> They protect trees from cutting
+Q: Responsible care of the earth for God is | stewardship | dominion as exploitation | pollution | idolatry
+@W 31
+C: Old Testament essay practice: answer the question directly, use precise biblical references (book, chapter, verse), include scholarly views (e.g. JEDP, prophetic traditions) and evaluate them. Plan an introduction, 4–5 developed points and a conclusion.
+E: "Assess the view that Amos was only a prophet of doom" needs both sides and a judgement.
+M: Give precise references.
+M: Include scholarly views.
+M: Evaluate, then conclude.
+X: What does "assess" require? >> Weighing both sides and reaching a judgement
+X: How should references be given? >> Book, chapter and verse
+X: Give one Old Testament scholarly theory. >> The Documentary Hypothesis
+Q: An essay asking you to "evaluate" requires a | judgement | list | drawing | definition only
+@W 32
+C: New Testament essay practice: use Gospel passages accurately, compare Synoptic accounts where useful, mention critical methods (source, form, redaction) and give balanced arguments. Link teaching to its meaning for early Christians and today.
+E: Comparing Mark's and Matthew's account of Peter's confession shows redaction.
+M: Use accurate Gospel references.
+M: Compare Synoptic accounts.
+M: Mention critical methods.
+X: Why compare Synoptic accounts? >> To see each writer's emphasis
+X: Name a critical method to mention. >> Redaction criticism
+X: What else should you link teaching to? >> Its meaning today
+Q: Studying how each Gospel writer edited material is | redaction criticism | textual criticism | ethics | archaeology
+@W 33
+C: Ethics practice: define key terms, apply ethical theories and religious teachings to the issue, consider different views (including Cameroonian context) and reach a reasoned conclusion. Use examples and avoid personal opinion without reasons.
+E: Applying utilitarianism and sanctity of life to euthanasia, then concluding.
+M: Define terms.
+M: Apply theories and teachings.
+M: Reasoned conclusion.
+X: What should you do first? >> Define key terms
+X: Why consider different views? >> To give a balanced answer
+X: What must a conclusion have? >> Reasons
+Q: A balanced ethics answer considers | different views | one view only | no theories | no examples
+@W 34
+C: Error analysis: common errors are vague references, retelling stories without analysis, ignoring scholarly views, weak evaluation and poor time management. Review marked work, rewrite weak paragraphs and make a list of personal targets.
+E: Weak: "Jesus did many miracles." Better: "In Mark 4:35–41 the calming of the storm reveals Jesus' authority over nature."
+M: Precise references.
+M: Analyse, do not narrate.
+M: Evaluate scholarly views.
+X: How do you improve a vague reference? >> Give book, chapter and verse
+X: Name one common error. >> Retelling stories without analysis
+X: Why make a target list? >> To focus revision on weaknesses
+Q: Retelling a Bible story without analysis is | narration | evaluation | criticism | interpretation
+@W 35
+C: Year review: revise nature of religion, ATR, the Pentateuch, prophets, Synoptic Gospels and ethics. Make summary charts of key passages, scholars and theories, and practise past questions to prepare for Upper Sixth and the GCE A Level.
+E: A chart of prophets with dates, main message and key verses.
+M: Revise all units.
+M: Make summary charts.
+M: Practise past questions.
+X: Name two units studied this year. >> Prophets and ethics
+X: What goes on a prophets chart? >> Dates, message and key verses
+X: Why practise past questions? >> To prepare for exam style
+Q: Summary charts help with | revision | singing | sports | cooking
