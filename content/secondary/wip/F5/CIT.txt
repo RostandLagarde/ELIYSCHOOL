@@ -1,0 +1,331 @@
+# Form 5 Citizenship Education
+@W 1
+C: National symbols express unity and identity: the flag (green, red and yellow vertical bands with a yellow star in the centre), the national anthem ("O Cameroon, Cradle of our Forefathers"), the motto "Peace – Work – Fatherland", the coat of arms and the seal. National days include 20 May (National Day) and 11 February (Youth Day). English and French are official languages; bilingualism and multiculturalism promote national unity.
+E: Citizens stand still and remove caps when the national anthem is played.
+M: Motto: Peace – Work – Fatherland.
+M: National Day: 20 May.
+M: English and French are official languages.
+X: What does the star on the flag symbolise? >> Unity of the nation
+X: When is Youth Day celebrated? >> 11 February
+X: Name the official languages of Cameroon. >> English and French
+Q: Cameroon's motto is | Peace – Work – Fatherland | Unity and Progress | Liberty – Equality – Fraternity | Work and Peace only
+@W 2
+C: A constitution is the supreme law that sets out how a state is governed, the powers of institutions and citizens' rights and duties. Cameroon's current constitution dates from 18 January 1996 (amended in 2008). It establishes a decentralised unitary state, the separation of powers (executive, legislature, judiciary), and guarantees fundamental rights in its preamble.
+E: The 1996 constitution created regions and the Senate.
+M: The constitution is the supreme law.
+M: Current constitution: 18 January 1996.
+M: Separation of powers.
+X: Define a constitution. >> The supreme law setting out how a state is governed
+X: Name the three arms of government. >> Executive, legislature and judiciary
+X: Where are rights listed in the constitution? >> In the preamble
+Q: Cameroon's current constitution was adopted in | 1996 | 1961 | 1972 | 1984
+@W 3
+C: State institutions: the President of the Republic (head of state, elected for 7 years), the Prime Minister (head of government) and ministers; Parliament made up of the National Assembly (180 deputies, 5-year term) and the Senate (100 senators: 70 elected, 30 appointed); the judiciary (Supreme Court, courts of appeal, lower courts); the Constitutional Council; and the Economic and Social Council.
+E: Parliament passes laws and votes the budget; the President promulgates laws.
+M: President: 7-year term.
+M: National Assembly: 180 deputies.
+M: Senate: 100 senators.
+X: How many deputies sit in the National Assembly? >> 180
+X: Who is head of government? >> The Prime Minister
+X: Which body rules on the constitutionality of laws? >> The Constitutional Council
+Q: Parliament in Cameroon is made up of | the National Assembly and the Senate | the President and ministers | the courts | the regions only
+@W 4
+C: Decentralisation transfers powers and resources from the central state to regional and local authorities (regions and councils). The General Code of Regional and Local Authorities (2019) organises this; the North West and South West regions have a special status with a Regional Assembly including a House of Divisional Representatives and a House of Chiefs, and a Public Independent Conciliator. Councils are led by mayors elected by councillors.
+E: A council builds markets, maintains local roads and issues birth certificates.
+M: Decentralisation brings power closer to people.
+M: Cameroon has 10 regions.
+M: NW and SW have special status.
+X: How many regions does Cameroon have? >> 10
+X: Who heads a council? >> The mayor
+X: Give one function of a council. >> Civil status registration or local roads and markets
+Q: The transfer of powers to regions and councils is | decentralisation | centralisation | colonisation | privatisation
+@W 5
+C: Elections let citizens choose leaders. Elections Cameroon (ELECAM) organises and supervises elections; the Constitutional Council proclaims presidential and legislative results. To vote, a citizen must be registered and at least 20 years old. Participation also includes joining associations, attending council meetings, paying taxes and peacefully expressing opinions.
+E: Registering on the electoral list allows a citizen to vote in presidential, legislative, senatorial (indirect), regional and municipal elections.
+M: ELECAM organises elections.
+M: Voting age is 20.
+M: Participation goes beyond voting.
+X: Which body organises elections? >> ELECAM
+X: Minimum voting age in Cameroon. >> 20 years
+X: Give one other form of participation. >> Joining associations or attending council meetings
+Q: Presidential election results are proclaimed by the | Constitutional Council | ELECAM | Senate | Supreme Court only
+@W 6
+C: Law maintains order and protects rights. Sources: the constitution, laws passed by Parliament, ordinances, decrees, customary law and international treaties. Courts include courts of first instance, high courts, courts of appeal and the Supreme Court; customary courts and military tribunals exist too. Common law (Anglophone regions) and civil law traditions coexist; the 2017 creation of a Common Law Bench at the Supreme Court recognises this.
+E: Every accused person is presumed innocent until proven guilty.
+M: Sources of law: constitution, laws, decrees, custom.
+M: The Supreme Court is the highest court.
+M: Presumption of innocence.
+X: Highest court in Cameroon. >> The Supreme Court
+X: What is a decree? >> An order issued by the President or Prime Minister
+X: Two legal traditions in Cameroon. >> Common law and civil law
+Q: A person accused is considered innocent until | proven guilty | arrested | charged | questioned
+@W 7
+C: Human rights are rights everyone has because they are human: civil and political (life, expression, vote, fair trial), economic, social and cultural (education, health, work), and collective (peace, development, clean environment). The Universal Declaration of Human Rights (1948) and the African Charter on Human and Peoples' Rights (1981) protect them. The Cameroon Human Rights Commission promotes and protects rights nationally.
+E: The right to education obliges the state to provide schools.
+M: UDHR: 1948.
+M: African Charter: 1981.
+M: Rights come with duties.
+X: Year of the Universal Declaration of Human Rights. >> 1948
+X: Name one civil right. >> Freedom of expression or right to vote
+X: Name one duty of citizens. >> Paying taxes or respecting the law
+Q: The Universal Declaration of Human Rights was adopted in | 1948 | 1981 | 1996 | 1960
+@W 8
+C: Civic values include patriotism, honesty, integrity, respect, tolerance, solidarity, hard work, punctuality and respect for public property. Corruption (bribery, embezzlement, favouritism) harms development; CONAC (National Anti-Corruption Commission, 2006) and the Special Criminal Court fight it. Integrity means doing what is right even when no one is watching.
+E: Refusing to pay a bribe to pass an exam shows integrity.
+M: Integrity: doing right when unseen.
+M: CONAC fights corruption.
+M: Respect public property.
+X: Define corruption. >> Misuse of entrusted power for private gain
+X: Name the anti-corruption commission. >> CONAC
+X: Give one civic value. >> Honesty, tolerance or patriotism
+Q: Embezzlement is | stealing public funds entrusted to you | paying tax | voting | volunteering
+@W 9
+C: Social issues in Cameroon: unemployment, drug abuse, juvenile delinquency, early marriage and teenage pregnancy, gender-based violence, child labour, discrimination against persons with disabilities, and hate speech. Responses include education, laws, counselling, social services and community action.
+E: Drug abuse can cause addiction, school dropout and crime.
+M: Name social problems and their effects.
+M: Laws protect vulnerable groups.
+M: Education prevents many problems.
+X: Give one cause of juvenile delinquency. >> Peer pressure or poverty
+X: Give one effect of drug abuse. >> Addiction or dropping out of school
+X: How can hate speech be fought? >> Education, laws and respectful communication
+Q: Work that harms a child's health or schooling is | child labour | volunteering | apprenticeship | homework
+@W 10
+C: Peace and security: peace is the absence of violence and the presence of justice and harmony. Threats include armed conflicts, terrorism (Boko Haram in the Far North), separatist violence, crime and tribalism. Conflict resolution methods: dialogue, negotiation, mediation, arbitration and courts. The Major National Dialogue (2019) sought solutions to the crisis in the NW and SW.
+E: Mediation brings in a neutral third person to help two sides agree.
+M: Peace needs justice and dialogue.
+M: Mediation uses a neutral person.
+M: Terrorism threatens security.
+X: Define mediation. >> A neutral person helps parties reach agreement
+X: Name one threat to peace in Cameroon. >> Terrorism or separatist violence
+X: Give one way citizens can promote peace. >> Tolerance and dialogue
+Q: Settling a dispute through talks is | negotiation | war | revenge | strike
+@W 11
+C: Health and environment: preventing malaria, cholera, HIV/AIDS and other diseases through hygiene, vaccination and safe behaviour; protecting the environment by reducing waste, planting trees, avoiding bush fires and pollution, and conserving wildlife. Citizens have a duty to protect the environment (1996 environmental framework law).
+E: National vaccination campaigns protect children against polio and measles.
+M: Prevention is better than cure.
+M: Protect the environment.
+M: Avoid bush fires and littering.
+X: How can HIV be prevented? >> Abstinence, faithfulness or condom use
+X: Give one way to protect the environment. >> Plant trees or reduce waste
+X: Why are bush fires harmful? >> They destroy vegetation, soil and wildlife
+Q: Draining stagnant water helps prevent | malaria | HIV | diabetes | measles
+@W 13
+C: Economic citizenship: citizens contribute by working, saving, investing, paying taxes and consuming responsibly. Consumers have rights (safety, information, choice, redress) and duties (check quality, keep receipts). Entrepreneurship creates jobs; small businesses can register through business creation centres (CFCE).
+E: Keeping a receipt allows a consumer to return faulty goods.
+M: Pay taxes and work honestly.
+M: Consumer rights and duties.
+M: Entrepreneurship creates jobs.
+X: Give one consumer right. >> Right to safety or information
+X: Why pay taxes? >> To fund public services
+X: Define entrepreneurship. >> Starting and running a business
+Q: Keeping receipts is a duty of | consumers | soldiers | judges | teachers only
+@W 14
+C: Public finance: the state budget (finance law) is prepared by the government, voted by Parliament and executed by ministries. Revenue comes from taxes (income tax, VAT, customs duties), oil revenue, fees and loans. Spending covers salaries, schools, hospitals, roads and security. Citizens should pay taxes and demand accountability.
+E: VAT is paid when buying many goods and services.
+M: Parliament votes the budget.
+M: Taxes fund public services.
+M: Citizens demand accountability.
+X: Who votes the budget? >> Parliament
+X: Name one source of state revenue. >> Taxes or oil revenue
+X: Give one area of public spending. >> Education, health or roads
+Q: The annual state budget law is the | finance law | electoral code | penal code | constitution
+@W 15
+C: International relations: Cameroon belongs to the United Nations, African Union, CEMAC, ECCAS, the Commonwealth (since 1995) and La Francophonie. Diplomacy, embassies and treaties manage relations. Cameroon contributes troops to UN peacekeeping and settled the Bakassi dispute peacefully through the International Court of Justice (2002).
+E: The Bakassi case showed how disputes can be settled peacefully through international law.
+M: Cameroon in UN, AU, CEMAC, Commonwealth, Francophonie.
+M: Diplomacy settles disputes.
+M: Bakassi: ICJ 2002.
+X: Year Cameroon joined the Commonwealth. >> 1995
+X: Name a regional economic body Cameroon belongs to. >> CEMAC or ECCAS
+X: Which court ruled on Bakassi? >> International Court of Justice
+Q: Cameroon joined the Commonwealth in | 1995 | 1960 | 1972 | 2008
+@W 16
+C: Global issues affect everyone: climate change, pandemics, terrorism, migration and refugees, poverty and inequality, and cybercrime. The Sustainable Development Goals (SDGs, 2015–2030) set 17 global targets. Global citizens act locally: saving energy, respecting others and using the internet responsibly.
+E: Climate change brings irregular rainfall that affects farmers in the north.
+M: 17 SDGs to 2030.
+M: Act locally, think globally.
+M: Use the internet responsibly.
+X: How many SDGs are there? >> 17
+X: Name one global issue. >> Climate change or pandemics
+X: What is a refugee? >> A person forced to flee their country
+Q: The Sustainable Development Goals run until | 2030 | 2020 | 2050 | 2015
+@W 17
+C: Current affairs: follow reliable news from several sources and check facts before sharing. Distinguish facts from opinions and avoid spreading fake news, which can cause panic or conflict. Know the names and roles of key national and international institutions.
+E: Before sharing a message on WhatsApp, check whether a reliable source reports it.
+M: Check facts before sharing.
+M: Use several reliable sources.
+M: Distinguish fact from opinion.
+X: What is fake news? >> False information presented as news
+X: How can you check a story? >> Compare reliable sources
+X: Is "this is the best team" a fact or opinion? >> Opinion
+Q: Before sharing news online you should | check the facts | share immediately | add rumours | delete sources
+@W 18
+C: Case study questions describe a situation (a corrupt official, a dispute in a village, a polluting factory) and ask you to identify the issue, the rights or values involved, the institutions concerned, and propose solutions. Refer to the case in every answer.
+E: A factory dumps waste in a river: issue = pollution; right = healthy environment; actor = Ministry of Environment; solution = fines and clean-up.
+M: Identify the issue and rights.
+M: Name responsible institutions.
+M: Propose realistic solutions.
+X: Which institution handles election complaints first? >> ELECAM (and the Constitutional Council for results)
+X: Whom should a victim of corruption report to? >> CONAC or the police
+X: Name a right violated by child labour. >> Right to education
+Q: In case studies you should | refer to the case in each answer | answer generally | ignore institutions | copy the question
+@W 19
+C: Objective questions test facts: dates, institutions, numbers and definitions. Make a fact sheet (e.g. 10 regions, 180 deputies, 100 senators, 7-year presidential term, voting age 20) and learn it. Eliminate wrong options and answer every question.
+E: Fact sheet entry: Constitution – 18 January 1996.
+M: Make a fact sheet.
+M: Eliminate wrong options.
+M: Answer every question.
+X: Number of senators. >> 100
+X: Length of the presidential term. >> 7 years
+X: Date of National Day. >> 20 May
+Q: How many regions does Cameroon have | 10 | 8 | 12 | 58
+@W 20
+C: Structured questions have parts worth a few marks each. Define terms precisely, give the required number of points, and use Cameroonian examples. Match the length to the marks.
+E: "Give two functions of the Senate (2 marks)": represents regions and local authorities; votes laws with the National Assembly.
+M: Define precisely.
+M: Give the required number of points.
+M: Use local examples.
+X: Define citizenship. >> Membership of a state with rights and duties
+X: Give two duties of a citizen. >> Paying taxes and obeying laws
+X: Give two rights of a child. >> Education and protection
+Q: A 2-mark "give two" question needs | two points | one point | an essay | a diagram
+@W 21
+C: Essay questions in citizenship need an introduction defining terms, well-developed points with examples and evidence, and a conclusion with recommendations. Show balance where asked ("discuss") and link to national values.
+E: "Discuss the importance of decentralisation" – definitions, benefits, challenges, conclusion with recommendations.
+M: Define terms.
+M: Develop points with examples.
+M: Conclude with recommendations.
+X: What should an essay conclusion include? >> A summary and recommendations
+X: What does "discuss" require? >> Arguments for and against
+X: Why use examples? >> To support points with evidence
+Q: An essay introduction should | define key terms | list all points | be the conclusion | be omitted
+@W 22
+C: A timed paper practises the full citizenship exam: objective, structured and essay questions within the time limit. Plan time per section, start with what you know, and check answers.
+E: 2-hour paper: 30 minutes objectives, 45 structured, 35 essay, 10 checking.
+M: Plan time per section.
+M: Start with what you know.
+M: Check answers.
+X: Give one reason to plan time. >> To finish all sections
+X: Body that organises elections. >> ELECAM
+X: Year of the UDHR. >> 1948
+Q: In a timed paper you should | plan time for each section | spend all time on objectives | skip checking | answer only essays
+@W 23
+C: The error clinic reviews common mistakes: confusing ELECAM with the Constitutional Council, wrong numbers (deputies, senators, regions), mixing up rights and duties, vague definitions and answers without examples. Correct each and add it to an error log.
+E: Error: "The Senate has 180 members." Correction: the National Assembly has 180; the Senate has 100.
+M: Check numbers carefully.
+M: Rights differ from duties.
+M: Keep an error log.
+X: Correct: "ELECAM proclaims presidential results." >> The Constitutional Council proclaims them
+X: Correct: "Cameroon has 8 regions." >> Cameroon has 10 regions
+X: Correct: "Paying taxes is a right." >> Paying taxes is a duty
+Q: The body that proclaims presidential results is the | Constitutional Council | ELECAM | National Assembly | Senate
+@W 25
+C: Syllabus overview revision: national identity and symbols, the constitution and institutions, decentralisation, elections, law and justice, human rights, values, social issues, peace, health and environment, economic citizenship, public finance and international relations. Check that you can define every key term.
+E: Key terms list: citizen, constitution, democracy, decentralisation, human rights, integrity.
+M: Know every key term.
+M: Link topics together.
+M: Practise past questions.
+X: Define democracy. >> Government by the people, directly or through elected representatives
+X: Define a citizen. >> A legal member of a state
+X: Define patriotism. >> Love and loyalty to one's country
+Q: Government by the people is | democracy | monarchy | dictatorship | anarchy
+@W 26
+C: Government and administration revision: the executive, legislature and judiciary, administrative units (regions, divisions, subdivisions led by governors, senior divisional officers and divisional officers), decentralised authorities and their relationship with the central state.
+E: A region is headed administratively by a governor appointed by the President.
+M: Regions → divisions → subdivisions.
+M: Governor heads a region administratively.
+M: Councils are decentralised authorities.
+X: Who heads a division? >> The senior divisional officer (SDO)
+X: Who heads a subdivision? >> The divisional officer (DO)
+X: Who appoints governors? >> The President
+Q: A region is administratively headed by a | governor | mayor | senator | judge
+@W 27
+C: Law and justice revision: sources of law, the court system, rights of accused persons, common and civil law, juvenile justice and alternatives to courts (traditional mediation, arbitration).
+E: A juvenile offender is tried in a special way that focuses on rehabilitation.
+M: Know the court hierarchy.
+M: Rights of the accused.
+M: Alternatives to courts.
+X: Give one right of an accused person. >> Right to a lawyer or a fair trial
+X: What is arbitration? >> A third party decides a dispute
+X: Why treat juveniles differently? >> To focus on rehabilitation
+Q: A court that hears appeals from lower courts is a | court of appeal | customary court only | council | ministry
+@W 28
+C: Social and health issues revision: drug abuse, delinquency, gender-based violence, disability inclusion, diseases (malaria, HIV/AIDS, cholera), hygiene, and the environment. Know causes, effects and solutions with examples.
+E: Inclusive schools provide ramps and support for learners with disabilities.
+M: Causes, effects, solutions.
+M: Inclusion of persons with disabilities.
+M: Prevention of diseases.
+X: Give one cause of drug abuse. >> Peer pressure or stress
+X: Give one way to include persons with disabilities. >> Ramps or inclusive education
+X: Give one cholera prevention measure. >> Drinking safe water
+Q: Gender-based violence is | violence targeting someone because of their gender | a sport | a law | a vaccine
+@W 29
+C: Economy and the citizen revision: work and employment, consumer rights, taxes and the budget, savings and investment, entrepreneurship, and fighting corruption.
+E: Paying taxes on time funds schools and roads.
+M: Taxes fund public services.
+M: Consumer rights.
+M: Corruption harms development.
+X: Define tax. >> A compulsory payment to the state
+X: Give one consumer duty. >> Checking quality or keeping receipts
+X: Give one effect of corruption. >> Poor public services
+Q: A compulsory payment to the state is a | tax | gift | loan | salary
+@W 30
+C: Revision of this year's Terms 1–2 units: symbols, constitution, institutions, decentralisation, elections, law, human rights, values, social issues, peace, health, environment, economy, public finance, international relations, global issues and current affairs. Use your fact sheet and error log.
+E: Fact sheet check: 10 regions; 180 deputies; 100 senators; President 7 years; voting age 20.
+M: Use your fact sheet.
+M: Review your error log.
+M: Practise past questions.
+X: Year of the anti-corruption commission CONAC. >> 2006
+X: Year of the African Charter on Human and Peoples' Rights. >> 1981
+X: Number of SDGs. >> 17
+Q: CONAC was created in | 2006 | 1996 | 2019 | 1984
+@W 31
+C: Paper 1 objective questions cover facts, definitions and institutions. Read carefully, eliminate wrong options, and answer every question.
+E: "Which is NOT an arm of government?" Eliminate executive, legislature and judiciary.
+M: Watch for NOT.
+M: Eliminate options.
+M: Answer every question.
+X: Which arm of government makes laws? >> The legislature
+X: Which arm interprets laws? >> The judiciary
+X: Which arm implements laws? >> The executive
+Q: The judiciary's main role is to | interpret laws and judge cases | make laws | collect taxes | organise elections
+@W 32
+C: Paper 2 structured and essay questions require precise definitions, relevant points, Cameroonian examples and recommendations. Match points to marks and manage time.
+E: "Explain three ways citizens can fight corruption" – refuse bribes, report to CONAC, promote integrity.
+M: Match points to marks.
+M: Use Cameroonian examples.
+M: Give recommendations.
+X: Give one way to fight corruption. >> Refuse to give or take bribes
+X: Give one benefit of elections. >> Peaceful change of leaders
+X: Give one function of the President. >> Promulgates laws or appoints the Prime Minister
+Q: Citizens fight corruption by | refusing and reporting bribes | paying bribes | ignoring it | hiding it
+@W 33
+C: The mock examination is done under exam conditions. Plan time, answer all required questions and check facts and numbers.
+E: 2 hours: objectives 30 minutes, structured 45, essay 35, checking 10.
+M: Timed conditions.
+M: Plan time.
+M: Check facts.
+X: 120 minutes minus 30 objectives and 10 checking leaves how many minutes? >> 80
+X: Why sit a mock? >> To find weak topics and practise timing
+X: Define tolerance. >> Accepting others' differences
+Q: A mock exam is best done | under exam conditions | with notes | in groups | without timing
+@W 34
+C: After the mock, classify mistakes: wrong facts, vague definitions, missing examples, poor timing. Rewrite weak answers and update the error log.
+E: Error: "Human rights are given by the government." Correction: they belong to everyone by being human; governments protect them.
+M: Classify mistakes.
+M: Rewrite weak answers.
+M: Update the error log.
+X: Correct: "The President serves 5 years." >> The President serves 7 years
+X: Correct: "The voting age is 18 in Cameroon." >> It is 20
+X: Correct: "Mayors are appointed by the President." >> Mayors are elected by councillors
+Q: An error log helps you | avoid repeating mistakes | memorise wrong answers | skip revision | finish early
+@W 35
+C: Final revision: fact sheet, key terms, institutions and their roles, rights and duties, and essay technique. Rest well. In the exam read carefully, use examples and check numbers.
+E: Final check: names of institutions spelt correctly and numbers accurate.
+M: Learn the fact sheet.
+M: Use examples.
+M: Check numbers.
+X: Which body organises elections? >> ELECAM
+X: Define integrity. >> Being honest and doing what is right
+X: Name the national anthem's opening words. >> O Cameroon, Cradle of our Forefathers
+Q: The official languages of Cameroon are | English and French | English and Pidgin | French and Fulfulde | Ewondo and Duala
