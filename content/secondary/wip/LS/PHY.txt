@@ -1,0 +1,331 @@
+# Lower Sixth Physics
+@W 1
+C: Physical quantities have a numerical value and a unit. The seven SI base quantities and units: mass (kg), length (m), time (s), current (A), temperature (K), amount of substance (mol), luminous intensity (cd). Derived units combine base units (newton = kg m s⁻²). Homogeneity: both sides of a valid equation have the same base units. Prefixes: p 10⁻¹², n 10⁻⁹, μ 10⁻⁶, m 10⁻³, k 10³, M 10⁶, G 10⁹.
+E: Check s = ut + ½at²: m = (m s⁻¹)(s) + (m s⁻²)(s²) → all metres, so homogeneous.
+M: Seven SI base units.
+M: Derived units from base units.
+M: Homogeneous equations have matching units.
+X: Express the joule in base units. >> kg m² s⁻²
+X: Write 4.5 μA in amperes. >> 4.5 × 10⁻⁶ A
+X: Base units of pressure. >> kg m⁻¹ s⁻²
+Q: Which is an SI base unit | ampere | newton | joule | volt
+@W 2
+C: Every measurement has uncertainty. Random errors scatter readings (reduce by repeating and averaging); systematic errors shift all readings (zero errors, calibration; reduce by correcting). Accuracy is closeness to the true value; precision is closeness of repeated readings. Combining uncertainties: add absolute uncertainties for sums and differences; add percentage uncertainties for products and quotients; multiply percentage by n for a power n.
+E: l = 2.00 ± 0.01 m (0.5%), t = 4.0 ± 0.1 s (2.5%): v = l/t has 3% uncertainty.
+M: Random vs systematic errors.
+M: Add % uncertainties for × and ÷.
+M: Power n: multiply % uncertainty by n.
+X: % uncertainty of 50.0 ± 0.5 cm. >> 1%
+X: r has 2% uncertainty. % uncertainty in r³? >> 6%
+X: (10 ± 0.2) + (5 ± 0.1). Result? >> 15 ± 0.3
+Q: A zero error on an instrument causes a | systematic error | random error | parallax only | precision gain
+@W 3
+C: Scalars have magnitude only (mass, speed, energy); vectors have magnitude and direction (displacement, velocity, force, momentum). Add vectors head-to-tail or by components. Resolve a vector F at angle θ into F cos θ and F sin θ. For perpendicular components, resultant = √(Fx² + Fy²) and direction tan⁻¹(Fy/Fx).
+E: A boat at 4 m/s across a river flowing at 3 m/s has resultant 5 m/s.
+M: Vectors have direction.
+M: Resolve into components.
+M: Resultant by Pythagoras for perpendicular parts.
+X: Components of 10 N at 37° (cos 37° ≈ 0.8). >> 8 N and 6 N
+X: Is momentum a scalar or vector? >> Vector
+X: Resultant of 5 N and 12 N at right angles. >> 13 N
+Q: Which is a scalar quantity | energy | velocity | force | displacement
+@W 4
+C: Displacement, velocity (rate of change of displacement) and acceleration (rate of change of velocity). Equations for uniform acceleration: v = u + at, s = ut + ½at², v² = u² + 2as, s = ½(u + v)t. Displacement–time gradient = velocity; velocity–time gradient = acceleration, area = displacement.
+E: A car from 10 m/s to 30 m/s in 5 s: a = 4 m/s²; s = 100 m.
+M: suvat for uniform acceleration.
+M: v–t gradient = a; area = s.
+M: Sign convention matters.
+X: u = 5 m/s, a = 2 m/s², t = 3 s. s? >> 24 m
+X: Braking from 20 m/s at 4 m/s². Stopping distance? >> 50 m
+X: What does the gradient of s–t give? >> Velocity
+Q: The area under a velocity–time graph is | displacement | acceleration | force | momentum
+@W 5
+C: A projectile moves with constant horizontal velocity and constant vertical acceleration g (no air resistance). Treat horizontal and vertical motion separately, linked by time. Time of flight on level ground = 2u sin θ/g; range = u² sin 2θ/g (maximum at 45°); maximum height = u² sin²θ/(2g).
+E: A ball kicked horizontally at 10 m/s from a 5 m wall (g = 10) lands after 1 s, 10 m away.
+M: Horizontal: constant velocity.
+M: Vertical: acceleration g.
+M: Time links the two.
+X: Ball thrown horizontally at 15 m/s from 20 m (g = 10). Time to land? >> 2 s
+X: Same ball: horizontal distance? >> 30 m
+X: Launch angle for maximum range (level ground). >> 45°
+Q: The horizontal velocity of a projectile (no air resistance) is | constant | increasing | decreasing | zero
+@W 6
+C: In free fall near the earth, all bodies accelerate at g ≈ 9.81 m/s² regardless of mass (ignoring air resistance). With air resistance, drag increases with speed until it equals the weight: then the acceleration is zero and the body reaches terminal velocity. g can be measured with light gates or an electromagnet and timer.
+E: A skydiver accelerates until drag = weight, reaching terminal velocity ≈ 55 m/s.
+M: g ≈ 9.81 m/s².
+M: Terminal velocity: drag = weight.
+M: Mass does not affect free-fall acceleration in vacuum.
+X: Time to fall 20 m from rest (g = 10). >> 2 s
+X: Resultant force at terminal velocity. >> Zero
+X: Speed after falling 3 s from rest (g = 9.81). >> 29.4 m/s
+Q: At terminal velocity the acceleration is | zero | g | 2g | increasing
+@W 7
+C: Newton's laws: (1) constant velocity unless a resultant force acts; (2) resultant force = rate of change of momentum, F = Δ(mv)/Δt = ma for constant mass; (3) when A exerts a force on B, B exerts an equal and opposite force on A of the same type. Momentum p = mv; impulse FΔt = Δp (area under F–t graph).
+E: A 0.15 kg ball hit from 20 m/s to −30 m/s in 0.01 s: F = 0.15 × 50 / 0.01 = 750 N.
+M: F = Δp/Δt.
+M: Third-law pairs act on different bodies, same type.
+M: Impulse = area under F–t graph.
+X: Momentum of 0.05 kg at 400 m/s. >> 20 kg m s⁻¹
+X: Force for Δp = 12 N s in 0.4 s. >> 30 N
+X: Third-law partner of the earth pulling you down. >> You pull the earth up
+Q: Newton's second law in its general form is | F = Δp/Δt | F = mv | F = m/a | F = pt
+@W 8
+C: In all collisions total momentum is conserved if no external force acts. In elastic collisions kinetic energy is also conserved (relative speed of approach = relative speed of separation); in inelastic collisions KE is lost as heat and sound. Explosions start from rest: total momentum remains zero.
+E: A 3 kg gun fires a 0.01 kg bullet at 300 m/s: recoil speed = 3/3 = 1 m/s.
+M: Momentum always conserved (isolated system).
+M: Elastic: KE conserved.
+M: Explosion: total momentum zero.
+X: 2 kg at 4 m/s sticks to 2 kg at rest. Common speed? >> 2 m/s
+X: KE lost in that collision. >> 8 J
+X: In an elastic collision, what is conserved besides momentum? >> Kinetic energy
+Q: In an inelastic collision | kinetic energy is not conserved | momentum is not conserved | mass is lost | energy disappears
+@W 9
+C: Work done W = Fs cos θ. Kinetic energy ½mv²; gravitational potential energy change mgΔh; elastic energy ½Fx. Energy is conserved. Power P = W/t = Fv. Efficiency = useful output / total input × 100%.
+E: A motor lifts 50 kg by 10 m in 20 s: useful power = 50 × 9.81 × 10 / 20 ≈ 245 W.
+M: W = Fs cos θ.
+M: P = Fv.
+M: Efficiency = useful/total.
+X: Work by 40 N over 5 m at 60° to motion. >> 100 J
+X: Car force 2000 N at 25 m/s. Power? >> 50 kW
+X: Input 500 J, useful output 350 J. Efficiency? >> 70%
+Q: Power equals force multiplied by | velocity | distance | time | mass
+@W 10
+C: The moment of a force = F × perpendicular distance from the pivot. A couple is two equal, opposite, parallel forces; torque = one force × separation. Equilibrium: resultant force zero and resultant moment zero (principle of moments). The centre of gravity is where the whole weight appears to act.
+E: A 1 m uniform rule of weight 2 N pivoted at 30 cm with 4 N at 10 cm: check moments about the pivot.
+M: Moment = F × perpendicular distance.
+M: Equilibrium: ΣF = 0 and ΣM = 0.
+M: Torque of a couple = F × d.
+X: Moment of 25 N at 0.4 m. >> 10 N m
+X: Torque of a couple of 6 N forces 0.5 m apart. >> 3 N m
+X: 3 N at 20 cm balances W at 30 cm. W? >> 2 N
+Q: A couple produces | rotation without translation | translation only | no effect | equilibrium always
+@W 11
+C: Density ρ = m/V. Pressure p = F/A. Pressure in a fluid at depth h: p = ρgh (plus atmospheric pressure for absolute). Upthrust equals the weight of fluid displaced (Archimedes); a floating object displaces its own weight of fluid.
+E: Pressure 10 m below the sea (ρ = 1030 kg/m³): 1030 × 9.81 × 10 ≈ 1.01 × 10⁵ Pa extra.
+M: ρ = m/V.
+M: p = ρgh.
+M: Upthrust = weight of fluid displaced.
+X: Density of 3 kg occupying 0.001 m³. >> 3000 kg/m³
+X: Pressure at 5 m in water (ρ = 1000, g = 9.81). >> 49 050 Pa
+X: Upthrust on a 0.002 m³ object fully in water (g = 9.81). >> 19.6 N
+Q: A floating object displaces fluid equal to its own | weight | volume always | density | area
+@W 13
+C: Stress = F/A (Pa); strain = extension / original length (no units); Young modulus E = stress/strain. Hooke's law: F = kx up to the limit of proportionality. Measure E with a long wire, micrometer for diameter and a vernier scale for extension; plot stress against strain and use the gradient.
+E: A wire of area 1 × 10⁻⁶ m² under 100 N has stress 1 × 10⁸ Pa.
+M: Stress = F/A.
+M: Strain = ΔL/L.
+M: E = stress/strain.
+X: Strain for 2 mm extension of a 2 m wire. >> 0.001
+X: E for stress 2 × 10⁸ Pa and strain 0.001. >> 2 × 10¹¹ Pa
+X: Spring constant if 6 N stretches 3 cm. >> 200 N/m
+Q: The unit of strain is | none | pascal | newton | metre
+@W 14
+C: Elastic deformation is fully recovered when the load is removed; plastic deformation is permanent (beyond the elastic limit). Ductile materials (copper) undergo large plastic deformation; brittle materials (glass) break with little; polymers can show hysteresis. Strain energy = area under force–extension graph = ½Fx within the Hooke's law region.
+E: Stretching a copper wire beyond the yield point leaves it permanently longer.
+M: Elastic: recoverable; plastic: permanent.
+M: Ductile vs brittle.
+M: Energy = area under F–x graph.
+X: Energy stored for F = 20 N, x = 0.05 m (Hooke's law). >> 0.5 J
+X: Give an example of a brittle material. >> Glass
+X: What is the elastic limit? >> The point beyond which deformation is permanent
+Q: Permanent deformation is called | plastic | elastic | brittle | stiff
+@W 15
+C: Uniform circular motion: angular velocity ω = Δθ/Δt = 2π/T, v = rω. Centripetal acceleration a = v²/r = rω² towards the centre; centripetal force F = mv²/r. The force is provided by tension, gravity, friction or a normal reaction; it changes direction, not speed.
+E: A 0.2 kg mass on a 0.5 m string at 4 m/s needs F = 0.2 × 16 / 0.5 = 6.4 N.
+M: v = rω.
+M: a = v²/r.
+M: F = mv²/r towards the centre.
+X: ω for a period of 0.5 s. >> 4π rad/s
+X: a for v = 10 m/s, r = 20 m. >> 5 m/s²
+X: What provides the centripetal force for a car on a bend? >> Friction
+Q: Centripetal force changes an object's | direction | speed | mass | energy
+@W 16
+C: Newton's law of gravitation: F = Gm₁m₂/r² (G = 6.67 × 10⁻¹¹ N m² kg⁻²). Gravitational field strength g = F/m = GM/r² outside a spherical mass; field lines point towards the mass. Near the earth's surface the field is nearly uniform.
+E: g at the earth's surface = GM/R² ≈ 9.8 N/kg.
+M: F = Gm₁m₂/r².
+M: g = GM/r².
+M: Inverse-square law.
+X: If r doubles, how does F change? >> Quarter
+X: Units of g. >> N/kg (or m/s²)
+X: g at 2R from the earth's centre if 9.8 at R. >> 2.45 N/kg
+Q: Gravitational force varies as | 1/r² | r | 1/r | r²
+@W 17
+C: Gravitational potential φ at a point is the work done per unit mass to bring a small mass from infinity: φ = −GM/r (always negative). Potential energy U = mφ = −GMm/r. g = −dφ/dr. Escape velocity v = √(2GM/R).
+E: Escape velocity from the earth ≈ 11.2 km/s.
+M: φ = −GM/r.
+M: Zero potential at infinity.
+M: Escape speed √(2GM/R).
+X: Sign of gravitational potential. >> Negative
+X: Formula for escape velocity. >> √(2GM/R)
+X: Relationship between g and φ. >> g = −dφ/dr
+Q: Gravitational potential at infinity is | zero | maximum | negative infinity | 9.8
+@W 18
+C: For a satellite in circular orbit, gravity provides the centripetal force: GMm/r² = mv²/r, so v = √(GM/r) and T² = 4π²r³/(GM) (Kepler's third law: T² ∝ r³). A geostationary satellite orbits above the equator with period 24 h in the same direction as the earth's rotation, at about 36 000 km altitude.
+E: Communication satellites use geostationary orbits so dishes can point at a fixed spot.
+M: GMm/r² = mv²/r.
+M: T² ∝ r³.
+M: Geostationary: 24 h, above the equator.
+X: Orbital speed formula. >> v = √(GM/r)
+X: If r increases, what happens to T? >> T increases
+X: Period of a geostationary satellite. >> 24 hours
+Q: Kepler's third law states | T² is proportional to r³ | T is proportional to r | T² is proportional to r | T is constant
+@W 19
+C: Waves transfer energy without net transfer of matter. Terms: displacement, amplitude, wavelength λ, frequency f, period T = 1/f, speed v = fλ, phase difference (2πx/λ). Transverse waves oscillate perpendicular to travel; longitudinal parallel. Intensity ∝ amplitude². EM waves travel at c = 3.00 × 10⁸ m/s in vacuum.
+E: Radio wave of 100 MHz: λ = 3 × 10⁸ / 10⁸ = 3 m.
+M: v = fλ.
+M: Intensity ∝ amplitude².
+M: Phase difference = 2πx/λ.
+X: λ for 300 Hz sound at 330 m/s. >> 1.1 m
+X: If amplitude doubles, intensity becomes? >> Four times
+X: Phase difference between points λ/4 apart. >> π/2
+Q: Sound waves in air are | longitudinal | transverse | electromagnetic | stationary only
+@W 20
+C: Superposition: when waves meet, the resultant displacement is the sum of individual displacements. Coherent sources (constant phase difference, same frequency) produce stable interference: constructive where path difference = nλ, destructive where (n + ½)λ. Young's double slit: fringe spacing x = λD/a.
+E: λ = 600 nm, D = 2 m, a = 0.5 mm: x = 2.4 mm.
+M: Superposition adds displacements.
+M: Coherent sources needed.
+M: x = λD/a.
+X: Path difference for constructive interference. >> nλ
+X: Fringe spacing for λ = 500 nm, D = 1 m, a = 1 mm. >> 0.5 mm
+X: What are coherent sources? >> Sources with constant phase difference and same frequency
+Q: Destructive interference occurs when path difference equals | (n + ½)λ | nλ | 2nλ | zero always
+@W 21
+C: Diffraction is the spreading of waves through gaps or around obstacles; it is greatest when the gap is about one wavelength. A diffraction grating gives sharp maxima at d sin θ = nλ, where d is the slit spacing (1/lines per metre). Maximum order n ≤ d/λ. Gratings measure wavelengths precisely.
+E: 500 lines per mm: d = 2 × 10⁻⁶ m; λ = 600 nm gives sin θ = 0.3 for n = 1.
+M: Most diffraction when gap ≈ λ.
+M: d sin θ = nλ.
+M: d = 1/N.
+X: d for 300 lines per mm. >> 3.33 × 10⁻⁶ m
+X: Maximum order for d = 2 × 10⁻⁶ m, λ = 600 nm. >> 3
+X: When is diffraction greatest? >> When gap ≈ wavelength
+Q: The grating equation is | d sin θ = nλ | x = λD/a | v = fλ | E = hf
+@W 22
+C: Stationary (standing) waves form when two identical waves travel in opposite directions and superpose. Nodes have zero amplitude; antinodes maximum amplitude; adjacent nodes are λ/2 apart. Strings fixed at both ends: fundamental λ = 2L. Air columns: closed pipe fundamental λ = 4L; open pipe λ = 2L. Energy is not transferred along a stationary wave.
+E: A 0.6 m string with wave speed 240 m/s: fundamental f = 240 / 1.2 = 200 Hz.
+M: Node to node = λ/2.
+M: String fundamental λ = 2L.
+M: Closed pipe fundamental λ = 4L.
+X: Fundamental of a 1 m string, v = 100 m/s. >> 50 Hz
+X: Closed pipe 0.25 m, v = 340 m/s. Fundamental? >> 340 Hz
+X: Distance between node and next antinode. >> λ/4
+Q: In a stationary wave, points of zero amplitude are | nodes | antinodes | crests | troughs
+@W 23
+C: Polarisation restricts oscillations of a transverse wave to one plane; only transverse waves can be polarised. Malus's law I = I₀cos²θ for light through a polariser–analyser. The EM spectrum in order of increasing frequency: radio, microwaves, infrared, visible, ultraviolet, X-rays, gamma rays; all travel at c in vacuum.
+E: Polaroid sunglasses reduce glare from reflected light, which is partially polarised.
+M: Only transverse waves polarise.
+M: I = I₀cos²θ.
+M: EM spectrum order.
+X: Intensity through analyser at 60° if I₀ = 8 W/m². >> 2 W/m²
+X: Can sound be polarised? >> No
+X: Which EM waves have the longest wavelength? >> Radio waves
+Q: Polarisation shows that light is | transverse | longitudinal | a particle only | sound
+@W 25
+C: Temperature determines the direction of thermal energy flow. Thermal equilibrium: no net flow between bodies at the same temperature. Thermodynamic (Kelvin) scale: T(K) = θ(°C) + 273.15; absolute zero 0 K is the lowest possible temperature. Thermometers use a property that varies with temperature (liquid expansion, resistance, thermocouple e.m.f.).
+E: 27 °C = 300 K.
+M: T(K) = θ(°C) + 273.15.
+M: Absolute zero = 0 K.
+M: Thermal equilibrium: same temperature.
+X: Convert 100 °C to kelvin. >> 373 K
+X: Convert 0 K to °C. >> −273 °C
+X: Name a thermometric property. >> Resistance or thermocouple e.m.f.
+Q: Absolute zero is | 0 K | 0 °C | 273 °C | 100 K
+@W 26
+C: Internal energy is the sum of the random kinetic and potential energies of the molecules. Heating raises molecular KE (temperature rises); during a change of state, energy changes molecular PE at constant temperature. For an ideal gas, internal energy is all kinetic and depends only on temperature.
+E: When ice melts at 0 °C, energy breaks bonds (PE rises) while temperature stays constant.
+M: Internal energy = KE + PE of molecules.
+M: Change of state: PE changes.
+M: Ideal gas: internal energy depends on T only.
+X: What changes during melting? >> Molecular potential energy
+X: What does temperature measure? >> Mean molecular kinetic energy
+X: Internal energy of an ideal gas depends on? >> Temperature only
+Q: During boiling at constant temperature, the energy supplied increases molecular | potential energy | kinetic energy | mass | number
+@W 27
+C: Specific heat capacity c: Q = mcΔθ. Specific latent heat L: Q = mL (fusion for melting, vaporisation for boiling). Electrical methods: Q = VIt; use insulation and correct for heat losses (e.g. by two different power settings).
+E: A 50 W heater raises 0.5 kg of water by 6 °C in 4 minutes: c ≈ 12 000/(0.5 × 6) = 4000 J kg⁻¹ K⁻¹.
+M: Q = mcΔθ.
+M: Q = mL.
+M: Electrical energy VIt.
+X: Energy to heat 2 kg of water by 5 K (c = 4200). >> 42 000 J
+X: Energy to vaporise 0.1 kg of water (L = 2.26 × 10⁶). >> 2.26 × 10⁵ J
+X: Energy from 12 V, 2 A for 100 s. >> 2400 J
+Q: Specific latent heat is measured in | J/kg | J/kg K | W | K
+@W 28
+C: Ideal gas equation pV = nRT (R = 8.31 J mol⁻¹ K⁻¹) or pV = NkT (k = 1.38 × 10⁻²³ J K⁻¹). Boyle's, Charles's and pressure laws are special cases. One mole contains Nₐ = 6.02 × 10²³ particles. Use kelvin temperatures.
+E: 1 mol at 273 K and 1.01 × 10⁵ Pa occupies about 0.0224 m³.
+M: pV = nRT.
+M: pV = NkT.
+M: Always use kelvin.
+X: n for pV = 831 J at 100 K. >> 1 mol
+X: Volume doubles at constant T. Pressure? >> Halves
+X: R = Nₐk. Check: 6.02 × 10²³ × 1.38 × 10⁻²³ ≈ ? >> 8.31
+Q: In pV = nRT, T is measured in | kelvin | Celsius | Fahrenheit | joules
+@W 29
+C: Kinetic theory assumes many identical molecules in random motion, elastic collisions, negligible volume of molecules and no forces except during collisions. It gives pV = ⅓Nm⟨c²⟩, so the mean KE of a molecule ½m⟨c²⟩ = (3/2)kT. Root mean square speed c_rms = √⟨c²⟩.
+E: Doubling the kelvin temperature doubles the mean KE and multiplies c_rms by √2.
+M: Assumptions of kinetic theory.
+M: pV = ⅓Nm⟨c²⟩.
+M: Mean KE = (3/2)kT.
+X: Mean KE of a molecule at 300 K (k = 1.38 × 10⁻²³). >> 6.2 × 10⁻²¹ J
+X: rms of speeds 1, 2, 3 (units). >> √(14/3) ≈ 2.16
+X: Give one kinetic-theory assumption. >> Collisions are elastic
+Q: The mean kinetic energy of gas molecules is proportional to | absolute temperature | pressure only | volume | mass only
+@W 30
+C: First law of thermodynamics: ΔU = Q + W, where Q is heat supplied to the system and W is work done on the system. Work done on a gas at constant pressure W = −pΔV when the gas expands (gas does work). Isothermal (ΔU = 0), adiabatic (Q = 0), constant volume (W = 0) changes.
+E: A gas gets 500 J of heat and does 200 J of work: ΔU = 500 − 200 = 300 J.
+M: ΔU = Q + W (W on the system).
+M: Expansion: gas does work.
+M: Adiabatic: Q = 0.
+X: Gas expands by 0.002 m³ at 1 × 10⁵ Pa. Work done by gas? >> 200 J
+X: Isothermal change: ΔU? >> 0
+X: 300 J of work done on a gas, no heat. ΔU? >> +300 J
+Q: In an adiabatic change | no heat is exchanged | temperature is constant | volume is constant | pressure is constant
+@W 31
+C: Practical skills review: plan experiments with variables and control, choose instruments and ranges, take repeat readings, record data with units and correct significant figures, plot graphs with error bars, find gradients and intercepts, estimate uncertainties and evaluate procedures.
+E: Worst-acceptable line through error bars gives the uncertainty in the gradient.
+M: Record with units and s.f.
+M: Error bars and best-fit lines.
+M: Gradient uncertainty from worst line.
+X: How do you reduce random error? >> Repeat and average
+X: What does an error bar show? >> The uncertainty in a reading
+X: How many s.f. for a result from 3 s.f. data? >> 3
+Q: The uncertainty in a gradient is found from the | worst acceptable line | first point | axis label | title
+@W 32
+C: Mechanics review: units and uncertainties, vectors, kinematics and projectiles, Newton's laws, momentum and collisions, energy and power, moments, pressure, materials, circular motion and gravitation. Practise multi-step problems and explain physics in words.
+E: Projectile + energy: speed on landing from energy conservation.
+M: Combine topics.
+M: Explain in words.
+M: Units always.
+X: Weight of 5 kg on the moon (g = 1.6 N/kg). >> 8 N
+X: Momentum change when 2 kg goes from 3 to −3 m/s. >> −12 N s
+X: Young modulus units. >> Pa
+Q: The SI unit of momentum is | kg m s⁻¹ | N m | J s | kg m²
+@W 33
+C: Waves and thermal review: wave properties, superposition, interference, diffraction, gratings, stationary waves, polarisation, EM spectrum, temperature, internal energy, specific and latent heats, ideal gases, kinetic theory and the first law.
+E: Combine: interference pattern spacing with λ from a grating.
+M: Key formulas.
+M: Definitions.
+M: Past questions.
+X: Define wavelength. >> Distance between successive points in phase
+X: Define specific heat capacity. >> Energy to raise 1 kg by 1 K
+X: Define coherence. >> Constant phase difference
+Q: v = fλ links | speed, frequency and wavelength | force and mass | pressure and volume | energy and time
+@W 34
+C: Error analysis of common mistakes: using °C instead of K, forgetting to square in v²/r, confusing g and G, sign errors in ΔU = Q + W, missing units, and wrong significant figures. Keep an error log and redo questions.
+E: Error: pV = nRT with T = 27. Correction: T = 300 K.
+M: Use kelvin.
+M: G ≠ g.
+M: Check signs and units.
+X: Correct: "g = 6.67 × 10⁻¹¹". >> That is G; g ≈ 9.81 N/kg
+X: Correct: "Strain is in pascals." >> Strain has no units
+X: Correct: "Stationary waves transfer energy." >> They do not transfer energy
+Q: G in Newton's law of gravitation is | 6.67 × 10⁻¹¹ N m² kg⁻² | 9.81 m/s² | 3 × 10⁸ m/s | 8.31 J/mol K
+@W 35
+C: Year review: measurement, mechanics, materials, circular motion, gravitation, waves, and thermal physics. Build a definitions list and formula sheet; practise past papers and practical analysis.
+E: Definitions list: moment, Young modulus, gravitational potential, coherence, internal energy.
+M: Definitions list.
+M: Formula sheet.
+M: Past papers.
+X: Define gravitational field strength. >> Force per unit mass
+X: Define power. >> Rate of doing work
+X: Define the moment of a force. >> Force × perpendicular distance from pivot
+Q: Gravitational field strength is | force per unit mass | mass per unit force | energy per unit mass | force × mass
