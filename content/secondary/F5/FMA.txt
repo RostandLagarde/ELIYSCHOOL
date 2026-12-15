@@ -1,0 +1,331 @@
+# Form 5 Further Mathematics
+@W 1
+C: Key trigonometric identities: sin²θ + cos²θ = 1, tan θ = sin θ / cos θ, 1 + tan²θ = sec²θ and 1 + cot²θ = cosec²θ, where sec θ = 1/cos θ, cosec θ = 1/sin θ, cot θ = 1/tan θ. To prove an identity, start from the more complicated side and simplify to the other side using these results.
+E: (1 − cos²θ)/sin θ = sin²θ / sin θ = sin θ.
+M: sin²θ + cos²θ = 1.
+M: 1 + tan²θ = sec²θ.
+M: Work on the harder side.
+X: Simplify 1 − sin²θ. >> cos²θ
+X: Simplify sec²θ − tan²θ. >> 1
+X: If sin θ = 3/5 (acute), find cos θ. >> 4/5
+Q: 1 + tan²θ equals | sec²θ | cosec²θ | cos²θ | 1
+@W 2
+C: Solve trigonometric equations in a given range: find the principal value with the calculator, then use the CAST diagram (or graphs) to find all solutions. sin is positive in quadrants 1 and 2, cos in 1 and 4, tan in 1 and 3. Quadratic equations in sin or cos are solved by factorising, and identities may be used to get one function only.
+E: sin θ = 0.5 for 0° ≤ θ ≤ 360°: θ = 30° or 150°.
+M: Principal value from the calculator.
+M: CAST gives the other angles.
+M: Use identities to get one function.
+X: Solve cos θ = 0.5, 0° ≤ θ ≤ 360°. >> 60° or 300°
+X: Solve tan θ = 1, 0° ≤ θ ≤ 360°. >> 45° or 225°
+X: Solve sin θ = −1, 0° ≤ θ ≤ 360°. >> 270°
+Q: In the second quadrant the positive ratio is | sine | cosine | tangent | none
+@W 3
+C: Compound angle formulae: sin(A ± B) = sin A cos B ± cos A sin B; cos(A ± B) = cos A cos B ∓ sin A sin B; tan(A ± B) = (tan A ± tan B)/(1 ∓ tan A tan B). Double angles: sin 2A = 2 sin A cos A; cos 2A = cos²A − sin²A = 2cos²A − 1 = 1 − 2sin²A; tan 2A = 2 tan A/(1 − tan²A).
+E: sin 75° = sin(45° + 30°) = (√6 + √2)/4.
+M: sin(A + B) = sin A cos B + cos A sin B.
+M: cos 2A has three forms.
+M: sin 2A = 2 sin A cos A.
+X: Expand cos(A + B). >> cos A cos B − sin A sin B
+X: sin A = 3/5, cos A = 4/5. Find sin 2A. >> 24/25
+X: Write cos 2A in terms of sin A. >> 1 − 2sin²A
+Q: sin 2A equals | 2 sin A cos A | 2 sin A | sin²A − cos²A | 2 cos A
+@W 4
+C: A radian is the angle subtended at the centre by an arc equal in length to the radius. π radians = 180°. Arc length s = rθ and sector area A = ½r²θ, with θ in radians. Convert degrees to radians by multiplying by π/180.
+E: r = 6 cm, θ = π/3: s = 2π cm; A = ½ × 36 × π/3 = 6π cm².
+M: π rad = 180°.
+M: s = rθ.
+M: A = ½r²θ.
+X: Convert 90° to radians. >> π/2
+X: Convert 2π/3 radians to degrees. >> 120°
+X: Arc length for r = 5, θ = 2 rad. >> 10
+Q: 1 radian is approximately | 57.3° | 90° | 180° | 1°
+@W 5
+C: Complex numbers have the form z = a + bi with i² = −1; a is the real part and b the imaginary part. Add and subtract parts separately; multiply by expanding; divide by multiplying top and bottom by the conjugate a − bi. The modulus of z is √(a² + b²). They solve equations such as x² + 4 = 0 (x = ±2i).
+E: (2 + 3i)(1 − i) = 2 − 2i + 3i − 3i² = 5 + i.
+M: i² = −1.
+M: Conjugate of a + bi is a − bi.
+M: Modulus = √(a² + b²).
+X: Simplify (3 + 2i) + (1 − 5i). >> 4 − 3i
+X: Find the modulus of 3 + 4i. >> 5
+X: Solve x² + 9 = 0. >> x = ±3i
+Q: i² equals | −1 | 1 | i | 0
+@W 6
+C: A system of linear equations can be written as AX = B and solved by X = A⁻¹B. For a 2 × 2 matrix (a b / c d), the determinant is ad − bc and the inverse is (1/det)(d −b / −c a). If the determinant is 0, the matrix is singular: the system has no unique solution.
+E: 2x + y = 5, x + y = 3: det = 1; x = 2, y = 1.
+M: X = A⁻¹B.
+M: Inverse swaps a and d, negates b and c, divides by det.
+M: det = 0 → no unique solution.
+X: Determinant of (3 1 / 2 4). >> 10
+X: Solve x + y = 4, x − y = 2 by any method. >> x = 3, y = 1
+X: Is (2 4 / 1 2) singular? >> Yes, det = 0
+Q: A matrix with zero determinant is called | singular | identity | inverse | symmetric
+@W 7
+C: The chain rule differentiates composite functions: if y = f(u) and u = g(x), then dy/dx = dy/du × du/dx. For y = (ax + b)^n, dy/dx = na(ax + b)^(n−1). It is also used for rates of change linked through another variable.
+E: y = (3x + 1)⁴: dy/dx = 4 × 3 × (3x + 1)³ = 12(3x + 1)³.
+M: dy/dx = dy/du × du/dx.
+M: Differentiate outside, times inside's derivative.
+M: Used for connected rates.
+X: Differentiate (2x − 5)³. >> 6(2x − 5)²
+X: Differentiate (x² + 1)⁵. >> 10x(x² + 1)⁴
+X: Differentiate √(4x + 1). >> 2/√(4x + 1)
+Q: The derivative of (5x + 2)² is | 10(5x + 2) | 2(5x + 2) | 5(5x + 2) | 10x
+@W 8
+C: Product rule: if y = uv, dy/dx = u dv/dx + v du/dx. Quotient rule: if y = u/v, dy/dx = (v du/dx − u dv/dx)/v². Identify u and v, differentiate each, and substitute carefully; simplify the answer.
+E: y = x²(x + 1): dy/dx = x² × 1 + (x + 1) × 2x = 3x² + 2x.
+M: (uv)' = uv' + vu'.
+M: (u/v)' = (vu' − uv')/v².
+M: Simplify at the end.
+X: Differentiate x(x² + 3) by the product rule. >> 3x² + 3
+X: Differentiate x/(x + 1). >> 1/(x + 1)²
+X: Differentiate (x + 1)/x. >> −1/x²
+Q: For y = u/v the denominator of dy/dx is | v² | u² | uv | v
+@W 9
+C: Standard derivatives: d/dx(sin x) = cos x, d/dx(cos x) = −sin x, d/dx(tan x) = sec²x (x in radians); d/dx(eˣ) = eˣ, d/dx(e^(kx)) = ke^(kx), d/dx(ln x) = 1/x. Combine with the chain, product and quotient rules.
+E: y = e^(3x) sin x: dy/dx = 3e^(3x) sin x + e^(3x) cos x.
+M: (sin x)' = cos x; (cos x)' = −sin x.
+M: (eˣ)' = eˣ.
+M: (ln x)' = 1/x.
+X: Differentiate sin 2x. >> 2 cos 2x
+X: Differentiate e^(5x). >> 5e^(5x)
+X: Differentiate ln(3x). >> 1/x
+Q: The derivative of cos x is | −sin x | sin x | −cos x | tan x
+@W 10
+C: Integration reverses differentiation: ∫xⁿ dx = xⁿ⁺¹/(n + 1) + c (n ≠ −1), ∫1/x dx = ln x + c, ∫e^(kx) dx = e^(kx)/k + c, ∫sin kx dx = −cos kx / k + c, ∫cos kx dx = sin kx / k + c. Techniques include substitution and recognising the reverse chain rule. Definite integrals give areas under curves.
+E: ∫₀² 3x² dx = [x³]₀² = 8.
+M: Add 1 to the power and divide.
+M: Remember + c for indefinite integrals.
+M: Definite integral = area.
+X: Find ∫4x³ dx. >> x⁴ + c
+X: Evaluate ∫₁³ 2x dx. >> 8
+X: Find ∫e^(2x) dx. >> e^(2x)/2 + c
+Q: ∫cos x dx equals | sin x + c | −sin x + c | cos x + c | tan x + c
+@W 11
+C: A differential equation links a function with its derivatives. First-order separable equations dy/dx = f(x)g(y) are solved by separating variables and integrating both sides; boundary conditions find the constant. Exponential growth and decay satisfy dy/dt = ky, giving y = Ae^(kt).
+E: dy/dx = 2x, y = 3 when x = 0: y = x² + 3.
+M: Separate variables, then integrate.
+M: Use conditions to find c.
+M: dy/dt = ky → y = Ae^(kt).
+X: Solve dy/dx = 6x², y = 1 at x = 0. >> y = 2x³ + 1
+X: Solve dy/dx = y with y = 2 at x = 0. >> y = 2eˣ
+X: What does k < 0 show in dy/dt = ky? >> Decay
+Q: The general solution of dy/dx = 3 is | y = 3x + c | y = 3 | y = x³ | y = 3eˣ
+@W 13
+C: Vectors in 2D can be written as column vectors or as ai + bj. Magnitude = √(a² + b²); a unit vector has magnitude 1. The scalar (dot) product a·b = a₁b₁ + a₂b₂ = |a||b| cos θ gives the angle between vectors; perpendicular vectors have a·b = 0. Position vectors and ratios divide lines.
+E: a = 3i + 4j: magnitude 5; unit vector (3i + 4j)/5.
+M: Magnitude = √(a² + b²).
+M: a·b = a₁b₁ + a₂b₂.
+M: Perpendicular: a·b = 0.
+X: Find (2i + j)·(i − 3j). >> −1
+X: Magnitude of 5i − 12j. >> 13
+X: Are 2i + 3j and 3i − 2j perpendicular? >> Yes
+Q: Two vectors are perpendicular when their dot product is | 0 | 1 | −1 | their product of magnitudes
+@W 14
+C: Relative velocity: the velocity of A relative to B is vA − vB. It explains how motion looks to a moving observer, finds the closest approach of two ships, and the course to steer to cross a river with a current. Draw a vector triangle.
+E: A moves at 5i m/s and B at 3i m/s: velocity of A relative to B is 2i m/s.
+M: vA rel B = vA − vB.
+M: Use a vector triangle.
+M: River crossing: resultant of boat and current.
+X: vA = 4i + 2j, vB = i − j. Find vA rel B. >> 3i + 3j
+X: Boat 4 m/s across, current 3 m/s. Resultant speed? >> 5 m/s
+X: Two cars at 60 km/h and 40 km/h same direction. Relative speed? >> 20 km/h
+Q: The velocity of A relative to B is | vA − vB | vA + vB | vB − vA | vA × vB
+@W 15
+C: Newton's second law F = ma applies to particles and connected bodies. Draw a force diagram, resolve forces along and perpendicular to motion, and write equations of motion. For connected particles (pulleys, towing), the tension acts on both and they share acceleration. On a smooth incline the component of weight down the slope is mg sin θ.
+E: Two masses 3 kg and 2 kg over a smooth pulley: a = (3 − 2)g/5 = 2 m/s² (g = 10).
+M: Resultant force = ma.
+M: Resolve along and perpendicular.
+M: Weight down slope = mg sin θ.
+X: 5 kg pulled by 30 N against 10 N resistance. a? >> 4 m/s²
+X: 2 kg on a smooth 30° slope (g = 10). Acceleration? >> 5 m/s²
+X: Masses 4 kg and 1 kg over a pulley (g = 10). a? >> 6 m/s²
+Q: On a smooth slope of angle θ the force down the slope is | mg sin θ | mg cos θ | mg | mg tan θ
+@W 16
+C: Friction opposes motion. Limiting friction F = μR, where μ is the coefficient of friction and R the normal reaction. Before sliding F ≤ μR. On a rough slope, resolve: R = mg cos θ; the body is on the point of slipping when mg sin θ = μ mg cos θ, so μ = tan θ.
+E: 10 kg on a horizontal floor with μ = 0.3 (g = 10): limiting friction = 0.3 × 100 = 30 N.
+M: F = μR at the limit.
+M: On a slope R = mg cos θ.
+M: On the point of slipping μ = tan θ.
+X: R = 50 N, μ = 0.4. Limiting friction? >> 20 N
+X: A block slips at 45°. μ? >> 1
+X: 4 kg on a horizontal plane, μ = 0.5 (g = 10). Limiting friction? >> 20 N
+Q: Limiting friction equals | μR | mg | ma | R/μ
+@W 17
+C: Work done = force × distance in the direction of the force (W = Fs cos θ). Kinetic energy ½mv², potential energy mgh. Work–energy principle: work done by resultant force = change in KE. Power = work/time = Fv. Conservation of energy applies when no work is done against friction.
+E: A car with tractive force 2000 N at 20 m/s has power 40 kW.
+M: W = Fs cos θ.
+M: P = Fv.
+M: Work done = change in energy.
+X: Force 50 N moves 4 m along its line. Work? >> 200 J
+X: Power for 500 N at 10 m/s. >> 5000 W
+X: KE of 2 kg at 6 m/s. >> 36 J
+Q: Power can be written as | Fv | F/v | mv | ½mv²
+@W 18
+C: Momentum = mv; impulse = Ft = change in momentum. In collisions, total momentum is conserved. Newton's experimental law: speed of separation = e × speed of approach, where e is the coefficient of restitution (0 ≤ e ≤ 1; e = 1 perfectly elastic, e = 0 coalesce).
+E: 2 kg at 5 m/s hits a 3 kg ball at rest and they coalesce: v = 10/5 = 2 m/s.
+M: Momentum conserved in collisions.
+M: Impulse = change in momentum.
+M: 0 ≤ e ≤ 1.
+X: Impulse of 20 N for 0.5 s. >> 10 N s
+X: 1 kg at 6 m/s joins 2 kg at rest. Common speed? >> 2 m/s
+X: What is e for a perfectly elastic collision? >> 1
+Q: When two bodies stick together after impact, e equals | 0 | 1 | 0.5 | −1
+@W 19
+C: A discrete random variable X takes values with probabilities that sum to 1. E(X) = Σx P(X = x); Var(X) = E(X²) − [E(X)]². Standard deviation = √Var(X). E(aX + b) = aE(X) + b and Var(aX + b) = a²Var(X).
+E: X: 0, 1, 2 with P 0.2, 0.5, 0.3: E(X) = 0.5 + 0.6 = 1.1.
+M: Probabilities sum to 1.
+M: E(X) = Σx P(x).
+M: Var(X) = E(X²) − [E(X)]².
+X: P(X = 1) = 0.4, P(X = 2) = 0.6. E(X)? >> 1.6
+X: E(X) = 3. Find E(2X + 1). >> 7
+X: Var(X) = 4. Find Var(3X). >> 36
+Q: Var(aX + b) equals | a²Var(X) | aVar(X) + b | Var(X) + b | a Var(X)
+@W 20
+C: The binomial distribution B(n, p) models the number of successes in n independent trials with constant probability p. P(X = r) = ⁿCᵣ pʳ (1 − p)ⁿ⁻ʳ. Mean = np; variance = np(1 − p). Conditions: fixed n, two outcomes, independence, constant p.
+E: X ~ B(4, 0.5): P(X = 2) = 6 × 0.25 × 0.25 = 0.375.
+M: P(X = r) = ⁿCᵣ pʳ qⁿ⁻ʳ.
+M: Mean np; variance npq.
+M: Four conditions.
+X: X ~ B(10, 0.3). Mean? >> 3
+X: X ~ B(10, 0.3). Variance? >> 2.1
+X: X ~ B(3, 0.5). P(X = 3)? >> 0.125
+Q: The mean of B(20, 0.25) is | 5 | 20 | 0.25 | 15
+@W 21
+C: The normal distribution N(μ, σ²) is symmetric and bell-shaped. Standardise with Z = (X − μ)/σ and use tables for P(Z < z). About 68% of values lie within 1σ of the mean, 95% within 2σ, and 99.7% within 3σ. P(Z > z) = 1 − P(Z < z).
+E: X ~ N(50, 25): P(X < 55) = P(Z < 1) ≈ 0.8413.
+M: Z = (X − μ)/σ.
+M: Symmetric about the mean.
+M: P(Z > z) = 1 − P(Z < z).
+X: X ~ N(100, 16). Standardise X = 108. >> 2
+X: P(Z < 0)? >> 0.5
+X: Given P(Z < 1) = 0.8413, find P(Z > 1). >> 0.1587
+Q: The normal curve is | symmetric and bell-shaped | skewed always | a straight line | U-shaped
+@W 22
+C: Correlation measures the strength of a linear relationship between two variables. Scatter diagrams show positive, negative or no correlation. Pearson's coefficient r lies between −1 and 1. Spearman's rank coefficient rₛ = 1 − 6Σd²/[n(n² − 1)] compares rankings. Correlation does not prove causation. The regression line y on x predicts y from x.
+E: n = 5, Σd² = 4: rₛ = 1 − 24/120 = 0.8 (strong positive).
+M: −1 ≤ r ≤ 1.
+M: rₛ = 1 − 6Σd²/[n(n² − 1)].
+M: Correlation is not causation.
+X: n = 4, Σd² = 2. rₛ? >> 0.8
+X: What does r = −1 mean? >> Perfect negative correlation
+X: What does r = 0 mean? >> No linear correlation
+Q: A correlation coefficient of 0.95 shows | strong positive correlation | weak correlation | negative correlation | no correlation
+@W 23
+C: Statistics problems combine probability, distributions and data: conditional probability P(A given B) = P(A and B)/P(B), independence P(A and B) = P(A)P(B), mean and variance of grouped data, and choosing the correct distribution. Define the random variable clearly before calculating.
+E: P(A) = 0.5, P(B) = 0.4, P(A and B) = 0.2: P(A given B) = 0.5, so A and B are independent.
+M: Define the random variable.
+M: Conditional probability formula.
+M: Choose the right distribution.
+X: P(A and B) = 0.12, P(B) = 0.4. P(A given B)? >> 0.3
+X: P(A) = 0.3, P(B) = 0.5, independent. P(A and B)? >> 0.15
+X: Distribution for counting successes in fixed trials. >> Binomial
+Q: Events A and B are independent if P(A and B) equals | P(A)P(B) | P(A) + P(B) | 0 | 1
+@W 25
+C: Algebra and functions revision: polynomials and the factor and remainder theorems, partial fractions, inequalities, functions (domain, range, composite, inverse), logarithms and exponential equations, and the binomial expansion.
+E: Remainder when x³ − 2x + 1 is divided by (x − 2): f(2) = 8 − 4 + 1 = 5.
+M: Remainder theorem: f(a).
+M: f⁻¹ swaps x and y.
+M: Solve aˣ = b with logs.
+X: Is (x − 1) a factor of x³ − 1? >> Yes
+X: Solve 3ˣ = 81. >> 4
+X: f(x) = 2x + 3. Find f⁻¹(x). >> (x − 3)/2
+Q: If f(a) = 0, then (x − a) is | a factor of f(x) | the remainder | the inverse | the domain
+@W 26
+C: Sequences and series revision: AP and GP terms and sums, sum to infinity, sigma notation, and the binomial expansion (1 + x)ⁿ = 1 + nx + n(n − 1)x²/2! + … Use the method of differences where appropriate.
+E: Σ (r = 1 to 10) r = 55.
+M: AP: Sn = n/2[2a + (n − 1)d].
+M: GP sum to infinity a/(1 − r).
+M: Binomial coefficients ⁿCᵣ.
+X: Coefficient of x² in (1 + x)⁵. >> 10
+X: Sum to infinity of 1 + 1/3 + 1/9 + … >> 3/2
+X: Sum of the first 20 terms of 1, 3, 5, … >> 400
+Q: The sum to infinity of a GP exists when | −1 < r < 1 | r > 1 | r = 1 | r = 2
+@W 27
+C: Calculus I revision: differentiation from first principles, standard derivatives, chain, product and quotient rules, tangents and normals, stationary points and their nature (second derivative test), and rates of change.
+E: y = x³ − 3x: dy/dx = 3x² − 3 = 0 at x = ±1; d²y/dx² = 6x gives a minimum at x = 1.
+M: Stationary: dy/dx = 0.
+M: d²y/dx² > 0 → minimum.
+M: Normal gradient = −1/m.
+X: Gradient of normal if tangent gradient is 2. >> −1/2
+X: Nature of the stationary point of y = x² + 1. >> Minimum
+X: Differentiate x eˣ. >> eˣ(x + 1)
+Q: If d²y/dx² < 0 at a stationary point, it is a | maximum | minimum | point of inflection always | root
+@W 28
+C: Calculus II revision: indefinite and definite integration, area under a curve and between curves, volumes of revolution (V = π∫y² dx), integration by substitution and simple differential equations.
+E: Volume when y = x is rotated about the x-axis from 0 to 3: π∫₀³ x² dx = 9π.
+M: Area = ∫y dx.
+M: Volume = π∫y² dx.
+M: Remember limits.
+X: Area under y = 2x from 0 to 2. >> 4
+X: Find ∫(x² + 1) dx. >> x³/3 + x + c
+X: Volume when y = 1 rotated about the x-axis from 0 to 5. >> 5π
+Q: The volume of revolution about the x-axis is | π∫y² dx | ∫y dx | 2π∫y dx | π∫x dx
+@W 29
+C: Mechanics and statistics revision: kinematics with constant acceleration, Newton's laws, friction, connected particles, work–energy–power, momentum and impulse; probability, random variables, binomial and normal distributions, and correlation.
+E: v² = u² + 2as: from rest, a = 2 m/s², s = 16 m → v = 8 m/s.
+M: Draw force diagrams.
+M: Define random variables.
+M: State units.
+X: u = 3 m/s, a = 2 m/s², t = 4 s. v? >> 11 m/s
+X: X ~ B(5, 0.2). Mean? >> 1
+X: 3 kg at 4 m/s. Momentum? >> 12 kg m/s
+Q: For constant acceleration, v = | u + at | u − at | at² | ut
+@W 30
+C: Revision of this year's Terms 1–2 units: trigonometric identities and equations, compound angles, radians, complex numbers, matrices, chain/product/quotient rules, derivatives of trig and exponential functions, integration, differential equations, vectors, relative velocity, Newton's laws, friction, work and energy, momentum and statistics. Keep a formula booklet.
+E: Formula booklet: sin 2A, cos 2A, s = rθ, (uv)', (u/v)', ∫eᵏˣ dx.
+M: Formula booklet.
+M: Mixed practice.
+M: Check with mark schemes.
+X: Convert 45° to radians. >> π/4
+X: (1 + 2i)(1 − 2i). >> 5
+X: Differentiate x² sin x. >> 2x sin x + x² cos x
+Q: The conjugate of 3 − 4i is | 3 + 4i | −3 + 4i | 4 − 3i | −3 − 4i
+@W 31
+C: Paper 1 objective questions cover the whole syllabus. Use quick methods: substitute options, check special values, estimate, and eliminate. Answer every question.
+E: To check an identity option, test θ = 0° or 90°.
+M: Substitute options.
+M: Test special values.
+M: Answer every question.
+X: cos 0° + sin 90°. >> 2
+X: ln 1. >> 0
+X: e⁰. >> 1
+Q: d/dx (x⁵) equals | 5x⁴ | x⁴ | 5x⁵ | x⁶/6
+@W 32
+C: Paper 2 structured questions require full working, correct notation, exact answers where asked (surds, π, fractions) and units in mechanics. Later parts often use earlier results: write "hence" answers using them.
+E: "Hence" means use the previous result, not a new method.
+M: Show full working.
+M: Exact answers when asked.
+M: "Hence" uses previous results.
+X: Exact value of sin 60°. >> √3/2
+X: Exact value of cos 45°. >> √2/2
+X: What does "hence" mean in a question? >> Use the previous result
+Q: An exact answer for the area of a circle radius 2 is | 4π | 12.57 | 12 | 4
+@W 33
+C: The mock examination is done under exam conditions. Plan time per question, attempt all parts, and check calculations and notation.
+E: 3 hours for 10 questions: 16 minutes each plus 20 minutes to check.
+M: Timed conditions.
+M: Attempt every part.
+M: Check notation.
+X: 150 minutes, 8 questions, 14 minutes check. Minutes per question? >> 17
+X: Why sit a mock? >> To find weak topics and practise timing
+X: Find ∫2 dx. >> 2x + c
+Q: A mock exam is best done | under exam conditions | with notes | in groups | without timing
+@W 34
+C: After the mock, classify mistakes: sign errors, wrong formula, missing + c, degrees instead of radians in calculus, wrong distribution. Redo the questions and keep an error log.
+E: Error: d/dx(cos x) = sin x. Correction: −sin x.
+M: Watch signs.
+M: Radians in calculus.
+M: Keep an error log.
+X: Correct: ∫x dx = x². >> x²/2 + c
+X: Correct: (a + b)² = a² + b². >> a² + 2ab + b²
+X: Correct: sin(A + B) = sin A + sin B. >> sin A cos B + cos A sin B
+Q: In calculus, angles must be in | radians | degrees | gradians | percentages
+@W 35
+C: Final revision: formula booklet, standard results, error log and mixed past questions. Prepare a calculator (check radian/degree mode as needed), ruler and pencils. In the exam: read carefully, show working, and check answers.
+E: Check the calculator mode before each trigonometry or calculus question.
+M: Check calculator mode.
+M: Show working.
+M: Check answers.
+X: Differentiate ln(x²). >> 2/x
+X: Integrate 1/x. >> ln x + c
+X: Solve 2 sin θ = 1 for 0° ≤ θ ≤ 180°. >> 30° or 150°
+Q: The integral of 1/x is | ln x + c | x⁰ | −1/x² | eˣ
