@@ -1,0 +1,331 @@
+# Upper Sixth Pure Mathematics with Statistics
+@W 1
+C: Partial fractions split a rational function into simpler fractions. For distinct linear factors: (px+q)/((x−a)(x−b)) = A/(x−a) + B/(x−b). A repeated factor (x−a)² needs A/(x−a) + B/(x−a)². An irreducible quadratic factor needs (Bx+C)/(x²+c). If the numerator's degree is not less than the denominator's, divide first. Find constants by substituting convenient x values or comparing coefficients.
+E: (5x+1)/((x+1)(x−1)): x=1 gives 6=2B so B=3; x=−1 gives −4=−2A so A=2. Result 2/(x+1) + 3/(x−1).
+M: Distinct linear: A/(x−a) + B/(x−b).
+M: Repeated: A/(x−a) + B/(x−a)².
+M: Improper fraction: divide first.
+X: Express 1/(x(x+1)) in partial fractions. >> 1/x − 1/(x+1)
+X: Form for 1/((x−1)²(x+2))? >> A/(x−1) + B/(x−1)² + C/(x+2)
+X: Find A if 3/((x−2)(x+1)) = A/(x−2) + B/(x+1). >> A = 1
+Q: 1/(x(x+1)) equals | 1/x − 1/(x+1) | 1/x + 1/(x+1) | 1/(x+1) − 1/x | 2/x
+@W 2
+C: The binomial series for any rational n: (1+x)ⁿ = 1 + nx + n(n−1)x²/2! + n(n−1)(n−2)x³/3! + …, valid for −1 < x < 1. For (a+bx)ⁿ take out aⁿ first: aⁿ(1 + bx/a)ⁿ, valid for absolute value of bx/a less than 1. Used for approximations, e.g. √(1.02).
+E: (1+x)^(−1) = 1 − x + x² − x³ + … for −1 < x < 1.
+M: (1+x)ⁿ = 1 + nx + n(n−1)x²/2 + …
+M: Valid for −1 < x < 1 when n is not a positive integer.
+M: Factor out aⁿ from (a+bx)ⁿ.
+X: Expand (1+x)^(1/2) up to x². >> 1 + x/2 − x²/8
+X: Range of validity of (1+2x)^(−1)? >> −1/2 < x < 1/2
+X: First three terms of (1−x)^(−2)? >> 1 + 2x + 3x²
+Q: (1+x)^(−1) up to x² is | 1 − x + x² | 1 + x + x² | 1 − x − x² | 1 + x − x²
+@W 3
+C: eˣ is its own derivative; ln x is the inverse of eˣ (x > 0). Laws: ln(ab) = ln a + ln b, ln(a/b) = ln a − ln b, ln aⁿ = n ln a. Solve aˣ = b by x = ln b / ln a. Exponential growth/decay: y = Ae^(kt). Reduce y = axⁿ to a straight line with ln y = ln a + n ln x; y = abˣ gives ln y = ln a + x ln b.
+E: 3ˣ = 20 gives x = ln 20 / ln 3 ≈ 2.727.
+M: d/dx eˣ = eˣ; d/dx ln x = 1/x.
+M: ln(ab) = ln a + ln b.
+M: y = axⁿ → ln y vs ln x is linear.
+X: Solve eˣ = 5. >> x = ln 5 ≈ 1.609
+X: Simplify ln 8 − ln 2. >> ln 4
+X: Gradient of ln y against ln x for y = 3x²? >> 2
+Q: The derivative of ln(3x) is | 1/x | 3/x | 1/(3x) | 3
+@W 4
+C: Implicit differentiation: differentiate both sides with respect to x, using the chain rule so d/dx(y²) = 2y dy/dx and d/dx(xy) = y + x dy/dx; then solve for dy/dx. Parametric curves x = f(t), y = g(t): dy/dx = (dy/dt)/(dx/dt).
+E: x² + y² = 25: 2x + 2y dy/dx = 0 so dy/dx = −x/y; at (3,4) gradient = −3/4.
+M: d/dx(y²) = 2y dy/dx.
+M: Product rule for xy.
+M: Parametric: dy/dx = (dy/dt)/(dx/dt).
+X: Find dy/dx for x = t², y = 2t. >> 1/t
+X: Find dy/dx for xy = 6. >> −y/x
+X: Gradient of x² + y² = 25 at (4,3)? >> −4/3
+Q: For x = t², y = t³, dy/dx equals | 3t/2 | 2t/3 | 3t² | 2t
+@W 5
+C: Integration techniques: standard integrals (∫eˣ dx = eˣ + c, ∫1/x dx = ln x + c for x > 0), substitution (change variable and limits), integration by parts ∫u dv = uv − ∫v du, partial fractions for rational functions, and trigonometric identities (e.g. cos²x = (1 + cos 2x)/2).
+E: ∫x eˣ dx = x eˣ − ∫eˣ dx = x eˣ − eˣ + c.
+M: By parts: ∫u dv = uv − ∫v du.
+M: Substitution: change limits too.
+M: ∫f′(x)/f(x) dx = ln f(x) + c.
+X: ∫2x/(x²+1) dx? >> ln(x²+1) + c
+X: ∫x cos x dx? >> x sin x + cos x + c
+X: ∫cos²x dx? >> x/2 + (sin 2x)/4 + c
+Q: ∫1/x dx equals | ln x + c | x² + c | −1/x² + c | eˣ + c
+@W 6
+C: A differential equation links a function with its derivatives. First-order separable equations dy/dx = f(x)g(y) are solved by separating: ∫dy/g(y) = ∫f(x) dx, then using initial conditions for the constant. Models include growth dN/dt = kN (N = N₀e^(kt)) and Newton's cooling.
+E: dy/dx = 2xy, y(0) = 3: ln y = x² + c, so y = 3e^(x²).
+M: Separate variables, integrate both sides.
+M: Use the initial condition for c.
+M: dN/dt = kN gives N = N₀e^(kt).
+X: Solve dy/dx = y with y(0) = 2. >> y = 2eˣ
+X: General solution of dy/dx = x²? >> y = x³/3 + c
+X: Solve dy/dx = 2y, y(0) = 1. >> y = e^(2x)
+Q: The solution of dN/dt = kN is | N = N₀e^(kt) | N = kt | N = N₀ + kt | N = k/t
+@W 7
+C: Vectors in 3D are written ai + bj + ck or as column vectors. Magnitude = √(a² + b² + c²). A unit vector has magnitude 1. Position vectors locate points; AB = b − a. Vectors add component by component and parallel vectors are scalar multiples.
+E: Magnitude of 2i − j + 2k = √(4 + 1 + 4) = 3.
+M: Magnitude = √(a² + b² + c²).
+M: AB = b − a.
+M: Parallel vectors are multiples.
+X: Magnitude of 3i + 4k? >> 5
+X: If a = (1,2,3) and b = (4,6,3), find AB. >> (3,4,0)
+X: Unit vector along 2i − j + 2k? >> (2i − j + 2k)/3
+Q: The magnitude of i + 2j + 2k is | 3 | 5 | 9 | √5
+@W 8
+C: The vector equation of a line is r = a + λd, where a is a point on the line and d the direction vector. Two lines in 3D may be parallel, intersect or be skew (neither). To test intersection, equate components and solve for the parameters; check all three equations.
+E: Line through (1,0,2) with direction (2,1,−1): r = (1,0,2) + λ(2,1,−1).
+M: r = a + λd.
+M: Lines may be parallel, intersecting or skew.
+M: Check all three components.
+X: Line through A(1,1,1) and B(3,2,4)? >> r = (1,1,1) + λ(2,1,3)
+X: What are skew lines? >> Non-parallel lines that do not meet
+X: Point on r = (1,0,2) + λ(2,1,−1) when λ = 1? >> (3,1,1)
+Q: Lines in 3D that are not parallel and never meet are | skew | parallel | perpendicular | coincident
+@W 9
+C: The scalar (dot) product a·b = a₁b₁ + a₂b₂ + a₃b₃ = (magnitude of a)(magnitude of b) cos θ. If a·b = 0 the vectors are perpendicular. Use it to find the angle between lines (using direction vectors) and the foot of a perpendicular from a point to a line.
+E: (1,2,2)·(2,−1,0) = 2 − 2 + 0 = 0, so they are perpendicular.
+M: a·b = a₁b₁ + a₂b₂ + a₃b₃.
+M: a·b = product of magnitudes × cos θ.
+M: a·b = 0 means perpendicular.
+X: (1,2,3)·(4,0,−1)? >> 1
+X: Angle between (1,0,0) and (1,1,0)? >> 45°
+X: Find k if (k,2,1)·(1,1,−4) = 0. >> k = 2
+Q: If a·b = 0, the vectors are | perpendicular | parallel | equal | zero
+@W 10
+C: Numerical solution of equations: locate a root by a change of sign in f(x) on an interval; refine by iteration x_(n+1) = g(x_n), which converges if the gradient of g near the root lies between −1 and 1; or by Newton–Raphson: x_(n+1) = x_n − f(x_n)/f′(x_n).
+E: f(x) = x³ − 2x − 5: f(2) = −1, f(3) = 16, so a root lies between 2 and 3 (≈ 2.0946).
+M: Sign change locates a root.
+M: Iteration converges if gradient of g is between −1 and 1.
+M: Newton–Raphson: x − f/f′.
+X: Show x² − 3 = 0 has a root in [1,2]. >> f(1) = −2 < 0, f(2) = 1 > 0
+X: One Newton–Raphson step for x² − 2 from x₀ = 1? >> x₁ = 1.5
+X: When may a sign change fail? >> At a repeated root or a discontinuity
+Q: Newton–Raphson uses x(n+1) = | x − f(x)/f′(x) | x + f(x) | f(x)/x | x − f′(x)/f(x)
+@W 11
+C: Numerical integration approximates definite integrals. Trapezium rule: ∫ ≈ (h/2)[y₀ + 2(y₁ + … + y_(n−1)) + y_n], with strip width h = (b−a)/n. Simpson's rule (even number of strips): (h/3)[y₀ + 4(odd) + 2(even) + y_n]. The trapezium rule overestimates for a curve that is convex (concave up).
+E: ∫₀² x² dx with 2 strips: h = 1, (1/2)[0 + 2(1) + 4] = 3 (exact 8/3).
+M: Trapezium: (h/2)[ends + 2 × middles].
+M: Simpson: needs an even number of strips.
+M: More strips → better accuracy.
+X: h for ∫₀⁴ with 4 strips? >> 1
+X: Simpson's rule on ∫₀² x² dx with 2 strips? >> 8/3
+X: Does the trapezium rule over- or under-estimate ∫x² dx? >> Overestimate
+Q: Simpson's rule requires the number of strips to be | even | odd | prime | one
+@W 13
+C: The Poisson distribution X ~ Po(λ) models the number of random events in a fixed interval when events occur singly, independently and at a constant average rate. P(X = r) = e^(−λ) λʳ / r!. Mean = variance = λ. It approximates B(n, p) when n is large and p small, with λ = np.
+E: Calls arrive at 3 per minute: P(X = 0) = e^(−3) ≈ 0.0498.
+M: P(X = r) = e^(−λ) λʳ / r!.
+M: Mean = variance = λ.
+M: Approximates B(n,p) for large n, small p.
+X: P(X = 1) for λ = 2? >> 2e^(−2) ≈ 0.271
+X: Variance of Po(4)? >> 4
+X: Poisson approximation for B(200, 0.01)? >> Po(2)
+Q: For a Poisson distribution, mean equals | variance | standard deviation doubled | zero | one
+@W 14
+C: A continuous random variable has a probability density function f(x) ≥ 0 with total area 1. P(a < X < b) = ∫ f(x) dx from a to b. E(X) = ∫ x f(x) dx; Var(X) = ∫ x² f(x) dx − [E(X)]². The cumulative distribution F(x) = P(X ≤ x); the median m satisfies F(m) = 0.5.
+E: f(x) = 2x on [0,1]: E(X) = ∫2x² dx = 2/3.
+M: Total area under f = 1.
+M: E(X) = ∫ x f(x) dx.
+M: Median: F(m) = 0.5.
+X: Find k if f(x) = kx on [0,2]. >> k = 1/2
+X: Median of f(x) = 2x on [0,1]? >> 1/√2 ≈ 0.707
+X: P(X < 0.5) for f(x) = 2x on [0,1]? >> 0.25
+Q: The total area under a probability density function is | 1 | 0 | 0.5 | 100
+@W 15
+C: The normal distribution X ~ N(μ, σ²) is symmetric and bell-shaped. Standardise with Z = (X − μ)/σ, then use tables for Z ~ N(0,1). About 68% of values lie within 1σ of μ, 95% within 2σ (1.96σ exactly) and 99.7% within 3σ.
+E: Heights N(160, 25): P(X > 170) = P(Z > 2) ≈ 0.0228.
+M: Z = (X − μ)/σ.
+M: 95% lie within 1.96σ.
+M: Symmetric about μ.
+X: Standardise x = 70 for N(60, 16). >> z = 2.5
+X: P(Z < 0)? >> 0.5
+X: What percentage lie within 3σ? >> About 99.7%
+Q: The standard normal distribution has mean and variance | 0 and 1 | 1 and 0 | 1 and 1 | 0 and 0
+@W 16
+C: Normal approximations: B(n, p) ≈ N(np, np(1−p)) when n is large and p near 0.5 (np > 5 and n(1−p) > 5). Po(λ) ≈ N(λ, λ) when λ is large (λ > 15). Apply a continuity correction because a discrete variable becomes continuous: P(X ≤ 10) becomes P(Y < 10.5).
+E: B(100, 0.5) ≈ N(50, 25); P(X ≥ 60) ≈ P(Y > 59.5) = P(Z > 1.9) ≈ 0.0287.
+M: B(n,p) ≈ N(np, npq).
+M: Po(λ) ≈ N(λ, λ) for large λ.
+M: Use a continuity correction.
+X: Normal approximation for B(50, 0.4)? >> N(20, 12)
+X: Continuity correction for P(X < 8)? >> P(Y < 7.5)
+X: Approximation for Po(25)? >> N(25, 25)
+Q: P(X ≤ 10) with continuity correction becomes | P(Y < 10.5) | P(Y < 9.5) | P(Y < 10) | P(Y > 10.5)
+@W 17
+C: Linear combinations of random variables: E(aX + b) = aE(X) + b; Var(aX + b) = a²Var(X). For independent X and Y: E(X ± Y) = E(X) ± E(Y) and Var(X ± Y) = Var(X) + Var(Y). Sums of independent normal variables are normal. Note: X₁ + X₂ differs from 2X in variance.
+E: Var(X₁ + X₂) = 2σ² but Var(2X) = 4σ².
+M: Var(aX + b) = a²Var(X).
+M: Variances add for X ± Y.
+M: Sum of normals is normal.
+X: Var(3X + 2) if Var(X) = 4? >> 36
+X: E(X − Y) if E(X) = 10, E(Y) = 4? >> 6
+X: Var(X − Y) if Var(X) = 5, Var(Y) = 3 (independent)? >> 8
+Q: For independent X and Y, Var(X − Y) equals | Var(X) + Var(Y) | Var(X) − Var(Y) | 0 | Var(X)Var(Y)
+@W 18
+C: Sampling: a population is the whole group; a sample is a subset. A sampling frame lists the population. Methods: simple random (every sample equally likely), systematic, stratified (proportional groups), cluster, quota and opportunity. Random sampling reduces bias; larger samples give more reliable estimates.
+E: Stratified sampling of 50 students from 600 boys and 400 girls: 30 boys and 20 girls.
+M: Population vs sample.
+M: Random sampling reduces bias.
+M: Stratified keeps proportions.
+X: What is a sampling frame? >> A list of the population members
+X: Sample 40 from 300 men and 500 women, stratified: how many men? >> 15
+X: Give one non-random method. >> Quota sampling
+Q: Every member having an equal chance of selection describes | simple random sampling | quota sampling | opportunity sampling | cluster sampling
+@W 19
+C: Sampling distributions: the sample mean X̄ of n observations has mean μ and variance σ²/n. If X is normal, X̄ is normal. By the Central Limit Theorem, X̄ is approximately normal for large n (n ≥ 30) whatever the population. The standard error is σ/√n.
+E: μ = 50, σ = 10, n = 25: X̄ ~ N(50, 4), standard error = 2.
+M: E(X̄) = μ.
+M: Var(X̄) = σ²/n.
+M: Central Limit Theorem for large n.
+X: Standard error for σ = 12, n = 36? >> 2
+X: Distribution of X̄ if X ~ N(20, 9), n = 9? >> N(20, 1)
+X: What does the CLT say? >> The sample mean is approximately normal for large n
+Q: The variance of the sample mean is | σ²/n | σ² | σ/n | nσ²
+@W 20
+C: A confidence interval estimates a population parameter. For a mean with known σ: x̄ ± z(σ/√n), with z = 1.96 for 95% and z = 2.576 for 99%. With unknown σ and large n, use the sample standard deviation s. A wider interval gives more confidence; larger n gives narrower intervals.
+E: x̄ = 40, σ = 5, n = 25: 95% CI = 40 ± 1.96(1) = (38.04, 41.96).
+M: CI = x̄ ± z σ/√n.
+M: z = 1.96 for 95%.
+M: Larger n → narrower interval.
+X: 95% CI for x̄ = 100, σ = 10, n = 100? >> (98.04, 101.96)
+X: z-value for 99% confidence? >> 2.576
+X: Effect of increasing n? >> The interval becomes narrower
+Q: The z-value for a 95% confidence interval is | 1.96 | 1.645 | 2.576 | 1
+@W 21
+C: Hypothesis testing: state H₀ (null) and H₁ (alternative, one- or two-tailed); choose a significance level (e.g. 5%); calculate the test statistic (e.g. z = (x̄ − μ)/(σ/√n)); compare with the critical value or p-value; conclude in context. A Type I error rejects a true H₀; a Type II error accepts a false H₀.
+E: H₀: μ = 50, H₁: μ > 50, x̄ = 52, σ = 6, n = 36: z = 2 > 1.645, reject H₀ at 5%.
+M: State H₀ and H₁.
+M: Compare test statistic with the critical value.
+M: Conclude in context.
+X: One-tailed 5% critical z-value? >> 1.645
+X: What is a Type I error? >> Rejecting H₀ when it is true
+X: Two-tailed 5% critical z-values? >> ±1.96
+Q: Rejecting a true null hypothesis is a | Type I error | Type II error | correct decision | sampling error
+@W 22
+C: Correlation measures linear association. Pearson's r = Sxy / √(Sxx Syy), from −1 to 1. Spearman's rank coefficient r_s = 1 − 6Σd² / (n(n² − 1)) for ranked data. The least-squares regression line of y on x is y = a + bx with b = Sxy/Sxx and a = ȳ − b x̄. Correlation does not prove causation; avoid extrapolation.
+E: Sxy = 30, Sxx = 15: b = 2; if x̄ = 4, ȳ = 10 then a = 2, so y = 2 + 2x.
+M: r between −1 and 1.
+M: b = Sxy/Sxx, a = ȳ − b x̄.
+M: Correlation is not causation.
+X: Spearman's r_s with Σd² = 4, n = 5? >> 0.8
+X: Regression line if b = 3, x̄ = 2, ȳ = 9? >> y = 3 + 3x
+X: Why avoid extrapolation? >> The relationship may not hold outside the data range
+Q: A correlation coefficient of −1 shows | perfect negative correlation | no correlation | weak positive | perfect positive
+@W 23
+C: Statistics paper practice: define random variables clearly, state distributions with parameters, show working for probabilities, include continuity corrections, write hypotheses with parameters, and conclude in context. Check that probabilities lie between 0 and 1 and give answers to 3 significant figures.
+E: "Let X be the number of defective items in a sample of 20; X ~ B(20, 0.05)."
+M: Define the random variable.
+M: State the distribution and parameters.
+M: Conclude in context.
+X: Write the distribution for the number of heads in 10 fair coin tosses. >> X ~ B(10, 0.5)
+X: What must every probability lie between? >> 0 and 1
+X: How should a hypothesis test end? >> With a conclusion in context
+Q: A probability can never be | greater than 1 | 0 | 0.5 | 1
+@W 25
+C: Revision of algebra and functions: indices and surds, quadratics (discriminant b² − 4ac decides the number of roots), the factor and remainder theorems, inequalities, and functions (domain, range, composite fg(x) = f(g(x)), inverse f⁻¹ found by swapping x and y, and graph transformations y = f(x + a), y = af(x)).
+E: f(x) = 2x + 3: f⁻¹(x) = (x − 3)/2.
+M: Discriminant > 0: two real roots.
+M: Factor theorem: f(a) = 0 means (x − a) is a factor.
+M: fg(x) means apply g first.
+X: Remainder when x³ − 2x + 1 is divided by (x − 2)? >> 5
+X: Inverse of f(x) = 3x − 6? >> (x + 6)/3
+X: Number of real roots of x² + x + 1 = 0? >> None
+Q: If b² − 4ac < 0, the quadratic has | no real roots | two real roots | one root | three roots
+@W 26
+C: Revision of coordinate geometry and sequences: straight lines (y − y₁ = m(x − x₁), perpendicular gradients multiply to −1), circles (x − a)² + (y − b)² = r², arithmetic series S_n = n/2[2a + (n − 1)d], geometric series S_n = a(1 − rⁿ)/(1 − r) and sum to infinity a/(1 − r) for −1 < r < 1.
+E: Sum to infinity of 8 + 4 + 2 + … = 8/(1 − 0.5) = 16.
+M: Perpendicular gradients: m₁m₂ = −1.
+M: Arithmetic: S_n = n/2[2a + (n − 1)d].
+M: Geometric sum to infinity a/(1 − r).
+X: Centre and radius of (x − 2)² + (y + 1)² = 9? >> (2, −1), radius 3
+X: Sum of the first 10 terms of 3, 5, 7, …? >> 120
+X: Sum to infinity of 9 + 3 + 1 + …? >> 13.5
+Q: The gradient perpendicular to 2 is | −1/2 | 1/2 | −2 | 2
+@W 27
+C: Revision of trigonometry: radians (π rad = 180°), arc length rθ, sector area ½r²θ, identities sin²x + cos²x = 1, 1 + tan²x = sec²x, compound angles sin(A ± B), double angles sin 2A = 2 sin A cos A, cos 2A = 1 − 2sin²A, and R cos(x − α) form. Solve equations in a given interval and find all solutions.
+E: 3 cos x + 4 sin x = 5 cos(x − α) with tan α = 4/3.
+M: Arc = rθ; sector = ½r²θ.
+M: sin²x + cos²x = 1.
+M: a cos x + b sin x = R cos(x − α), R = √(a² + b²).
+X: Convert 90° to radians. >> π/2
+X: Area of a sector with r = 4, θ = 0.5 rad? >> 4
+X: R for 5 sin x + 12 cos x? >> 13
+Q: sin 2A equals | 2 sin A cos A | sin²A − cos²A | 2 sin A | cos²A − 1
+@W 28
+C: Revision of differentiation: power, chain, product and quotient rules; derivatives of eˣ, ln x, sin x, cos x, tan x; tangents and normals; stationary points (dy/dx = 0) classified by the second derivative; rates of connected change dy/dt = (dy/dx)(dx/dt).
+E: y = x³ − 3x: dy/dx = 3x² − 3 = 0 at x = ±1; y″ = 6x, so x = 1 is a minimum.
+M: Chain rule: dy/dx = dy/du × du/dx.
+M: y″ > 0 minimum; y″ < 0 maximum.
+M: Connected rates: multiply derivatives.
+X: Differentiate x² sin x. >> 2x sin x + x² cos x
+X: Differentiate e^(3x). >> 3e^(3x)
+X: Nature of the stationary point of y = x² at x = 0? >> Minimum
+Q: The derivative of sin x is | cos x | −cos x | −sin x | tan x
+@W 29
+C: Revision of data and probability: measures of location and spread (mean, median, quartiles, standard deviation), box plots and outliers (beyond 1.5 × IQR), probability rules P(A ∪ B) = P(A) + P(B) − P(A ∩ B), conditional probability P(A given B) = P(A ∩ B)/P(B), and the binomial distribution B(n, p).
+E: P(A) = 0.5, P(B) = 0.4, P(A ∩ B) = 0.2: P(A ∪ B) = 0.7.
+M: P(A ∪ B) = P(A) + P(B) − P(A ∩ B).
+M: Independent: P(A ∩ B) = P(A)P(B).
+M: Outlier beyond 1.5 × IQR.
+X: Mean of B(20, 0.3)? >> 6
+X: IQR if Q1 = 12 and Q3 = 20? >> 8
+X: P(A given B) if P(A ∩ B) = 0.2 and P(B) = 0.5? >> 0.4
+Q: For independent events, P(A ∩ B) equals | P(A)P(B) | P(A) + P(B) | 0 | 1
+@W 30
+C: Revision of this year's Terms 1–2 units: partial fractions, binomial series, exponentials and logarithms, implicit and parametric differentiation, integration techniques, differential equations, vectors, and numerical methods, together with the applied option. Make a summary sheet of formulas and practise one mixed question from each unit.
+E: A mixed question: use partial fractions, then integrate to get logarithms.
+M: Summary sheet of formulas.
+M: One mixed question per unit.
+M: Link topics (partial fractions → integration).
+X: Integrate 1/(x(x+1)). >> ln x − ln(x + 1) + c
+X: Expand (1 − x)^(−1) to x². >> 1 + x + x²
+X: Solve dy/dx = 3y, y(0) = 2. >> y = 2e^(3x)
+Q: Integrating partial fractions with linear factors usually gives | logarithms | polynomials only | sines | constants only
+@W 31
+C: Paper 1 (objective questions): read each question fully, work out the answer before looking at the options, eliminate impossible options, and estimate to check. Do not spend too long on one item; return to hard ones later. Mark every question since there is no penalty for a wrong answer unless told otherwise.
+E: For ∫₀¹ 2x dx, compute 1 first, then pick the option that matches.
+M: Work out before looking at the options.
+M: Eliminate impossible answers.
+M: Manage time per item.
+X: What should you do with a hard item? >> Skip it and return later
+X: How can estimation help? >> It removes unreasonable options
+X: Evaluate ∫₀¹ 2x dx. >> 1
+Q: A good first step in an objective item is to | solve it before reading options | guess | pick the longest option | skip all algebra
+@W 32
+C: Paper 2 (structured questions): show full working, set out solutions logically, use correct notation, state rules used and give exact answers where asked (surds, π, ln). Use earlier parts to help later parts ("hence"). Check units and accuracy.
+E: "Hence" means use the previous result rather than starting again.
+M: Show full working.
+M: "Hence" uses the previous part.
+M: Give exact answers when asked.
+X: What does "hence" mean? >> Use the result just found
+X: Give ln 4 − ln 2 exactly. >> ln 2
+X: Why show working? >> Method marks are awarded
+Q: "Exact" answers should be left in terms of | surds, π or ln | decimals only | percentages | estimates
+@W 33
+C: Mock examination: sit full papers under timed conditions, without notes. Allocate time by marks (about 1.5 minutes per mark in a typical paper), answer easier questions first, and leave time to check. Record which topics caused difficulty.
+E: A 100-mark, 3-hour paper allows about 1.8 minutes per mark.
+M: Timed, no notes.
+M: Time by marks.
+M: Note weak topics.
+X: Minutes per mark for 90 marks in 2 h 15 min? >> 1.5
+X: Why answer easier questions first? >> To secure marks and build confidence
+X: What should you record after the mock? >> Topics that caused difficulty
+Q: Time in an exam is best allocated by | marks | page count | question number | guesswork
+@W 34
+C: Mock feedback and re-teaching: review marked scripts, classify errors (careless arithmetic, wrong method, poor notation, misread question), re-learn weak topics and redo the questions. Keep an error log and check it before the exam.
+E: Error log entry: "Forgot +c in indefinite integral — check every time."
+M: Classify errors.
+M: Redo wrong questions.
+M: Keep an error log.
+X: Name a common careless error. >> Forgetting the constant of integration
+X: Why redo wrong questions? >> To fix the method
+X: What is an error log? >> A list of personal mistakes to avoid
+Q: Forgetting "+ c" in an indefinite integral is a | careless error | correct answer | method mark | proof
+@W 35
+C: Final revision and exam technique: review formula sheets, practise a full paper, sleep well, bring calculator and instruments, read instructions, and plan time. In the exam, show working, check answers and attempt every question.
+E: Night before: light revision of formulas, check equipment, rest.
+M: Practise full papers.
+M: Bring calculator and instruments.
+M: Attempt every question.
+X: Name one item to bring. >> A calculator
+X: What should you do before starting? >> Read the instructions
+X: Why attempt every question? >> Partial marks are possible
+Q: Before the exam you should | rest well | stay up all night | skip breakfast | avoid revision entirely

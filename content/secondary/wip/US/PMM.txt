@@ -1,0 +1,331 @@
+# Upper Sixth Pure Mathematics with Mechanics
+@W 1
+C: Partial fractions split a rational function into simpler fractions. For distinct linear factors: (px+q)/((x−a)(x−b)) = A/(x−a) + B/(x−b). A repeated factor (x−a)² needs A/(x−a) + B/(x−a)². An irreducible quadratic factor needs (Bx+C)/(x²+c). If the numerator's degree is not less than the denominator's, divide first. Find constants by substituting convenient x values or comparing coefficients.
+E: (5x+1)/((x+1)(x−1)): x=1 gives 6=2B so B=3; x=−1 gives −4=−2A so A=2. Result 2/(x+1) + 3/(x−1).
+M: Distinct linear: A/(x−a) + B/(x−b).
+M: Repeated: A/(x−a) + B/(x−a)².
+M: Improper fraction: divide first.
+X: Express 1/(x(x+1)) in partial fractions. >> 1/x − 1/(x+1)
+X: Form for 1/((x−1)²(x+2))? >> A/(x−1) + B/(x−1)² + C/(x+2)
+X: Find A if 3/((x−2)(x+1)) = A/(x−2) + B/(x+1). >> A = 1
+Q: 1/(x(x+1)) equals | 1/x − 1/(x+1) | 1/x + 1/(x+1) | 1/(x+1) − 1/x | 2/x
+@W 2
+C: The binomial series for any rational n: (1+x)ⁿ = 1 + nx + n(n−1)x²/2! + n(n−1)(n−2)x³/3! + …, valid for −1 < x < 1. For (a+bx)ⁿ take out aⁿ first: aⁿ(1 + bx/a)ⁿ, valid for absolute value of bx/a less than 1. Used for approximations, e.g. √(1.02).
+E: (1+x)^(−1) = 1 − x + x² − x³ + … for −1 < x < 1.
+M: (1+x)ⁿ = 1 + nx + n(n−1)x²/2 + …
+M: Valid for −1 < x < 1 when n is not a positive integer.
+M: Factor out aⁿ from (a+bx)ⁿ.
+X: Expand (1+x)^(1/2) up to x². >> 1 + x/2 − x²/8
+X: Range of validity of (1+2x)^(−1)? >> −1/2 < x < 1/2
+X: First three terms of (1−x)^(−2)? >> 1 + 2x + 3x²
+Q: (1+x)^(−1) up to x² is | 1 − x + x² | 1 + x + x² | 1 − x − x² | 1 + x − x²
+@W 3
+C: eˣ is its own derivative; ln x is the inverse of eˣ (x > 0). Laws: ln(ab) = ln a + ln b, ln(a/b) = ln a − ln b, ln aⁿ = n ln a. Solve aˣ = b by x = ln b / ln a. Exponential growth/decay: y = Ae^(kt). Reduce y = axⁿ to a straight line with ln y = ln a + n ln x; y = abˣ gives ln y = ln a + x ln b.
+E: 3ˣ = 20 gives x = ln 20 / ln 3 ≈ 2.727.
+M: d/dx eˣ = eˣ; d/dx ln x = 1/x.
+M: ln(ab) = ln a + ln b.
+M: y = axⁿ → ln y vs ln x is linear.
+X: Solve eˣ = 5. >> x = ln 5 ≈ 1.609
+X: Simplify ln 8 − ln 2. >> ln 4
+X: Gradient of ln y against ln x for y = 3x²? >> 2
+Q: The derivative of ln(3x) is | 1/x | 3/x | 1/(3x) | 3
+@W 4
+C: Implicit differentiation: differentiate both sides with respect to x, using the chain rule so d/dx(y²) = 2y dy/dx and d/dx(xy) = y + x dy/dx; then solve for dy/dx. Parametric curves x = f(t), y = g(t): dy/dx = (dy/dt)/(dx/dt).
+E: x² + y² = 25: 2x + 2y dy/dx = 0 so dy/dx = −x/y; at (3,4) gradient = −3/4.
+M: d/dx(y²) = 2y dy/dx.
+M: Product rule for xy.
+M: Parametric: dy/dx = (dy/dt)/(dx/dt).
+X: Find dy/dx for x = t², y = 2t. >> 1/t
+X: Find dy/dx for xy = 6. >> −y/x
+X: Gradient of x² + y² = 25 at (4,3)? >> −4/3
+Q: For x = t², y = t³, dy/dx equals | 3t/2 | 2t/3 | 3t² | 2t
+@W 5
+C: Integration techniques: standard integrals (∫eˣ dx = eˣ + c, ∫1/x dx = ln x + c for x > 0), substitution (change variable and limits), integration by parts ∫u dv = uv − ∫v du, partial fractions for rational functions, and trigonometric identities (e.g. cos²x = (1 + cos 2x)/2).
+E: ∫x eˣ dx = x eˣ − ∫eˣ dx = x eˣ − eˣ + c.
+M: By parts: ∫u dv = uv − ∫v du.
+M: Substitution: change limits too.
+M: ∫f′(x)/f(x) dx = ln f(x) + c.
+X: ∫2x/(x²+1) dx? >> ln(x²+1) + c
+X: ∫x cos x dx? >> x sin x + cos x + c
+X: ∫cos²x dx? >> x/2 + (sin 2x)/4 + c
+Q: ∫1/x dx equals | ln x + c | x² + c | −1/x² + c | eˣ + c
+@W 6
+C: A differential equation links a function with its derivatives. First-order separable equations dy/dx = f(x)g(y) are solved by separating: ∫dy/g(y) = ∫f(x) dx, then using initial conditions for the constant. Models include growth dN/dt = kN (N = N₀e^(kt)) and Newton's cooling.
+E: dy/dx = 2xy, y(0) = 3: ln y = x² + c, so y = 3e^(x²).
+M: Separate variables, integrate both sides.
+M: Use the initial condition for c.
+M: dN/dt = kN gives N = N₀e^(kt).
+X: Solve dy/dx = y with y(0) = 2. >> y = 2eˣ
+X: General solution of dy/dx = x²? >> y = x³/3 + c
+X: Solve dy/dx = 2y, y(0) = 1. >> y = e^(2x)
+Q: The solution of dN/dt = kN is | N = N₀e^(kt) | N = kt | N = N₀ + kt | N = k/t
+@W 7
+C: Vectors in 3D are written ai + bj + ck or as column vectors. Magnitude = √(a² + b² + c²). A unit vector has magnitude 1. Position vectors locate points; AB = b − a. Vectors add component by component and parallel vectors are scalar multiples.
+E: Magnitude of 2i − j + 2k = √(4 + 1 + 4) = 3.
+M: Magnitude = √(a² + b² + c²).
+M: AB = b − a.
+M: Parallel vectors are multiples.
+X: Magnitude of 3i + 4k? >> 5
+X: If a = (1,2,3) and b = (4,6,3), find AB. >> (3,4,0)
+X: Unit vector along 2i − j + 2k? >> (2i − j + 2k)/3
+Q: The magnitude of i + 2j + 2k is | 3 | 5 | 9 | √5
+@W 8
+C: The vector equation of a line is r = a + λd, where a is a point on the line and d the direction vector. Two lines in 3D may be parallel, intersect or be skew (neither). To test intersection, equate components and solve for the parameters; check all three equations.
+E: Line through (1,0,2) with direction (2,1,−1): r = (1,0,2) + λ(2,1,−1).
+M: r = a + λd.
+M: Lines may be parallel, intersecting or skew.
+M: Check all three components.
+X: Line through A(1,1,1) and B(3,2,4)? >> r = (1,1,1) + λ(2,1,3)
+X: What are skew lines? >> Non-parallel lines that do not meet
+X: Point on r = (1,0,2) + λ(2,1,−1) when λ = 1? >> (3,1,1)
+Q: Lines in 3D that are not parallel and never meet are | skew | parallel | perpendicular | coincident
+@W 9
+C: The scalar (dot) product a·b = a₁b₁ + a₂b₂ + a₃b₃ = (magnitude of a)(magnitude of b) cos θ. If a·b = 0 the vectors are perpendicular. Use it to find the angle between lines (using direction vectors) and the foot of a perpendicular from a point to a line.
+E: (1,2,2)·(2,−1,0) = 2 − 2 + 0 = 0, so they are perpendicular.
+M: a·b = a₁b₁ + a₂b₂ + a₃b₃.
+M: a·b = product of magnitudes × cos θ.
+M: a·b = 0 means perpendicular.
+X: (1,2,3)·(4,0,−1)? >> 1
+X: Angle between (1,0,0) and (1,1,0)? >> 45°
+X: Find k if (k,2,1)·(1,1,−4) = 0. >> k = 2
+Q: If a·b = 0, the vectors are | perpendicular | parallel | equal | zero
+@W 10
+C: Numerical solution of equations: locate a root by a change of sign in f(x) on an interval; refine by iteration x_(n+1) = g(x_n), which converges if the gradient of g near the root lies between −1 and 1; or by Newton–Raphson: x_(n+1) = x_n − f(x_n)/f′(x_n).
+E: f(x) = x³ − 2x − 5: f(2) = −1, f(3) = 16, so a root lies between 2 and 3 (≈ 2.0946).
+M: Sign change locates a root.
+M: Iteration converges if gradient of g is between −1 and 1.
+M: Newton–Raphson: x − f/f′.
+X: Show x² − 3 = 0 has a root in [1,2]. >> f(1) = −2 < 0, f(2) = 1 > 0
+X: One Newton–Raphson step for x² − 2 from x₀ = 1? >> x₁ = 1.5
+X: When may a sign change fail? >> At a repeated root or a discontinuity
+Q: Newton–Raphson uses x(n+1) = | x − f(x)/f′(x) | x + f(x) | f(x)/x | x − f′(x)/f(x)
+@W 11
+C: Numerical integration approximates definite integrals. Trapezium rule: ∫ ≈ (h/2)[y₀ + 2(y₁ + … + y_(n−1)) + y_n], with strip width h = (b−a)/n. Simpson's rule (even number of strips): (h/3)[y₀ + 4(odd) + 2(even) + y_n]. The trapezium rule overestimates for a curve that is convex (concave up).
+E: ∫₀² x² dx with 2 strips: h = 1, (1/2)[0 + 2(1) + 4] = 3 (exact 8/3).
+M: Trapezium: (h/2)[ends + 2 × middles].
+M: Simpson: needs an even number of strips.
+M: More strips → better accuracy.
+X: h for ∫₀⁴ with 4 strips? >> 1
+X: Simpson's rule on ∫₀² x² dx with 2 strips? >> 8/3
+X: Does the trapezium rule over- or under-estimate ∫x² dx? >> Overestimate
+Q: Simpson's rule requires the number of strips to be | even | odd | prime | one
+@W 13
+C: A projectile moves under gravity only (no air resistance). Resolve the initial velocity u at angle θ: horizontal uₓ = u cos θ (constant), vertical u_y = u sin θ (acceleration −g). Time of flight T = 2u sin θ / g, maximum height H = u² sin²θ / (2g), range R = u² sin 2θ / g, greatest when θ = 45°.
+E: u = 20 m/s, θ = 30°, g = 10: T = 2(20)(0.5)/10 = 2 s; R = 400 sin 60° /10 ≈ 34.6 m.
+M: Horizontal velocity constant.
+M: Vertical acceleration −g.
+M: Max range at 45°.
+X: Time of flight for u = 10, θ = 30°, g = 10? >> 1 s
+X: Max range for u = 20 m/s, g = 10? >> 40 m
+X: Max height for u = 20, θ = 90°, g = 10? >> 20 m
+Q: Without air resistance, a projectile's horizontal velocity is | constant | increasing | decreasing | zero
+@W 14
+C: Motion in a circle at constant speed v, radius r: angular speed ω = v/r; acceleration towards the centre a = v²/r = rω²; needs a resultant centripetal force F = mv²/r. For a conical pendulum, T cos θ = mg and T sin θ = mrω². In vertical circles, use energy conservation and the condition at the top.
+E: A 2 kg mass at 3 m/s on radius 1.5 m needs F = 2(9)/1.5 = 12 N.
+M: ω = v/r.
+M: a = v²/r = rω².
+M: Resultant force is towards the centre.
+X: Centripetal acceleration for v = 4, r = 2? >> 8 m/s²
+X: ω for v = 6 m/s, r = 3 m? >> 2 rad/s
+X: Force on 0.5 kg at ω = 4 rad/s, r = 0.5 m? >> 4 N
+Q: The acceleration of uniform circular motion points | towards the centre | outwards | along the tangent | downwards only
+@W 15
+C: The moment of a force about a point = force × perpendicular distance. A rigid body is in equilibrium when the resultant force is zero and the total moment about any point is zero. Problems include ladders against walls (friction at the ground, F ≤ μR), beams on supports and hinged rods.
+E: A 4 m uniform plank of weight 200 N on supports at its ends with 100 N at 1 m from A: the reaction at B = (200×2 + 100×1)/4 = 125 N.
+M: Moment = F × perpendicular distance.
+M: Equilibrium: ΣF = 0 and ΣM = 0.
+M: Limiting friction: F = μR.
+X: Moment of 10 N at 0.5 m perpendicular? >> 5 N m
+X: Two conditions for rigid-body equilibrium? >> Zero resultant force and zero total moment
+X: Max friction if μ = 0.4, R = 50 N? >> 20 N
+Q: The moment of a force is force times | perpendicular distance | mass | time | velocity
+@W 16
+C: The centre of mass of a system of particles: x̄ = Σmx / Σm, ȳ = Σmy / Σm. Standard results: uniform rod at its midpoint, triangular lamina at 2/3 along each median from the vertex, semicircular lamina at 4r/(3π) from the diameter. For a suspended body, the centre of mass lies vertically below the point of suspension.
+E: Masses 2 kg at x = 0 and 3 kg at x = 5: x̄ = 15/5 = 3.
+M: x̄ = Σmx / Σm.
+M: Triangle: 2/3 along median from vertex.
+M: Suspended body: centre of mass below suspension.
+X: Centre of mass of 1 kg at 0 and 1 kg at 4? >> x = 2
+X: Semicircular lamina radius 3π: distance of centre of mass from diameter? >> 4
+X: Where is a uniform rod's centre of mass? >> At its midpoint
+Q: The centre of mass of a uniform rod is at its | midpoint | end | one-third point | quarter point
+@W 17
+C: When force depends on time or displacement, use calculus: a = dv/dt, v = dx/dt, and a = v dv/dx. F = ma becomes a differential equation. Work done by a variable force is ∫F dx. Example: Hooke's law tension T = λx/l (λ = modulus of elasticity) gives elastic potential energy λx²/(2l).
+E: a = 6t, v(0) = 0: v = 3t², and x = t³ if x(0) = 0.
+M: a = dv/dt = v dv/dx.
+M: Work = ∫F dx.
+M: Elastic PE = λx²/(2l).
+X: If v = 4t², find a at t = 2. >> 16 m/s²
+X: Work done by F = 2x from x = 0 to 3? >> 9 J
+X: Elastic PE for λ = 20 N, l = 1 m, x = 0.5 m? >> 2.5 J
+Q: Acceleration expressed in terms of displacement is | v dv/dx | dx/dt | dv/dx | x dv/dt
+@W 18
+C: Vectors in mechanics: position r, velocity v = dr/dt and acceleration a = dv/dt as vectors in i, j form. For constant acceleration: v = u + at, r = r₀ + ut + ½at². Relative velocity v_A relative to B = v_A − v_B. Closest approach problems use relative position and the dot product.
+E: r = (t², 3t): v = (2t, 3), a = (2, 0).
+M: v = dr/dt; a = dv/dt.
+M: r = r₀ + ut + ½at².
+M: Relative velocity = v_A − v_B.
+X: If r = (3t, 4t), find the speed. >> 5
+X: v_A = (5,2), v_B = (1,−1); velocity of A relative to B? >> (4,3)
+X: u = (2,0), a = (0,1): v at t = 3? >> (2,3)
+Q: Velocity is the derivative of | position | acceleration | force | mass
+@W 19
+C: Modelling assumptions simplify reality: particle (size ignored), light (mass ignored), inextensible string (same acceleration at both ends), smooth surface (no friction), uniform rod (mass evenly distributed), no air resistance. State assumptions and say how they affect the answer; refine the model if predictions disagree with reality.
+E: Modelling a ball as a particle ignores spin and air resistance, so the predicted range is too large.
+M: Particle: size ignored.
+M: Light string: mass ignored.
+M: Smooth: no friction.
+X: What does "inextensible" mean? >> The string does not stretch
+X: Effect of ignoring air resistance on range? >> The predicted range is too large
+X: What does "uniform" mean for a rod? >> Mass evenly spread
+Q: Treating an object as having no size is a | particle model | rigid body | lamina | system
+@W 20
+C: Kinematics and dynamics review: suvat equations for constant acceleration (v = u + at, s = ut + ½at², v² = u² + 2as, s = ½(u+v)t), Newton's laws, connected particles over pulleys, motion on inclined planes (component mg sin θ down the slope) and friction F ≤ μR.
+E: A 2 kg block on a smooth 30° slope: a = g sin 30° = 4.9 m/s² (g = 9.8).
+M: Four suvat equations.
+M: F = ma for each particle.
+M: On a slope, mg sin θ acts down the slope.
+X: v for u = 3, a = 2, t = 4? >> 11 m/s
+X: Acceleration on a smooth 30° slope with g = 10? >> 5 m/s²
+X: Two masses 3 kg and 2 kg over a smooth pulley, g = 10: acceleration? >> 2 m/s²
+Q: For constant acceleration, v² equals | u² + 2as | u + at | ut + ½at² | 2as − u²
+@W 21
+C: Energy and momentum review: work done = Fs cos θ; KE = ½mv²; PE = mgh; power P = Fv; work–energy principle. Momentum p = mv; impulse = change in momentum = Ft; conservation of momentum in collisions; Newton's experimental law: separation speed = e × approach speed, 0 ≤ e ≤ 1.
+E: 2 kg at 3 m/s hits 1 kg at rest and they coalesce: v = 6/3 = 2 m/s.
+M: KE = ½mv²; P = Fv.
+M: Momentum conserved in collisions.
+M: e = separation speed / approach speed.
+X: KE of 4 kg at 5 m/s? >> 50 J
+X: Power when F = 200 N and v = 15 m/s? >> 3000 W
+X: Impulse to stop 0.5 kg moving at 8 m/s? >> 4 N s
+Q: A perfectly elastic collision has e equal to | 1 | 0 | 0.5 | 2
+@W 22
+C: Statics review: a particle in equilibrium under several forces; resolve in two perpendicular directions or use Lami's theorem / triangle of forces for three forces. Friction: limiting equilibrium when F = μR; angle of friction λ with tan λ = μ. Rigid bodies: take moments about a point where unknown forces act.
+E: A particle on a rough slope at angle α is about to slip when tan α = μ.
+M: Resolve in two perpendicular directions.
+M: Limiting friction F = μR.
+M: Take moments where unknowns act.
+X: μ if a block just slips on a 30° slope? >> tan 30° ≈ 0.577
+X: Resultant of 3 N and 4 N at right angles? >> 5 N
+X: Why take moments about a hinge? >> To remove the unknown hinge reaction
+Q: A block about to slide on a rough slope gives μ equal to | tan α | sin α | cos α | 1/α
+@W 23
+C: Mechanics paper practice: draw a clear force diagram, state the principle used (Newton's second law, conservation of momentum, moments), write equations with units, and give answers to 3 significant figures unless told otherwise. Check that answers are reasonable (direction, size) and state any modelling assumptions.
+E: Always label weight, normal reaction, friction and tension on diagrams.
+M: Draw force diagrams first.
+M: State the principle used.
+M: 3 significant figures.
+X: Why draw a diagram? >> To show all forces and directions clearly
+X: Give 9.8 × 1.234 to 3 s.f. >> 12.1
+X: Name two principles in mechanics. >> Conservation of momentum and Newton's second law
+Q: Unless told otherwise, give answers to | 3 significant figures | 1 decimal place | whole numbers | 5 significant figures
+@W 25
+C: Revision of algebra and functions: indices and surds, quadratics (discriminant b² − 4ac decides the number of roots), the factor and remainder theorems, inequalities, and functions (domain, range, composite fg(x) = f(g(x)), inverse f⁻¹ found by swapping x and y, and graph transformations y = f(x + a), y = af(x)).
+E: f(x) = 2x + 3: f⁻¹(x) = (x − 3)/2.
+M: Discriminant > 0: two real roots.
+M: Factor theorem: f(a) = 0 means (x − a) is a factor.
+M: fg(x) means apply g first.
+X: Remainder when x³ − 2x + 1 is divided by (x − 2)? >> 5
+X: Inverse of f(x) = 3x − 6? >> (x + 6)/3
+X: Number of real roots of x² + x + 1 = 0? >> None
+Q: If b² − 4ac < 0, the quadratic has | no real roots | two real roots | one root | three roots
+@W 26
+C: Revision of coordinate geometry and sequences: straight lines (y − y₁ = m(x − x₁), perpendicular gradients multiply to −1), circles (x − a)² + (y − b)² = r², arithmetic series S_n = n/2[2a + (n − 1)d], geometric series S_n = a(1 − rⁿ)/(1 − r) and sum to infinity a/(1 − r) for −1 < r < 1.
+E: Sum to infinity of 8 + 4 + 2 + … = 8/(1 − 0.5) = 16.
+M: Perpendicular gradients: m₁m₂ = −1.
+M: Arithmetic: S_n = n/2[2a + (n − 1)d].
+M: Geometric sum to infinity a/(1 − r).
+X: Centre and radius of (x − 2)² + (y + 1)² = 9? >> (2, −1), radius 3
+X: Sum of the first 10 terms of 3, 5, 7, …? >> 120
+X: Sum to infinity of 9 + 3 + 1 + …? >> 13.5
+Q: The gradient perpendicular to 2 is | −1/2 | 1/2 | −2 | 2
+@W 27
+C: Revision of trigonometry: radians (π rad = 180°), arc length rθ, sector area ½r²θ, identities sin²x + cos²x = 1, 1 + tan²x = sec²x, compound angles sin(A ± B), double angles sin 2A = 2 sin A cos A, cos 2A = 1 − 2sin²A, and R cos(x − α) form. Solve equations in a given interval and find all solutions.
+E: 3 cos x + 4 sin x = 5 cos(x − α) with tan α = 4/3.
+M: Arc = rθ; sector = ½r²θ.
+M: sin²x + cos²x = 1.
+M: a cos x + b sin x = R cos(x − α), R = √(a² + b²).
+X: Convert 90° to radians. >> π/2
+X: Area of a sector with r = 4, θ = 0.5 rad? >> 4
+X: R for 5 sin x + 12 cos x? >> 13
+Q: sin 2A equals | 2 sin A cos A | sin²A − cos²A | 2 sin A | cos²A − 1
+@W 28
+C: Revision of differentiation: power, chain, product and quotient rules; derivatives of eˣ, ln x, sin x, cos x, tan x; tangents and normals; stationary points (dy/dx = 0) classified by the second derivative; rates of connected change dy/dt = (dy/dx)(dx/dt).
+E: y = x³ − 3x: dy/dx = 3x² − 3 = 0 at x = ±1; y″ = 6x, so x = 1 is a minimum.
+M: Chain rule: dy/dx = dy/du × du/dx.
+M: y″ > 0 minimum; y″ < 0 maximum.
+M: Connected rates: multiply derivatives.
+X: Differentiate x² sin x. >> 2x sin x + x² cos x
+X: Differentiate e^(3x). >> 3e^(3x)
+X: Nature of the stationary point of y = x² at x = 0? >> Minimum
+Q: The derivative of sin x is | cos x | −cos x | −sin x | tan x
+@W 29
+C: Revision of kinematics and forces: displacement–time and velocity–time graphs (gradient of v–t = acceleration, area = displacement), suvat equations, Newton's three laws, resolving forces, friction F ≤ μR, connected particles and motion on inclined planes.
+E: Area under a v–t graph from 0 to 4 s for constant 5 m/s = 20 m.
+M: Gradient of v–t = acceleration.
+M: Area under v–t = displacement.
+M: F = ma.
+X: Acceleration from v–t gradient 12/4? >> 3 m/s²
+X: Resultant force on 5 kg accelerating at 2 m/s²? >> 10 N
+X: Newton's third law? >> Every action has an equal and opposite reaction
+Q: The area under a velocity–time graph gives | displacement | acceleration | force | mass
+@W 30
+C: Revision of this year's Terms 1–2 units: partial fractions, binomial series, exponentials and logarithms, implicit and parametric differentiation, integration techniques, differential equations, vectors, and numerical methods, together with the applied option. Make a summary sheet of formulas and practise one mixed question from each unit.
+E: A mixed question: use partial fractions, then integrate to get logarithms.
+M: Summary sheet of formulas.
+M: One mixed question per unit.
+M: Link topics (partial fractions → integration).
+X: Integrate 1/(x(x+1)). >> ln x − ln(x + 1) + c
+X: Expand (1 − x)^(−1) to x². >> 1 + x + x²
+X: Solve dy/dx = 3y, y(0) = 2. >> y = 2e^(3x)
+Q: Integrating partial fractions with linear factors usually gives | logarithms | polynomials only | sines | constants only
+@W 31
+C: Paper 1 (objective questions): read each question fully, work out the answer before looking at the options, eliminate impossible options, and estimate to check. Do not spend too long on one item; return to hard ones later. Mark every question since there is no penalty for a wrong answer unless told otherwise.
+E: For ∫₀¹ 2x dx, compute 1 first, then pick the option that matches.
+M: Work out before looking at the options.
+M: Eliminate impossible answers.
+M: Manage time per item.
+X: What should you do with a hard item? >> Skip it and return later
+X: How can estimation help? >> It removes unreasonable options
+X: Evaluate ∫₀¹ 2x dx. >> 1
+Q: A good first step in an objective item is to | solve it before reading options | guess | pick the longest option | skip all algebra
+@W 32
+C: Paper 2 (structured questions): show full working, set out solutions logically, use correct notation, state rules used and give exact answers where asked (surds, π, ln). Use earlier parts to help later parts ("hence"). Check units and accuracy.
+E: "Hence" means use the previous result rather than starting again.
+M: Show full working.
+M: "Hence" uses the previous part.
+M: Give exact answers when asked.
+X: What does "hence" mean? >> Use the result just found
+X: Give ln 4 − ln 2 exactly. >> ln 2
+X: Why show working? >> Method marks are awarded
+Q: "Exact" answers should be left in terms of | surds, π or ln | decimals only | percentages | estimates
+@W 33
+C: Mock examination: sit full papers under timed conditions, without notes. Allocate time by marks (about 1.5 minutes per mark in a typical paper), answer easier questions first, and leave time to check. Record which topics caused difficulty.
+E: A 100-mark, 3-hour paper allows about 1.8 minutes per mark.
+M: Timed, no notes.
+M: Time by marks.
+M: Note weak topics.
+X: Minutes per mark for 90 marks in 2 h 15 min? >> 1.5
+X: Why answer easier questions first? >> To secure marks and build confidence
+X: What should you record after the mock? >> Topics that caused difficulty
+Q: Time in an exam is best allocated by | marks | page count | question number | guesswork
+@W 34
+C: Mock feedback and re-teaching: review marked scripts, classify errors (careless arithmetic, wrong method, poor notation, misread question), re-learn weak topics and redo the questions. Keep an error log and check it before the exam.
+E: Error log entry: "Forgot +c in indefinite integral — check every time."
+M: Classify errors.
+M: Redo wrong questions.
+M: Keep an error log.
+X: Name a common careless error. >> Forgetting the constant of integration
+X: Why redo wrong questions? >> To fix the method
+X: What is an error log? >> A list of personal mistakes to avoid
+Q: Forgetting "+ c" in an indefinite integral is a | careless error | correct answer | method mark | proof
+@W 35
+C: Final revision and exam technique: review formula sheets, practise a full paper, sleep well, bring calculator and instruments, read instructions, and plan time. In the exam, show working, check answers and attempt every question.
+E: Night before: light revision of formulas, check equipment, rest.
+M: Practise full papers.
+M: Bring calculator and instruments.
+M: Attempt every question.
+X: Name one item to bring. >> A calculator
+X: What should you do before starting? >> Read the instructions
+X: Why attempt every question? >> Partial marks are possible
+Q: Before the exam you should | rest well | stay up all night | skip breakfast | avoid revision entirely
