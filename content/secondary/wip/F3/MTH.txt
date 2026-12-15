@@ -1,0 +1,331 @@
+# Form 3 Mathematics
+@W 1
+C: A set is a well-defined collection of objects (elements). Notation: A = {1, 2, 3}; ∈ (is an element of), ∉; n(A) = number of elements; ∅ = empty set; ε = universal set. B ⊂ A means B is a subset of A. A set with n elements has 2ⁿ subsets.
+E: A = {a, b}: subsets ∅, {a}, {b}, {a, b} — 2² = 4 subsets.
+M: ∈ means "is an element of".
+M: n(A) = number of elements.
+M: 2ⁿ subsets.
+X: List the set of even numbers between 1 and 9. >> {2, 4, 6, 8}
+X: How many subsets has {p, q, r}? >> 8
+X: Is 5 ∈ {odd numbers}? >> Yes
+Q: The empty set is written | ∅ | ε | ∈ | ⊂
+@W 2
+C: Venn diagrams show sets as circles in a rectangle (ε). Union A ∪ B: elements in A or B or both. Intersection A ∩ B: elements in both. Complement A′: elements not in A. n(A ∪ B) = n(A) + n(B) − n(A ∩ B).
+E: A = {1,2,3,4}, B = {3,4,5}: A ∪ B = {1,2,3,4,5}, A ∩ B = {3,4}.
+M: ∪ = union (or).
+M: ∩ = intersection (and).
+M: n(A∪B) = n(A) + n(B) − n(A∩B).
+X: A = {2,4,6}, B = {4,6,8}. Find A ∩ B. >> {4, 6}
+X: n(A) = 12, n(B) = 9, n(A∩B) = 4. Find n(A∪B). >> 17
+X: ε = {1,…,6}, A = {1,2}. Find A′. >> {3, 4, 5, 6}
+Q: Elements in both A and B form | A ∩ B | A ∪ B | A′ | B′
+@W 3
+C: Three-set Venn problems: draw three overlapping circles; start filling from the centre (all three), then the two-set overlaps, then single-set regions; use the total to find "none".
+E: Of 50 students, 5 like all three subjects; fill 5 in the centre first, then subtract from each pair.
+M: Fill the centre first.
+M: Then pair overlaps.
+M: Then single regions and "none".
+X: 30 like A, 20 like B, 8 like both, 50 surveyed. How many like neither? >> 8
+X: In a survey, n(A∩B∩C) = 3 and n(A∩B) = 7. How many in A∩B only (not C)? >> 4
+X: Why start from the centre? >> Other regions depend on it
+Q: In a three-set Venn diagram, the centre region is | A ∩ B ∩ C | A ∪ B ∪ C | A′ | ε
+@W 4
+C: A surd is an irrational root that cannot be simplified to a whole number (√2, √3). Simplify using √(ab) = √a × √b: √12 = √4 × √3 = 2√3. Add like surds: 2√3 + 5√3 = 7√3. Rationalise: 1/√2 = √2/2.
+E: √50 = √25 × √2 = 5√2.
+M: √ab = √a × √b.
+M: Add only like surds.
+M: Rationalise denominators.
+X: Simplify √18. >> 3√2
+X: Simplify 3√5 + 2√5. >> 5√5
+X: Rationalise 3/√3. >> √3
+Q: √8 simplified is | 2√2 | 4√2 | 2√4 | 8
+@W 5
+C: Laws of indices: aᵐ × aⁿ = aᵐ⁺ⁿ; aᵐ ÷ aⁿ = aᵐ⁻ⁿ; (aᵐ)ⁿ = aᵐⁿ; a⁰ = 1; a⁻ⁿ = 1/aⁿ; a^(1/n) = ⁿ√a; a^(m/n) = (ⁿ√a)ᵐ.
+E: 8^(2/3) = (∛8)² = 2² = 4; 4^(−1/2) = 1/√4 = 1/2.
+M: Negative index = reciprocal.
+M: Fractional index = root.
+M: a⁰ = 1.
+X: Evaluate 27^(1/3). >> 3
+X: Evaluate 16^(3/4). >> 8
+X: Evaluate 5⁻². >> 1/25
+Q: 9^(1/2) = | 3 | 4.5 | 81 | 1/3
+@W 6
+C: A logarithm is an index: if bˣ = N then log_b N = x. log₁₀ 100 = 2. Laws: log(xy) = log x + log y; log(x/y) = log x − log y; log xⁿ = n log x; log_b b = 1; log 1 = 0.
+E: log₂ 8 = 3 because 2³ = 8.
+M: log_b N = x means bˣ = N.
+M: log(xy) = log x + log y.
+M: log xⁿ = n log x.
+X: Evaluate log₁₀ 1000. >> 3
+X: Evaluate log₃ 81. >> 4
+X: Simplify log 2 + log 5. >> log 10 = 1
+Q: log₅ 25 = | 2 | 5 | 25 | 1/2
+@W 7
+C: Expanding two brackets: multiply each term in the first bracket by each term in the second (FOIL: First, Outer, Inner, Last). Special products: (a + b)² = a² + 2ab + b²; (a − b)² = a² − 2ab + b²; (a + b)(a − b) = a² − b².
+E: (x + 3)(x + 5) = x² + 5x + 3x + 15 = x² + 8x + 15.
+M: FOIL every term.
+M: (a + b)² = a² + 2ab + b².
+M: (a + b)(a − b) = a² − b².
+X: Expand (x + 2)(x − 7). >> x² − 5x − 14
+X: Expand (2x + 1)². >> 4x² + 4x + 1
+X: Expand (y − 4)(y + 4). >> y² − 16
+Q: (x + 4)² = | x² + 8x + 16 | x² + 16 | x² + 4x + 16 | 2x + 8
+@W 8
+C: Factorising quadratics x² + bx + c: find two numbers that multiply to c and add to b. For ax² + bx + c, use the ac method. Difference of two squares: a² − b² = (a + b)(a − b).
+E: x² + 7x + 12 = (x + 3)(x + 4); x² − 25 = (x + 5)(x − 5).
+M: Multiply to c, add to b.
+M: a² − b² = (a + b)(a − b).
+M: Check by expanding.
+X: Factorise x² + 5x + 6. >> (x + 2)(x + 3)
+X: Factorise x² − x − 12. >> (x − 4)(x + 3)
+X: Factorise 9y² − 4. >> (3y + 2)(3y − 2)
+Q: x² − 49 factorises as | (x + 7)(x − 7) | (x − 7)² | (x + 49)(x − 1) | x(x − 49)
+@W 9
+C: Algebraic fractions: simplify by factorising and cancelling common factors; add or subtract using the LCD; multiply straight across; divide by multiplying by the reciprocal.
+E: (x² − 9)/(x + 3) = (x + 3)(x − 3)/(x + 3) = x − 3.
+M: Factorise before cancelling.
+M: LCD for adding.
+M: Divide: multiply by reciprocal.
+X: Simplify (x² + 2x)/x. >> x + 2
+X: Simplify 1/x + 1/(2x). >> 3/(2x)
+X: Simplify (a/b) ÷ (a²/b²). >> b/a
+Q: (x² − 4)/(x − 2) simplifies to | x + 2 | x − 2 | x² | 2
+@W 10
+C: Simultaneous linear equations are solved by elimination (add or subtract to remove a variable) or substitution (express one variable in terms of the other). Check in both equations.
+E: x + y = 10, x − y = 4 → adding: 2x = 14, x = 7, y = 3.
+M: Elimination: match coefficients.
+M: Substitution: replace one variable.
+M: Check in both equations.
+X: Solve x + y = 8, x − y = 2. >> x = 5, y = 3
+X: Solve 2x + y = 11, x = y + 1. >> x = 4, y = 3
+X: Solve 3x + 2y = 16, x + 2y = 8. >> x = 4, y = 2
+Q: If x + y = 5 and x = 3, then y = | 2 | 8 | 3 | 5
+@W 11
+C: Variation: direct y ∝ x → y = kx; inverse y ∝ 1/x → y = k/x; joint and partial variation combine these. Find k using given values, then use the formula.
+E: y varies directly as x; y = 12 when x = 3 → k = 4, y = 4x; when x = 5, y = 20.
+M: Direct: y = kx.
+M: Inverse: y = k/x.
+M: Find k first.
+X: y ∝ x, y = 10 when x = 2. Find y when x = 7. >> 35
+X: y ∝ 1/x, y = 6 when x = 4. Find y when x = 8. >> 3
+X: y ∝ x², y = 18 when x = 3. Find k. >> 2
+Q: In inverse variation, as x doubles y | halves | doubles | stays the same | squares
+@W 13
+C: The Cartesian plane has an x-axis (horizontal) and y-axis (vertical) meeting at the origin (0, 0). Points are (x, y). There are four quadrants. Distance between points: √[(x₂ − x₁)² + (y₂ − y₁)²]. Midpoint: ((x₁ + x₂)/2, (y₁ + y₂)/2).
+E: Midpoint of (2, 3) and (6, 7) is (4, 5).
+M: (x, y): x first.
+M: Midpoint = average of coordinates.
+M: Distance uses Pythagoras.
+X: Find the midpoint of (−2, 4) and (6, 0). >> (2, 2)
+X: Find the distance between (0, 0) and (3, 4). >> 5 units
+X: In which quadrant is (−3, −5)? >> Third quadrant
+Q: The point (0, 0) is the | origin | midpoint | gradient | intercept
+@W 14
+C: Gradient (slope) m = rise ÷ run = (y₂ − y₁)/(x₂ − x₁). Positive gradient slopes up; negative slopes down; zero is horizontal; vertical lines have undefined gradient. Parallel lines have equal gradients.
+E: Through (1, 2) and (3, 8): m = (8 − 2)/(3 − 1) = 3.
+M: m = Δy/Δx.
+M: Parallel lines: equal m.
+M: Horizontal: m = 0.
+X: Find the gradient through (2, 5) and (4, 9). >> 2
+X: Find the gradient through (0, 3) and (3, 0). >> −1
+X: What is the gradient of y = 4? >> 0
+Q: A line falling from left to right has a | negative gradient | positive gradient | zero gradient | undefined gradient
+@W 15
+C: The equation of a straight line: y = mx + c, where m is the gradient and c the y-intercept. Given a point and gradient: y − y₁ = m(x − x₁).
+E: Gradient 2 through (1, 5): y − 5 = 2(x − 1) → y = 2x + 3.
+M: y = mx + c.
+M: c = y-intercept.
+M: y − y₁ = m(x − x₁).
+X: Give m and c for y = −3x + 7. >> m = −3, c = 7
+X: Find the line with m = 4 through (0, −2). >> y = 4x − 2
+X: Find the line through (2, 3) and (4, 7). >> y = 2x − 1
+Q: The y-intercept of y = 5x − 8 is | −8 | 5 | 8 | −5
+@W 16
+C: To draw a linear graph: make a table of values (at least three points), choose a scale, plot points, join with a straight ruled line and label it.
+E: y = 2x + 1: x = −1, 0, 2 → y = −1, 1, 5.
+M: Table of values first.
+M: Plot at least 3 points.
+M: Ruled straight line.
+X: Complete for y = 3x − 2 at x = 0, 1, 2. >> −2, 1, 4
+X: Why plot three points? >> The third checks for errors
+X: Where does y = x + 4 cross the y-axis? >> (0, 4)
+Q: A linear graph is a | straight line | curve | circle | parabola
+@W 17
+C: Graphical solution: the solution of simultaneous equations is the point of intersection of their lines. Solve f(x) = 0 by reading where the graph crosses the x-axis.
+E: y = x + 1 and y = 5 − x meet at (2, 3), so x = 2, y = 3.
+M: Intersection = solution.
+M: Read coordinates carefully.
+M: Use a suitable scale.
+X: Lines y = 2x and y = 6 − x meet where? >> (2, 4)
+X: Where does y = 2x − 6 cross the x-axis? >> x = 3
+X: Why might graphical answers be approximate? >> Reading scale accuracy
+Q: The solution of two simultaneous equations on a graph is where the lines | intersect | are parallel | touch the y-axis | stop
+@W 18
+C: Travel (distance–time) graphs: gradient = speed; horizontal = stop. On speed–time graphs, gradient = acceleration and area = distance. Read journeys from the graph.
+E: A taxi travels 60 km in 1 hour, rests 30 minutes, then returns in 1.5 hours.
+M: d–t gradient = speed.
+M: Flat line = stopped.
+M: v–t area = distance.
+X: A line rises 90 km in 1.5 h. Find speed. >> 60 km/h
+X: What does a horizontal section mean on a d–t graph? >> At rest
+X: Area under v–t graph: 10 m/s for 20 s? >> 200 m
+Q: On a distance–time graph, speed is the | gradient | area | intercept | length
+@W 19
+C: Congruent figures are identical in shape and size. Triangles are congruent by SSS, SAS, ASA (or AAS) and RHS (right angle, hypotenuse, side). Corresponding sides and angles are equal.
+E: Two triangles with sides 3, 4, 5 cm are congruent (SSS).
+M: Congruent = same shape and size.
+M: Tests: SSS, SAS, ASA, RHS.
+M: Corresponding parts equal.
+X: Name the four congruence tests. >> SSS, SAS, ASA, RHS
+X: Is AAA a congruence test? >> No (only similarity)
+X: What does RHS stand for? >> Right angle, Hypotenuse, Side
+Q: Two triangles with two sides and the included angle equal are congruent by | SAS | SSS | ASA | RHS
+@W 20
+C: Similar figures have the same shape but different sizes: corresponding angles are equal and sides are in the same ratio (scale factor k). Areas scale by k²; volumes by k³.
+E: Triangles with sides 3, 4, 5 and 6, 8, 10 are similar with scale factor 2; area ratio 1 : 4.
+M: Same shape, proportional sides.
+M: Area factor k².
+M: Volume factor k³.
+X: Scale factor 3; small side 4 cm. Large side? >> 12 cm
+X: Scale factor 2; small area 5 cm². Large area? >> 20 cm²
+X: Volume ratio for scale factor 3? >> 1 : 27
+Q: If lengths double, areas | multiply by 4 | double | triple | stay the same
+@W 21
+C: Pythagoras' theorem: in a right-angled triangle, the square on the hypotenuse equals the sum of the squares on the other two sides: c² = a² + b². Pythagorean triples: 3-4-5, 5-12-13, 8-15-17.
+E: A ladder 5 m long, foot 3 m from a wall, reaches 4 m high.
+M: c² = a² + b².
+M: Hypotenuse is opposite the right angle.
+M: Triples: 3-4-5, 5-12-13.
+X: Sides 6 and 8. Find the hypotenuse. >> 10
+X: Hypotenuse 13, one side 5. Find the other side. >> 12
+X: Is a triangle with 7, 24, 25 right-angled? >> Yes (49 + 576 = 625)
+Q: The longest side of a right triangle is the | hypotenuse | adjacent | opposite | base
+@W 22
+C: Trigonometric ratios in a right-angled triangle: sin θ = opposite/hypotenuse; cos θ = adjacent/hypotenuse; tan θ = opposite/adjacent (SOH CAH TOA). Use them to find sides and angles (inverse functions sin⁻¹ etc.).
+E: Hypotenuse 10, angle 30°: opposite = 10 sin 30° = 5.
+M: SOH CAH TOA.
+M: Use sin⁻¹ to find angles.
+M: Label sides from the angle.
+X: Opposite 3, hypotenuse 6. Find θ. >> 30°
+X: Adjacent 8, angle 45°. Find opposite. >> 8
+X: Give tan θ in words. >> Opposite ÷ adjacent
+Q: cos θ = | adjacent/hypotenuse | opposite/hypotenuse | opposite/adjacent | hypotenuse/adjacent
+@W 23
+C: Angle of elevation: looking up from the horizontal. Angle of depression: looking down from the horizontal. They are equal (alternate angles). Draw a diagram and use trigonometry.
+E: From 50 m away, the top of a tower is at elevation 30°: height = 50 tan 30° ≈ 28.9 m.
+M: Elevation: looking up.
+M: Depression: looking down.
+M: Always draw a diagram.
+X: A tree's top is at elevation 45° from 20 m away. Height? >> 20 m
+X: From a 30 m cliff, a boat is at depression 30°. Distance from base? >> About 52 m (30/tan 30°)
+X: Why are elevation and depression angles equal? >> They are alternate angles
+Q: Looking down from a cliff gives an angle of | depression | elevation | reflex | right angle
+@W 25
+C: Grouped data organise many values into class intervals (e.g. 10–19, 20–29) with frequencies. Class boundaries, class width and midpoints are used. The modal class has the highest frequency.
+E: Marks 40–49: frequency 8 — the modal class if 8 is the highest frequency.
+M: Class intervals group data.
+M: Midpoint = (lower + upper)/2.
+M: Modal class: highest frequency.
+X: Find the midpoint of 20–29. >> 24.5
+X: Find the class width of 10–19. >> 10
+X: What is the modal class? >> The class with the highest frequency
+Q: The midpoint of the class 30–39 is | 34.5 | 35 | 30 | 39
+@W 26
+C: A histogram represents grouped continuous data with bars touching. For equal widths, height = frequency; for unequal widths, height = frequency density = frequency ÷ class width; area represents frequency.
+E: Class 0–10 frequency 20, class 10–30 frequency 20: densities 2 and 1.
+M: Bars touch.
+M: Frequency density = f ÷ width.
+M: Area ∝ frequency.
+X: Frequency 30, class width 5. Frequency density? >> 6
+X: How do histograms differ from bar charts? >> Bars touch; continuous data
+X: What does area represent in a histogram? >> Frequency
+Q: In a histogram, bars | touch each other | have gaps | are circles | are lines
+@W 27
+C: Estimated mean of grouped data: mean = Σfx ÷ Σf, where x is the class midpoint. It is an estimate because exact values are unknown.
+E: Classes 0–10 (f 2), 10–20 (f 3): Σfx = 2×5 + 3×15 = 55; mean = 55/5 = 11.
+M: Use midpoints for x.
+M: Mean = Σfx ÷ Σf.
+M: It is an estimate.
+X: Midpoints 5, 15, 25 with f 1, 2, 1. Estimate the mean. >> 15
+X: Why is the grouped mean an estimate? >> Midpoints are used, not actual values
+X: Σfx = 480, Σf = 40. Find the mean. >> 12
+Q: The grouped mean formula is | Σfx ÷ Σf | Σf ÷ Σx | Σx ÷ n | f × x
+@W 28
+C: Probability measures likelihood from 0 (impossible) to 1 (certain). P(event) = number of favourable outcomes ÷ total equally likely outcomes. P(not A) = 1 − P(A).
+E: P(rolling a 4 on a die) = 1/6; P(not 4) = 5/6.
+M: 0 ≤ P ≤ 1.
+M: P = favourable ÷ total.
+M: P(not A) = 1 − P(A).
+X: A bag has 3 red and 7 blue balls. P(red)? >> 3/10
+X: P(rain) = 0.35. P(no rain)? >> 0.65
+X: P(an even number on a die)? >> 1/2
+Q: An impossible event has probability | 0 | 1 | 0.5 | −1
+@W 29
+C: Relative frequency (experimental probability) = number of times an event happens ÷ number of trials. As trials increase, relative frequency approaches the theoretical probability.
+E: A coin lands heads 52 times in 100 tosses: relative frequency 0.52.
+M: RF = frequency ÷ trials.
+M: More trials → closer to theory.
+M: Used when theory is unknown.
+X: A drawing pin lands point-up 30 times in 50. RF? >> 0.6
+X: Expected heads in 200 coin tosses? >> 100
+X: Why do more trials help? >> Results get closer to the true probability
+Q: Experimental probability is also called | relative frequency | sample space | certainty | outcome
+@W 30
+C: Combined events: list outcomes in a sample space (table or tree diagram). For independent events, P(A and B) = P(A) × P(B). For mutually exclusive events, P(A or B) = P(A) + P(B).
+E: Two coins: HH, HT, TH, TT — P(two heads) = 1/4.
+M: Sample space lists all outcomes.
+M: Independent: multiply.
+M: Mutually exclusive: add.
+X: Two dice are thrown. How many outcomes? >> 36
+X: P(head and a 6) with a coin and a die? >> 1/12
+X: P(total of 12 with two dice)? >> 1/36
+Q: For independent events P(A and B) = | P(A) × P(B) | P(A) + P(B) | P(A) − P(B) | 1
+@W 31
+C: Number and algebra review: sets and Venn diagrams, surds, indices, logarithms, expansion, factorisation, algebraic fractions, simultaneous equations and variation.
+E: Solve 2x + 3y = 12, x − y = 1 → x = 3, y = 2.
+M: Factorise fully.
+M: Use index and log laws.
+M: Check solutions.
+X: Simplify √75. >> 5√3
+X: Factorise x² − 3x − 10. >> (x − 5)(x + 2)
+X: Evaluate log₂ 32. >> 5
+Q: 4⁰ + 4⁻¹ = | 1.25 | 4 | 0 | 0.25
+@W 32
+C: Graphs review: coordinates, gradient, equation of a line, linear graphs, graphical solutions and travel graphs.
+E: The line through (0, 1) and (2, 5) is y = 2x + 1.
+M: m = Δy/Δx.
+M: y = mx + c.
+M: Intersection = solution.
+X: Gradient through (1, 1) and (3, 7)? >> 3
+X: Line parallel to y = 3x + 1 through (0, 4)? >> y = 3x + 4
+X: Midpoint of (2, 8) and (4, 2)? >> (3, 5)
+Q: Parallel lines have | equal gradients | equal intercepts | opposite gradients | no gradient
+@W 33
+C: Geometry review: congruence, similarity, Pythagoras, trigonometric ratios, elevation and depression.
+E: A 10 m ladder makes 60° with the ground: height reached = 10 sin 60° ≈ 8.66 m.
+M: Pythagoras for right triangles.
+M: SOH CAH TOA.
+M: Area factor k², volume factor k³.
+X: Sides 9 and 12. Hypotenuse? >> 15
+X: sin 30° = ? >> 0.5
+X: Similar shapes scale factor 4. Area ratio? >> 1 : 16
+Q: tan 45° = | 1 | 0 | 0.5 | √3
+@W 34
+C: Statistics review: grouped data, histograms, estimated mean, probability, relative frequency and combined events.
+E: P(two heads when tossing two coins) = 1/4.
+M: Use midpoints for means.
+M: Frequency density for histograms.
+M: Multiply for independent events.
+X: P(picking a vowel from the letters of MATHS)? >> 1/5
+X: Frequency 12, width 4. Frequency density? >> 3
+X: Midpoint of 50–59? >> 54.5
+Q: P(certain event) = | 1 | 0 | 0.5 | 100
+@W 35
+C: Year review: sets, surds, indices, logs, algebra (expansion, factorisation, fractions, simultaneous equations, variation), coordinate geometry, congruence and similarity, Pythagoras, trigonometry, statistics and probability.
+E: Self-check: write all formulas from this year on one page.
+M: Revise formulas.
+M: Practise mixed questions.
+M: Show full working.
+X: Expand (x − 3)². >> x² − 6x + 9
+X: Find θ if tan θ = 1. >> 45°
+X: n(A) = 7, n(B) = 5, n(A∩B) = 2. n(A∪B)? >> 10
+Q: log 1 = | 0 | 1 | 10 | undefined

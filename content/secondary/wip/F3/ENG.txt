@@ -1,0 +1,331 @@
+# Form 3 English Language
+@W 1
+C: English tenses combine time (past, present, future) and aspect (simple, continuous, perfect, perfect continuous). Keep tenses consistent in a passage unless the time changes. Present perfect continuous: has/have been + -ing (I have been studying for two hours).
+E: Inconsistent: "He came in and sits down." Correct: "He came in and sat down."
+M: Tense = time + aspect.
+M: Keep tenses consistent.
+M: Perfect continuous: has been + -ing.
+X: Correct: "She opened the door and walks in." >> She opened the door and walked in
+X: Complete: By 2025 they ___ (live) here for ten years. >> will have lived
+X: Name the tense: "I had been waiting." >> Past perfect continuous
+Q: "They ___ for an hour when the bus came." | had been waiting | have waited | waits | are waiting
+@W 2
+C: Conditional sentences: Zero (facts): If + present, present. First (real future): If + present, will + verb. Second (unreal present): If + past, would + verb. Third (unreal past): If + past perfect, would have + past participle.
+E: If you heat ice, it melts. If it rains, we will stay. If I were rich, I would build a school. If she had studied, she would have passed.
+M: First: if + present → will.
+M: Second: if + past → would.
+M: Third: if + had → would have.
+X: Complete: If I ___ (be) you, I would apologise. >> were
+X: Complete: If he had run, he ___ (catch) the bus. >> would have caught
+X: Which conditional is "If you water plants, they grow"? >> Zero conditional
+Q: "If I ___ the answer, I would tell you." | knew | know | had known | will know
+@W 3
+C: Reported (indirect) speech reports what someone said without quotation marks. Tenses usually move back (backshift): present → past, past → past perfect, will → would. Pronouns and time words change (today → that day, tomorrow → the next day, here → there).
+E: Direct: "I am tired," she said. Reported: She said that she was tired.
+M: Backshift the tense.
+M: Change pronouns and time words.
+M: Questions: asked if/whether, no question mark.
+X: Report: "I will come tomorrow," he said. >> He said that he would come the next day
+X: Report: "Are you ready?" she asked me. >> She asked me if I was ready
+X: Report: "Close the door," the teacher told us. >> The teacher told us to close the door
+Q: "I like rice," Ali said → Ali said that he | liked rice | likes rice | will like rice | is liking rice
+@W 4
+C: Relative clauses give information about a noun using who (people), which (things), that, whose (possession), where (place), when (time). Defining clauses are essential (no commas); non-defining clauses add extra information (with commas; never "that").
+E: The boy who won is my cousin. (defining) My father, who is a doctor, works in Kumba. (non-defining)
+M: Who for people; which for things.
+M: Non-defining: commas, no "that".
+M: Whose shows possession.
+X: Join: That is the girl. Her bag was stolen. >> That is the girl whose bag was stolen
+X: Add commas: Douala which is a port city is very busy. >> Douala, which is a port city, is very busy.
+X: Choose: the town ___ I was born (where/which) >> where
+Q: "The book ___ you lent me is good." | that | who | whose | where
+@W 5
+C: Gerunds are -ing words used as nouns (Swimming is fun). Some verbs take a gerund (enjoy, avoid, finish, mind, suggest); some take an infinitive (want, decide, hope, plan, refuse); some take both with a change in meaning (stop, remember, forget).
+E: I stopped smoking (quit). I stopped to smoke (paused in order to smoke).
+M: Enjoy/avoid/finish + -ing.
+M: Want/decide/hope + to + verb.
+M: Stop/remember change meaning.
+X: Complete: She enjoys ___ (read). >> reading
+X: Complete: They decided ___ (leave) early. >> to leave
+X: Explain: "I remembered to lock the door." >> I did not forget to lock it
+Q: "He avoided ___ the question." | answering | to answer | answer | answered
+@W 6
+C: Concord (subject-verb agreement) problems: collective nouns (the team is/are), "neither…nor" and "either…or" (verb agrees with the nearer subject), "each/every/everyone" (singular), "one of the + plural" (singular verb), nouns like news, mathematics (singular), scissors, trousers (plural).
+E: Neither the teacher nor the students were late. Each of the boys has a book.
+M: Each/everyone → singular.
+M: Neither…nor → nearer subject.
+M: News is singular.
+X: Choose: One of the girls (is/are) absent. >> is
+X: Choose: The news (is/are) good. >> is
+X: Choose: Either John or his friends (has/have) the key. >> have
+Q: "Everybody ___ present." | is | are | were | have
+@W 7
+C: Every text has a purpose (to inform, persuade, entertain, instruct, describe) and an audience (who will read it). Purpose and audience decide the tone, register, vocabulary and format.
+E: An advert persuades young people with informal language; a lab report informs teachers with formal language.
+M: Identify purpose: inform, persuade, entertain.
+M: Know your audience.
+M: Purpose shapes style.
+X: What is the purpose of an advertisement? >> To persuade
+X: Who is the audience of a children's story? >> Children
+X: How does audience affect writing? >> It decides tone, vocabulary and register
+Q: A recipe's main purpose is to | instruct | entertain | persuade | describe a person
+@W 8
+C: The writer's attitude is their feeling about the subject (approving, critical, sarcastic, sympathetic, neutral). Identify it from word choice, tone, emphasis and what is included or left out. Bias shows a one-sided attitude.
+E: "The so-called reforms have only enriched a few" shows a critical, sarcastic attitude.
+M: Attitude shown by word choice.
+M: Look for loaded words.
+M: Identify bias.
+X: What attitude does "the brilliant, generous mayor" show? >> Approving/admiring
+X: Give two words that show sarcasm. >> "so-called", "of course"
+X: How can you detect bias? >> One-sided argument, loaded words
+Q: "So-called experts" shows the writer is | sceptical | admiring | neutral | joyful
+@W 9
+C: Vocabulary questions ask for meanings of words "as used in the passage." Use context clues: surrounding words, examples, contrasts, synonyms. Replace the word with your answer to check it fits grammatically.
+E: "The famished boy devoured the food in seconds" — famished means very hungry.
+M: Use context clues.
+M: Match the word class.
+M: Test your answer in the sentence.
+X: Meaning of "reluctant" in "He was reluctant to leave his friends"? >> Unwilling
+X: Why must the replacement fit grammatically? >> It must be the same word class and tense
+X: Give one type of context clue. >> Contrast / example / synonym
+Q: "The arid land produced no crops." Arid means | very dry | fertile | wet | cold
+@W 10
+C: Summary in prose: identify relevant points, express them in your own words, combine related points, write continuous sentences in one paragraph, and keep within the word limit. Avoid examples, repetition and personal comments.
+E: Question: "In not more than 60 words, summarise the causes of road accidents." Answer lists speeding, drunk driving, bad roads and poor maintenance in fluent prose.
+M: Only relevant points.
+M: Own words, continuous prose.
+M: Respect the word limit.
+X: What should a summary not include? >> Examples, repetition and personal opinions
+X: What is paraphrasing? >> Expressing ideas in your own words
+X: Why count words? >> To stay within the limit
+Q: A good summary is written in | continuous prose | a poem | dialogue | headlines
+@W 11
+C: Note-making: give a title, use headings and subheadings, numbered points, abbreviations and key words only. Notes are brief and organised, useful for revision.
+E: Title: Causes of Deforestation. 1. Farming 2. Logging 3. Firewood 4. Urbanisation.
+M: Title and headings.
+M: Key words only.
+M: Number the points.
+X: Give two features of good notes. >> Headings and brief points
+X: Give two common abbreviations. >> e.g., govt
+X: Why make notes? >> For easy revision
+Q: Notes should use | key words | full paragraphs | dialogue | rhyme
+@W 13
+C: An argumentative essay takes a position on an issue and supports it with reasons and evidence. Structure: introduction (thesis), body paragraphs (one argument each), a counter-argument with rebuttal, conclusion restating the position.
+E: Topic: "Should mobile phones be allowed in schools?" Position: Yes, with rules.
+M: Clear thesis.
+M: Arguments with evidence.
+M: Address the counter-argument.
+X: What is a counter-argument? >> An opposing view
+X: What goes in the conclusion? >> Restate position and summarise
+X: Give two connectors for arguments. >> Firstly, moreover
+Q: Answering the other side's view is | rebuttal | narration | description | summary
+@W 14
+C: Expository essays explain or inform (how something works, causes and effects, processes). Use clear, logical order, factual information, sequence words (first, next, finally) and an objective tone.
+E: "How to prepare garri": steps from peeling cassava to frying, in order.
+M: Explain or inform.
+M: Logical sequence.
+M: Objective tone.
+X: Give the purpose of expository writing. >> To explain or inform
+X: Give three sequence words. >> First, next, finally
+X: Should exposition include personal feelings? >> No, it should be objective
+Q: Explaining how to make soap is | expository writing | narrative | poetry | drama
+@W 15
+C: Speech writing: address the audience (Mr Chairman, Principal, teachers…), introduce yourself and topic, present points clearly, use rhetorical devices (questions, repetition, direct address), and close with a call to action and thanks.
+E: A speech on Youth Day: "Fellow students, the future of Cameroon is in our hands…"
+M: Salutation to the audience.
+M: Clear points and rhetoric.
+M: End with thanks.
+X: How should a speech begin? >> With salutations to the audience
+X: Give one rhetorical device. >> Rhetorical question / repetition
+X: How should a speech end? >> Call to action and thanks
+Q: "Fellow students, ladies and gentlemen" is a | salutation | conclusion | headline | footnote
+@W 16
+C: Article writing for a magazine or newspaper: a catchy headline, the writer's name (byline), an engaging introduction, informative body paragraphs, and a memorable conclusion. Tone suits the readers.
+E: Headline: "Plastic Waste: A Silent Killer in Our Streets"
+M: Catchy headline.
+M: Engage the reader early.
+M: Suit the publication's readers.
+X: What is a headline? >> The title of an article
+X: What is a byline? >> The writer's name
+X: Give one way to hook readers. >> Start with a surprising fact or question
+Q: The title of a newspaper article is the | headline | byline | salutation | caption
+@W 17
+C: A letter of complaint is formal: state the problem clearly, give details (dates, places, effects), remain polite but firm, request specific action, end with "Yours faithfully" or "Yours sincerely".
+E: A letter to the mayor complaining about uncollected rubbish in a quarter.
+M: Formal and polite.
+M: Specific details.
+M: Request action.
+X: What should a complaint letter request? >> Specific action to solve the problem
+X: Give one feature of formal tone. >> Polite language without slang
+X: Close a letter addressed "Dear Sir". >> Yours faithfully
+Q: A complaint letter should be | polite and firm | rude | informal | humorous
+@W 18
+C: Linking paragraphs uses transitional words: addition (furthermore, moreover), contrast (however, nevertheless), cause/effect (therefore, consequently), example (for instance), conclusion (in conclusion). They make writing flow logically.
+E: "Furthermore, plastic blocks gutters. However, recycling can help."
+M: Addition: moreover.
+M: Contrast: however.
+M: Result: therefore.
+X: Give a contrast connector. >> However / nevertheless
+X: Give a result connector. >> Therefore / consequently
+X: Join: It rained. We played. (nevertheless) >> It rained; nevertheless, we played.
+Q: "Consequently" shows | result | contrast | addition | time
+@W 19
+C: Phonemic symbols (IPA) represent sounds: English has 44 phonemes (20 vowels, 24 consonants). Transcriptions are written between slashes: cat /kæt/, ship /ʃɪp/, think /θɪŋk/, measure /ˈmeʒə/.
+E: "Phone" is spelt with ph but transcribed /fəʊn/.
+M: 44 phonemes in English.
+M: Transcription between / /.
+M: Spelling ≠ sound.
+X: How many phonemes does English have? >> 44
+X: Transcribe "she". >> /ʃiː/
+X: Which symbol is the "th" in "think"? >> /θ/
+Q: The symbol /ʃ/ is the sound in | ship | chip | sip | zip
+@W 20
+C: Diphthongs are vowel sounds that glide from one vowel to another: /eɪ/ day, /aɪ/ my, /ɔɪ/ boy, /əʊ/ go, /aʊ/ now, /ɪə/ near, /eə/ hair, /ʊə/ pure.
+E: "Coat" /kəʊt/ contains a diphthong; "cot" /kɒt/ does not.
+M: Diphthong = gliding vowel.
+M: 8 diphthongs in English.
+M: Day, my, boy, go, now.
+X: Give the diphthong in "boy". >> /ɔɪ/
+X: How many diphthongs are there? >> Eight
+X: Does "cat" have a diphthong? >> No
+Q: The word with a diphthong is | rain | ran | run | ring
+@W 21
+C: Sentence stress: content words (nouns, main verbs, adjectives, adverbs) are usually stressed; function words (articles, prepositions) are weak. Contrastive stress changes meaning: "I didn't say HE stole it."
+E: "WHO took my BOOK?" — content words carry stress.
+M: Stress content words.
+M: Function words are weak.
+M: Stress changes emphasis.
+X: Which words are stressed: "She bought a new car"? >> bought, new, car
+X: What is contrastive stress? >> Stressing a word to show contrast
+X: Explain: "I gave HER the book." >> Her, not someone else
+Q: Words normally unstressed are | function words | nouns | main verbs | adjectives
+@W 22
+C: Intonation is the rise and fall of the voice. Falling tone: statements, commands, Wh-questions. Rising tone: yes/no questions, uncertainty, lists (until the last item), polite requests. Question tags: falling (expecting agreement), rising (real question).
+E: "Are you ready?" ↗ "Where are you going?" ↘
+M: Falling: statements, Wh-questions.
+M: Rising: yes/no questions.
+M: Tags vary with meaning.
+X: What tone for "Where do you live?" >> Falling
+X: What tone for "Is it raining?" >> Rising
+X: Rising tag in "It's cold, isn't it?" means? >> A real question
+Q: Yes/no questions usually have a | rising tone | falling tone | flat tone | no tone
+@W 23
+C: Debating: proposers support the motion; opposers argue against it. Each speaker greets the chair, states their stand, presents points with evidence, rebuts the other side and concludes. Respect time limits and the chair's rulings.
+E: Motion: "Science subjects are more important than arts subjects."
+M: Proposition vs opposition.
+M: Evidence and rebuttal.
+M: Respect the chair.
+X: Who supports the motion? >> The proposers
+X: What is a point of order? >> Raising a rule breach in a debate
+X: Give one quality of a good debater. >> Confidence / logical arguments
+Q: The person controlling a debate is the | chair | proposer | timekeeper only | audience
+@W 25
+C: A lexical set is a group of words related to a topic: e.g. health (diagnosis, symptom, prescription, ward, surgeon), law (court, judge, verdict, defendant), agriculture (harvest, fertiliser, crop, irrigation). Learn vocabulary in sets.
+E: Words for a court case: judge, lawyer, witness, verdict, sentence.
+M: Words grouped by topic.
+M: Learn vocabulary in sets.
+M: Use in compositions.
+X: Give four words in the lexical set of the hospital. >> Doctor, nurse, patient, ward
+X: Give four words related to elections. >> Ballot, candidate, vote, campaign
+X: Odd one out: harvest, crop, verdict, fertiliser. >> Verdict
+Q: "Verdict" belongs to the lexical set of | law | farming | sports | cooking
+@W 26
+C: Collocations are words that naturally go together: make a mistake, do homework, take a decision (make a decision), heavy rain, strong tea, commit a crime, pay attention.
+E: We say "heavy rain", not "strong rain"; "do your homework", not "make your homework".
+M: Make a mistake / a decision.
+M: Do homework / a favour.
+M: Heavy rain, strong tea.
+X: Complete: ___ a mistake (make/do). >> make
+X: Complete: ___ attention (pay/give). >> pay
+X: Correct: "He did a big mistake." >> He made a big mistake
+Q: We say "___ a crime" | commit | make | do | take
+@W 27
+C: Figures of speech: metaphor, simile, personification, hyperbole, irony, euphemism (polite expression for something unpleasant: "passed away" for died), oxymoron (contradictory words: "deafening silence"), paradox, litotes (understatement: "not bad").
+E: "He is no longer with us" is a euphemism for death.
+M: Euphemism softens.
+M: Oxymoron: contradictory pair.
+M: Litotes: understatement.
+X: Identify: "bitter sweet". >> Oxymoron
+X: Give a euphemism for "old". >> Elderly / senior citizen
+X: Identify: "She is not a bad singer." >> Litotes
+Q: "Passed away" is a | euphemism | hyperbole | metaphor | simile
+@W 28
+C: Commonly confused words: affect (verb)/effect (noun), principal (head)/principle (rule), advice (noun)/advise (verb), lose/loose, stationary (still)/stationery (paper), practice (noun)/practise (verb, British).
+E: The principal explained the principle. The noise affected me; its effect was bad.
+M: Affect = verb; effect = noun.
+M: Advice (n) / advise (v).
+M: Stationery = writing materials.
+X: Choose: The (principal/principle) addressed us. >> principal
+X: Choose: Please (advice/advise) me. >> advise
+X: Choose: The car is (stationary/stationery). >> stationary
+Q: "Smoking ___ health" | affects | effects | affect | effect of
+@W 29
+C: Punctuation for effect: colon (introduces a list or explanation), semicolon (joins related main clauses), dash (adds emphasis or interruption), ellipsis (…) for suspense or omission, exclamation mark for strong feeling.
+E: "He had one goal: to pass." "The door opened slowly… nobody was there."
+M: Colon introduces.
+M: Semicolon joins clauses.
+M: Dash and ellipsis add effect.
+X: Punctuate: Bring three things a pen a ruler and a book >> Bring three things: a pen, a ruler and a book.
+X: Join with a semicolon: It was late. We went home. >> It was late; we went home.
+X: What does an ellipsis create? >> Suspense or omission
+Q: A list is often introduced by a | colon | semicolon | comma only | full stop
+@W 30
+C: Sentence variety makes writing interesting: mix short and long sentences, vary openings (adverbs, participles, prepositional phrases), use questions and exclamations, and combine simple, compound and complex structures.
+E: "Silently, the hunter crept forward. One step. Then another. Suddenly, the bush exploded."
+M: Mix sentence lengths.
+M: Vary sentence openings.
+M: Use different structures.
+X: Rewrite starting with an adverb: She walked quickly home. >> Quickly, she walked home
+X: Why use short sentences? >> For emphasis and suspense
+X: Combine: He was tired. He kept working. >> Although he was tired, he kept working
+Q: Starting a sentence with "Exhausted," uses a | participle opening | question | conjunction | article
+@W 31
+C: Grammar review: tenses, conditionals, reported speech, relative clauses, gerunds and infinitives, concord, collocations and commonly confused words.
+E: Correct: "If I would have known, I would have come." → "If I had known, I would have come."
+M: Check conditionals.
+M: Check concord.
+M: Check confused words.
+X: Correct: "Neither of them are ready." >> Neither of them is ready
+X: Report: "Where is the bank?" he asked. >> He asked where the bank was
+X: Complete: I look forward to ___ (meet) you. >> meeting
+Q: "If she ___ earlier, she would have caught the bus." | had left | left | leaves | would leave
+@W 32
+C: Comprehension review: identify purpose, audience, main ideas, writer's attitude, figurative language and vocabulary in context; answer in full sentences in your own words.
+E: Question: "What does the writer's use of 'so-called' suggest about his attitude?"
+M: Read the whole passage first.
+M: Use evidence.
+M: Own words.
+X: How do you identify writer's attitude? >> From word choice and tone
+X: What is a euphemism? >> A mild expression for something unpleasant
+X: Why answer in your own words? >> To show understanding
+Q: Words like "disgraceful" show | the writer's attitude | the setting | the plot | punctuation
+@W 33
+C: Composition review: argumentative, expository, speeches, articles, complaint letters — plan, organise paragraphs, use transitions and appropriate register, and check work.
+E: A speech must address the audience; an article needs a headline; a letter needs addresses.
+M: Know each format.
+M: Plan and organise.
+M: Proofread.
+X: What format feature does an article need? >> A headline
+X: What does a complaint letter request? >> Action to solve the problem
+X: What must an argumentative essay contain? >> A clear position with arguments
+Q: "Yours faithfully" ends a | formal letter | speech | article | story
+@W 34
+C: Summary review: timed practice with word limits, identifying relevant points and writing fluent prose.
+E: 15-minute practice: summarise the advantages of the internet in 50 words.
+M: Underline relevant points.
+M: Draft, then count words.
+M: Rewrite concisely.
+X: What should you do after drafting a summary? >> Count words and edit
+X: Give a way to shorten a summary. >> Replace lists with a general word
+X: Should you add your opinion? >> No
+Q: Replacing "mangoes, oranges and pawpaw" with "fruits" is | generalising | expanding | quoting | narrating
+@W 35
+C: Year review: grammar (conditionals, reported speech, relatives, concord), reading (purpose, attitude, vocabulary), writing (argument, exposition, speeches, articles, letters), summary and note-making, oral skills (phonemes, diphthongs, stress, intonation).
+E: Self-check: list your three weakest areas and practise one each week.
+M: Revise rules with examples.
+M: Practise timed writing.
+M: Read widely.
+X: Give the third conditional structure. >> If + past perfect, would have + past participle
+X: Give the diphthong in "go". >> /əʊ/
+X: Give a collocation with "pay". >> Pay attention
+Q: "Deafening silence" is an | oxymoron | euphemism | simile | hyperbole
