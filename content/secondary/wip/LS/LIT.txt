@@ -1,0 +1,331 @@
+# Lower Sixth Literature in English
+@W 1
+C: A Level Literature in English studies prose (novels), drama (plays, including Shakespeare) and poetry. Students read set texts closely, write analytical essays and answer unseen (context) passages. Examiners reward a clear argument, close reference to the text, accurate terminology and personal response supported by evidence.
+E: An answer that says "Okonkwo is tragic because his fear of weakness drives him to kill Ikemefuna" is stronger than one that only retells the story.
+M: Three genres: prose, drama, poetry.
+M: Argue, do not retell the story.
+M: Support every point with textual evidence.
+X: Name the three genres studied. >> Prose, drama and poetry
+X: What do examiners reward most? >> A clear argument supported by evidence
+X: What is wrong with retelling the plot? >> It shows no analysis
+Q: A good literature essay mainly | argues with evidence | retells the plot | lists characters | copies notes
+@W 2
+C: Literary theory gives lenses for reading texts. Formalism looks at the text itself (form, language, structure). Marxist criticism studies class and power. Feminist criticism studies how women are represented. Postcolonial criticism studies colonialism, identity and resistance, very useful for African literature. Reader-response criticism focuses on how readers make meaning.
+E: A postcolonial reading of Things Fall Apart looks at how Achebe answers European images of Africa.
+M: Formalism: focus on form and language.
+M: Feminist: representation of women.
+M: Postcolonial: colonialism and identity.
+X: Which theory studies class conflict? >> Marxist criticism
+X: Which theory suits a novel about colonial rule? >> Postcolonial criticism
+X: What does reader-response focus on? >> The reader's role in making meaning
+Q: A reading focused on how women are portrayed is | feminist | Marxist | formalist | structuralist
+@W 3
+C: Close reading means analysing a short passage word by word: diction (word choice), imagery (similes, metaphors, personification), sound (alliteration, assonance), sentence structure, tone and point of view. Always link the technique to its effect on meaning and on the reader. Use the PEA method: Point, Evidence (quotation), Analysis.
+E: "The harmattan bit their skin" personifies the wind, making it feel cruel and alive.
+M: Look at diction, imagery, sound, structure, tone.
+M: Always explain the effect of a technique.
+M: PEA: Point, Evidence, Analysis.
+X: What does PEA stand for? >> Point, Evidence, Analysis
+X: "The wind howled" uses which device? >> Personification
+X: What is diction? >> The writer's choice of words
+Q: Comparing two things using like or as is a | simile | metaphor | pun | hyperbole
+@W 4
+C: Context is the background that shapes a text: the writer's life, the historical period, social and political events, and literary movements. Context helps interpretation but should support, not replace, analysis of the text. Different readers in different times may interpret the same text differently.
+E: Knowing that Ngugi wrote during and after the Mau Mau struggle deepens a reading of Weep Not, Child.
+M: Context = author, period, society, movement.
+M: Use context to support analysis.
+M: Interpretations can change over time.
+X: Give two kinds of context. >> Historical and biographical
+X: Should context replace close analysis? >> No, it should support it
+X: Why may readers disagree about a text? >> They bring different contexts and values
+Q: The historical background of a text is its | context | theme | plot | tone
+@W 5
+C: A critical essay has an introduction that answers the question and states a thesis; body paragraphs, each with one main point, evidence and analysis; and a conclusion that sums up the argument. Keep returning to the key words of the question. Short embedded quotations are better than long copied passages.
+E: Question: "How is power presented?" Thesis: "Power is shown as corrupting and temporary."
+M: Introduction states a clear thesis.
+M: One point per paragraph, with evidence.
+M: Keep to the key words of the question.
+X: What goes in an introduction? >> A direct answer and thesis
+X: How many main points per paragraph? >> One
+X: Short or long quotations are better? >> Short, embedded quotations
+Q: The main argument of an essay is its | thesis | quotation | summary | title
+@W 6
+C: Critical vocabulary lets students discuss literature precisely: protagonist, antagonist, narrator, irony (verbal, dramatic, situational), symbol, motif, foreshadowing, flashback, satire, tone, mood, setting, climax and denouement. Use terms accurately and always explain their effect.
+E: Dramatic irony: the audience knows Oedipus is the murderer while he does not.
+M: Protagonist = main character.
+M: Dramatic irony: audience knows more than a character.
+M: Motif = a repeated image or idea.
+X: What is foreshadowing? >> A hint of what will happen later
+X: What is the denouement? >> The final resolution of the plot
+X: What is satire? >> Using humour or irony to criticise
+Q: A repeated image or idea in a text is a | motif | climax | setting | narrator
+@W 7
+C: The African novel grew in the 1950s–60s with writers such as Chinua Achebe, Ngugi wa Thiong'o, Mongo Beti, Ferdinand Oyono and Cyprian Ekwensi. Common themes: the clash of cultures, colonialism, independence and disillusionment, corruption, urban life and the role of women. Writers often use oral traditions, proverbs and local languages within English.
+E: Achebe uses Igbo proverbs: "Proverbs are the palm-oil with which words are eaten."
+M: Key writers: Achebe, Ngugi, Beti, Oyono.
+M: Themes: culture clash, colonialism, disillusionment.
+M: Use of proverbs and oral traditions.
+X: Name one Cameroonian novelist. >> Mongo Beti or Ferdinand Oyono
+X: Give one common theme of the African novel. >> Clash of cultures
+X: Why do writers use proverbs? >> To reflect oral tradition and culture
+Q: Things Fall Apart was written by | Chinua Achebe | Wole Soyinka | Ngugi wa Thiong'o | Mongo Beti
+@W 8
+C: Studying the set novel begins with context: the author's background, when and where it was written and set, and the issues of its time. Note the title, the setting (time and place) and the narrative situation. Make a timeline of key events and a list of main characters with page references.
+E: A novel set in a colonial town will reflect tensions between colonisers and the colonised.
+M: Note setting: time and place.
+M: Keep a timeline of key events.
+M: List characters with page references.
+X: What two things make up setting? >> Time and place
+X: Why keep page references? >> To find quotations quickly for essays
+X: Why study the author's background? >> It helps explain the novel's concerns
+Q: The time and place of a novel is its | setting | theme | style | climax
+@W 9
+C: Narrative and structure: who tells the story (first-person or third-person, omniscient or limited), whether the order is linear or uses flashbacks, how the novel is divided into parts or chapters, and how tension builds to a climax. A first-person narrator may be unreliable.
+E: Things Fall Apart is divided into three parts that trace Okonkwo's rise, exile and fall.
+M: First-person uses "I"; third-person uses "he/she".
+M: An omniscient narrator knows everyone's thoughts.
+M: Structure shapes tension and meaning.
+X: What is an unreliable narrator? >> A narrator whose account cannot be fully trusted
+X: What is a flashback? >> A return to an earlier event
+X: Which narrator knows all characters' thoughts? >> An omniscient narrator
+Q: A narrator who says "I" is | first-person | third-person | omniscient | objective
+@W 10
+C: Characterisation is how a writer presents characters: through description, speech, actions, thoughts and what others say. Characters can be round (complex, developing) or flat (simple, one trait); static or dynamic. Ask what each character represents and how they change.
+E: Okonkwo's actions (beating his wife during the Week of Peace) reveal his violent temper.
+M: Methods: description, speech, action, others' views.
+M: Round = complex; flat = simple.
+M: Dynamic characters change; static do not.
+X: What is a flat character? >> A simple character with one main trait
+X: Give two methods of characterisation. >> Speech and actions
+X: What is a dynamic character? >> One who changes during the story
+Q: A complex, developing character is | round | flat | static | minor
+@W 11
+C: Themes are the central ideas a novel explores, such as power, identity, tradition and change, gender, religion, corruption or exile. A theme is stated as an idea (e.g. "pride leads to downfall"), not a single word. Trace each theme through characters, events, symbols and language.
+E: In Things Fall Apart, the theme of change is shown through the arrival of missionaries and Nwoye's conversion.
+M: A theme is a central idea.
+M: State themes as full ideas, not one word.
+M: Trace themes through characters and symbols.
+X: Is "love" a full theme statement? >> No, a theme should be a full idea
+X: Give one way a theme is developed. >> Through characters' actions
+X: Rewrite "pride" as a theme. >> Pride leads to a person's downfall
+Q: The central idea of a text is its | theme | plot | setting | tone
+@W 13
+C: A play is written to be performed. It has acts and scenes, dialogue, and stage directions. Studying a set play means reading it as a script for the stage: consider what the audience sees and hears, entrances and exits, and how tension is built through dialogue and action.
+E: Stage directions in The Lion and the Jewel describe the village square and the dances.
+M: Plays are written for performance.
+M: Divided into acts and scenes.
+M: Stage directions guide actors and staging.
+X: What are stage directions? >> Instructions on movement, setting and action
+X: What is dialogue? >> Speech between characters
+X: Why imagine the play on stage? >> Because it was written to be performed
+Q: A play is divided into acts and | scenes | chapters | stanzas | verses
+@W 14
+C: Tragedy shows the fall of a protagonist, often of high status, through a tragic flaw (hamartia) such as pride (hubris), leading to suffering and catharsis (release of pity and fear) for the audience. Comedy uses humour, misunderstanding and confusion, and usually ends happily, often in marriage or reconciliation.
+E: Macbeth's ambition is his tragic flaw; Twelfth Night ends with marriages.
+M: Hamartia = tragic flaw.
+M: Catharsis = release of pity and fear.
+M: Comedy ends happily.
+X: What is hubris? >> Excessive pride
+X: What is catharsis? >> The release of pity and fear in the audience
+X: How do comedies usually end? >> Happily, often with marriage
+Q: A tragic hero's fatal weakness is called | hamartia | catharsis | denouement | chorus
+@W 15
+C: Dramatic structure often follows Freytag's pattern: exposition (introduction), rising action, climax (turning point), falling action and resolution. Subplots mirror or contrast the main plot. Scenes may alternate to create contrast or suspense.
+E: In Macbeth, the murder of Duncan is the turning point that starts Macbeth's decline.
+M: Exposition, rising action, climax, falling action, resolution.
+M: Climax = turning point.
+M: Subplots mirror or contrast the main plot.
+X: What is the exposition? >> The opening that introduces characters and situation
+X: What is a subplot? >> A secondary storyline
+X: Which stage is the turning point? >> The climax
+Q: The turning point of a play is the | climax | exposition | resolution | prologue
+@W 16
+C: Characters in drama are revealed through what they say, how they say it, what others say about them, their actions and soliloquies or asides. A soliloquy is a speech alone on stage revealing inner thoughts; an aside is a brief remark heard by the audience but not other characters. Foils are characters who contrast with others.
+E: Macbeth's "Is this a dagger" soliloquy reveals his guilty mind.
+M: Soliloquy: alone, reveals thoughts.
+M: Aside: heard by audience only.
+M: Foil: contrasting character.
+X: What is a foil? >> A character who contrasts with another
+X: What is an aside? >> A remark heard by the audience but not other characters
+X: What does a soliloquy reveal? >> A character's inner thoughts
+Q: A speech by a character alone on stage is a | soliloquy | dialogue | chorus | prologue
+@W 17
+C: Language and stagecraft: playwrights use verse and prose, imagery, rhetorical devices, songs and proverbs. Stagecraft includes setting, lighting, costume, props, sound, music, dance and movement. African playwrights such as Wole Soyinka and Bole Butake use dance, drumming and ritual.
+E: In Bole Butake's Lake God, ritual and song carry the play's message about power and the environment.
+M: Stagecraft: setting, lighting, props, costume, sound.
+M: Shakespeare mixes verse and prose.
+M: African drama uses song, dance and ritual.
+X: Name two elements of stagecraft. >> Lighting and costume
+X: Name a Cameroonian playwright. >> Bole Butake
+X: Why might a playwright use song? >> To create mood or comment on action
+Q: Objects used by actors on stage are | props | scripts | asides | cues
+@W 18
+C: Performance considers how a play works before an audience: the actor's voice and movement, use of space, timing, audience reaction, and directors' choices. The same scene can be staged in different ways that change its meaning. Essays may ask how a scene could be performed.
+E: Lady Macbeth's sleepwalking scene can be played with a dim candle and slow movement to show guilt.
+M: Performance choices change meaning.
+M: Consider voice, movement, space, timing.
+M: Think about audience response.
+X: Give one performance choice. >> Tone of voice
+X: Why can staging change meaning? >> Different choices create different effects
+X: Who makes the overall staging choices? >> The director
+Q: The person who guides a stage production is the | director | narrator | author | critic
+@W 19
+C: Shakespeare (1564–1616) wrote for the Globe Theatre in London, an open-air playhouse with a thrust stage, little scenery and male actors playing female roles. Audiences ranged from groundlings to nobles. His plays include tragedies, comedies, histories and romances, written in blank verse (unrhymed iambic pentameter) and prose.
+E: Because there was little scenery, Shakespeare describes settings in dialogue.
+M: The Globe: open-air, thrust stage.
+M: Boys played female roles.
+M: Blank verse = unrhymed iambic pentameter.
+X: What was the Globe? >> Shakespeare's open-air theatre in London
+X: Who played women's roles? >> Boy actors
+X: What is blank verse? >> Unrhymed iambic pentameter
+Q: Shakespeare's plays were performed at the | Globe Theatre | National Theatre | Royal Opera | Odeon
+@W 20
+C: For the set play, outline the plot act by act, identify the exposition, turning points and resolution, and note how each scene contributes. Look at how the playwright builds suspense, uses contrast between scenes, and how the ending resolves (or fails to resolve) the conflict.
+E: A scene of celebration before a murder heightens shock by contrast.
+M: Summarise each act briefly.
+M: Identify key turning points.
+M: Note contrasts between scenes.
+X: Why summarise each act? >> To understand the structure and plot
+X: How can contrast between scenes help? >> It heightens tension or effect
+X: What does the resolution show? >> How the conflict ends
+Q: Placing contrasting scenes side by side creates | juxtaposition | rhyme | metre | allusion
+@W 21
+C: For each character in the set play note: their role, key traits with quotations, relationships, how they change, and what they represent. Consider whether the audience sympathises with them. Compare major characters and their foils.
+E: A ruler who ignores advisers may represent abuse of power.
+M: Record traits with quotations.
+M: Note how characters change.
+M: Ask what each character represents.
+X: What should support each trait? >> A quotation
+X: Why compare characters? >> To show contrasts and themes
+X: What does audience sympathy depend on? >> How the character is presented
+Q: A character who contrasts with another is a | foil | chorus | narrator | villain
+@W 22
+C: Analyse the language of the set play: imagery patterns, verse or prose, rhetoric, repetition, proverbs, humour and register. Changes in a character's language can show changes in their state of mind. Always quote and explain effect.
+E: Macbeth's imagery of blood and darkness reflects guilt and evil.
+M: Look for imagery patterns.
+M: Language can reveal state of mind.
+M: Quote and explain effect.
+X: What does a pattern of dark imagery suggest? >> Evil or guilt
+X: What is register? >> The level of formality of language
+X: Why might a character switch from verse to prose? >> To show a change in status or mind
+Q: A repeated set of images through a play is an imagery | pattern | stanza | metre | chorus
+@W 23
+C: Themes in the set play may include power and ambition, appearance and reality, tradition versus change, justice, gender and fate versus free will. For each theme, collect key scenes and quotations and decide what view the play seems to give.
+E: Appearance versus reality in Macbeth: "fair is foul, and foul is fair."
+M: Collect scenes and quotations for each theme.
+M: Decide the play's view on each theme.
+M: Themes connect characters and events.
+X: Give one common dramatic theme. >> Ambition
+X: Explain "appearance versus reality". >> Things are not what they seem
+X: What should you collect for each theme? >> Key scenes and quotations
+Q: "Fair is foul, and foul is fair" shows the theme of | appearance and reality | love | exile | youth
+@W 25
+C: Poetic form is the shape and structure of a poem: stanza types (couplet, tercet, quatrain), fixed forms such as the sonnet (14 lines; Petrarchan 8+6 or Shakespearean 4+4+4+2), ballad, ode, elegy and free verse. Form often supports meaning, for example a volta (turn) in a sonnet.
+E: A Shakespearean sonnet ends with a rhyming couplet that sums up or twists the argument.
+M: Sonnet = 14 lines.
+M: Quatrain = 4 lines; couplet = 2 lines.
+M: Volta = turn in argument.
+X: How many lines in a sonnet? >> 14
+X: What is an elegy? >> A poem of mourning
+X: What is free verse? >> Poetry without regular metre or rhyme
+Q: A four-line stanza is a | quatrain | couplet | tercet | sestet
+@W 26
+C: Metre is the pattern of stressed and unstressed syllables. A foot is a unit: iamb (da-DUM), trochee (DUM-da), anapaest (da-da-DUM), dactyl (DUM-da-da), spondee (DUM-DUM). Lines are named by number of feet (pentameter = 5). Rhythm and rhyme (end, internal, half-rhyme) create musical effects and emphasis.
+E: "Shall I compare thee to a summer's day" is iambic pentameter.
+M: Iamb = unstressed + stressed.
+M: Pentameter = five feet.
+M: Rhythm supports mood and meaning.
+X: What is a trochee? >> Stressed then unstressed syllable
+X: How many feet in tetrameter? >> Four
+X: What is half-rhyme? >> Words with similar but not identical sounds
+Q: Iambic pentameter has how many feet per line | five | four | six | three
+@W 27
+C: African poetry draws on oral traditions (praise songs, dirges, chants) and responds to colonialism, independence, identity and politics. Key poets: Léopold Senghor (Négritude), David Diop, Christopher Okigbo, Wole Soyinka, Gabriel Okara, Kofi Awoonor, and Cameroonian poets such as Bate Besong and Bole Butake.
+E: Gabriel Okara's "Piano and Drums" contrasts African tradition (drums) with Western culture (piano).
+M: Roots in oral poetry.
+M: Négritude celebrated African identity.
+M: Themes: culture conflict, politics, identity.
+X: Who was a leading Négritude poet? >> Léopold Sédar Senghor
+X: What do the drums symbolise in "Piano and Drums"? >> African tradition
+X: Name one oral poetic form. >> Praise song or dirge
+Q: The Négritude movement celebrated | African identity | European empire | city life | science
+@W 28
+C: Studying set poems (group 1): for each poem note the speaker, situation, tone, structure, key images and techniques, and themes. Learn short quotations. Compare poems on similar themes, noting both similarities and differences in method.
+E: Two poems on exile may share sadness but differ in form (sonnet versus free verse).
+M: Note speaker, tone, imagery, theme.
+M: Learn short quotations.
+M: Compare similarities and differences.
+X: What is the speaker? >> The voice in the poem
+X: What is tone? >> The attitude of the speaker
+X: Why compare poems? >> Exam questions often ask for comparison
+Q: The attitude of a poem's voice is its | tone | metre | stanza | rhyme
+@W 29
+C: Set poems (group 2): continue the same method and build a grid of poems by theme (nature, love, death, protest, identity). When writing, use a comparative structure that moves between poems point by point rather than writing about each separately.
+E: Point-by-point: "Both poems use nature imagery, but while A celebrates it, B mourns its loss."
+M: Group poems by theme.
+M: Compare point by point.
+M: Use linking words: whereas, similarly.
+X: Give two comparison connectives. >> Whereas and similarly
+X: Why compare point by point? >> It keeps the comparison integrated
+X: Name one possible theme group. >> Death or protest
+Q: A word used to show contrast is | whereas | similarly | also | likewise
+@W 30
+C: Unseen poetry: read the poem several times; identify subject, speaker and situation; then tone, imagery, sound and form; then themes. Plan before writing. Make a clear overall interpretation and support each point with quotations and analysis of effect. Do not just list devices.
+E: Spotting alliteration is not enough; explain that "silent, still and sleeping" creates calm.
+M: Read several times before writing.
+M: Give an overall interpretation.
+M: Explain effects, do not just list devices.
+X: What should you identify first? >> Subject, speaker and situation
+X: Why is listing devices weak? >> It shows no understanding of effect
+X: What should support each point? >> A quotation and analysis
+Q: Repetition of initial consonant sounds is | alliteration | assonance | onomatopoeia | rhyme
+@W 31
+C: Prose essay practice: plan in 5 minutes, write a thesis, use 4–6 developed paragraphs with quotations, and conclude. Questions may be on character, theme or technique, or a context passage. For a passage question, relate the extract to the whole novel.
+E: For a passage, comment on its language and then show how it links to later events.
+M: Plan before writing.
+M: Relate passages to the whole text.
+M: Use developed paragraphs with quotations.
+X: How long to plan? >> About five minutes
+X: What should a context answer link to? >> The whole novel
+X: How many body paragraphs is reasonable? >> Four to six
+Q: A passage question asks you to link the extract to the | whole text | author's life only | film | title only
+@W 32
+C: Drama essay practice: remember the play is for the stage, so comment on dramatic effect and audience response. Use quotations from key scenes and refer to stagecraft. Context questions may ask what happens before and after an extract and its importance.
+E: "The audience would feel suspense as Macbeth hesitates before the murder."
+M: Write about dramatic effect.
+M: Mention audience response.
+M: Refer to stagecraft.
+X: Why mention the audience? >> Plays are written for performance
+X: Give one stagecraft feature to mention. >> Lighting or props
+X: What might a context question ask? >> What happens before and after the extract
+Q: Writing about the effect on viewers means discussing the | audience | narrator | reader only | editor
+@W 33
+C: Poetry practice: answer the question, comment on form, structure and language, and analyse effects. In comparative questions, balance both poems. Spend time on a strong opening that gives an overview of the poem's meaning.
+E: Opening: "In this poem the speaker mourns lost childhood, using imagery of fading light."
+M: Open with an overview.
+M: Balance both poems in comparison.
+M: Discuss form, structure and language.
+X: What should an opening provide? >> An overview of meaning
+X: How should you treat two poems? >> Give them balanced attention
+X: Name the three areas to discuss. >> Form, structure and language
+Q: Equal treatment of two poems shows | balance | rhyme | metre | allusion
+@W 34
+C: Error analysis: common mistakes are retelling the plot, ignoring the question, quoting without explaining, misusing terms, writing about the author rather than the text, and weak conclusions. Review marked essays and rewrite weak paragraphs.
+E: Weak: "This is a metaphor." Better: "The metaphor 'a lion in battle' presents him as fearless."
+M: Avoid retelling the plot.
+M: Explain every quotation.
+M: Answer the exact question.
+X: Name a common essay error. >> Retelling the plot
+X: How do you fix a bare quotation? >> Explain its effect
+X: Why rewrite weak paragraphs? >> To practise improving analysis
+Q: Explaining how a quotation works is | analysis | narration | summary | paraphrase
+@W 35
+C: Year review: revisit key terms, theories, the set novel, set play and set poems. Make revision cards with quotations by theme and character. Practise timed essays and plan answers to past questions to prepare for Upper Sixth and the GCE.
+E: A card for "power" lists quotations from the novel, play and poems.
+M: Revise quotations by theme and character.
+M: Practise timed essays.
+M: Plan past-paper questions.
+X: What goes on a revision card? >> Quotations by theme or character
+X: Why do timed essays? >> To build exam speed
+X: What should you plan? >> Answers to past questions
+Q: Organising quotations by theme helps | essay revision | spelling only | reading speed | handwriting
