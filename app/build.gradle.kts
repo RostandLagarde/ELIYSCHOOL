@@ -16,8 +16,10 @@ android {
     applicationId = "com.eliyschool.app"
     minSdk = 24
     targetSdk = 36
-    versionCode = 1
-    versionName = "1.0.0"
+    // Each CI build gets a higher versionCode so phones install it as an update
+    val buildNumber = System.getenv("GITHUB_RUN_NUMBER")?.toIntOrNull() ?: 1
+    versionCode = buildNumber
+    versionName = "1.1.$buildNumber"
 
     testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     buildConfigField("String", "API_BASE_URL", "\"https://eliyschool.ditconsult.net/api/\"")
