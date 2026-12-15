@@ -1,0 +1,331 @@
+# Form 5 Computer Science
+@W 1
+C: Problem decomposition breaks a large problem into smaller sub-problems that are easier to solve, test and share among a team. A structure (top-down) diagram shows the main problem at the top and sub-tasks below. Abstraction removes unnecessary detail so we focus on what matters. Each sub-problem can become a module or subprogram.
+E: A school report system splits into: enter marks, calculate averages, rank students, print reports.
+M: Decompose into smaller sub-problems.
+M: A structure diagram shows the breakdown.
+M: Abstraction hides unnecessary detail.
+X: What is decomposition? >> Breaking a problem into smaller parts
+X: What is abstraction? >> Removing unnecessary detail
+X: Name one benefit of decomposition. >> Parts can be solved and tested separately
+Q: A diagram showing a problem broken into sub-tasks is a | structure diagram | flowchart symbol | truth table | network map
+@W 2
+C: An algorithm is a finite sequence of steps to solve a problem, written as pseudocode or a flowchart. Standard algorithms: linear search (check each item), binary search (sorted list, halve each time), bubble sort (swap adjacent items until no swaps), totalling, counting, and finding maximum or minimum. Trace tables test an algorithm step by step.
+E: Binary search for 7 in [1, 3, 5, 7, 9]: middle is 5, 7 > 5 so search the right half, find 7.
+M: Binary search needs a sorted list.
+M: Bubble sort swaps adjacent items.
+M: Trace tables test algorithms.
+X: Which search works on an unsorted list? >> Linear search
+X: Maximum comparisons for binary search on 16 items? >> 5
+X: What does a trace table record? >> Values of variables at each step
+Q: Binary search requires the list to be | sorted | unsorted | empty | short
+@W 3
+C: An array stores many values of the same data type under one name, accessed by index, e.g. marks[0] to marks[29]. A two-dimensional array uses rows and columns: table[row][col]. A record groups related fields of different types, e.g. a student record with name (string), age (integer) and fees paid (Boolean). Loops process arrays efficiently.
+E: FOR i ← 0 TO 29: total ← total + marks[i] sums 30 marks.
+M: Arrays hold items of one type.
+M: Access items by index.
+M: Records group fields of different types.
+X: Index of the first element in most languages? >> 0
+X: How many elements in an array scores[3][4]? >> 12
+X: Data type for "fees paid: yes/no"? >> Boolean
+Q: A structure with fields of different data types is a | record | array | loop | constant
+@W 4
+C: Subprograms (procedures and functions) are named blocks of code that perform a task; a function returns a value, a procedure does not. Parameters pass data in. Local variables exist only inside the subprogram; global variables are visible everywhere. Subprograms make code reusable, readable and easier to test.
+E: FUNCTION Square(n) RETURN n * n ENDFUNCTION; Square(4) returns 16.
+M: Function returns a value; procedure does not.
+M: Parameters pass data in.
+M: Prefer local variables.
+X: What does Square(5) return? >> 25
+X: Where is a local variable visible? >> Only inside its subprogram
+X: Give one benefit of subprograms. >> Code can be reused
+Q: A subprogram that returns a value is a | function | procedure | loop | variable
+@W 5
+C: Testing finds errors. Syntax errors break language rules; logic errors give wrong results; run-time errors crash the program (e.g. division by zero). Test with normal, boundary (extreme) and erroneous data. Debugging tools include trace tables, breakpoints, stepping and printing variable values.
+E: For ages 13–19: normal 15, boundary 13 and 19, erroneous 25 or "abc".
+M: Syntax, logic and run-time errors.
+M: Test normal, boundary and erroneous data.
+M: Use breakpoints and trace tables.
+X: Type of error: misspelling PRINT as PRNT. >> Syntax error
+X: Boundary data for marks 0–100. >> 0 and 100
+X: Error caused by dividing by zero? >> Run-time error
+Q: A program that runs but gives wrong answers has a | logic error | syntax error | hardware fault | virus
+@W 6
+C: A programming project follows the stages: analyse the problem, design (structure diagram, pseudocode, data structures), write the code in modules, test with a test plan, and evaluate against the requirements. Document with comments, meaningful variable names and a user guide.
+E: Project: a canteen sales program that records items sold and prints the daily total.
+M: Analyse, design, code, test, evaluate.
+M: Use comments and meaningful names.
+M: Test against a test plan.
+X: Why use meaningful variable names? >> To make code easier to understand
+X: What is a test plan? >> A list of tests with data and expected results
+X: Which stage checks if requirements are met? >> Evaluation
+Q: Comments in code are for | explaining the code to people | making it run faster | the compiler only | hiding errors
+@W 7
+C: Data representation: binary (base 2), denary and hexadecimal (base 16; one hex digit = 4 bits). Characters use ASCII or Unicode. Images: pixels, colour depth and resolution; file size = width × height × colour depth. Sound: sample rate and bit depth. Compression reduces file size: lossy (removes data) or lossless.
+E: Hex 2F = 2 × 16 + 15 = 47.
+M: 1 hex digit = 4 bits.
+M: Image size = pixels × colour depth.
+M: Lossy removes data; lossless does not.
+X: Convert binary 1101 to denary. >> 13
+X: Convert denary 255 to hex. >> FF
+X: Bits in an image 10 × 10 pixels at 8-bit depth. >> 800
+Q: How many bits are in one byte | 8 | 4 | 16 | 2
+@W 8
+C: Hardware: the CPU (control unit, ALU, registers, cache) runs the fetch–decode–execute cycle; clock speed, cores and cache affect performance. RAM is volatile main memory; ROM holds start-up instructions. Secondary storage: magnetic (HDD), optical (DVD) and solid-state (SSD, flash). Input devices (keyboard, scanner, sensors) and output devices (monitor, printer, actuators).
+E: An SSD has no moving parts, so it is faster and more durable than an HDD.
+M: Fetch, decode, execute.
+M: RAM is volatile; ROM is non-volatile.
+M: SSD is faster than HDD.
+X: Which CPU part does arithmetic? >> The ALU
+X: Is RAM volatile? >> Yes
+X: Name an output device. >> Monitor or printer
+Q: The fetch–decode–execute cycle is carried out by the | CPU | printer | monitor | keyboard
+@W 9
+C: Software is system software (operating systems, utilities, translators) or application software (word processors, browsers). The OS manages memory, files, processes, peripherals and security, and provides a user interface. Translators: compiler (whole program at once), interpreter (line by line), assembler (assembly to machine code). Licences: proprietary, open source, freeware, shareware.
+E: Python is usually interpreted; C is usually compiled.
+M: OS manages resources.
+M: Compiler: whole program; interpreter: line by line.
+M: Open source code can be viewed and changed.
+X: Name one function of an OS. >> Memory or file management
+X: Which translator converts assembly language? >> An assembler
+X: Example of utility software. >> Antivirus or disk defragmenter
+Q: A compiler translates | the whole program at once | one line at a time | only assembly | images
+@W 10
+C: Logic gates: AND, OR, NOT, NAND, NOR, XOR. Build truth tables for all input combinations (2ⁿ rows for n inputs). Write logic expressions such as X = (A AND B) OR NOT C. Logic circuits are used in control systems, e.g. an alarm that sounds if a door is open AND the system is armed.
+E: XOR outputs 1 when inputs differ: 0,1 → 1; 1,1 → 0.
+M: AND: both 1; OR: at least one 1.
+M: NOT inverts.
+M: n inputs give 2ⁿ rows.
+X: NAND output for inputs 1, 1. >> 0
+X: Rows in a truth table with 3 inputs. >> 8
+X: XOR output for inputs 0, 0. >> 0
+Q: The NOR gate outputs 1 when | both inputs are 0 | both inputs are 1 | one input is 1 | always
+@W 11
+C: Networks: LAN (small area) and WAN (wide area, e.g. the internet). Topologies: star, bus, mesh. Devices: router, switch, network interface card, wireless access point. Protocols: TCP/IP, HTTP/HTTPS, FTP, SMTP/IMAP. IP and MAC addresses identify devices. Data is sent in packets.
+E: A school computer lab connected to a central switch uses a star topology.
+M: LAN small; WAN wide.
+M: Router connects networks.
+M: Data travels in packets.
+X: Protocol for secure web pages. >> HTTPS
+X: Which device connects a LAN to the internet? >> Router
+X: In which topology does each device connect to a central switch? >> Star
+Q: The internet is an example of a | WAN | LAN | PAN | single computer
+@W 13
+C: A database stores data in tables of records (rows) and fields (columns). A primary key uniquely identifies each record; a foreign key links tables. Data types include text, number, date and Boolean. Validation checks (range, type, length, presence, format) reduce input errors. SQL: SELECT fields FROM table WHERE condition ORDER BY field.
+E: SELECT Name FROM Students WHERE Class = "F5" ORDER BY Name;
+M: Primary key is unique.
+M: Validation checks data is sensible.
+M: SELECT … FROM … WHERE.
+X: What is a field? >> A single item of data (column) in a record
+X: Which check ensures an age is between 10 and 20? >> Range check
+X: Which SQL keyword sorts results? >> ORDER BY
+Q: The field that uniquely identifies a record is the | primary key | foreign key | index card | query
+@W 14
+C: Web pages are written in HTML (structure), styled with CSS (appearance) and made interactive with JavaScript. A URL identifies a resource; DNS translates domain names into IP addresses. Browsers request pages from web servers using HTTP. Basic tags: html, head, title, body, h1, p, a (links), img.
+E: <a href="https://example.com">Visit</a> creates a hyperlink.
+M: HTML structure; CSS style; JS behaviour.
+M: DNS turns names into IP addresses.
+M: The a tag makes links.
+X: Which language controls a page's colours? >> CSS
+X: Tag for an image? >> img
+X: What does DNS do? >> Converts domain names to IP addresses
+Q: The language used to structure web pages is | HTML | SQL | Python | Assembly
+@W 15
+C: Security threats: malware (virus, worm, trojan, ransomware, spyware), phishing, hacking, denial of service and social engineering. Protection: strong passwords, two-factor authentication, firewalls, antivirus, encryption, regular updates, backups and user awareness. Encryption scrambles data so only someone with the key can read it.
+E: A phishing SMS claims you have won money and asks for your Mobile Money PIN.
+M: Never share passwords or PINs.
+M: Firewalls filter network traffic.
+M: Back up data regularly.
+X: What is phishing? >> Tricking people into revealing personal details
+X: What does a firewall do? >> Controls incoming and outgoing network traffic
+X: Why back up data? >> To recover it after loss or attack
+Q: Encryption makes data | unreadable without a key | larger | public | deleted
+@W 16
+C: Computers affect society: e-learning, e-commerce, mobile money, telemedicine, and automation. Issues include privacy, cyberbullying, digital divide, health (eye strain, RSI), job changes, e-waste and copyright. Laws protect data and punish cybercrime; in Cameroon the 2010 law on cybersecurity and cybercriminality applies.
+E: Copying software without a licence breaks copyright law.
+M: Respect privacy and copyright.
+M: Avoid cyberbullying.
+M: Dispose of e-waste safely.
+X: What is the digital divide? >> The gap between those with and without access to ICT
+X: Name one health problem from long computer use. >> Eye strain or RSI
+X: What is software piracy? >> Copying or using software illegally
+Q: Using someone's work without permission breaks | copyright | gravity | the OS | the network
+@W 17
+C: The systems life cycle: analysis (study the current system by interviews, questionnaires, observation, documents), design (inputs, outputs, files, validation), development and testing, implementation (direct, parallel, phased, pilot changeover), documentation (user and technical) and evaluation.
+E: Parallel running keeps the old system working alongside the new one until it is trusted.
+M: Analyse, design, develop, test, implement, evaluate.
+M: Four changeover methods.
+M: User and technical documentation.
+X: Changeover method that tries the system in one department first. >> Pilot
+X: Fact-finding method using printed questions. >> Questionnaire
+X: Which documentation helps programmers maintain a system? >> Technical documentation
+Q: Changing completely to the new system on one day is | direct changeover | parallel | phased | pilot
+@W 18
+C: Case study questions describe a real situation (a hospital, school, shop or bank) and ask you to apply knowledge: suggest hardware, software, data to store, validation, security and changeover. Read the scenario carefully and refer to it in every answer instead of giving general answers.
+E: Scenario: a pharmacy wants stock control. Answer: barcode scanner to input items; database with item code as primary key; reorder alert when stock < minimum.
+M: Read the scenario carefully.
+M: Refer to the scenario in each answer.
+M: Justify each choice.
+X: Input device for a supermarket checkout. >> Barcode scanner
+X: Suitable primary key for a patient table. >> Patient ID
+X: Security measure for patient records. >> Passwords with access levels or encryption
+Q: In case study answers you should | relate points to the scenario | give general answers only | copy the question | skip justification
+@W 19
+C: Spreadsheet tasks: enter data, use formulas (=B2*C2), functions (SUM, AVERAGE, MAX, MIN, COUNT, IF), absolute references ($B$1) when copying, sorting and filtering, and charts with titles and labelled axes. Format numbers and currency correctly.
+E: =IF(B2>=50,"Pass","Fail") shows Pass or Fail.
+M: Formulas start with =.
+M: $ makes a reference absolute.
+M: Label charts.
+X: Function for the largest value. >> MAX
+X: Formula to add A1 to A10. >> =SUM(A1:A10)
+X: Why use $B$1? >> So the reference does not change when copied
+Q: The function that counts cells with numbers is | COUNT | SUM | AVERAGE | MAX
+@W 20
+C: Database tasks: create tables with suitable field names and data types, set a primary key, enter records, apply validation, create queries using criteria (e.g. Fees < 50000), sort results, and build reports and forms. Check that query results match the criteria.
+E: Query: Class = "F5" AND Fees_Paid = No lists Form 5 students who still owe fees.
+M: Choose suitable data types.
+M: Use AND or OR in criteria.
+M: Check query results.
+X: Data type for date of birth. >> Date
+X: Criteria for marks of 50 or more. >> >= 50
+X: What object prints data neatly? >> A report
+Q: To select records meeting conditions you create a | query | chart | macro | slide
+@W 21
+C: Word processing tasks: format text (fonts, bold, alignment), use headers and footers, page numbers, tables, bullet lists, mail merge (master document + data source), and spell check. Presentation tasks: consistent design, few words per slide, images, transitions and speaker notes.
+E: Mail merge sends personalised letters to every parent using a list of names and addresses.
+M: Mail merge = document + data source.
+M: Keep slides simple.
+M: Proofread and spell check.
+X: Feature to send the same letter to many people. >> Mail merge
+X: Where do page numbers usually go? >> In the header or footer
+X: Give one rule for good slides. >> Few words with large clear text
+Q: Mail merge combines a main document with a | data source | chart | spreadsheet formula only | virus
+@W 22
+C: Programming tasks ask you to write, complete or correct code using input, output, variables, selection (IF), iteration (FOR, WHILE), arrays, strings and subprograms. Plan with pseudocode, use meaningful names, validate input, and test with suitable data.
+E: Loop until a valid mark: REPEAT INPUT mark UNTIL mark >= 0 AND mark <= 100.
+M: Plan in pseudocode first.
+M: Validate inputs.
+M: Test with normal, boundary and erroneous data.
+X: Loop to use when the number of repeats is known. >> FOR loop
+X: Output of: x ← 3; x ← x * 2 + 1; PRINT x. >> 7
+X: Which construct makes a decision? >> IF (selection)
+Q: A WHILE loop checks its condition | before each repeat | only at the end | never | once
+@W 23
+C: The mock practical gives timed tasks in spreadsheets, databases, word processing and programming. Read each task carefully, save work often with the required file names, take screenshots or printouts as evidence, and check every requirement.
+E: Save regularly as instructed, e.g. "CandidateNo_Task1".
+M: Save often.
+M: Follow file name instructions.
+M: Provide evidence for each task.
+X: Why save work often? >> To avoid losing work
+X: Spreadsheet function for the mean. >> AVERAGE
+X: SQL to list all fields from Students. >> SELECT * FROM Students
+Q: In a practical exam you prove your work by | printouts or screenshots | memory | describing it orally | deleting files
+@W 25
+C: Computer architecture revision: von Neumann architecture, CPU components and registers (PC, MAR, MDR, ACC), buses (address, data, control), fetch–decode–execute cycle, memory types and secondary storage, and performance factors.
+E: The program counter holds the address of the next instruction.
+M: PC holds the next instruction's address.
+M: Address, data and control buses.
+M: More cache and cores improve performance.
+X: Which register holds the next instruction's address? >> Program counter
+X: Which bus carries data? >> Data bus
+X: Name a performance factor. >> Clock speed, cores or cache
+Q: The von Neumann architecture stores data and instructions | in the same memory | in separate CPUs | on paper | in the monitor
+@W 26
+C: Algorithms revision: decomposition, pseudocode and flowcharts, searching, sorting, totalling, counting, max and min, validation routines and trace tables. Practise writing and tracing algorithms under time pressure.
+E: Counting passes: IF mark >= 50 THEN count ← count + 1.
+M: Know standard algorithms.
+M: Use trace tables.
+M: Flowchart symbols: oval, rectangle, diamond, parallelogram.
+X: Flowchart symbol for a decision. >> Diamond
+X: Flowchart symbol for input/output. >> Parallelogram
+X: Algorithm that repeatedly swaps adjacent items. >> Bubble sort
+Q: The flowchart symbol for start and stop is | an oval | a diamond | a rectangle | a parallelogram
+@W 27
+C: Programming revision: data types (integer, real, string, char, Boolean), variables and constants, operators (arithmetic, comparison, logical, MOD and DIV), selection, iteration, arrays, string handling (length, substring) and subprograms with parameters.
+E: 17 MOD 5 = 2; 17 DIV 5 = 3.
+M: MOD gives the remainder; DIV the whole quotient.
+M: Constants do not change.
+M: Choose the right data type.
+X: 23 MOD 4. >> 3
+X: 23 DIV 4. >> 5
+X: Data type for 3.75. >> Real (float)
+Q: The data type for "True/False" is | Boolean | string | integer | real
+@W 28
+C: Web development revision: HTML structure and common tags, CSS selectors and properties, linking pages, forms for input, JavaScript basics, web servers, URLs, DNS, and accessibility and usability of web pages.
+E: CSS: h1 { color: blue; } makes all main headings blue.
+M: HTML structure; CSS style.
+M: Forms collect user input.
+M: Design for accessibility.
+X: HTML tag for a paragraph. >> p
+X: CSS property for text colour. >> color
+X: HTML element that collects user input. >> form
+Q: CSS is used to | style web pages | store data | compile code | route packets
+@W 29
+C: Systems and society revision: systems life cycle, networks and the internet, security threats and protection, data protection, ethics, health and safety, and the environmental effects of computing. Give balanced answers with examples from Cameroon.
+E: Mobile Money has increased financial inclusion but also attracts scams; users must protect their PINs.
+M: Give balanced answers.
+M: Use local examples.
+M: Know security measures.
+X: Name one positive effect of ICT. >> Faster communication or e-learning
+X: Name one negative effect. >> Cybercrime or job loss
+X: How should e-waste be handled? >> Recycled safely
+Q: A benefit of e-learning is | learning anywhere at any time | more paper use | no need to read | no internet needed ever
+@W 30
+C: Revision of this year's Terms 1–2 units: decomposition, algorithms, arrays and records, subprograms, testing, project work, data representation, hardware, software, logic, networks, databases, web, security, ethics and the systems life cycle. Make summary notes per unit and practise past questions.
+E: Summary card: data units bit, nibble (4), byte (8), KB, MB, GB, TB.
+M: Summary notes per unit.
+M: Practise past questions.
+M: Learn definitions.
+X: Bits in a nibble. >> 4
+X: Convert binary 100000 to denary. >> 32
+X: Name a validation check. >> Range, length, type, presence or format
+Q: 1 kilobyte is approximately | 1000 bytes | 100 bytes | 10 bytes | 1 000 000 bytes
+@W 31
+C: Paper 1 is objective questions. Read options carefully, eliminate wrong ones, do conversions on rough paper and answer every question.
+E: Which is largest: 1 GB, 1 MB, 1 KB or 1 TB? 1 TB.
+M: Eliminate options.
+M: Do conversions on rough paper.
+M: Answer every question.
+X: Convert hex A to denary. >> 10
+X: Storage device with no moving parts. >> SSD or flash drive
+X: Protocol for sending email. >> SMTP
+Q: Which is volatile memory | RAM | ROM | SSD | DVD
+@W 32
+C: Paper 2 needs precise definitions, explanations and written algorithms. Paper 3 (practical) tests software tasks and programming. Match points to marks, use technical terms and give examples.
+E: "Explain one advantage of a compiler (2 marks)": the program runs faster because it is translated once into machine code.
+M: One point per mark.
+M: Use technical terms.
+M: Give examples.
+X: Define an algorithm. >> A step-by-step set of instructions to solve a problem
+X: Define a protocol. >> A set of rules for communication between devices
+X: Define a primary key. >> A field that uniquely identifies each record
+Q: A 2-mark "explain" question needs | a point and its explanation | one word | a diagram only | nothing
+@W 33
+C: The mock examination covers theory and practical papers under exam conditions. Plan time, save practical work regularly, and check answers and files before the end.
+E: 2-hour theory paper with 8 questions: about 13 minutes each plus 16 minutes to check.
+M: Timed conditions.
+M: Save work.
+M: Check everything.
+X: 90 minutes, 6 tasks, 12 minutes check. Minutes per task? >> 13
+X: Why sit a mock? >> To find weak topics and practise timing
+X: Binary 1010 in denary. >> 10
+Q: A mock exam is best done | under exam conditions | with notes | in a group | without timing
+@W 34
+C: After the mock, classify mistakes: vague definitions, logic errors in algorithms, missing validation, wrong conversions, incomplete practical evidence. Redo the questions and keep an error log.
+E: Error: "RAM keeps data when power is off." Correction: RAM is volatile; data is lost.
+M: Classify mistakes.
+M: Redo wrong questions.
+M: Keep an error log.
+X: Correct: "ROM is volatile." >> ROM is non-volatile
+X: Correct: "An interpreter translates the whole program at once." >> A compiler does; an interpreter goes line by line
+X: Correct: "A LAN covers a whole country." >> A WAN covers a large area; a LAN is local
+Q: Keeping an error log helps you | avoid repeating mistakes | memorise wrong answers | skip revision | finish early
+@W 35
+C: Final revision: definitions, conversions, logic tables, standard algorithms, SQL, spreadsheet functions and security. Rest well, and in the exam read carefully, answer what is asked and check.
+E: Quick check: 8 bits = 1 byte; 1024 bytes = 1 KB (binary prefix).
+M: Learn key definitions.
+M: Practise conversions and truth tables.
+M: Read carefully and check.
+X: Output of AND with inputs 1, 1. >> 1
+X: Hex F in binary. >> 1111
+X: SQL keyword to filter records. >> WHERE
+Q: The keyword that filters records in SQL is | WHERE | SELECT | FROM | ORDER
