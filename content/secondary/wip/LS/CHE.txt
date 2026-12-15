@@ -1,0 +1,331 @@
+# Lower Sixth Chemistry
+@W 1
+C: An atom has a small nucleus of protons (relative charge +1, mass 1) and neutrons (charge 0, mass 1), surrounded by electrons (charge −1, mass 1/1836). Atomic number Z = protons; mass number A = protons + neutrons. Isotopes have the same Z but different numbers of neutrons and identical chemical properties. Relative atomic mass is the weighted mean mass of the isotopes relative to 1/12 of carbon-12, found by mass spectrometry.
+E: Chlorine: 75% ³⁵Cl and 25% ³⁷Cl → Aᵣ = 0.75 × 35 + 0.25 × 37 = 35.5.
+M: Z = protons; A = protons + neutrons.
+M: Isotopes: same Z, different neutrons.
+M: Aᵣ is a weighted mean relative to ¹²C/12.
+X: Neutrons in ²³Na (Z = 11). >> 12
+X: Aᵣ for 90% ²⁰X and 10% ²²X. >> 20.2
+X: Electrons in Mg²⁺ (Z = 12). >> 10
+Q: Isotopes differ in their number of | neutrons | protons | electrons | atomic number
+@W 2
+C: Electrons occupy shells (n = 1, 2, 3 …), subshells (s, p, d, f) and orbitals, each holding two electrons of opposite spin. Filling order (Aufbau): 1s 2s 2p 3s 3p 4s 3d 4p. Hund's rule: electrons occupy orbitals singly before pairing. Exceptions: Cr [Ar]3d⁵4s¹ and Cu [Ar]3d¹⁰4s¹. s-, p-, d-blocks match the outer subshell.
+E: Fe (Z = 26): 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ 4s².
+M: Order: 1s 2s 2p 3s 3p 4s 3d.
+M: Each orbital holds two electrons.
+M: Cr and Cu are exceptions.
+X: Configuration of O (Z = 8). >> 1s² 2s² 2p⁴
+X: Configuration of K (Z = 19). >> 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹
+X: Maximum electrons in a p subshell. >> 6
+Q: Which subshell fills before 3d | 4s | 4p | 4d | 5s
+@W 3
+C: First ionisation energy: energy to remove one electron from each atom in one mole of gaseous atoms: X(g) → X⁺(g) + e⁻. It depends on nuclear charge, distance of the outer electron and shielding. Across a period IE generally increases; down a group it decreases. Dips: Group 3 (p electron higher in energy) and Group 6 (paired electron repulsion). Successive IEs show shell structure by large jumps.
+E: Na successive IEs jump sharply after the first: one outer electron, so Group 1.
+M: X(g) → X⁺(g) + e⁻.
+M: Increases across, decreases down.
+M: Big jump shows a new shell.
+X: Equation for the first IE of Mg. >> Mg(g) → Mg⁺(g) + e⁻
+X: Why does IE fall down a group? >> Outer electron further away and more shielded
+X: Big jump after the 2nd IE suggests which group? >> Group 2
+Q: First ionisation energy generally | increases across a period | decreases across a period | is constant | is zero for metals
+@W 4
+C: The mole: n = m/M; number of particles = n × 6.02 × 10²³. Empirical formula is the simplest ratio of atoms (from % composition); molecular formula is a whole-number multiple. Balanced equations give mole ratios for reacting masses, percentage yield and atom economy = (Mᵣ of desired product / total Mᵣ of reactants) × 100.
+E: 40% C, 6.7% H, 53.3% O → CH₂O (empirical).
+M: n = m/M.
+M: Empirical from mole ratios.
+M: Atom economy = desired / total × 100.
+X: Moles in 4.0 g NaOH (M = 40). >> 0.10 mol
+X: Empirical formula with 80% C and 20% H by mass. >> CH₃
+X: Mass of CO₂ from 1 mol CH₄ burnt. >> 44 g
+Q: Avogadro's constant is | 6.02 × 10²³ mol⁻¹ | 8.31 mol⁻¹ | 96 500 mol⁻¹ | 1.6 × 10⁻¹⁹ mol⁻¹
+@W 5
+C: Titration calculations: n = c × V (V in dm³). Use the balanced equation's ratio to find moles of the unknown, then its concentration or mass. Back titrations: add excess reagent, titrate the excess, subtract to find what reacted. Concordant titres within 0.10 cm³.
+E: 25.0 cm³ of NaOH needs 20.0 cm³ of 0.100 mol dm⁻³ H₂SO₄: n(H₂SO₄) = 0.00200; n(NaOH) = 0.00400; c = 0.160 mol dm⁻³.
+M: n = cV.
+M: Use the mole ratio.
+M: Back titration: total − excess.
+X: Moles in 15.0 cm³ of 0.200 mol dm⁻³. >> 0.00300 mol
+X: c of HCl if 0.0025 mol in 25.0 cm³. >> 0.100 mol dm⁻³
+X: Ratio NaOH : H₂SO₄. >> 2 : 1
+Q: Concordant titres agree within | 0.10 cm³ | 1.0 cm³ | 5 cm³ | 0.001 cm³
+@W 6
+C: Gas volumes: at r.t.p. one mole occupies 24.0 dm³. Ideal gas equation pV = nRT with p in Pa, V in m³, T in K, R = 8.31 J K⁻¹ mol⁻¹. Use it to find Mᵣ of a volatile liquid: M = mRT/(pV). Gas reaction volumes follow mole ratios.
+E: 0.50 g of gas occupies 0.000 250 m³ at 100 kPa and 300 K: n ≈ 0.0100 mol, M ≈ 50 g mol⁻¹.
+M: 24.0 dm³ per mole at r.t.p.
+M: pV = nRT in SI units.
+M: Volume ratios = mole ratios.
+X: Volume of 0.25 mol at r.t.p. >> 6.0 dm³
+X: Convert 500 cm³ to m³. >> 5.0 × 10⁻⁴ m³
+X: Volume of O₂ to burn 10 cm³ of CH₄. >> 20 cm³
+Q: In pV = nRT, volume must be in | m³ | dm³ | cm³ | litres
+@W 7
+C: Ionic bonding is electrostatic attraction between oppositely charged ions formed by electron transfer; it gives giant lattices with high melting points that conduct when molten or aqueous. Covalent bonding is a shared pair of electrons; dative (coordinate) bonds have both electrons from one atom (NH₄⁺). Metallic bonding is attraction between cations and delocalised electrons.
+E: NH₃ + H⁺ → NH₄⁺ forms a dative bond from N's lone pair.
+M: Ionic: electrostatic attraction between ions.
+M: Covalent: shared pair.
+M: Dative: both electrons from one atom.
+X: Formula of the ion formed by Al. >> Al³⁺
+X: Example of a dative bond. >> NH₄⁺ (or H₃O⁺)
+X: Why do metals conduct? >> Delocalised electrons
+Q: A covalent bond is | a shared pair of electrons | electron transfer | attraction of ions | a hydrogen bond
+@W 8
+C: Valence-shell electron-pair repulsion (VSEPR): electron pairs repel to be as far apart as possible; lone pairs repel more than bonding pairs. Shapes: 2 pairs linear 180°; 3 trigonal planar 120°; 4 tetrahedral 109.5°; 3 bond + 1 lone pyramidal ~107°; 2 bond + 2 lone bent ~104.5°; 5 trigonal bipyramidal; 6 octahedral 90°.
+E: H₂O: 2 bonding + 2 lone pairs → bent, 104.5°.
+M: Pairs repel to maximise separation.
+M: Lone pairs repel more.
+M: Know angles for each shape.
+X: Shape of CH₄. >> Tetrahedral, 109.5°
+X: Shape and angle of NH₃. >> Pyramidal, about 107°
+X: Shape of SF₆. >> Octahedral
+Q: The shape of CO₂ is | linear | bent | tetrahedral | pyramidal
+@W 9
+C: Electronegativity is the power of an atom to attract the bonding electrons in a covalent bond (Pauling scale; F highest). Unequal sharing gives a polar bond with partial charges δ+ and δ−. A molecule is polar if bond dipoles do not cancel; symmetrical molecules (CO₂, CCl₄) are non-polar despite polar bonds.
+E: HCl is polar: Hδ+—Clδ−.
+M: F is the most electronegative.
+M: Polar bonds have δ+ and δ−.
+M: Symmetry can cancel dipoles.
+X: Which is more electronegative, O or N? >> O
+X: Is CCl₄ polar? >> No (dipoles cancel)
+X: Is H₂O polar? >> Yes
+Q: Electronegativity increases | across a period | down a group | with metallic character | never
+@W 10
+C: Intermolecular forces: induced dipole–dipole (London) forces in all molecules, stronger with more electrons; permanent dipole–dipole forces between polar molecules; hydrogen bonds between H bonded to N, O or F and a lone pair on N, O or F. Hydrogen bonding explains water's high boiling point and ice's lower density.
+E: H₂O boils at 100 °C but H₂S at −60 °C because water forms hydrogen bonds.
+M: London forces increase with electrons.
+M: H-bonds need H on N, O or F.
+M: Ice is less dense due to H-bonding.
+X: Strongest intermolecular force in NH₃. >> Hydrogen bonding
+X: Why does boiling point of alkanes rise with chain length? >> More electrons, stronger London forces
+X: Why does ice float? >> H-bonds hold molecules in an open lattice
+Q: Hydrogen bonds form between H and lone pairs on | N, O or F | C or H | Na or Mg | Cl only
+@W 11
+C: Lattice structures: giant ionic (NaCl), giant covalent (diamond: each C bonded to 4, very hard; graphite: layers with delocalised electrons, conducts; silicon dioxide), giant metallic, and simple molecular (I₂, ice). Properties (melting point, conductivity, solubility, hardness) follow from the bonding and structure.
+E: Graphite conducts because each carbon has one delocalised electron; diamond does not.
+M: Giant structures: high melting points.
+M: Graphite conducts; diamond does not.
+M: Simple molecular: low melting points.
+X: Structure of SiO₂. >> Giant covalent
+X: Why does NaCl conduct when molten? >> Ions are free to move
+X: Why is iodine easily vaporised? >> Weak London forces between molecules
+Q: Diamond has a | giant covalent structure | simple molecular structure | ionic lattice | metallic lattice
+@W 13
+C: Enthalpy change ΔH is the heat change at constant pressure. Exothermic ΔH < 0; endothermic ΔH > 0. Standard conditions: 100 kPa, 298 K, 1 mol dm⁻³. Key definitions: standard enthalpy of formation ΔfH⦵ (1 mol compound from elements in standard states), combustion ΔcH⦵ (1 mol burnt completely in oxygen), neutralisation (1 mol water formed).
+E: ΔfH⦵(H₂O(l)) = −286 kJ mol⁻¹.
+M: Exothermic: ΔH negative.
+M: Standard: 100 kPa, 298 K.
+M: Learn the definitions exactly.
+X: Is ΔH positive for an endothermic reaction? >> Yes
+X: ΔfH⦵ of an element in its standard state. >> 0
+X: Define standard enthalpy of combustion. >> Enthalpy change when 1 mol burns completely in oxygen under standard conditions
+Q: Standard enthalpy changes are measured at | 298 K and 100 kPa | 273 K and 1 kPa | 373 K | 0 K
+@W 14
+C: Calorimetry: q = mcΔT (m of solution or water, c = 4.18 J g⁻¹ K⁻¹). ΔH = −q / n (per mole of limiting reagent). Sources of error: heat loss, incomplete combustion, evaporation; reduce with insulation and temperature–time extrapolation.
+E: 50 cm³ of solution rises 6.0 K: q = 50 × 4.18 × 6 = 1254 J; for 0.025 mol, ΔH = −50.2 kJ mol⁻¹.
+M: q = mcΔT.
+M: ΔH = −q/n.
+M: Heat loss makes results less exothermic.
+X: q for 100 g water heated 10 K. >> 4180 J
+X: q = 2090 J for 0.05 mol. ΔH (exothermic)? >> −41.8 kJ mol⁻¹
+X: Main source of error in a spirit burner experiment. >> Heat loss to surroundings
+Q: Experimental ΔHc values are usually | less exothermic than data book values | more exothermic | identical | positive
+@W 15
+C: Hess's law: the enthalpy change of a reaction is independent of the route taken. Construct cycles using formation data (ΔrH = ΣΔfH products − ΣΔfH reactants) or combustion data (ΔrH = ΣΔcH reactants − ΣΔcH products).
+E: C + 2H₂ → CH₄ from combustion data: ΔfH = (−394) + 2(−286) − (−890) = −76 kJ mol⁻¹.
+M: Route-independent.
+M: Formation: products − reactants.
+M: Combustion: reactants − products.
+X: ΔfH: A = −100, B = −300 for A → B. ΔrH? >> −200 kJ mol⁻¹
+X: State Hess's law. >> Enthalpy change is independent of the route
+X: Which data uses "reactants − products"? >> Combustion data
+Q: Hess's law is a consequence of | conservation of energy | conservation of mass | Avogadro's law | Boyle's law
+@W 16
+C: Bond enthalpy: energy to break one mole of a bond in gaseous molecules (always positive). Mean bond enthalpies are averages over compounds. ΔH = Σ(bonds broken) − Σ(bonds made). Results are approximate because mean values are used and species may not be gaseous.
+E: H₂ + Cl₂ → 2HCl: (436 + 243) − 2(432) = −185 kJ mol⁻¹.
+M: Breaking absorbs; making releases.
+M: ΔH = broken − made.
+M: Mean values make answers approximate.
+X: Bonds broken 2000 kJ, made 2400 kJ. ΔH? >> −400 kJ
+X: Is bond breaking endothermic? >> Yes
+X: Why are bond-enthalpy answers approximate? >> Mean values are used
+Q: Bond enthalpies are always | positive | negative | zero | variable in sign
+@W 17
+C: Rate = change in concentration per unit time. Collision theory: particles must collide with energy ≥ activation energy Eₐ and correct orientation. The Maxwell–Boltzmann distribution shows more particles exceed Eₐ at higher temperature. Concentration, pressure, surface area and temperature affect rate; measure by gas volume, mass loss, colour or conductivity.
+E: A 10 °C rise can roughly double the rate because many more particles exceed Eₐ.
+M: Collisions need E ≥ Eₐ.
+M: Maxwell–Boltzmann explains temperature effect.
+M: Rate = Δ[ ]/Δt.
+X: Why does higher concentration increase rate? >> More frequent collisions
+X: What happens to the Maxwell–Boltzmann peak at higher T? >> It moves right and lowers
+X: Name one method to follow a reaction rate. >> Gas syringe or mass loss
+Q: The minimum energy for a reaction is the | activation energy | enthalpy change | bond energy | lattice energy
+@W 18
+C: A catalyst increases rate by providing an alternative route with lower activation energy, and is regenerated. Homogeneous catalysts are in the same phase as reactants; heterogeneous in a different phase (adsorption on the surface). Enzymes are biological catalysts. Catalysts do not change the position of equilibrium or ΔH.
+E: Iron in the Haber process is a heterogeneous catalyst.
+M: Lower Eₐ alternative route.
+M: Homogeneous vs heterogeneous.
+M: No effect on equilibrium position.
+X: Catalyst in the Contact process. >> Vanadium(V) oxide
+X: Does a catalyst change ΔH? >> No
+X: Type of catalyst in catalytic converters. >> Heterogeneous
+Q: A catalyst works by providing | a route with lower activation energy | more energy | more reactants | heat
+@W 19
+C: Dynamic equilibrium occurs in a closed system when forward and reverse rates are equal and concentrations stay constant (but not necessarily equal). Both reactions continue. Equilibrium can be approached from either side.
+E: N₂O₄ ⇌ 2NO₂ in a sealed tube reaches a constant colour.
+M: Closed system.
+M: Forward rate = reverse rate.
+M: Concentrations constant, not equal.
+X: Does reaction stop at equilibrium? >> No, both continue at equal rates
+X: What system is needed? >> Closed
+X: Are concentrations equal at equilibrium? >> Not necessarily
+Q: At dynamic equilibrium | forward and reverse rates are equal | reactions stop | all reactants are used | concentrations are equal
+@W 20
+C: Le Chatelier's principle: if conditions change, the equilibrium shifts to oppose the change. Increasing concentration of a reactant shifts right; increasing pressure shifts towards fewer gas molecules; increasing temperature shifts in the endothermic direction. Catalysts speed up reaching equilibrium without shifting it.
+E: N₂ + 3H₂ ⇌ 2NH₃ (ΔH < 0): high pressure favours NH₃; low temperature favours NH₃ but is slow.
+M: Shift opposes the change.
+M: Pressure: towards fewer gas moles.
+M: Temperature: towards endothermic direction.
+X: Effect of adding product. >> Shifts left
+X: 2SO₂ + O₂ ⇌ 2SO₃ (exothermic). Effect of heating? >> Shifts left
+X: Effect of a catalyst on position. >> None
+Q: Raising pressure shifts an equilibrium towards | fewer gas molecules | more gas molecules | the endothermic side always | no change
+@W 21
+C: For aA + bB ⇌ cC + dD, Kc = [C]ᶜ[D]ᵈ/([A]ᵃ[B]ᵇ). Only temperature changes Kc. Large Kc means products are favoured. Use ICE tables (initial, change, equilibrium) to find equilibrium concentrations and Kc; units depend on the equation.
+E: H₂ + I₂ ⇌ 2HI: Kc = [HI]²/([H₂][I₂]), no units.
+M: Products over reactants with powers.
+M: Only temperature changes Kc.
+M: Use ICE tables.
+X: Kc expression for N₂ + 3H₂ ⇌ 2NH₃. >> [NH₃]²/([N₂][H₂]³)
+X: [HI] = 0.8, [H₂] = [I₂] = 0.1. Kc? >> 64
+X: Does adding a catalyst change Kc? >> No
+Q: The value of Kc is changed only by | temperature | pressure | concentration | catalyst
+@W 22
+C: For gas equilibria, Kp uses partial pressures: Kp = (p_C)ᶜ(p_D)ᵈ/((p_A)ᵃ(p_B)ᵇ). Partial pressure = mole fraction × total pressure; mole fraction = moles of gas / total moles. Kp changes only with temperature.
+E: 1 mol N₂ and 3 mol H₂ in total 4 mol at 200 atm: p(N₂) = 50 atm, p(H₂) = 150 atm.
+M: p = mole fraction × total pressure.
+M: Kp from partial pressures.
+M: Temperature alone changes Kp.
+X: Mole fraction of 2 mol in 8 mol total. >> 0.25
+X: Partial pressure if mole fraction 0.25 and total 400 kPa. >> 100 kPa
+X: Kp expression for 2SO₂ + O₂ ⇌ 2SO₃. >> p(SO₃)²/(p(SO₂)² p(O₂))
+Q: Partial pressure equals mole fraction times | total pressure | volume | temperature | Kc
+@W 23
+C: Industrial equilibria balance yield, rate and cost. Haber process: about 450 °C, 200 atm, iron catalyst; ammonia removed and unreacted gases recycled. Contact process: 450 °C, 1–2 atm (yield already high), V₂O₅ catalyst. Methanol and ethanol production use similar compromises.
+E: Compromise temperature: lower would give more NH₃ but too slowly.
+M: Compromise conditions.
+M: Recycle unreacted gases.
+M: High pressure costs energy and equipment.
+X: Pressure used in the Contact process. >> About 1–2 atm
+X: Why is ammonia removed? >> To shift equilibrium and recover product
+X: Why not use 1000 atm in Haber? >> Too expensive and dangerous
+Q: In the Haber process, unreacted nitrogen and hydrogen are | recycled | released | burnt | dissolved
+@W 25
+C: Periodicity: repeating trends across periods. Across period 3: atomic radius decreases (more nuclear charge, same shielding); first IE generally increases; electronegativity increases; melting point rises to Si (giant covalent) then falls for simple molecules. Oxides change from basic (Na₂O) through amphoteric (Al₂O₃) to acidic (SO₃).
+E: Na₂O + H₂O → 2NaOH (alkaline); SO₃ + H₂O → H₂SO₄ (acidic).
+M: Radius decreases across a period.
+M: Si has the highest melting point in period 3.
+M: Oxides: basic → amphoteric → acidic.
+X: Which period 3 oxide is amphoteric? >> Aluminium oxide
+X: Why does radius decrease across a period? >> Increasing nuclear charge, same shielding
+X: pH of SO₂ in water. >> Acidic (about 3)
+Q: Across period 3 atomic radius | decreases | increases | stays constant | doubles
+@W 26
+C: Group 2 (Be to Ba): reactivity increases down the group as IE falls. Metals react with water to give hydroxides and hydrogen (Mg with steam). Solubility of hydroxides increases down the group; solubility of sulphates decreases (BaSO₄ insoluble: test for sulphate). Thermal stability of carbonates and nitrates increases down the group. Uses: Mg(OH)₂ antacid, Ca(OH)₂ for soil acidity.
+E: Ca + 2H₂O → Ca(OH)₂ + H₂.
+M: Reactivity increases down.
+M: Hydroxides more soluble down; sulphates less.
+M: Carbonates more stable down.
+X: Test for sulphate ions. >> Acidified BaCl₂ gives white precipitate
+X: Use of Ca(OH)₂ in agriculture. >> Neutralising acidic soil
+X: Product of Mg with steam. >> MgO and H₂
+Q: The least soluble Group 2 sulphate is | barium sulphate | magnesium sulphate | calcium sulphate | beryllium sulphate
+@W 27
+C: Group 17 halogens: boiling point increases down (more London forces); oxidising power decreases down (F₂ > Cl₂ > Br₂ > I₂), so a halogen displaces lower halides. Halide tests: AgNO₃ gives AgCl white (soluble in dilute NH₃), AgBr cream (soluble in conc. NH₃), AgI yellow (insoluble). Reducing power of halides increases down (with conc. H₂SO₄). Chlorine in water treatment and bleach.
+E: Cl₂ + 2KI → 2KCl + I₂ (brown solution).
+M: Oxidising power decreases down.
+M: AgCl white, AgBr cream, AgI yellow.
+M: Halide reducing power increases down.
+X: Colour of the AgI precipitate. >> Yellow
+X: Does bromine displace chloride? >> No
+X: Use of chlorine in water treatment. >> Kills bacteria
+Q: The strongest oxidising halogen is | fluorine | chlorine | bromine | iodine
+@W 28
+C: IUPAC nomenclature: stem by longest chain (meth, eth, prop, but, pent, hex), suffix for functional group (-ane, -ene, -ol, -al, -one, -oic acid), and numbered substituents. Structural isomers: chain, position, functional group. Stereoisomers: E/Z (restricted rotation about C=C with different groups on each carbon) and optical (chiral carbon with four different groups; non-superimposable mirror images).
+E: But-2-ene has E and Z isomers.
+M: Longest chain + functional group suffix.
+M: Structural vs stereoisomers.
+M: Chiral carbon: four different groups.
+X: Name CH₃CH₂CH₂OH. >> Propan-1-ol
+X: Why does but-2-ene show E/Z isomerism? >> Restricted rotation and different groups on each C of C=C
+X: Condition for optical isomerism. >> A carbon with four different groups
+Q: Isomers with different arrangements in space are | stereoisomers | chain isomers | position isomers | functional isomers
+@W 29
+C: Alkanes are saturated and fairly unreactive; they burn (complete combustion gives CO₂ and H₂O; incomplete gives CO or C) and undergo free-radical substitution with halogens in UV light: initiation, propagation, termination. Alkenes have a C=C (σ + π bond) and undergo electrophilic addition with H₂ (Ni catalyst), halogens, HBr and steam; they polymerise.
+E: Ethene + Br₂ → 1,2-dibromoethane (decolourises bromine water).
+M: Alkanes: free-radical substitution.
+M: Alkenes: electrophilic addition.
+M: Bromine water tests for C=C.
+X: Three steps of free-radical substitution. >> Initiation, propagation, termination
+X: Product of ethene + steam. >> Ethanol
+X: Catalyst for hydrogenation of alkenes. >> Nickel
+Q: Alkenes typically undergo | electrophilic addition | free-radical substitution only | elimination only | hydrolysis
+@W 30
+C: Halogenoalkanes undergo nucleophilic substitution (OH⁻ → alcohols; CN⁻ → nitriles; NH₃ → amines) and elimination (ethanolic KOH → alkenes). Rate of hydrolysis increases from C–F to C–I because bond enthalpy decreases. Classification: primary, secondary, tertiary. CFCs damage the ozone layer by releasing Cl radicals.
+E: CH₃CH₂Br + NaOH(aq) → CH₃CH₂OH + NaBr.
+M: Aqueous OH⁻: substitution.
+M: Ethanolic OH⁻: elimination.
+M: C–I hydrolyses fastest.
+X: Product of bromoethane with aqueous NaOH. >> Ethanol
+X: Product with ethanolic KOH. >> Ethene
+X: Why does iodoalkane hydrolyse fastest? >> C–I bond is weakest
+Q: The OH⁻ ion in hydrolysis acts as a | nucleophile | electrophile | free radical | catalyst
+@W 31
+C: Practical skills review: titrations, enthalpy measurements, rate experiments, qualitative tests (cations, anions, gases, functional groups), preparation and purification (distillation, reflux, recrystallisation), and calculating percentage uncertainty in apparatus.
+E: % uncertainty of a 25.0 cm³ pipette ± 0.06 cm³ = 0.24%.
+M: Know standard tests.
+M: Reflux heats without loss of volatile liquids.
+M: Calculate % uncertainty.
+X: Test for an alkene. >> Decolourises bromine water
+X: Test for a carboxylic acid. >> Effervescence with sodium carbonate
+X: % uncertainty: burette ±0.05 cm³ twice for 20.00 cm³ titre. >> 0.5%
+Q: Heating a mixture with a vertical condenser is called | reflux | distillation | filtration | crystallisation
+@W 32
+C: Physical chemistry review: atomic structure, moles, bonding and structure, energetics, rates and equilibria (Kc, Kp). Practise calculations with units and significant figures.
+E: Combine: Hess cycle + calorimetry to find ΔfH of a compound.
+M: Units and s.f.
+M: Definitions exactly.
+M: Show working.
+X: Moles in 1.2 dm³ of gas at r.t.p. >> 0.050 mol
+X: Shape of BF₃. >> Trigonal planar
+X: Kc units for H₂ + I₂ ⇌ 2HI. >> None
+Q: Bond angle in a tetrahedral molecule is | 109.5° | 120° | 90° | 180°
+@W 33
+C: Inorganic and organic review: periodicity, Groups 2 and 17, nomenclature, isomerism, alkanes, alkenes and halogenoalkanes. Learn reagents, conditions and observations for every reaction.
+E: Reaction map: alkane → halogenoalkane → alcohol / alkene → polymer.
+M: Reagents and conditions.
+M: Observations.
+M: Mechanism names.
+X: Conditions for free-radical chlorination. >> UV light
+X: Reagent and conditions: alkene to alcohol. >> Steam, H₃PO₄ catalyst, about 300 °C, 60 atm
+X: Test for chloride ions. >> AgNO₃ gives a white precipitate
+Q: Bromoethane + aqueous NaOH is | nucleophilic substitution | electrophilic addition | elimination | free-radical
+@W 34
+C: Error analysis of common mistakes: wrong signs for ΔH, using cm³ instead of dm³ in n = cV, forgetting state symbols, writing Kc with wrong powers, and confusing substitution with elimination. Keep an error log.
+E: Error: n = 0.1 × 25. Correction: n = 0.1 × 0.025 = 0.0025 mol.
+M: Convert cm³ to dm³.
+M: Signs of ΔH.
+M: Powers in Kc.
+X: Correct: "Exothermic ΔH is positive." >> Exothermic ΔH is negative
+X: Correct: "Catalysts change Kc." >> They do not change Kc
+X: Correct: "AgI is white." >> AgI is yellow
+Q: To use n = cV with V in cm³ you must | divide by 1000 | multiply by 1000 | add 1000 | ignore it
+@W 35
+C: Year review: atomic structure, moles, bonding, energetics, kinetics, equilibria, periodicity, Groups 2 and 17, and introductory organic chemistry. Build a definitions list, reaction map and formula sheet; practise past papers.
+E: Definitions: first IE, electronegativity, ΔfH⦵, dynamic equilibrium, nucleophile.
+M: Definitions list.
+M: Reaction map.
+M: Past papers.
+X: Define a nucleophile. >> An electron-pair donor
+X: Define an electrophile. >> An electron-pair acceptor
+X: Define electronegativity. >> Ability of an atom to attract bonding electrons
+Q: A species that donates an electron pair is a | nucleophile | electrophile | radical | catalyst
