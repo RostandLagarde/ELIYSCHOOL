@@ -31,6 +31,7 @@ $date = $has ? date('j M Y', filemtime($apk)) : '';
   <?php if ($has): ?>
     <p><a class="btn" href="downloads/ELIYSCHOOL.apk">Download the Android app</a></p>
     <p class="muted">Version of <?= htmlspecialchars($date) ?> · <?= $size ?> MB. On your phone, allow installs from your browser when asked.</p>
+    <p class="muted">Share this short link: <strong>eliyschool.ditconsult.net/app</strong></p>
   <?php else: ?>
     <p class="muted">The app download will appear here soon.</p>
   <?php endif; ?>

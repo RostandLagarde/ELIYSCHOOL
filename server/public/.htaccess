@@ -5,6 +5,8 @@ RewriteEngine On
 RewriteCond %{HTTPS} !=on
 RewriteCond %{HTTP:X-Forwarded-Proto} !https
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+# Short share links for the Android app: /app, /apk, /download
+RewriteRule ^(app|apk|download)/?$ /downloads/ELIYSCHOOL.apk [L,R=302,NC]
 <IfModule mod_headers.c>
   Header always set Strict-Transport-Security "max-age=31536000"
   Header always set X-Content-Type-Options "nosniff"
@@ -12,4 +14,8 @@ RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 </IfModule>
 <FilesMatch "\.(apk)$">
   ForceType application/vnd.android.package-archive
+  <IfModule mod_headers.c>
+    Header set Content-Disposition "attachment; filename=ELIYSCHOOL.apk"
+    Header set Cache-Control "no-cache"
+  </IfModule>
 </FilesMatch>
