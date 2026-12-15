@@ -1,0 +1,331 @@
+# Form 5 Literature in English
+@W 1
+C: For the first prose set text, master the plot in order: exposition, main events, turning points, climax and resolution, and know each part or chapter. For each major character note traits, motives, relationships, change and key quotations. Make a one-page character chart with three quotations per character.
+E: In Things Fall Apart, Okonkwo's accidental killing of Ezeudu's son is a turning point that sends him into exile.
+M: Know the plot in order.
+M: Three quotations per major character.
+M: Track how characters change.
+X: What is the climax of a story? >> The point of greatest tension or crisis
+X: Why learn short quotations? >> To support points as evidence in essays
+X: What is a character chart? >> A summary of a character's traits, motives and quotations
+Q: The opening part of a novel that introduces setting and characters is the | exposition | climax | resolution | epilogue
+@W 2
+C: Themes are the central ideas of a text, such as tradition and change, colonialism, power, gender roles, justice and identity. Style is how the writer tells the story: narrative point of view, language and diction, imagery, symbolism, proverbs, irony and tone. Always explain how a stylistic device builds a theme.
+E: Achebe uses Igbo proverbs to show the wisdom and richness of Igbo culture.
+M: Themes are central ideas.
+M: Style is how the story is told.
+M: Link devices to themes.
+X: Define symbolism. >> Using an object or action to represent an idea
+X: What is first-person narration? >> The story is told by a character using "I"
+X: Name a common theme in African novels. >> Tradition versus change or colonialism
+Q: The writer's attitude shown through language is | tone | plot | setting | climax
+@W 3
+C: For the second prose set text, repeat the same method: plot summary by chapter or part, character charts with quotations, relationships and conflicts, and key scenes. Compare it with the first text so you can use both for theme-based thinking.
+E: In Houseboy, Toundi's diary entries move from admiration of the Europeans to disillusionment and death.
+M: Summarise by chapter.
+M: Chart relationships and conflicts.
+M: Identify key scenes.
+X: What is conflict in a story? >> A struggle between opposing forces
+X: Name two types of conflict. >> Internal and external
+X: Why identify key scenes? >> They show themes and turning points clearly
+Q: A struggle within a character's mind is | internal conflict | external conflict | setting | dialogue
+@W 4
+C: For the second prose text's themes and style, look at narrative technique (diary, flashback, multiple narrators), irony (dramatic, situational, verbal), satire, imagery and setting. Explain how style shapes the reader's response and the meaning.
+E: In Houseboy, dramatic irony arises because readers understand dangers that Toundi does not see.
+M: Know types of irony.
+M: Satire mocks to criticise.
+M: Setting reflects themes.
+X: Define dramatic irony. >> When the audience knows something a character does not
+X: Define satire. >> Using humour or ridicule to criticise
+X: How does a diary form affect the reader? >> It creates closeness to the narrator's thoughts
+Q: Ridicule used to criticise society is | satire | rhyme | alliteration | a sonnet
+@W 5
+C: Context (extract) questions give a passage from a set text. Answer: where it comes from (what happens before and after), who speaks and to whom, what it reveals about character and theme, and comment on language. Quote briefly from the extract and keep answers precise and matched to the marks.
+E: "Place the extract in context": state the chapter or event before and what follows.
+M: Before and after the extract.
+M: Speaker, listener and situation.
+M: Comment on language with quotations.
+X: What does "place the extract in context" require? >> What happens before and after it
+X: How long should a 2-mark answer be? >> One or two precise sentences
+X: What should you quote? >> Short relevant words from the extract
+Q: In a context question you mainly use | the given extract | a different novel | your opinion only | the author's biography
+@W 6
+C: Prose essays need a clear argument. Introduction: answer the question directly. Body: four or five paragraphs, each with a point, evidence (quotation or close reference) and explanation linking to the question (PEE). Conclusion: restate your answer. Avoid retelling the story.
+E: "Okonkwo is destroyed by his own fear of weakness" – point, quotation, explanation.
+M: Answer the question in the introduction.
+M: Point, Evidence, Explanation.
+M: Do not retell the story.
+X: What does PEE stand for? >> Point, Evidence, Explanation
+X: Why avoid retelling the plot? >> It does not answer or analyse
+X: What goes in the conclusion? >> A restated answer to the question
+Q: The biggest weakness in literature essays is | retelling the story | using quotations | answering the question | planning
+@W 7
+C: For the drama set text, know the plot by act and scene, the structure (exposition, complication, crisis, climax, resolution), subplots and how scenes are linked. Drama is written to be performed, so note stage directions, entrances and exits, and how dramatic tension builds.
+E: In a tragedy, the crisis often comes in the middle acts and the catastrophe at the end.
+M: Plot by act and scene.
+M: Plays are written for performance.
+M: Stage directions matter.
+X: What are stage directions? >> Instructions about action, setting and delivery
+X: What is a subplot? >> A secondary storyline
+X: In which part of a tragedy does the catastrophe usually come? >> At the end
+Q: A division of a play is called | an act | a chapter | a stanza | a verse
+@W 8
+C: Drama characters are revealed through dialogue, soliloquies, asides, actions, and what other characters say about them. Chart each major character's traits, motives, relationships and development with quotations. Identify protagonist, antagonist and foils.
+E: A soliloquy lets the audience hear a character's private thoughts.
+M: Dialogue reveals character.
+M: Soliloquy: speaking thoughts alone.
+M: Aside: words heard only by the audience.
+X: Define a soliloquy. >> A speech in which a character alone on stage reveals thoughts
+X: Define an aside. >> A remark to the audience not heard by other characters
+X: Who opposes the protagonist? >> The antagonist
+Q: A speech where a character speaks thoughts alone on stage is a | soliloquy | dialogue | chorus | prologue
+@W 9
+C: Drama themes and techniques: themes such as power, justice, love, betrayal and corruption; techniques such as dramatic irony, foreshadowing, comic relief, symbolism, conflict and the use of songs or chorus in African drama. Explain how each technique affects an audience.
+E: Comic relief after a tense scene relaxes the audience before the next crisis.
+M: Know the main themes.
+M: Foreshadowing hints at later events.
+M: Explain effects on the audience.
+X: Define foreshadowing. >> Hints of what will happen later
+X: Define comic relief. >> A humorous scene that eases tension
+X: Why use songs in African drama? >> To comment on action and reflect tradition
+Q: A hint of a later event is | foreshadowing | flashback | climax | resolution
+@W 10
+C: Drama context questions give an extract from the play. Identify where it occurs, who is speaking and why, the mood, what it reveals about characters and themes, and the dramatic effect. Comment on language and stage directions.
+E: "What is the dramatic significance of this extract?" – what it reveals, how it builds tension, what it foreshadows.
+M: Identify the speaker and situation.
+M: Explain dramatic significance.
+M: Use brief quotations.
+X: What does "dramatic significance" mean? >> Its importance to the plot, character, theme and audience
+X: What is mood? >> The feeling created in the scene
+X: Should you quote at length? >> No, use short quotations
+Q: Dramatic significance refers to a scene's | importance in the play | length | number of actors | stage size
+@W 11
+C: Drama essays follow the PEE method with references to specific scenes and quotations. Show awareness of performance (staging, audience reaction) and avoid narrating. Plan quickly and structure your argument around the question.
+E: "Discuss the role of the chorus" – functions: commentary, linking scenes, voice of the community.
+M: Refer to specific scenes.
+M: Show awareness of performance.
+M: Structure an argument.
+X: Give one function of a chorus. >> Comments on the action
+X: How do you show awareness of performance? >> Refer to staging and audience effect
+X: What is the best structure for an essay? >> Introduction, PEE paragraphs, conclusion
+Q: A drama essay should refer to | specific scenes and quotations | only the author's life | other plays only | nothing specific
+@W 13
+C: Set poems review (part 1): for each poem know the poet, speaker, situation, subject, theme, tone, structure (stanzas, rhyme, rhythm) and key devices (imagery, simile, metaphor, personification, alliteration, repetition). Summarise each poem in two sentences and learn key lines.
+E: In a poem about the city, repeated harsh sounds may show noise and stress.
+M: Speaker, situation, theme, tone.
+M: Know structure and devices.
+M: Learn key lines.
+X: Define personification. >> Giving human qualities to non-human things
+X: Define alliteration. >> Repetition of the same initial consonant sound
+X: What is a stanza? >> A group of lines in a poem
+Q: A comparison using "like" or "as" is a | simile | metaphor | rhyme | stanza
+@W 14
+C: Set poems review (part 2): group poems by theme (nature, death, love, war, colonialism, identity) to compare them. For each, explain how language and form create meaning, and note the poet's attitude. Practise short answers on each poem.
+E: Two poems about war may differ in tone: one patriotic, one bitter.
+M: Group poems by theme.
+M: Note differences in tone.
+M: Explain how form supports meaning.
+X: What is the tone of a poem? >> The speaker's attitude shown by language
+X: Define enjambment. >> A sentence running on from one line to the next
+X: Why group poems by theme? >> To compare them easily
+Q: A comparison without "like" or "as" is a | metaphor | simile | pun | rhyme
+@W 15
+C: Unseen poetry (part 1): read the poem three times. First for the general sense, second to identify speaker, situation and theme, third to find devices and their effects. Use the title. Answer with brief quotations and explanations.
+E: Title "Drought" and images of cracked earth suggest suffering and longing for rain.
+M: Read three times.
+M: Use the title as a clue.
+M: Quote and explain.
+X: Why read an unseen poem several times? >> To understand meaning and then devices
+X: What is the first clue to meaning? >> The title
+X: What should follow each quotation? >> An explanation of its effect
+Q: The person speaking in a poem is the | speaker (persona) | poet always | reader | audience
+@W 16
+C: Unseen poetry (part 2): write a structured response. Paragraph 1: what the poem is about. Then paragraphs on theme, tone and mood, imagery and figurative language, sound devices, and structure. End with your personal response supported by the text.
+E: "The poem presents a mother's love through gentle images of warmth and light."
+M: Start with what the poem is about.
+M: Analyse devices and effects.
+M: End with a supported personal response.
+X: Define onomatopoeia. >> Words that imitate sounds
+X: Define imagery. >> Language that creates pictures in the mind
+X: What is mood? >> The feeling the poem creates in the reader
+Q: The word "buzz" is an example of | onomatopoeia | metaphor | irony | enjambment
+@W 17
+C: Comparing poems: identify a shared theme and compare ideas, tone, imagery and structure. Use comparative linking words (similarly, whereas, in contrast, both). Organise point by point, not poem by poem, and give a judgement about which is more effective and why.
+E: "Both poems explore loss; whereas the first is calm and accepting, the second is angry."
+M: Compare point by point.
+M: Use linking words.
+M: Give a judgement.
+X: Give a linking word for similarity. >> Similarly or both
+X: Give a linking word for difference. >> Whereas or in contrast
+X: What should a comparison conclude? >> Which poem is more effective and why
+Q: A comparative essay is best organised | point by point | poem by poem only | without quotations | as a list
+@W 18
+C: Poetry terms quiz: simile, metaphor, personification, hyperbole, irony, oxymoron, alliteration, assonance, onomatopoeia, rhyme scheme, rhythm, refrain, enjambment, caesura, sonnet, ode, elegy, ballad and free verse. Learn each with an example.
+E: An elegy is a poem of mourning for the dead.
+M: Learn terms with examples.
+M: Elegy: mourning poem.
+M: Sonnet: 14 lines.
+X: How many lines in a sonnet? >> 14
+X: Define hyperbole. >> Deliberate exaggeration
+X: Define oxymoron. >> Two contradictory words together, e.g. bitter sweet
+Q: A poem without regular rhyme or metre is | free verse | a sonnet | a ballad | an ode
+@W 19
+C: Choosing questions: read all options in each section before choosing. Pick questions where you know the text well and have quotations ready. Avoid questions you only half understand. Context questions often reward careful reading of the extract.
+E: Choose "the role of women in the novel" if you have strong evidence on several female characters.
+M: Read all questions first.
+M: Choose where you have evidence.
+M: Follow section rules.
+X: What should guide your choice of question? >> How much evidence you know
+X: Why read all questions first? >> To pick the ones you can answer best
+X: What must you check in the instructions? >> How many questions from each section
+Q: You should choose questions where you | have strong evidence | know nothing | must guess | have no quotations
+@W 20
+C: Time management: divide time by marks and number of questions; for example, with three essays in 2½ hours, about 45 minutes each plus 15 minutes for reading and checking. Plan each essay for five minutes and never leave an answer unfinished; if short of time, finish with a brief point list.
+E: 150 minutes − 15 minutes reading/checking = 135 minutes ÷ 3 = 45 minutes per essay.
+M: Divide time by marks.
+M: Plan each essay.
+M: Never leave an essay unfinished.
+X: 120 minutes, 3 essays, 15 minutes extra. Minutes per essay? >> 35
+X: What should you do if time runs out? >> Finish with brief points
+X: How long to plan an essay? >> About 5 minutes
+Q: Good time management means | dividing time by marks | spending all time on one essay | skipping planning | writing only introductions
+@W 21
+C: Writing under pressure: use a short plan, clear topic sentences, short quotations you know well, and simple, correct English. Keep paragraphs focused, and if a quotation is forgotten, use a close reference to the event instead.
+E: Close reference: "When Toundi first sees the Commandant naked in the shower, his respect weakens."
+M: Short plan, clear topic sentences.
+M: Use close references if needed.
+M: Keep English simple and correct.
+X: What is a close reference? >> Precise mention of an event or detail without quoting
+X: What is a topic sentence? >> The first sentence stating a paragraph's point
+X: Why keep sentences simple under pressure? >> To avoid errors and stay clear
+Q: When you forget a quotation you can use | a close reference | nothing | an invented quote | another book
+@W 22
+C: Self-marking uses the examiners' criteria: knowledge of the text, relevance to the question, analysis of language and form, use of evidence, structure and expression. Mark a past essay, note weaknesses, and rewrite one paragraph to improve it.
+E: A paragraph that retells events gains more marks when rewritten to explain how they show the theme.
+M: Use marking criteria.
+M: Identify weaknesses.
+M: Rewrite to improve.
+X: Name one marking criterion. >> Relevance, evidence or analysis
+X: Why rewrite a paragraph? >> To practise improving analysis
+X: What earns the highest marks? >> Relevant argument with analysed evidence
+Q: Essays score highly when they | answer the question with evidence and analysis | retell the plot | are very short | ignore the question
+@W 23
+C: Final quotation review: for each set text, list 10–15 short, flexible quotations that cover major characters and themes. Learn them with their context (who says it, when) and what they show. Test yourself with flashcards.
+E: One flexible quotation can serve several themes, e.g. a proverb about change.
+M: 10–15 key quotations per text.
+M: Learn who, when and what it shows.
+M: Use flashcards.
+X: How many quotations should you learn per text? >> About 10–15
+X: What makes a quotation flexible? >> It supports several themes or characters
+X: How can you test yourself? >> With flashcards
+Q: Short quotations are better because they | are easy to remember and use | fill space | impress by length | avoid analysis
+@W 25
+C: Revision of prose set text 1: plot, characters, themes, style, key scenes and quotations. Practise one context question and one essay plan.
+E: Essay plan on "pride and downfall": introduction; three examples; conclusion.
+M: Plot, characters, themes, style.
+M: Context and essay practice.
+M: Review key quotations.
+X: What is a theme? >> A central idea of the text
+X: What is a protagonist? >> The main character
+X: What does an essay plan include? >> Introduction, main points with evidence, conclusion
+Q: Revising a set text should include | characters, themes, style and quotations | only the title | only the author's birthday | the cover design
+@W 26
+C: Revision of the drama set text: acts and scenes, characters, themes, dramatic techniques, stage directions and performance. Practise one extract question and one essay.
+E: Practise explaining the dramatic effect of the opening scene.
+M: Know the play scene by scene.
+M: Dramatic techniques and effects.
+M: Practise extract questions.
+X: What is dramatic tension? >> A feeling of suspense in the audience
+X: Define catharsis. >> Release of emotion felt by the audience in tragedy
+X: Purpose of stage directions? >> Guide performance and setting
+Q: The audience's emotional release in tragedy is | catharsis | climax | irony | prologue
+@W 27
+C: Revision of the set poems: summaries, themes, tone, structure, devices and key lines for every poem, with comparison groups.
+E: Group poems by theme and practise one comparison essay.
+M: Know every set poem.
+M: Group by theme.
+M: Learn key lines.
+X: Define assonance. >> Repetition of vowel sounds
+X: Define refrain. >> A repeated line or lines
+X: Define caesura. >> A pause within a line of poetry
+Q: Repetition of vowel sounds is | assonance | alliteration | onomatopoeia | rhyme
+@W 28
+C: Revision of prose set text 2: plot, characters, themes, style and quotations, and comparison with prose set text 1 where useful.
+E: Compare the treatment of colonialism in both prose texts.
+M: Know both texts well.
+M: Compare themes.
+M: Practise timed answers.
+X: Why compare texts? >> To deepen understanding of themes
+X: What is setting? >> Time and place of the story
+X: Define point of view. >> The perspective from which the story is told
+Q: The perspective from which a story is told is | point of view | climax | rhyme | tone
+@W 29
+C: Exam skills revision: reading questions carefully, choosing wisely, planning, PEE paragraphs, context answers, comparisons, time management and checking.
+E: Underline key words: "How does the writer present…" means focus on methods as well as content.
+M: Underline key words.
+M: "How" questions need methods.
+M: Plan and check.
+X: What does "how does the writer present" require? >> Analysis of methods and techniques
+X: What should you underline? >> Key words in the question
+X: Why check at the end? >> To correct errors
+Q: "How" questions require analysis of | the writer's methods | the cover | the author's age | the price
+@W 30
+C: Revision of this year's Terms 1–2 units: prose texts, drama, set poems, unseen poetry, comparison, and exam skills. Make one summary sheet per text and practise past questions.
+E: Summary sheet: plot outline, five characters, five themes, ten quotations.
+M: One sheet per text.
+M: Practise past questions.
+M: Learn quotations.
+X: What should a summary sheet include? >> Plot, characters, themes and quotations
+X: Define a ballad. >> A narrative poem, often with a refrain
+X: Define an ode. >> A poem of praise
+Q: A narrative poem often sung with a refrain is a | ballad | sonnet | haiku | elegy
+@W 31
+C: Objective-style questions on literary terms and set texts test precise knowledge. Read each option carefully and eliminate wrong ones.
+E: "Which device is used in 'the wind whispered'?" Personification.
+M: Know terms precisely.
+M: Eliminate options.
+M: Answer every question.
+X: Device in "as brave as a lion". >> Simile
+X: Device in "the classroom was a zoo". >> Metaphor
+X: Device in "I've told you a million times". >> Hyperbole
+Q: "The wind whispered" is an example of | personification | simile | hyperbole | oxymoron
+@W 32
+C: Paper 2 essays and context questions need focused arguments with evidence. Read each question, plan, use PEE and keep time.
+E: Plan: answer in the introduction; three to five points with quotations; conclusion.
+M: Answer the question directly.
+M: Use quotations.
+M: Keep time.
+X: What is the purpose of the introduction? >> To state your answer to the question
+X: What follows a quotation? >> Explanation of how it supports the point
+X: Should you write everything you know? >> No, only what answers the question
+Q: Relevance means | answering the question asked | writing everything you know | retelling | quoting at length
+@W 33
+C: The mock examination is done under real conditions. Practise choosing questions, planning and finishing all essays on time.
+E: 2½ hours for 3 essays: 45 minutes each plus 15 minutes reading and checking.
+M: Timed conditions.
+M: Plan every essay.
+M: Finish all answers.
+X: 135 minutes for 3 essays. Minutes each? >> 45
+X: Why sit a mock? >> To find weak areas and practise timing
+X: Define irony. >> A contrast between expectation and reality
+Q: A mock exam is best done | under exam conditions | with the book open | in groups | without timing
+@W 34
+C: After the mock, classify mistakes: retelling, missing quotations, weak analysis, poor timing. Rewrite weak paragraphs and keep an error log.
+E: Error: "This shows the theme." Better: name the theme and explain how the words show it.
+M: Classify mistakes.
+M: Rewrite weak paragraphs.
+M: Keep an error log.
+X: Improve: "This quote is good." >> Explain what the quotation shows and how
+X: Correct: "A simile compares without like or as." >> A metaphor compares without like or as
+X: Correct: "A sonnet has 12 lines." >> A sonnet has 14 lines
+Q: An error log helps you | avoid repeating mistakes | memorise wrong answers | skip revision | finish early
+@W 35
+C: Final revision: summary sheets, quotations, literary terms and essay technique. Rest well. In the exam: read, choose, plan, write with evidence, and check.
+E: Final checklist: question answered, quotations used, analysis given, conclusion written.
+M: Review quotations.
+M: Plan every essay.
+M: Check your work.
+X: What makes a strong paragraph? >> Point, evidence and explanation
+X: Define theme. >> A central idea in a text
+X: Define a foil. >> A character who contrasts with another
+Q: Before writing an essay you should | plan | write the conclusion first | retell the plot | skip reading the question
