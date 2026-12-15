@@ -1,0 +1,331 @@
+# Lower Sixth Further Mathematics
+@W 1
+C: Methods of proof: direct proof (logical steps from known facts), proof by contradiction (assume the opposite and reach an impossibility, e.g. √2 is irrational), proof by exhaustion (check all cases), and disproof by counter-example (one case that fails). Use precise statements: even numbers 2n, odd numbers 2n + 1.
+E: Disprove "all primes are odd": 2 is prime and even.
+M: Contradiction: assume the opposite.
+M: One counter-example disproves.
+M: Even 2n, odd 2n + 1.
+X: Write a general odd number. >> 2n + 1
+X: Disprove: "n² + n + 41 is always prime." >> n = 40 gives 41², not prime
+X: Which method proves √2 is irrational? >> Proof by contradiction
+Q: A single example that shows a statement is false is a | counter-example | lemma | axiom | theorem
+@W 2
+C: Mathematical induction proves a statement P(n) for all positive integers: (1) basis: show P(1) is true; (2) inductive step: assume P(k) true and prove P(k + 1); (3) conclude. It is used for sums of series, divisibility and matrix powers.
+E: Prove Σr = n(n + 1)/2: true for n = 1; if true for k, adding (k + 1) gives (k + 1)(k + 2)/2.
+M: Basis case first.
+M: Assume P(k), prove P(k + 1).
+M: Write a conclusion.
+X: What is the first step of induction? >> Show the statement is true for n = 1
+X: What is assumed in the inductive step? >> The statement is true for n = k
+X: Check 5ⁿ − 1 divisible by 4 for n = 1. >> 4, divisible
+Q: In induction, after proving P(1) and P(k) ⇒ P(k + 1), we conclude | P(n) is true for all positive integers n | P(n) is false | only P(1) | only P(2)
+@W 3
+C: Complex numbers z = x + iy with i² = −1. Conjugate z* = x − iy; zz* = x² + y². Divide by multiplying by the conjugate of the denominator. Equal complex numbers have equal real and imaginary parts. Quadratics with real coefficients have conjugate complex roots when the discriminant is negative.
+E: (3 + i)/(1 − i) = (3 + i)(1 + i)/2 = (2 + 4i)/2 = 1 + 2i.
+M: zz* = x² + y².
+M: Equate real and imaginary parts.
+M: Complex roots come in conjugate pairs.
+X: Simplify (2 − 3i)(2 + 3i). >> 13
+X: Solve z² − 2z + 5 = 0. >> 1 ± 2i
+X: Find x, y if x + iy = (1 + i)². >> x = 0, y = 2
+Q: The conjugate of −2 + 5i is | −2 − 5i | 2 − 5i | 2 + 5i | 5 − 2i
+@W 4
+C: On an Argand diagram z = x + iy is the point (x, y). Modulus r = √(x² + y²) and argument θ (−π < θ ≤ π) with tan θ = y/x, adjusted for the quadrant. Modulus–argument form z = r(cos θ + i sin θ). When multiplying, moduli multiply and arguments add; when dividing, moduli divide and arguments subtract.
+E: z = 1 + i: modulus √2, argument π/4.
+M: r = √(x² + y²).
+M: Check the quadrant for the argument.
+M: Multiply: multiply moduli, add arguments.
+X: Modulus of −3 + 4i. >> 5
+X: Argument of −1 (principal). >> π
+X: Argument of i. >> π/2
+Q: The argument of a positive real number is | 0 | π | π/2 | −π/2
+@W 5
+C: Loci in the complex plane: the set of z with modulus of (z − a) = r is a circle centre a radius r; modulus of (z − a) = modulus of (z − b) is the perpendicular bisector of a and b; arg(z − a) = θ is a half-line from a at angle θ. Inequalities describe regions inside or outside these loci.
+E: modulus of (z − 2 − i) = 3: circle centre (2, 1) radius 3.
+M: Fixed distance from a point: circle.
+M: Equidistant from two points: perpendicular bisector.
+M: Fixed argument: half-line.
+X: Locus: modulus of (z + 1) = 2. >> Circle centre (−1, 0), radius 2
+X: Locus: modulus of (z − 1) = modulus of (z + 1). >> The imaginary axis (x = 0)
+X: Locus: arg z = π/4. >> Half-line from O at 45°
+Q: The locus arg(z − a) = θ is a | half-line | circle | parabola | full line
+@W 6
+C: For a polynomial equation, the roots relate to the coefficients. Quadratic ax² + bx + c = 0: α + β = −b/a, αβ = c/a. Cubic ax³ + bx² + cx + d = 0: Σα = −b/a, Σαβ = c/a, αβγ = −d/a. Use these to form new equations with transformed roots, e.g. roots 2α or α + 1.
+E: Roots of x² − 5x + 6 = 0: α + β = 5, αβ = 6, so α² + β² = 25 − 12 = 13.
+M: Sum of roots = −b/a.
+M: Product of roots (quadratic) = c/a.
+M: α² + β² = (α + β)² − 2αβ.
+X: α + β = 3, αβ = 1. Find α² + β². >> 7
+X: Cubic x³ − 2x² + 4x − 1 = 0. Find αβγ. >> 1
+X: Equation with roots 2 and 5. >> x² − 7x + 10 = 0
+Q: For ax² + bx + c = 0 the product of the roots is | c/a | −b/a | b/a | −c/a
+@W 7
+C: Matrix algebra: add matrices of the same order; multiply an m × n by an n × p matrix to get m × p (rows by columns). Matrix multiplication is associative but not commutative (AB ≠ BA generally). The identity I satisfies AI = IA = A. (AB)⁻¹ = B⁻¹A⁻¹ and (AB)ᵀ = BᵀAᵀ.
+E: (1 2 / 0 1)(3 / 4) = (11 / 4).
+M: Rows times columns.
+M: AB ≠ BA in general.
+M: (AB)⁻¹ = B⁻¹A⁻¹.
+X: Order of a (2 × 3)(3 × 4) product. >> 2 × 4
+X: Can a 2 × 3 matrix multiply a 2 × 3 matrix? >> No
+X: Transpose of (1 2 / 3 4). >> (1 3 / 2 4)
+Q: Matrix multiplication is generally | not commutative | commutative | undefined | division
+@W 8
+C: The determinant of a 3 × 3 matrix is found by expanding along a row using cofactors. The inverse A⁻¹ = (1/det A) × adj A, where adj A is the transpose of the matrix of cofactors. A matrix is singular (no inverse) when det A = 0. det(AB) = det A × det B.
+E: det of (1 0 0 / 0 2 0 / 0 0 3) = 6.
+M: Expand by cofactors.
+M: A⁻¹ = adj A / det A.
+M: det(AB) = det A det B.
+X: det of a diagonal matrix with entries 2, 3, 4. >> 24
+X: det A = 3, det B = 5. det(AB)? >> 15
+X: When does A⁻¹ not exist? >> When det A = 0
+Q: The adjoint matrix is the transpose of the matrix of | cofactors | minors only | identities | zeros
+@W 9
+C: A 2 × 2 matrix represents a linear transformation of the plane. Columns are the images of (1, 0) and (0, 1). Standard matrices: rotation by θ anticlockwise (cos θ −sin θ / sin θ cos θ), reflection in y = x (0 1 / 1 0), enlargement scale k (k 0 / 0 k), stretch and shear. The area scale factor is det M; a negative determinant reverses orientation. Composite transformation BA means A first.
+E: Rotation by 90°: (0 −1 / 1 0); det = 1, so area is unchanged.
+M: Columns are images of unit vectors.
+M: Area factor = det.
+M: BA means A then B.
+X: Matrix for reflection in the x-axis. >> (1 0 / 0 −1)
+X: Area scale factor of (3 0 / 0 2). >> 6
+X: Matrix for enlargement scale 4 centre O. >> (4 0 / 0 4)
+Q: The area scale factor of a transformation equals its | determinant | trace | first column | inverse
+@W 10
+C: A system of three linear equations can be written AX = B. If det A ≠ 0, there is a unique solution X = A⁻¹B. If det A = 0, the equations are either inconsistent (no solution) or have infinitely many solutions. Geometrically, three planes meet at a point, a line, or not at all. Gaussian elimination reduces the augmented matrix.
+E: Unique solution if the three planes meet at a single point.
+M: det ≠ 0: unique solution.
+M: det = 0: none or infinitely many.
+M: Use elimination or inverse matrix.
+X: Solve x + y = 3, y + z = 5, x + z = 4. >> x = 1, y = 2, z = 3
+X: What does det A = 0 indicate? >> No unique solution
+X: What is an augmented matrix? >> Coefficient matrix with the constants column added
+Q: If det A ≠ 0 the system AX = B has | a unique solution | no solution | infinite solutions | two solutions
+@W 11
+C: An eigenvector v of matrix A satisfies Av = λv for a scalar eigenvalue λ; its direction is unchanged by the transformation. Eigenvalues solve the characteristic equation det(A − λI) = 0. For each λ, solve (A − λI)v = 0 to find v.
+E: A = (2 0 / 0 3): eigenvalues 2 and 3 with eigenvectors i and j.
+M: Av = λv.
+M: det(A − λI) = 0.
+M: Eigenvectors keep direction.
+X: Eigenvalues of (4 0 / 0 −1). >> 4 and −1
+X: Characteristic equation of (1 2 / 2 1). >> λ² − 2λ − 3 = 0
+X: Eigenvalues of (1 2 / 2 1). >> 3 and −1
+Q: Eigenvalues satisfy | det(A − λI) = 0 | A = λ | det A = λ | Av = 0
+@W 13
+C: Standard sums: Σr = n(n + 1)/2, Σr² = n(n + 1)(2n + 1)/6, Σr³ = [n(n + 1)/2]². Use these with linearity to sum polynomials. The method of differences writes each term as f(r) − f(r + 1) so most terms cancel; partial fractions help, e.g. 1/[r(r + 1)] = 1/r − 1/(r + 1).
+E: Σ (r = 1 to n) 1/[r(r + 1)] = 1 − 1/(n + 1).
+M: Σr² = n(n + 1)(2n + 1)/6.
+M: Σr³ = [n(n + 1)/2]².
+M: Differences: telescoping cancellation.
+X: Σ r² for r = 1 to 4. >> 30
+X: Σ r³ for r = 1 to 3. >> 36
+X: Σ (2r + 1) for r = 1 to 10. >> 120
+Q: Σ r from 1 to n equals | n(n + 1)/2 | n² | n(n + 1)(2n + 1)/6 | n³
+@W 14
+C: Maclaurin series expands f(x) as f(0) + f'(0)x + f''(0)x²/2! + … Standard series: eˣ = 1 + x + x²/2! + x³/3! + …; sin x = x − x³/3! + x⁵/5! − …; cos x = 1 − x²/2! + x⁴/4! − …; ln(1 + x) = x − x²/2 + x³/3 − … (for −1 < x ≤ 1). Use them for approximations and limits.
+E: e^0.1 ≈ 1 + 0.1 + 0.005 = 1.105.
+M: f(x) = Σ f⁽ⁿ⁾(0)xⁿ/n!.
+M: Learn eˣ, sin x, cos x, ln(1 + x).
+M: Note validity ranges.
+X: First three terms of e^(2x). >> 1 + 2x + 2x²
+X: First two non-zero terms of sin x. >> x − x³/6
+X: Approximate cos 0.2 using two terms. >> 0.98
+Q: The Maclaurin series of eˣ starts | 1 + x + x²/2 | x − x³/6 | 1 − x²/2 | x + x²
+@W 15
+C: Hyperbolic functions: sinh x = (eˣ − e⁻ˣ)/2, cosh x = (eˣ + e⁻ˣ)/2, tanh x = sinh x / cosh x. Identity cosh²x − sinh²x = 1 (Osborn's rule changes sign on products of sinh). Derivatives: d/dx sinh x = cosh x, d/dx cosh x = sinh x. Inverses: arsinh x = ln(x + √(x² + 1)), arcosh x = ln(x + √(x² − 1)).
+E: cosh 0 = 1, sinh 0 = 0.
+M: cosh²x − sinh²x = 1.
+M: (sinh x)' = cosh x; (cosh x)' = sinh x.
+M: arsinh x = ln(x + √(x² + 1)).
+X: Value of cosh 0. >> 1
+X: Differentiate cosh 2x. >> 2 sinh 2x
+X: Express arsinh 0 exactly. >> 0
+Q: cosh²x − sinh²x equals | 1 | −1 | 0 | cosh 2x
+@W 16
+C: Further integration techniques: substitution (change variable and limits), integration by parts ∫u dv = uv − ∫v du (choose u to simplify when differentiated, e.g. LIATE), partial fractions for rational functions, and standard results ∫1/(a² + x²) dx = (1/a) arctan(x/a) + c, ∫1/√(a² − x²) dx = arcsin(x/a) + c.
+E: ∫x eˣ dx = xeˣ − eˣ + c (u = x, dv = eˣ dx).
+M: Parts: ∫u dv = uv − ∫v du.
+M: Partial fractions for rational functions.
+M: arctan and arcsin standard integrals.
+X: Find ∫x cos x dx. >> x sin x + cos x + c
+X: Find ∫1/(1 + x²) dx. >> arctan x + c
+X: Find ∫ln x dx. >> x ln x − x + c
+Q: Integration by parts uses | ∫u dv = uv − ∫v du | ∫uv = ∫u∫v | (uv)' = u'v' | u/v
+@W 17
+C: A reduction formula expresses an integral Iₙ in terms of Iₙ₋₁ or Iₙ₋₂, usually derived by integration by parts. Apply it repeatedly down to a simple integral. Example: Iₙ = ∫₀¹ xⁿeˣ dx gives Iₙ = e − nIₙ₋₁.
+E: I₀ = ∫₀¹ eˣ dx = e − 1; I₁ = e − 1 × I₀ = 1.
+M: Derive by integration by parts.
+M: Apply repeatedly.
+M: Find the base case directly.
+X: With Iₙ = e − nIₙ₋₁ and I₁ = 1, find I₂. >> e − 2
+X: What technique usually derives a reduction formula? >> Integration by parts
+X: Evaluate ∫₀¹ eˣ dx. >> e − 1
+Q: A reduction formula links Iₙ to | a lower-index integral | a derivative | a matrix | a series sum only
+@W 18
+C: Polar coordinates (r, θ) give distance from the pole and angle from the initial line: x = r cos θ, y = r sin θ, r² = x² + y². Sketch curves like r = a (circle), r = aθ (spiral), r = a(1 + cos θ) (cardioid). Area enclosed = ½∫r² dθ.
+E: Area inside r = 2 for 0 to 2π: ½ × 4 × 2π = 4π.
+M: x = r cos θ, y = r sin θ.
+M: Area = ½∫r² dθ.
+M: Know standard curves.
+X: Convert (r, θ) = (2, π/2) to Cartesian. >> (0, 2)
+X: Cartesian form of r = 3. >> x² + y² = 9
+X: Name the curve r = a(1 + cos θ). >> Cardioid
+Q: The area enclosed by a polar curve is | ½∫r² dθ | ∫r dθ | π∫r² dθ | ∫θ dr
+@W 19
+C: First-order separable differential equations dy/dx = f(x)g(y): separate to ∫dy/g(y) = ∫f(x) dx, integrate both sides, include one constant and use initial conditions for a particular solution. Check the solution by substitution.
+E: dy/dx = xy, y = 1 at x = 0: ln y = x²/2, y = e^(x²/2).
+M: Separate variables.
+M: One constant of integration.
+M: Use conditions to find it.
+X: Solve dy/dx = 3y, y(0) = 2. >> y = 2e^(3x)
+X: Solve dy/dx = x/y. >> y² = x² + c
+X: Solve dy/dx = 2x(y + 1). >> y + 1 = Ae^(x²)
+Q: The first step for a separable equation is to | separate the variables | differentiate again | use a matrix | guess
+@W 20
+C: Linear first-order equations dy/dx + P(x)y = Q(x) are solved with an integrating factor I = e^(∫P dx). Multiply through: d/dx(Iy) = IQ, then integrate: Iy = ∫IQ dx + c.
+E: dy/dx + y = eˣ: I = eˣ; d/dx(yeˣ) = e^(2x); y = eˣ/2 + ce⁻ˣ.
+M: I = e^(∫P dx).
+M: d/dx(Iy) = IQ.
+M: Integrate and divide by I.
+X: Integrating factor for dy/dx + 2y = x. >> e^(2x)
+X: Integrating factor for dy/dx + y/x = 1. >> x
+X: Solve dy/dx + y/x = 1. >> y = x/2 + c/x
+Q: The integrating factor for dy/dx + Py = Q is | e^(∫P dx) | ∫P dx | e^P | P
+@W 21
+C: Second-order homogeneous equations a d²y/dx² + b dy/dx + cy = 0 use the auxiliary equation am² + bm + c = 0. Distinct real roots: y = Ae^(m₁x) + Be^(m₂x). Repeated root: y = (A + Bx)e^(mx). Complex roots p ± qi: y = e^(px)(A cos qx + B sin qx).
+E: y'' − 5y' + 6y = 0: m = 2, 3; y = Ae^(2x) + Be^(3x).
+M: Auxiliary equation am² + bm + c = 0.
+M: Repeated root: (A + Bx)e^(mx).
+M: Complex roots: e^(px)(A cos qx + B sin qx).
+X: Solve y'' − y = 0. >> y = Aeˣ + Be⁻ˣ
+X: Solve y'' + 4y = 0. >> y = A cos 2x + B sin 2x
+X: Solve y'' − 4y' + 4y = 0. >> y = (A + Bx)e^(2x)
+Q: For a repeated root m, the general solution is | (A + Bx)e^(mx) | Ae^(mx) only | A cos mx | Ax + B
+@W 22
+C: For a y'' + b y' + cy = f(x), the general solution = complementary function (solution of the homogeneous equation) + particular integral (any solution of the full equation). Try a particular integral of the same form as f(x): constant, polynomial, keᵖˣ or p cos x + q sin x; if it clashes with the CF, multiply by x.
+E: y'' − 3y' + 2y = 4: CF = Aeˣ + Be^(2x); PI y = 2; general solution y = Aeˣ + Be^(2x) + 2.
+M: General = CF + PI.
+M: Trial PI matches f(x).
+M: Multiply by x if it clashes.
+X: PI for y'' + y = 5. >> y = 5
+X: Trial form for f(x) = 3x + 1. >> y = px + q
+X: Trial form for f(x) = e^(4x) (no clash). >> y = ke^(4x)
+Q: The general solution of a non-homogeneous equation is | CF + PI | CF only | PI only | CF × PI
+@W 23
+C: Modelling with differential equations: growth and decay (dN/dt = kN), Newton's law of cooling (dT/dt = −k(T − Tₛ)), mixing problems, and simple harmonic motion (d²x/dt² = −ω²x). Form the equation from the description, solve with initial conditions, interpret and check the model's limitations.
+E: Cooling: T = Tₛ + (T₀ − Tₛ)e^(−kt).
+M: Translate words into a DE.
+M: Use initial conditions.
+M: Discuss limitations.
+X: Write the DE for population growth proportional to size. >> dP/dt = kP
+X: Solution of d²x/dt² = −9x. >> x = A cos 3t + B sin 3t
+X: In cooling, what is Tₛ? >> The surrounding temperature
+Q: Newton's law of cooling says the rate of cooling is proportional to | temperature difference with surroundings | time | mass | volume
+@W 25
+C: Circular motion at constant speed: angular speed ω = v/r, period T = 2π/ω, acceleration v²/r = rω² towards the centre. The resultant force towards the centre is mv²/r. Examples: car on a level bend (friction provides the force), conical pendulum (horizontal component of tension), banked track.
+E: 2 kg at 3 m/s in a circle of radius 1.5 m: force = 2 × 9 / 1.5 = 12 N.
+M: a = v²/r = rω².
+M: F = mv²/r towards the centre.
+M: Identify what provides the force.
+X: ω = 4 rad/s, r = 0.5 m. Speed? >> 2 m/s
+X: Acceleration for v = 6 m/s, r = 3 m. >> 12 m/s²
+X: Period for ω = π rad/s. >> 2 s
+Q: Centripetal acceleration is directed | towards the centre | along the tangent | outward | upward
+@W 26
+C: In vertical circular motion speed varies. Use conservation of energy between points and F = mv²/r at each point. For a particle on a string, it completes the circle if tension ≥ 0 at the top (v² ≥ gr). For a bead on a rigid wire or a rod, it completes the circle if v > 0 at the top.
+E: Minimum speed at the top for a string of radius 0.4 m: v = √(9.8 × 0.4) ≈ 1.98 m/s.
+M: Energy conservation for speed.
+M: F = mv²/r at each point.
+M: String: T ≥ 0 at top.
+X: Minimum speed at top, r = 2.5 m (g = 10). >> 5 m/s
+X: Speed at top v = 4 m/s, r = 0.8 m, m = 0.5 kg (g = 10). Tension at top? >> 5 N
+X: Condition for a bead on a smooth ring to complete the circle. >> Speed greater than 0 at the top
+Q: A particle on a string completes a vertical circle if at the top | tension is at least zero | speed is zero | tension is negative | it stops
+@W 27
+C: Hooke's law: tension T = λx/l, where λ is the modulus of elasticity, x the extension and l the natural length (springs can also be compressed). Elastic potential energy = λx²/(2l). Strings go slack when x < 0. Use energy conservation including EPE for motion problems.
+E: λ = 20 N, l = 0.5 m, x = 0.1 m: T = 4 N; EPE = 0.2 J.
+M: T = λx/l.
+M: EPE = λx²/(2l).
+M: Strings cannot push.
+X: λ = 30 N, l = 2 m, x = 0.4 m. Tension? >> 6 N
+X: EPE for λ = 40 N, l = 1 m, x = 0.5 m. >> 5 J
+X: Can a string be compressed? >> No
+Q: The elastic potential energy stored is | λx²/(2l) | λx/l | ½mv² | mgh
+@W 28
+C: Simple harmonic motion: acceleration is proportional to displacement and directed towards the centre: ẍ = −ω²x. Solution x = a sin(ωt + φ). Period T = 2π/ω; maximum speed aω; v² = ω²(a² − x²); maximum acceleration aω². A simple pendulum has T ≈ 2π√(l/g) for small swings; a mass on a spring T = 2π√(m/k).
+E: Amplitude 0.2 m, ω = 5 rad/s: maximum speed 1 m/s; period ≈ 1.26 s.
+M: ẍ = −ω²x.
+M: v² = ω²(a² − x²).
+M: T = 2π/ω.
+X: a = 0.5 m, ω = 4. Maximum speed? >> 2 m/s
+X: ω = 2π. Period? >> 1 s
+X: a = 0.1 m, ω = 10. Speed at x = 0.06 m. >> 0.8 m/s
+Q: In SHM the acceleration is | proportional to displacement and towards the centre | constant | zero always | away from the centre
+@W 29
+C: The centre of mass of a system of particles: x̄ = Σmx/Σm, ȳ = Σmy/Σm. For uniform laminas use symmetry or standard results: triangle at the intersection of medians (⅔ from vertex); semicircular lamina 4r/(3π) from the diameter. Composite bodies: add or subtract parts. A suspended body hangs with its centre of mass vertically below the point of suspension.
+E: Masses 2 kg at x = 0 and 3 kg at x = 5: x̄ = 15/5 = 3.
+M: x̄ = Σmx/Σm.
+M: Use symmetry.
+M: Hanging: centre of mass below the pivot.
+X: 1 kg at (0, 0), 1 kg at (4, 0), 2 kg at (2, 3). Centre of mass? >> (2, 1.5)
+X: Distance of a triangle's centroid from a vertex along the median. >> Two thirds of the median
+X: Semicircular lamina r = 3π. Distance of centre of mass from the diameter? >> 4
+Q: A uniform rod's centre of mass is at its | midpoint | end | quarter point | anywhere
+@W 30
+C: A rigid body is in equilibrium when the resultant force is zero and the total moment about any point is zero. Moment = force × perpendicular distance. Problems include ladders against walls (friction at the ground, reaction at the wall), rods on supports and toppling versus sliding.
+E: A uniform 4 m plank on supports at its ends with a 200 N weight 1 m from one end: reaction near the weight = 150 N plus half the plank's weight.
+M: Resultant force = 0.
+M: Total moment = 0.
+M: Take moments about an unknown force.
+X: Moment of 15 N at 2 m perpendicular. >> 30 N m
+X: Why take moments about a point where an unknown force acts? >> It eliminates that force
+X: A uniform rod of weight 20 N rests on supports at its ends. Each reaction? >> 10 N
+Q: For rigid-body equilibrium you need zero resultant force and zero | total moment | mass | velocity | acceleration only
+@W 31
+C: Pure review: proof and induction, complex numbers and loci, polynomials and roots, matrices, transformations, systems, eigenvalues, series and summations, Maclaurin series and hyperbolic functions. Revise key results and attempt mixed questions.
+E: Mixed question: find the roots of z³ = 1 and plot them on an Argand diagram.
+M: Revise key results.
+M: Mixed questions.
+M: Check with mark schemes.
+X: Cube roots of 1 (one real, two complex). >> 1, −½ ± (√3/2)i
+X: Σ r for r = 1 to 50. >> 1275
+X: det of (2 1 / 4 3). >> 2
+Q: The cube roots of unity sum to | 0 | 1 | 3 | −1
+@W 32
+C: Calculus review: Maclaurin series, hyperbolic derivatives, integration by substitution and parts, partial fractions, reduction formulae, polar areas, and first- and second-order differential equations.
+E: ∫x²eˣ dx by parts twice: eˣ(x² − 2x + 2) + c.
+M: Parts may be used twice.
+M: Know DE methods.
+M: Check by differentiation.
+X: ∫ sinh x dx. >> cosh x + c
+X: Solve y'' + 9y = 0. >> y = A cos 3x + B sin 3x
+X: ∫ 2x/(x² + 1) dx. >> ln(x² + 1) + c
+Q: The derivative of sinh x is | cosh x | −cosh x | sinh x | tanh x
+@W 33
+C: Mechanics review: circular motion, vertical circles, elastic strings and springs, SHM, centres of mass and rigid-body equilibrium. Draw diagrams, state principles (energy, F = ma, moments) and give units.
+E: Particle on an elastic string oscillating vertically: equilibrium extension from mg = λe/l, then SHM about equilibrium.
+M: Draw diagrams.
+M: State the principle used.
+M: Give units.
+X: Equilibrium extension: m = 2 kg, λ = 98 N, l = 1 m (g = 9.8). >> 0.2 m
+X: ω for a mass 0.5 kg on a spring k = 50 N/m. >> 10 rad/s
+X: Moment of 8 N at 0.25 m. >> 2 N m
+Q: For a mass on a spring, ω² equals | k/m | m/k | km | g/l always
+@W 34
+C: Error analysis: common mistakes in Further Maths include wrong quadrant for arguments, sign errors in determinants, forgetting the constant in DEs, wrong PI form when it clashes with the CF, and using degrees in calculus. Keep an error log and redo questions.
+E: Error: arg(−1 − i) = π/4. Correction: −3π/4.
+M: Check quadrants.
+M: Check signs.
+M: Keep an error log.
+X: Correct arg(−1 + i). >> 3π/4
+X: Correct: "∫eˣ dx = eˣ" (indefinite). >> eˣ + c
+X: Correct: "det(AB) = det A + det B". >> det(AB) = det A × det B
+Q: In calculus, trigonometric work should use | radians | degrees | gradians | percentages
+@W 35
+C: Year review: proof, complex numbers, matrices, series, hyperbolic functions, further calculus, polar coordinates, differential equations and mechanics (circular motion, elasticity, SHM, centres of mass, equilibrium). Build a formula sheet and practise past papers.
+E: Formula sheet: Σr², Maclaurin series, IF method, T = λx/l, v² = ω²(a² − x²).
+M: Formula sheet.
+M: Past papers.
+M: Review the error log.
+X: Modulus of 6 − 8i. >> 10
+X: cosh x in exponentials. >> (eˣ + e⁻ˣ)/2
+X: T = 2π/ω with ω = 4π. T? >> 0.5
+Q: The modulus of 5 + 12i is | 13 | 17 | 7 | 60
