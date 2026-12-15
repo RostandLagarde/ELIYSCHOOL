@@ -1,0 +1,331 @@
+# Upper Sixth Biology
+@W 1
+C: Homeostasis is the maintenance of a stable internal environment (temperature, blood glucose, water potential, pH) within narrow limits. It works by negative feedback: a receptor detects a change, a coordinator (brain or gland) processes it, and an effector reverses it. Positive feedback amplifies change (e.g. oxytocin in childbirth). Thermoregulation uses sweating, vasodilation, shivering and vasoconstriction.
+E: When body temperature rises, the hypothalamus triggers sweating and vasodilation to lose heat.
+M: Receptor → coordinator → effector.
+M: Negative feedback reverses change.
+M: Hypothalamus controls temperature.
+X: Give an example of positive feedback. >> Oxytocin during childbirth
+X: Response to cold in skin arterioles? >> Vasoconstriction
+X: Which organ detects blood temperature? >> The hypothalamus
+Q: Most homeostatic control uses | negative feedback | positive feedback | no feedback | random change
+@W 2
+C: Blood glucose is regulated by the pancreas (islets of Langerhans). High glucose: β cells secrete insulin, which increases glucose uptake by cells and conversion to glycogen (glycogenesis) in liver and muscle. Low glucose: α cells secrete glucagon, causing glycogenolysis and gluconeogenesis. Adrenaline also raises glucose via the second messenger cAMP. Diabetes type 1 (no insulin) and type 2 (insulin resistance) disrupt control.
+E: After a meal of fufu, blood glucose rises and insulin is released.
+M: Insulin lowers glucose.
+M: Glucagon raises glucose.
+M: Second messenger: cAMP.
+X: Which cells secrete glucagon? >> α cells of the islets
+X: Name the conversion of glucose to glycogen. >> Glycogenesis
+X: Main cause of type 2 diabetes? >> Cells become resistant to insulin
+Q: The hormone that lowers blood glucose is | insulin | glucagon | adrenaline | thyroxine
+@W 3
+C: The kidney excretes urea and regulates water potential (osmoregulation). The nephron: ultrafiltration in Bowman's capsule (glomerulus), selective reabsorption in the proximal convoluted tubule (all glucose, most water and salts), the loop of Henle creates a salt gradient in the medulla, and the collecting duct's permeability is controlled by ADH from the posterior pituitary.
+E: On a hot dry-season day in Garoua, more ADH is released, so less, more concentrated urine is made.
+M: Ultrafiltration in the glomerulus.
+M: Glucose reabsorbed in the PCT.
+M: ADH increases water reabsorption.
+X: Where is ADH released from? >> The posterior pituitary
+X: Role of the loop of Henle? >> To create a salt gradient in the medulla
+X: Effect of low ADH on urine? >> Large volume of dilute urine
+Q: ADH makes the collecting duct more permeable to | water | glucose | urea | protein
+@W 4
+C: Nerve impulses: at rest, a neurone's membrane is at about −70 mV (resting potential) maintained by Na⁺/K⁺ pumps. Stimulation opens Na⁺ channels: depolarisation to about +40 mV (action potential), then K⁺ channels open (repolarisation) and a refractory period follows. Myelinated axons conduct faster by saltatory conduction. At synapses, neurotransmitters (e.g. acetylcholine) cross the cleft.
+E: The all-or-nothing rule: a stimulus below threshold produces no action potential.
+M: Resting potential about −70 mV.
+M: Na⁺ in: depolarisation; K⁺ out: repolarisation.
+M: Myelin allows saltatory conduction.
+X: Why is conduction faster in myelinated axons? >> Impulses jump between nodes of Ranvier
+X: Name a neurotransmitter. >> Acetylcholine
+X: What is the refractory period? >> A time when a new action potential cannot be fired
+Q: Depolarisation is caused by the entry of | sodium ions | potassium ions | chloride ions | calcium ions only
+@W 5
+C: Skeletal muscle contraction follows the sliding filament theory. A nerve impulse releases Ca²⁺ from the sarcoplasmic reticulum; Ca²⁺ binds troponin, moving tropomyosin to expose binding sites on actin. Myosin heads form cross-bridges, pull actin (power stroke) and use ATP to detach. The sarcomere shortens: the I band and H zone narrow, the A band stays the same.
+E: Rigor mortis happens because without ATP, myosin cannot detach from actin.
+M: Ca²⁺ exposes actin binding sites.
+M: ATP detaches myosin heads.
+M: A band length unchanged.
+X: Which band stays the same length? >> The A band
+X: Role of ATP in contraction? >> Detaching myosin from actin
+X: What does Ca²⁺ bind to? >> Troponin
+Q: In contraction, actin filaments slide past | myosin | collagen | keratin | tubulin
+@W 6
+C: Plants respond to stimuli with tropisms controlled by hormones. Auxin (IAA) causes phototropism by moving to the shaded side and stimulating cell elongation in shoots. Gibberellins cause stem elongation and seed germination; abscisic acid causes stomatal closure in drought; ethene ripens fruit. Phytochrome detects red/far-red light and controls flowering.
+E: Ethene gas from ripe bananas speeds the ripening of other fruit stored together.
+M: Auxin: cell elongation, phototropism.
+M: Abscisic acid: stomatal closure.
+M: Ethene: fruit ripening.
+X: Which hormone breaks seed dormancy? >> Gibberellin
+X: Why does a shoot bend towards light? >> Auxin collects on the shaded side and elongates those cells
+X: Which pigment controls flowering by day length? >> Phytochrome
+Q: The hormone that ripens fruit is | ethene | auxin | insulin | cytokinin only
+@W 7
+C: Gene expression: DNA is transcribed into mRNA in the nucleus, then translated into a polypeptide at ribosomes using tRNA and the genetic code (triplets). Control includes transcription factors, the lac operon in bacteria (repressor removed when lactose is present), epigenetic changes (DNA methylation, histone modification) and RNA interference.
+E: In the lac operon, lactose binds the repressor so RNA polymerase can transcribe the genes.
+M: Transcription in nucleus; translation at ribosomes.
+M: Transcription factors switch genes on or off.
+M: Methylation usually silences genes.
+X: Where does translation occur? >> At ribosomes
+X: Effect of DNA methylation? >> It usually silences the gene
+X: What switches on the lac operon? >> Lactose binding the repressor
+Q: The copying of DNA into mRNA is | transcription | translation | replication | mutation
+@W 8
+C: Mutations are changes in DNA base sequence: substitution, insertion, deletion (insertions and deletions cause frameshifts). Mutagens include UV, X-rays and some chemicals (tobacco tar). Cancer results from uncontrolled cell division when proto-oncogenes become oncogenes or tumour suppressor genes are inactivated. Benign tumours stay local; malignant tumours spread (metastasis).
+E: The sickle-cell allele is a substitution changing glutamic acid to valine in haemoglobin.
+M: Insertions/deletions cause frameshifts.
+M: Oncogenes and tumour suppressors.
+M: Malignant tumours metastasise.
+X: Which mutation causes a frameshift? >> Insertion or deletion
+X: Name one mutagen. >> UV light
+X: What is metastasis? >> Spread of cancer cells to other parts of the body
+Q: Sickle-cell anaemia results from a base | substitution | deletion of a chromosome | duplication of genome | frameshift
+@W 9
+C: Population genetics studies allele frequencies in a gene pool. The Hardy–Weinberg principle: p + q = 1 and p² + 2pq + q² = 1, assuming a large population, random mating, no mutation, no migration and no selection. Changes in allele frequency show evolution. Heterozygote advantage keeps the sickle-cell allele common in malaria regions.
+E: If q² = 0.04, q = 0.2, p = 0.8, carriers 2pq = 0.32.
+M: p + q = 1.
+M: p² + 2pq + q² = 1.
+M: Conditions: large, random mating, no selection.
+X: If q = 0.3, find p. >> 0.7
+X: Carrier frequency if p = 0.9, q = 0.1? >> 0.18
+X: Why is HbS common in Cameroon? >> Carriers resist malaria
+Q: In Hardy–Weinberg, 2pq is the frequency of | heterozygotes | dominant homozygotes | recessive homozygotes | alleles
+@W 10
+C: Evolution by natural selection: variation exists; more offspring are produced than survive; individuals with advantageous alleles survive and reproduce more; allele frequencies change. Types: directional, stabilising and disruptive selection. Speciation: allopatric (geographical isolation) and sympatric (reproductive isolation in the same area, e.g. polyploidy).
+E: Malaria parasites resistant to chloroquine increased after widespread drug use (directional selection).
+M: Variation, competition, survival, reproduction.
+M: Directional, stabilising, disruptive selection.
+M: Allopatric speciation needs geographical isolation.
+X: Selection favouring average birth weight? >> Stabilising selection
+X: What separates populations in allopatric speciation? >> A geographical barrier
+X: Example of sympatric speciation in plants? >> Polyploidy
+Q: Speciation after geographical separation is | allopatric | sympatric | artificial | stabilising
+@W 11
+C: Classification groups organisms into a hierarchy: domain, kingdom, phylum, class, order, family, genus, species. The three domains are Bacteria, Archaea and Eukarya. Binomial names (Genus species) are used worldwide. Molecular evidence (DNA and protein sequences) shows evolutionary relationships (phylogeny).
+E: Humans: Homo sapiens; the gorilla of the Cross River: Gorilla gorilla diehli.
+M: Domain to species hierarchy.
+M: Three domains.
+M: Binomial nomenclature.
+X: List the three domains. >> Bacteria, Archaea, Eukarya
+X: Which rank comes after family? >> Genus
+X: What evidence shows relationships most precisely? >> DNA sequences
+Q: The scientific name Homo sapiens gives genus and | species | family | order | class
+@W 13
+C: Genetic engineering transfers genes between organisms. Steps: isolate the gene (restriction enzymes or reverse transcriptase from mRNA), insert into a vector (plasmid) using DNA ligase and sticky ends, transform host cells, and identify transformed cells using marker genes. Products: human insulin from bacteria, GM crops.
+E: Human insulin is produced by E. coli carrying the human insulin gene.
+M: Restriction enzymes cut at specific sites.
+M: Ligase joins DNA.
+M: Marker genes identify transformed cells.
+X: Enzyme that makes DNA from mRNA? >> Reverse transcriptase
+X: Common vector for bacteria? >> A plasmid
+X: Why use marker genes? >> To identify cells that took up the gene
+Q: DNA fragments are joined by | ligase | amylase | helicase | lipase
+@W 14
+C: PCR (polymerase chain reaction) amplifies DNA: denaturation at 95 °C separates strands, annealing at about 55 °C lets primers bind, extension at 72 °C uses heat-stable Taq polymerase. Each cycle doubles the DNA. Gel electrophoresis separates DNA fragments by size: DNA (negative) moves to the positive electrode, small fragments move furthest.
+E: After 10 cycles, one DNA molecule becomes 2¹⁰ = 1024 copies.
+M: 95 °C, 55 °C, 72 °C.
+M: Taq polymerase is heat-stable.
+M: Small fragments move furthest in a gel.
+X: Copies after 5 PCR cycles from one molecule? >> 32
+X: Why does DNA move to the anode? >> It is negatively charged
+X: Role of primers? >> To start DNA synthesis at a specific site
+Q: In gel electrophoresis, the smallest DNA fragments move | furthest | least | not at all | backwards
+@W 15
+C: Genetic screening tests for alleles linked to disease (e.g. sickle-cell testing before marriage, newborn screening). Benefits: informed choices, early treatment. Ethical issues: privacy, discrimination by insurers or employers, psychological stress, and decisions about embryos. Genetic counselling helps people understand risks.
+E: Two carriers of HbS have a 1 in 4 chance of each child having sickle-cell disease.
+M: Screening informs choices.
+M: Issues: privacy, discrimination.
+M: Counselling explains risks.
+X: Chance of an affected child from two carriers? >> 1 in 4 (25%)
+X: Give one ethical concern of screening. >> Discrimination by employers
+X: What does a genetic counsellor do? >> Explains genetic risks and options
+Q: Two heterozygous carriers have a probability of an affected child of | 0.25 | 0.5 | 0.75 | 1
+@W 16
+C: Biotechnology in agriculture: tissue culture produces disease-free plantlets (cassava, banana, plantain), GM crops resist pests (Bt) or herbicides, and selective breeding improves yields. Fermentation produces foods and enzymes. Concerns include gene flow, loss of biodiversity, seed costs and labelling. IRAD in Cameroon develops improved varieties.
+E: Tissue-cultured plantain suckers give disease-free plants for farmers.
+M: Tissue culture: clones, disease-free.
+M: Bt crops resist insects.
+M: Concerns: biodiversity, cost.
+X: Advantage of tissue culture? >> Many identical disease-free plants
+X: What does Bt protect against? >> Insect pests
+X: Give one concern about GM crops. >> Genes spreading to wild relatives
+Q: Producing many identical plants from small tissue samples is | tissue culture | pollination | grafting only | fertilisation
+@W 17
+C: Immunity: non-specific defences (skin, mucus, phagocytes, inflammation) and specific immune response. B lymphocytes produce antibodies (humoral response); T helper cells activate B cells, T killer cells destroy infected cells (cell-mediated). Memory cells give a faster secondary response. Vaccines give artificial active immunity; antibodies across the placenta or in breast milk give natural passive immunity.
+E: The measles vaccine makes memory cells so a later infection is stopped quickly.
+M: B cells: antibodies.
+M: T cells: helper and killer.
+M: Vaccines produce memory cells.
+X: Type of immunity from a vaccine? >> Artificial active immunity
+X: Type from breast milk antibodies? >> Natural passive immunity
+X: Why is the secondary response faster? >> Memory cells are present
+Q: Antibodies are produced by | B lymphocytes | red blood cells | platelets | T killer cells
+@W 18
+C: Infectious diseases in Cameroon: malaria (Plasmodium, transmitted by female Anopheles mosquitoes; prevented by treated bed nets, drainage, drugs; the RTS,S vaccine introduced in Cameroon in 2024), HIV/AIDS (virus attacks T helper cells; prevented by safe sex, testing, ART), tuberculosis (Mycobacterium, airborne; BCG vaccine, long antibiotic courses), and cholera (Vibrio cholerae, contaminated water).
+E: Cameroon began routine malaria vaccination of young children in January 2024.
+M: Malaria: Plasmodium, Anopheles.
+M: HIV attacks T helper cells.
+M: TB: airborne; cholera: water-borne.
+X: Vector of malaria? >> The female Anopheles mosquito
+X: How is cholera spread? >> Contaminated water or food
+X: Which cells does HIV destroy? >> T helper cells
+Q: Tuberculosis is caused by a | bacterium | virus | protozoan | fungus
+@W 19
+C: Biodiversity includes genetic, species and ecosystem diversity. It is measured with species richness and diversity indices (Simpson's index D = 1 − Σ(n/N)²). Cameroon is "Africa in miniature" with rainforests, savannas, mountains and mangroves, and endemic species such as the Bannerman's turaco and Mount Cameroon francolin.
+E: A forest plot with many evenly-spread species has a high Simpson's index.
+M: Genetic, species, ecosystem diversity.
+M: Simpson's index D = 1 − Σ(n/N)².
+M: Cameroon: high endemism.
+X: What is species richness? >> The number of different species
+X: Name an endemic Cameroonian bird. >> Bannerman's turaco
+X: Simpson's index for one species only? >> 0
+Q: Cameroon is often called | Africa in miniature | the Sahara | the Rift Valley | the Horn of Africa
+@W 20
+C: Conservation strategies: in situ (national parks such as Korup, Waza, Dja, Campo-Ma'an; wildlife sanctuaries; community forests) and ex situ (zoos, seed banks, botanic gardens like Limbe Botanic Garden, captive breeding). International agreements: CITES, the Convention on Biological Diversity. Local involvement and sustainable livelihoods are key.
+E: The Limbe Wildlife Centre rescues primates and runs education programmes.
+M: In situ: protected areas.
+M: Ex situ: zoos, seed banks.
+M: CITES controls wildlife trade.
+X: Name a national park in Cameroon. >> Korup National Park
+X: Example of ex situ conservation? >> A seed bank
+X: What does CITES regulate? >> International trade in endangered species
+Q: The Dja Faunal Reserve is an example of | in situ conservation | ex situ conservation | a seed bank | a zoo
+@W 21
+C: Human impact on ecosystems: deforestation for timber and farming, bushmeat hunting, overfishing, pollution (plastics, pesticides, oil), mining and climate change. Effects include habitat loss, soil erosion, loss of species and changed water cycles. Solutions: reforestation, sustainable harvesting, laws and education.
+E: Clearing forest for plantations reduces habitat for the Cross River gorilla.
+M: Main threats: habitat loss, hunting, pollution.
+M: Deforestation causes erosion.
+M: Solutions: reforestation, laws, education.
+X: Give two effects of deforestation. >> Soil erosion and habitat loss
+X: What is eutrophication? >> Excess nutrients causing algal blooms and oxygen loss
+X: Give one sustainable solution. >> Reforestation
+Q: Excess fertiliser runoff into lakes causes | eutrophication | photosynthesis only | erosion of rocks | ozone formation
+@W 22
+C: Statistical tests in biology: the chi-squared test compares observed and expected frequencies (e.g. genetic ratios); the t-test compares two means; Spearman's rank correlation tests association. State a null hypothesis, compare the calculated value with the critical value at p = 0.05, and conclude.
+E: Testing a 3:1 ratio from 100 offspring (expected 75:25) with χ².
+M: χ² for frequencies.
+M: t-test compares means.
+M: Use p = 0.05 significance.
+X: Degrees of freedom for a 3:1 ratio χ² test? >> 1
+X: Which test compares two means? >> The t-test
+X: What is the null hypothesis? >> There is no significant difference
+Q: To test a genetic ratio, use the | chi-squared test | t-test | Spearman's test | mean only
+@W 23
+C: Mock practical: microscopy and drawing (clear lines, labels, magnification = image size / actual size), food tests, enzyme investigations, dissection, and data handling. Control variables, repeat readings, draw graphs with suitable axes and evaluate errors.
+E: An image 40 mm long of a 0.1 mm cell gives magnification × 400.
+M: Magnification = image / actual.
+M: Clear, unshaded drawings.
+M: Control variables.
+X: Actual size if image 20 mm at × 200? >> 0.1 mm
+X: Food test for starch? >> Iodine turns blue-black
+X: Why shouldn't you shade drawings? >> It hides detail
+Q: Magnification equals | image size ÷ actual size | actual size ÷ image size | image × actual | actual − image
+@W 25
+C: Revision of biological molecules: carbohydrates (glucose, starch, glycogen, cellulose), lipids (triglycerides, phospholipids), proteins (amino acids, primary to quaternary structure), enzymes (active site, induced fit, factors affecting rate, inhibitors), nucleic acids and water.
+E: Competitive inhibitors bind the active site; non-competitive bind elsewhere.
+M: Starch: amylose and amylopectin.
+M: Protein structure: four levels.
+M: Enzymes: induced fit.
+X: Bond joining amino acids? >> Peptide bond
+X: Effect of high temperature on enzymes? >> Denaturation
+X: Test for reducing sugars? >> Benedict's (brick-red)
+Q: A competitive inhibitor binds the | active site | allosteric site only | substrate | product
+@W 26
+C: Revision of cell structure and membranes: prokaryotic and eukaryotic cells, organelles (nucleus, mitochondria, chloroplasts, ER, Golgi, ribosomes), the fluid mosaic model, diffusion, facilitated diffusion, osmosis (water potential), active transport, endocytosis and exocytosis.
+E: Root hair cells absorb mineral ions by active transport using ATP.
+M: Fluid mosaic model.
+M: Osmosis: water down a water potential gradient.
+M: Active transport uses ATP.
+X: Organelle for aerobic respiration? >> Mitochondrion
+X: Which process needs ATP? >> Active transport
+X: Water potential of pure water? >> 0 kPa
+Q: Water moves by osmosis from | higher to lower water potential | lower to higher water potential | cell to cell randomly | only in plants
+@W 27
+C: Revision of cell division and genetics: the cell cycle, mitosis (growth, repair, identical cells), meiosis (gametes, variation by crossing over and independent assortment), monohybrid and dihybrid crosses, codominance, sex linkage and epistasis.
+E: A dihybrid cross of two heterozygotes gives 9:3:3:1.
+M: Mitosis: identical diploid cells.
+M: Meiosis: four haploid, varied cells.
+M: Dihybrid ratio 9:3:3:1.
+X: How many cells does meiosis produce? >> Four
+X: Example of a sex-linked condition? >> Haemophilia
+X: Phenotype of a codominant AB blood group? >> Both A and B antigens
+Q: Crossing over happens during | meiosis | mitosis | binary fission | fertilisation
+@W 28
+C: Revision of exchange and transport: gas exchange surfaces (alveoli, gills, leaves), the heart and cardiac cycle, blood vessels, haemoglobin and the oxygen dissociation curve (Bohr shift), xylem (transpiration, cohesion–tension) and phloem (translocation, mass flow).
+E: Higher CO₂ shifts the oxygen dissociation curve to the right (Bohr effect), releasing O₂ in tissues.
+M: Large surface area, thin, good supply.
+M: Bohr shift releases O₂ in tissues.
+M: Xylem: water; phloem: sugars.
+X: What does phloem carry? >> Sucrose and other organic solutes
+X: Effect of high CO₂ on haemoglobin? >> It releases oxygen more readily
+X: Force pulling water up xylem? >> Transpiration (cohesion–tension)
+Q: Translocation of sugars occurs in | phloem | xylem | alveoli | arteries
+@W 29
+C: Revision of energy and ecosystems: photosynthesis (light-dependent reactions and Calvin cycle), respiration (glycolysis, link reaction, Krebs cycle, oxidative phosphorylation), energy transfer through food chains (about 10% efficiency), and nutrient cycles (carbon, nitrogen).
+E: Aerobic respiration yields about 30–32 ATP per glucose.
+M: Calvin cycle fixes CO₂.
+M: Krebs cycle in the mitochondrial matrix.
+M: About 10% energy transfer between levels.
+X: Where does the Calvin cycle take place? >> The stroma of the chloroplast
+X: Product of glycolysis? >> Pyruvate
+X: Which bacteria convert ammonium to nitrate? >> Nitrifying bacteria
+Q: Glycolysis takes place in the | cytoplasm | mitochondrial matrix | stroma | nucleus
+@W 30
+C: Revision of this year's Terms 1–2 units: homeostasis, nervous and hormonal control, muscle, plant responses, gene expression, mutation, population genetics, evolution, classification, genetic technology, immunity, disease, biodiversity and conservation. Make summary diagrams and practise data-response questions.
+E: Draw a flow chart of negative feedback for blood glucose.
+M: Summary diagrams per topic.
+M: Practise data questions.
+M: Link topics (genes to evolution).
+X: Hormone raising blood glucose? >> Glucagon
+X: Hardy–Weinberg carriers if q = 0.2? >> 0.32
+X: Temperature for PCR denaturation? >> About 95 °C
+Q: Linking topics in revision helps with | synoptic questions | spelling | drawing only | timekeeping only
+@W 31
+C: Paper 1 (objective questions) in Biology: read stems carefully (watch for "not" and "except"), work out the answer first, use knowledge of processes to eliminate options and attempt every item.
+E: "Which of these is NOT a function of the kidney?" — underline NOT.
+M: Watch for NOT and EXCEPT.
+M: Eliminate wrong options.
+M: Attempt every item.
+X: Why underline "NOT"? >> To avoid choosing a true statement by mistake
+X: What should you do before reading options? >> Think of the answer
+X: Should you leave blanks? >> No, attempt every item
+Q: In a question with "NOT", you choose the statement that is | false | true | longest | first
+@W 32
+C: Papers 2 and 3 (theory and practical): use precise biological terms, refer to data with numbers and units, explain processes step by step, and in essays plan a logical sequence. In the practical, draw and label accurately and evaluate methods.
+E: "The rate increased from 2 to 8 cm³/min between 20 and 40 °C" is better than "it went up".
+M: Use precise terms.
+M: Quote data with units.
+M: Plan essays logically.
+X: Improve "the enzyme died". >> The enzyme was denatured
+X: How should you describe a graph? >> Trend with figures and units
+X: What should an essay start with? >> A plan of key points
+Q: The correct term for an enzyme losing its shape is | denatured | killed | dead | melted
+@W 33
+C: Mock examination: sit all Biology papers under timed conditions, including the practical. Time by marks, answer confident sections first, and leave time to check labels, units and spelling of key terms.
+E: A 150-mark set of papers done in 3 h 45 min allows 1.5 minutes per mark.
+M: Timed conditions.
+M: Time by marks.
+M: Check labels and units.
+X: Minutes per mark for 100 marks in 2 h 30 min? >> 1.5
+X: What should you check in drawings? >> Labels and proportions
+X: Why do a practical mock? >> To practise skills under time pressure
+Q: Mock exams should be taken | under exam conditions | with notes | in pairs | without timing
+@W 34
+C: Mock feedback and re-teaching: find patterns in mistakes (vague terms, missing units, poor data description, misread questions), re-teach weak topics and redo questions. Keep an error log.
+E: Error log: "Wrote 'energy is made' instead of 'ATP is produced'."
+M: Find error patterns.
+M: Use exact terms.
+M: Keep an error log.
+X: Correct "energy is produced in respiration". >> Energy is released and ATP is produced
+X: Name a common data error. >> Missing units
+X: Why redo questions? >> To fix understanding
+Q: "Energy is made" is wrong because energy | cannot be created | is always lost | is matter | is light
+@W 35
+C: Final revision and exam technique: review diagrams and key definitions, practise past papers, bring pencil, ruler, calculator and eraser, read questions carefully and use biological vocabulary.
+E: Revise labelled diagrams of the nephron, heart and neurone.
+M: Review key diagrams.
+M: Learn definitions.
+M: Use biological vocabulary.
+X: Name two key diagrams to revise. >> The nephron and the heart
+X: Define homeostasis. >> Keeping the internal environment constant
+X: Items to bring? >> Pencil, ruler and calculator
+Q: Maintaining a constant internal environment is | homeostasis | metabolism | excretion | respiration
