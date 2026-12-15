@@ -1,0 +1,331 @@
+# Upper Sixth Geography
+@W 1
+C: Population dynamics: population change = births − deaths ± net migration. Crude birth and death rates are per 1000 people; natural increase rate = CBR − CDR. The demographic transition model has five stages, from high birth and death rates to low ones. Population pyramids show age–sex structure; Cameroon has a wide-based (youthful) pyramid.
+E: CBR 35‰ and CDR 8‰ give natural increase 27‰ = 2.7% per year.
+M: Change = births − deaths ± migration.
+M: DTM: five stages.
+M: Cameroon: youthful population.
+X: Natural increase if CBR = 30‰ and CDR = 10‰? >> 20‰ or 2%
+X: Stage of the DTM with falling death rate and high birth rate? >> Stage 2
+X: Shape of a pyramid with many young people? >> Wide base, narrow top
+Q: A wide-based population pyramid shows a | youthful population | ageing population | stable population | declining population
+@W 2
+C: Population and resources: Malthus argued population grows geometrically and food arithmetically, leading to checks (famine, disease). Boserup argued population pressure stimulates innovation in farming. Optimum population gives the highest living standard; overpopulation and underpopulation are relative to resources and technology. Carrying capacity is the maximum population an area can support.
+E: Intensive terracing in the crowded Bamenda Highlands supports Boserup's view.
+M: Malthus: food limits population.
+M: Boserup: necessity drives innovation.
+M: Optimum population maximises living standards.
+X: What did Malthus predict? >> Population would outgrow food supply
+X: Example of Boserup's idea? >> Terracing or irrigation under population pressure
+X: What is carrying capacity? >> The maximum population an area can support
+Q: The idea that population pressure stimulates farming innovation is from | Boserup | Malthus | Rostow | Ricardo
+@W 3
+C: Migration is the movement of people to live elsewhere: internal (rural–urban) or international; voluntary or forced (refugees, internally displaced persons). Push factors (poverty, conflict, drought) and pull factors (jobs, services, safety). Lee's model includes intervening obstacles. Effects on source and destination areas can be positive or negative.
+E: The crisis in the North West and South West since 2016 has displaced many people to Douala and Yaoundé.
+M: Push and pull factors.
+M: Voluntary or forced.
+M: Lee's intervening obstacles.
+X: Give a push factor. >> Conflict
+X: What is an internally displaced person? >> Someone forced to move within their own country
+X: Give one effect of out-migration on villages. >> Loss of young workers
+Q: Jobs and better services in cities are | pull factors | push factors | obstacles | barriers
+@W 4
+C: Urbanisation is the increase in the proportion of people living in towns. In developing countries it is rapid, driven by rural–urban migration and natural increase. Problems: informal settlements (slums), unemployment, traffic, poor sanitation, flooding and waste. Counter-urbanisation and suburbanisation occur mainly in developed countries.
+E: Douala's informal quarters near the Wouri suffer frequent flooding.
+M: Rapid urbanisation in developing countries.
+M: Problems: slums, congestion, waste.
+M: Causes: migration and natural increase.
+X: Define urbanisation. >> Growth in the share of people living in towns
+X: Name a problem of rapid urbanisation. >> Informal settlements
+X: What is counter-urbanisation? >> Movement from cities to rural areas
+Q: Informal settlements are a result of | rapid urbanisation | counter-urbanisation | rural depopulation only | deindustrialisation
+@W 5
+C: Urban planning in Cameroon involves master plans, zoning, road building, housing schemes (SIC, MAETUR), waste management (HYSACAM), drainage projects and upgrading informal areas. Challenges: weak enforcement, land tenure problems, funding and rapid growth.
+E: Douala's drainage master plan aims to reduce flooding in low-lying quarters.
+M: Master plans and zoning.
+M: Public housing schemes.
+M: Challenges: enforcement, funding.
+X: Which company collects waste in many Cameroonian cities? >> HYSACAM
+X: What is zoning? >> Dividing land for specific uses
+X: Give one challenge of urban planning. >> Weak enforcement
+Q: Dividing urban land into areas for specific uses is | zoning | migration | urban sprawl | gentrification
+@W 6
+C: Rural settlements vary in pattern (nucleated, dispersed, linear) and site factors (water, defence, fertile land, routes). Rural change includes depopulation, ageing, mechanisation, cash cropping, new roads and services. Rural development schemes aim to slow rural–urban migration.
+E: Linear villages along the Kumba–Mamfe road follow the route.
+M: Nucleated, dispersed, linear patterns.
+M: Site factors: water, defence, soil.
+M: Rural depopulation.
+X: Settlement pattern along a road? >> Linear
+X: Give one site factor. >> Water supply
+X: Give one cause of rural depopulation. >> Lack of jobs
+Q: Houses clustered closely together form a | nucleated settlement | dispersed settlement | linear settlement | conurbation
+@W 7
+C: Agricultural systems are classified by inputs, processes and outputs: subsistence or commercial, intensive or extensive, arable, pastoral or mixed. In Cameroon: shifting cultivation and bush fallowing in the forest zone, plantation agriculture (CDC: bananas, rubber, palm oil), nomadic and transhumant pastoralism in the north (Fulani), and smallholder cash crops (cocoa, coffee).
+E: CDC plantations around Tiko grow bananas and rubber for export.
+M: Subsistence vs commercial.
+M: Shifting cultivation in the forest.
+M: Transhumance in the north.
+X: What is transhumance? >> Seasonal movement of herders and livestock
+X: Name a CDC crop. >> Bananas or rubber
+X: What is bush fallowing? >> Leaving land to rest so fertility recovers
+Q: Large estates growing one cash crop for export are | plantations | subsistence farms | gardens | ranches only
+@W 8
+C: Food security exists when all people always have access to enough safe and nutritious food. Threats: drought, conflict, pests (fall armyworm), post-harvest losses, poverty and price rises. Strategies: irrigation, improved seeds, storage, roads to markets, farmer cooperatives and early-warning systems.
+E: In the Far North, irregular rains and insecurity threaten food security.
+M: Availability, access, utilisation, stability.
+M: Threats: drought, conflict, pests.
+M: Solutions: irrigation, storage, roads.
+X: Give one threat to food security. >> Drought
+X: How can storage help? >> It reduces post-harvest losses
+X: Name a pest affecting maize. >> Fall armyworm
+Q: Losses after crops are harvested are | post-harvest losses | yields | inputs | subsidies
+@W 9
+C: Industrial location depends on raw materials, power, labour, markets, transport, capital, government policy and agglomeration. Weber's model minimises transport costs. Industries may be raw-material oriented (weight-losing) or market oriented (weight-gaining). In Cameroon, industry concentrates in Douala (port, market, power) and Edéa (aluminium: ALUCAM, using hydroelectric power).
+E: ALUCAM at Edéa uses cheap hydroelectric power to smelt imported alumina.
+M: Factors: raw materials, power, market, labour.
+M: Weight-losing → near raw materials.
+M: Douala is the main industrial centre.
+X: Why is ALUCAM at Edéa? >> Cheap hydroelectric power
+X: Why is Douala industrial? >> Port, market and power
+X: What is agglomeration? >> Clustering of industries for shared benefits
+Q: Industries that lose weight in processing locate near | raw materials | markets | capital cities | airports
+@W 10
+C: Energy resources are non-renewable (oil, gas, coal) or renewable (hydro, solar, wind, biomass). Cameroon produces oil (Rio del Rey, Kribi–Campo) and gas (Kribi, LNG offshore), and generates most electricity from hydro (Song Loulou, Edéa, Lom Pangar, Memve'ele, Nachtigal). Most households use fuelwood, causing deforestation. Solar is expanding in the north.
+E: Fuelwood demand around Maroua contributes to desertification.
+M: Renewable vs non-renewable.
+M: Cameroon: hydro, oil, gas.
+M: Fuelwood causes deforestation.
+X: Name an oil-producing area in Cameroon. >> Rio del Rey
+X: Main household fuel in rural Cameroon? >> Fuelwood
+X: Give one advantage of solar power. >> Renewable and suited to sunny areas
+Q: Hydroelectric power is a | renewable resource | non-renewable resource | fossil fuel | nuclear fuel
+@W 11
+C: Tourism contributes foreign exchange, jobs and infrastructure but can cause leakage of profits, cultural change and environmental damage. Cameroon's attractions: Mount Cameroon (Race of Hope), Limbe beaches, Kribi and the Lobé Falls, Waza National Park, Dja Reserve, the Foumban palace and chiefdoms. Ecotourism aims for sustainability.
+E: The Race of Hope on Mount Cameroon attracts athletes and visitors each year.
+M: Benefits: income, jobs.
+M: Costs: leakage, damage.
+M: Ecotourism is sustainable tourism.
+X: Name a tourist attraction in Cameroon. >> Lobé Falls
+X: What is ecotourism? >> Tourism that protects the environment and benefits locals
+X: What is leakage in tourism? >> Profits going abroad
+Q: Tourism that protects nature and benefits local people is | ecotourism | mass tourism | sex tourism | dark tourism
+@W 13
+C: Development is improving people's quality of life. Measures: GNI per capita, HDI, literacy, life expectancy. Inequality exists between countries (North–South divide) and within countries (regional and rural–urban). Causes: history (colonialism), physical factors, governance, trade terms and debt. Theories include Rostow, dependency and core–periphery (Friedmann, Myrdal).
+E: Core regions like Douala attract investment while peripheral regions lag behind.
+M: HDI measures development.
+M: Core–periphery inequality.
+M: Causes: history, governance, environment.
+X: Give two development indicators. >> HDI and literacy rate
+X: What is the core in core–periphery? >> The most developed, dominant region
+X: What is cumulative causation? >> Growth attracting more growth to the core
+Q: The concept of core and periphery explains | regional inequality | plate tectonics | rainfall | soil erosion
+@W 14
+C: Transport and development: good transport lowers costs, widens markets, improves access to services and attracts investment. Networks are analysed by connectivity (beta index = edges/vertices). Cameroon's key routes: Douala–Yaoundé road and railway, the Transcam railway to Ngaoundéré, Douala and Kribi ports, and roads to Chad and CAR.
+E: The Douala–Yaoundé–Ngaoundéré railway carries goods to the north and to Chad.
+M: Transport lowers costs and opens markets.
+M: Beta index = edges/vertices.
+M: Douala and Kribi ports are vital.
+X: Beta index for 12 edges and 10 vertices? >> 1.2
+X: Northern terminus of the Transcam railway? >> Ngaoundéré
+X: Name Cameroon's deep-sea port. >> Kribi
+Q: The beta index measures network | connectivity | length | cost | speed
+@W 15
+C: Trade and globalisation: countries export goods in which they have comparative advantage. Developing countries often export primary products with unstable prices and import manufactured goods. Globalisation links economies through trade, MNCs, finance and technology. Fair trade and value-added processing can improve earnings.
+E: Cameroon exports crude oil, cocoa, timber and cotton, and imports machinery and fuel products.
+M: Primary exports have unstable prices.
+M: Globalisation links economies.
+M: Add value through processing.
+X: Name two Cameroonian exports. >> Cocoa and timber
+X: What is fair trade? >> Trade guaranteeing producers fair prices
+X: Why is primary export dependence risky? >> Prices fluctuate
+Q: Exporting mainly raw materials leaves a country vulnerable to | price fluctuations | volcanic eruptions | snow | tides
+@W 16
+C: Regional study of Cameroon: physical regions (coastal lowlands, southern plateau, Adamawa plateau, western highlands, northern lowlands and Lake Chad basin), climates (equatorial south, tropical north, montane west), drainage (Sanaga, Benue, Wouri, Logone), resources and economic regions. The country has 10 regions.
+E: The Adamawa plateau is called the "water tower" of Cameroon because many rivers rise there.
+M: Five main physical regions.
+M: Equatorial south, tropical north.
+M: 10 administrative regions.
+X: Cameroon's longest river? >> The Sanaga
+X: Highest mountain? >> Mount Cameroon (about 4,040 m)
+X: Why is Adamawa called the water tower? >> Many rivers rise there
+Q: The highest point in Cameroon is | Mount Cameroon | Mount Oku | Mount Manengouba | the Mandara Mountains
+@W 17
+C: Regional study of Africa: physical features (Great Rift Valley, Sahara, Congo Basin, Nile, Kilimanjaro), climate zones, population distribution, resources (oil in Nigeria, copper in Zambia and DRC, gold in Ghana and South Africa), regional groupings (AU, ECOWAS, CEMAC, SADC) and development challenges and successes.
+E: The Congo Basin forest is the second largest tropical forest in the world.
+M: Key physical features.
+M: Resource-rich but unevenly developed.
+M: Regional economic communities.
+X: Africa's longest river? >> The Nile
+X: Name a regional economic community. >> ECOWAS
+X: Where is the Great Rift Valley mainly? >> East Africa
+Q: The second largest tropical forest in the world is in the | Congo Basin | Sahara | Kalahari | Rift Valley
+@W 18
+C: Environmental management balances development with conservation: environmental impact assessment (EIA), protected areas, sustainable forestry (certification), soil conservation, pollution control, climate adaptation and community participation. Cameroon's framework law on the environment (1996) requires EIAs for major projects.
+E: An EIA was required before building the Lom Pangar dam.
+M: EIA before major projects.
+M: Sustainable resource use.
+M: Community participation.
+X: What is an EIA? >> An assessment of a project's environmental effects
+X: Give one soil conservation method. >> Contour ploughing
+X: When was Cameroon's environment framework law passed? >> 1996
+Q: Studying a project's environmental effects before building is an | EIA | HDI | GDP | NGO
+@W 19
+C: Map and practical paper: topographic map reading (grid references, scale, distances, gradients, cross-sections, relief and drainage description, settlement patterns), photo interpretation and statistical techniques (mean, median, standard deviation, Spearman's rank). Show working and use evidence from the map.
+E: Gradient = vertical interval / horizontal equivalent; 100 m over 2 km = 1:20.
+M: Six-figure grid references.
+M: Gradient = VI/HE.
+M: Use map evidence.
+X: Distance on a 1:50 000 map for 4 cm? >> 2 km
+X: Gradient for 50 m rise over 1 km? >> 1:20
+X: What does Spearman's rank test? >> Correlation between two variables
+Q: Gradient equals vertical interval divided by | horizontal equivalent | scale | contour interval only | grid square
+@W 20
+C: Physical essays: define terms, explain processes (tectonics, weathering, rivers, coasts, climate, soils), use labelled diagrams and Cameroonian and world examples, structure with an introduction, developed paragraphs and a conclusion that answers the question.
+E: An essay on volcanic hazards should use Mount Cameroon (eruptions 1999, 2000) and Lake Nyos (1986).
+M: Explain processes.
+M: Labelled diagrams.
+M: Specific examples.
+X: Give a Cameroonian volcanic example. >> Mount Cameroon
+X: What gas killed people at Lake Nyos in 1986? >> Carbon dioxide
+X: Why include diagrams? >> To support explanations
+Q: The Lake Nyos disaster of 1986 was caused by a release of | carbon dioxide | lava | ash | water vapour only
+@W 21
+C: Human essays: define terms, use theories and models (DTM, Malthus, Weber, core–periphery), support with case studies and data, discuss both sides and conclude. Application to Cameroon earns credit.
+E: "Assess the causes of rural–urban migration in Cameroon" needs push and pull factors with evidence.
+M: Use models and theories.
+M: Case studies with data.
+M: Balanced argument.
+X: Name a population model. >> The demographic transition model
+X: Name an industrial location theory. >> Weber's model
+X: What does "assess" require? >> Weighing factors and judging importance
+Q: A good human geography essay uses | case studies and models | only definitions | poems | maps only
+@W 22
+C: Case study bank: prepare detailed examples with place names, dates and data for each topic: Lake Nyos (1986), Mount Cameroon eruptions, Limbe landslides (2001), Douala floods, Bamenda Highlands farming, CDC plantations, ALUCAM Edéa, Waza and Korup parks, Kribi port, desertification in the Far North.
+E: Lake Nyos: 21 August 1986, about 1,700 people died from a CO₂ release.
+M: Place, date, data.
+M: One case study per topic.
+M: Include Cameroon examples.
+X: Date of the Lake Nyos disaster? >> 21 August 1986
+X: Case study for desertification? >> The Far North Region
+X: Case study for plantation agriculture? >> CDC estates around Tiko
+Q: A strong case study includes | place, date and data | vague examples | only opinions | no location
+@W 23
+C: Fieldwork questions: describe aims and hypotheses, methods of data collection (questionnaires, measurements, sampling: random, systematic, stratified), presentation (graphs, maps), analysis, conclusions and evaluation, including risks and improvements.
+E: Hypothesis: "River velocity increases downstream" tested with floats at five sites.
+M: Hypothesis, methods, analysis.
+M: Sampling methods.
+M: Evaluate and improve.
+X: Name a sampling method. >> Systematic sampling
+X: How to measure river velocity simply? >> Time a float over a measured distance
+X: Give one fieldwork risk. >> Slipping in the river
+Q: A testable statement in fieldwork is a | hypothesis | conclusion | method | result
+@W 25
+C: Revision of earth structure and tectonics: crust, mantle, core; plate tectonics and boundaries (constructive, destructive, conservative); earthquakes and volcanoes; the Cameroon Volcanic Line; hazards and management.
+E: The Cameroon Volcanic Line runs from Annobón through Mount Cameroon to the Adamawa plateau.
+M: Three plate boundary types.
+M: Cameroon Volcanic Line.
+M: Hazard management: predict, prepare, respond.
+X: Boundary where plates move apart? >> Constructive (divergent)
+X: Active volcano in Cameroon? >> Mount Cameroon
+X: What is the Richter scale? >> A measure of earthquake magnitude
+Q: At a constructive boundary, plates | move apart | collide | slide past | stay still
+@W 26
+C: Revision of surface processes: weathering (physical, chemical, biological), mass movement (landslides, soil creep), fluvial processes and landforms (waterfalls, meanders, floodplains, deltas), coastal processes and landforms, and arid landforms.
+E: Chemical weathering is rapid in Cameroon's hot, wet south.
+M: Weathering types.
+M: River landforms.
+M: Coastal and arid landforms.
+X: Landform formed by erosion of hard and soft rock in a river? >> A waterfall
+X: Dominant weathering in humid tropics? >> Chemical weathering
+X: What is a delta? >> Deposited sediment at a river mouth
+Q: Breakdown of rock in place without movement is | weathering | erosion | transport | deposition
+@W 27
+C: Revision of climatology: atmospheric composition and energy balance, pressure belts and winds, the ITCZ and seasons in Cameroon, rainfall types, climatic regions, microclimates and climate change.
+E: The ITCZ's movement brings the rainy season to northern Cameroon around June–September.
+M: ITCZ controls rainy seasons.
+M: Pressure belts and winds.
+M: Climate change impacts.
+X: What is the ITCZ? >> The zone where trade winds meet near the equator
+X: Dry wind from the Sahara in December–February? >> The harmattan
+X: Rainfall type on Mount Cameroon's windward side? >> Relief rainfall
+Q: The harmattan blows from the | Sahara | Atlantic | Congo Basin | Lake Chad only
+@W 28
+C: Revision of biogeography and soils: ecosystems, biomes (equatorial forest, savanna, montane), succession, nutrient cycles, soil formation factors (climate, parent rock, relief, organisms, time), soil profiles, laterite, and soil degradation and conservation.
+E: Laterite soils in the savanna harden when exposed and become infertile.
+M: Biomes of Cameroon.
+M: Soil-forming factors.
+M: Conservation methods.
+X: Name a soil-forming factor. >> Climate
+X: Main biome of southern Cameroon? >> Equatorial rainforest
+X: What is succession? >> Change in plant communities over time
+Q: Hard, iron-rich tropical soil is | laterite | podzol | chernozem | loess
+@W 29
+C: Revision of practical geography: map reading, grid references, scale, cross-sections, gradients, photographs, graphs (line, bar, pie, scatter, climate graphs) and statistics.
+E: A six-figure grid reference gives eastings first, then northings.
+M: Eastings before northings.
+M: Scale conversions.
+M: Choose suitable graphs.
+X: Order of grid references? >> Eastings then northings
+X: Graph for showing percentage shares? >> A pie chart
+X: 1:25 000 scale: 4 cm equals? >> 1 km
+Q: In a grid reference, the first numbers are | eastings | northings | heights | scales
+@W 30
+C: Revision of this year's Terms 1–2 units: population, migration, urbanisation, settlement, agriculture, food security, industry, energy, tourism, development, transport, trade, regional studies and environmental management. Practise essays and data questions with Cameroon examples.
+E: Prepare one essay plan per unit with two case studies.
+M: Essay plans per unit.
+M: Two case studies each.
+M: Practise data questions.
+X: Name a pull factor of Douala. >> Jobs
+X: Beta index for 15 edges and 10 vertices? >> 1.5
+X: Example of an energy resource in Cameroon. >> Hydroelectricity
+Q: Revising each unit with case studies helps | essay answers | spelling only | handwriting | drawing only
+@W 31
+C: Paper 1 (objective questions) in Geography: read carefully, use quick sketches and calculations (scale, gradient), recall definitions, eliminate wrong options and attempt every item.
+E: Calculate a map distance before choosing the answer.
+M: Calculate first.
+M: Recall definitions.
+M: Attempt every item.
+X: 3 cm on 1:50 000? >> 1.5 km
+X: Define weathering. >> The breakdown of rock in place
+X: Why attempt every item? >> No penalty for wrong answers usually
+Q: On a 1:100 000 map, 1 cm equals | 1 km | 10 km | 100 m | 100 km
+@W 32
+C: Paper 2 (structured / essay): plan answers, define terms, use diagrams and sketch maps, give specific examples, evaluate and conclude. Answer the exact command word: describe, explain, assess, discuss.
+E: "Explain" needs reasons; "describe" needs features.
+M: Follow command words.
+M: Use sketch maps.
+M: Specific examples.
+X: What does "explain" require? >> Reasons
+X: What does "describe" require? >> Characteristics or features
+X: What does "discuss" require? >> Arguments on different sides
+Q: The command word asking for reasons is | explain | describe | list | name
+@W 33
+C: Mock examination: sit all Geography papers (objective, essay, practical) in timed conditions without notes. Time by marks, plan essays and keep time to check map calculations.
+E: A 3-hour essay paper with four questions allows about 45 minutes each.
+M: Timed conditions.
+M: Plan essays.
+M: Check calculations.
+X: Time per question for 4 questions in 3 hours? >> 45 minutes
+X: Why check map calculations? >> To avoid simple errors
+X: What should you do first in an essay? >> Plan
+Q: In a 3-hour paper with 4 equal questions, each gets about | 45 minutes | 30 minutes | 60 minutes | 20 minutes
+@W 34
+C: Mock feedback and re-teaching: review mistakes (vague examples, wrong command words, missing diagrams, calculation errors), re-teach topics and redo answers. Keep an error log.
+E: Error log: "Used 'a town in Africa' instead of naming Douala."
+M: Name specific places.
+M: Follow command words.
+M: Keep an error log.
+X: Improve "a volcano erupted". >> Mount Cameroon erupted in 1999
+X: Common practical error? >> Wrong scale conversion
+X: Why redo answers? >> To practise improvement
+Q: Naming a specific place makes an example | more convincing | less useful | shorter | wrong
+@W 35
+C: Final revision and exam technique: revise case studies, diagrams and definitions, practise past papers, bring ruler, pencil, eraser and calculator, read questions carefully and manage time.
+E: Revise a one-page summary for each case study.
+M: Revise case studies.
+M: Practise past papers.
+M: Manage time.
+X: Name two items for the practical paper. >> Ruler and calculator
+X: Why practise past papers? >> To learn question style
+X: Define urbanisation. >> Increase in the share of people living in towns
+Q: Before the exam, revise | case studies and diagrams | only maps | nothing | only the first unit
