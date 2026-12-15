@@ -1,0 +1,331 @@
+# Form 4 Economics
+@W 1
+C: Price elasticity of demand (PED) measures how responsive quantity demanded is to a change in price: PED = % change in quantity demanded ÷ % change in price (ignore the minus sign). PED > 1: elastic; PED < 1: inelastic; PED = 1: unitary. If demand is elastic, a price fall raises total revenue; if inelastic, a price rise raises total revenue.
+E: Price rises 10%, quantity falls 20%: PED = 2 (elastic).
+M: PED = %ΔQd ÷ %ΔP.
+M: > 1 elastic; < 1 inelastic.
+M: Elastic: cut price to raise revenue.
+X: Price rises 20%, quantity falls 5%. Find PED. >> 0.25 (inelastic)
+X: If demand is inelastic, should a firm raise or lower price to raise revenue? >> Raise
+X: What is unitary elasticity? >> PED = 1; revenue unchanged by price change
+Q: A PED of 3 means demand is | elastic | inelastic | unitary | perfectly inelastic
+@W 2
+C: Determinants of PED: number and closeness of substitutes (more substitutes → elastic), necessity vs luxury (necessities inelastic), proportion of income spent (small → inelastic), habit/addiction (inelastic), time (more elastic in the long run), definition of the market (a brand is more elastic than the product).
+E: Salt is inelastic (necessity, small share of income); a particular brand of soap is elastic.
+M: Substitutes → elastic.
+M: Necessities, habits → inelastic.
+M: Long run → more elastic.
+X: Why is demand for salt inelastic? >> Necessity and small share of income
+X: Why is one brand of rice more elastic than rice in general? >> Many substitute brands
+X: How does time affect PED? >> Demand becomes more elastic over time
+Q: Goods with many close substitutes have | elastic demand | inelastic demand | zero demand | fixed prices
+@W 3
+C: Income elasticity of demand (YED) = %ΔQd ÷ %Δincome. Normal goods: YED > 0 (luxuries > 1); inferior goods: YED < 0 (demand falls as income rises). Cross elasticity (XED) = %ΔQd of good A ÷ %ΔP of good B: substitutes positive, complements negative, unrelated zero.
+E: Income rises 10%, demand for cars rises 25%: YED = 2.5 (luxury).
+M: YED > 0 normal; < 0 inferior.
+M: XED > 0 substitutes.
+M: XED < 0 complements.
+X: Income rises 5%, demand for a good falls 2%. What type of good? >> Inferior (YED = −0.4)
+X: Price of tea rises; demand for coffee rises. Sign of XED? >> Positive (substitutes)
+X: Give an example of complements. >> Cars and petrol
+Q: Complements have a cross elasticity that is | negative | positive | zero | infinite
+@W 4
+C: Price elasticity of supply (PES) = %ΔQs ÷ %ΔP. Supply is more elastic when firms have spare capacity, stocks, easily available inputs, and over a longer time period. Agricultural supply is inelastic in the short run because crops take time to grow.
+E: Cocoa supply cannot rise quickly after a price increase – new trees take years to bear.
+M: PES = %ΔQs ÷ %ΔP.
+M: Time makes supply more elastic.
+M: Stocks and spare capacity → elastic.
+X: Price rises 10%, supply rises 15%. Find PES. >> 1.5
+X: Why is farm supply inelastic in the short run? >> Crops take time to grow
+X: Give one factor making supply elastic. >> Spare capacity / stocks / time
+Q: In the long run supply is usually | more elastic | less elastic | fixed | zero
+@W 5
+C: Consumers seek satisfaction (utility). Total utility is overall satisfaction; marginal utility is extra satisfaction from one more unit. Law of diminishing marginal utility: each extra unit gives less additional satisfaction. Consumers maximise utility when MU per franc is equal for all goods (equi-marginal principle).
+E: The first plate of rice gives great satisfaction; the third gives much less.
+M: Utility = satisfaction.
+M: Marginal utility diminishes.
+M: Equalise MU/price across goods.
+X: Define marginal utility. >> Extra satisfaction from consuming one more unit
+X: State the law of diminishing marginal utility. >> Each extra unit gives less additional satisfaction
+X: Why does the demand curve slope downward (utility view)? >> Lower MU means consumers buy more only at lower prices
+Q: As more units are consumed, marginal utility | falls | rises | stays constant | becomes total
+@W 6
+C: Market structures: perfect competition (many firms, identical products, free entry, price takers), monopoly (one seller, barriers to entry, price maker), oligopoly (few large firms, interdependence – e.g. mobile operators), monopolistic competition (many firms, differentiated products – restaurants, hairdressers). Barriers: licences, high start-up costs, patents, control of resources.
+E: Mobile telecoms in Cameroon (MTN, Orange, Camtel, Nexttel) form an oligopoly.
+M: Perfect competition: many, identical.
+M: Monopoly: one seller, barriers.
+M: Oligopoly: few, interdependent.
+X: Name the market structure with one seller. >> Monopoly
+X: Give two barriers to entry. >> Licences and high start-up costs
+X: Give an example of monopolistic competition. >> Restaurants / hair salons
+Q: A market dominated by a few firms is | oligopoly | monopoly | perfect competition | barter
+@W 7
+C: Costs of production: fixed costs (FC) do not change with output in the short run (rent, salaries, insurance); variable costs (VC) change with output (raw materials, fuel, hourly wages). Total cost TC = FC + VC. In the long run all costs are variable.
+E: A bakery: rent 50 000 FCFA (fixed); flour per loaf (variable).
+M: Fixed: same at any output.
+M: Variable: rise with output.
+M: TC = FC + VC.
+X: Classify rent. >> Fixed cost
+X: FC = 20 000, VC = 30 000. Find TC. >> 50 000
+X: What is the total cost when output is zero? >> Equal to fixed cost
+Q: Raw materials are a | variable cost | fixed cost | sunk cost only | revenue
+@W 8
+C: Average cost AC = TC ÷ Q; average fixed cost falls as output rises. Marginal cost MC = change in TC from producing one more unit. The AC curve is U-shaped (economies then diseconomies); MC cuts AC at its lowest point.
+E: TC rises from 1 000 to 1 080 when output goes from 10 to 11: MC = 80; AC at 11 = 98.2.
+M: AC = TC/Q.
+M: MC = ΔTC/ΔQ.
+M: MC cuts AC at its minimum.
+X: TC = 6 000 at Q = 200. Find AC. >> 30
+X: TC rises from 500 to 540 for one extra unit. Find MC. >> 40
+X: Why does AFC fall as output rises? >> Fixed cost spread over more units
+Q: The MC curve cuts the AC curve at | AC's minimum point | AC's maximum | the origin | nowhere
+@W 9
+C: Total revenue TR = price × quantity. Average revenue AR = TR ÷ Q = price. Marginal revenue MR = change in TR from selling one more unit. In perfect competition P = AR = MR (horizontal); for a monopoly AR slopes down and MR lies below it.
+E: Selling 100 units at 500 FCFA: TR = 50 000 FCFA.
+M: TR = P × Q.
+M: AR = price.
+M: MR = ΔTR/ΔQ.
+X: Find TR if 40 units sell at 250 FCFA. >> 10 000 FCFA
+X: TR rises from 900 to 960 when one more unit is sold. Find MR. >> 60
+X: In perfect competition, how do P and MR compare? >> They are equal
+Q: Average revenue is the same as | price | profit | cost | output
+@W 10
+C: Profit = TR − TC. Firms maximise profit at the output where MC = MR (and MC is rising). Normal profit is the minimum to keep a firm in the industry; supernormal profit is above that. Losses occur when TC > TR; a firm may continue short-term if it covers variable costs.
+E: If MR = 200 and MC = 150, producing more adds profit; produce until MC = MR.
+M: Profit = TR − TC.
+M: Maximise where MC = MR.
+M: Normal vs supernormal profit.
+X: TR = 80 000, TC = 65 000. Profit? >> 15 000
+X: State the profit-maximising rule. >> Produce where MC = MR
+X: What is normal profit? >> The minimum profit to keep the firm in the industry
+Q: Profit is maximised where | MC = MR | AC = AR | TC = 0 | price = 0
+@W 11
+C: Location of industry depends on raw materials (heavy, bulky – weight-losing industries near sources), market (perishable or bulky products near consumers), power, labour, transport, water, capital, government policy (tax incentives, industrial zones) and external economies. Footloose industries can locate almost anywhere.
+E: Cement plants near limestone (Figuil); breweries near markets (Douala, Yaoundé).
+M: Raw-material vs market orientation.
+M: Power, labour, transport, policy.
+M: Footloose industries are flexible.
+X: Why are cement factories near limestone? >> Raw material is bulky and heavy
+X: Why are breweries near markets? >> Product is bulky/heavy to transport
+X: What is a footloose industry? >> One not tied to a particular location
+Q: Industries located near consumers are | market-oriented | raw-material oriented | footloose only | foreign
+@W 13
+C: National income is the total value of goods and services produced in a country in a year. GDP: value produced within the country. GNP (GNI) = GDP + net income from abroad. Net national income = GNP − depreciation. Nominal vs real (adjusted for inflation).
+E: Profits of a foreign company in Cameroon count in Cameroon's GDP but are subtracted for GNP.
+M: GDP: within borders.
+M: GNP = GDP + net income from abroad.
+M: Real = adjusted for inflation.
+X: Define GDP. >> Value of all goods and services produced within a country in a year
+X: GDP = 20 trillion, net income from abroad = −1 trillion. Find GNP. >> 19 trillion
+X: What is depreciation? >> Wear and tear of capital
+Q: GNP equals GDP plus | net income from abroad | taxes | depreciation | imports
+@W 14
+C: Measuring national income: output method (sum of value added by all sectors), income method (sum of wages, rent, interest and profits), expenditure method (C + I + G + (X − M)). All three should give the same total. Problems: double counting, subsistence output, informal sector, unreliable data.
+E: Expenditure: C 12 + I 4 + G 3 + (X 5 − M 6) = 18 trillion FCFA.
+M: Output, income, expenditure methods.
+M: Y = C + I + G + (X − M).
+M: Avoid double counting.
+X: C = 10, I = 3, G = 4, X = 2, M = 3. Find national income. >> 16
+X: Name the three methods of measuring national income. >> Output, income, expenditure
+X: What is double counting? >> Counting intermediate goods more than once
+Q: In the expenditure method, M stands for | imports | money | manufacturing | marginal cost
+@W 15
+C: Uses of national income: measure growth, compare living standards (per capita income = national income ÷ population), plan policy. Limitations: ignores income distribution, non-marketed output (housework, subsistence), informal sector, environmental damage, leisure and quality of goods; exchange rate problems in comparisons.
+E: Two countries with equal per capita income may differ greatly if income is unequally shared.
+M: Per capita = NI ÷ population.
+M: Ignores distribution and informal sector.
+M: Used for planning and comparisons.
+X: NI = 30 trillion, population = 30 million. Per capita income? >> 1 000 000 FCFA
+X: Give two limitations of national income as a welfare measure. >> Ignores inequality and informal sector
+X: Give one use of national income statistics. >> Measuring growth / planning
+Q: Per capita income is national income divided by | population | prices | exports | workers only
+@W 16
+C: Economic growth is an increase in real GDP over time. Causes: more and better factors (investment in capital, education and health, discovery of resources), technology, efficiency, stable politics. Benefits: higher incomes, more revenue; costs: pollution, inequality, resource depletion.
+E: Building the Kribi deep-sea port increases capacity for trade.
+M: Growth = rising real GDP.
+M: Causes: investment, technology, skills.
+M: Costs: pollution, inequality.
+X: Define economic growth. >> An increase in real GDP over time
+X: Give two causes of growth. >> Investment and technology
+X: Give one cost of growth. >> Pollution / inequality
+Q: Economic growth shifts the PPC | outward | inward | nowhere | downward only
+@W 17
+C: Economic development is broader than growth: improvement in living standards, health, education, freedom and reduced poverty and inequality. Indicators: HDI, literacy, life expectancy, access to water. Growth without development occurs if gains are unequal.
+E: A country's GDP may grow through oil exports while rural poverty remains.
+M: Development: wider welfare improvement.
+M: HDI, literacy, life expectancy.
+M: Growth ≠ development.
+X: Distinguish growth and development. >> Growth: rising output; development: improved welfare
+X: Name two development indicators. >> Life expectancy and literacy
+X: How can growth occur without development? >> Gains go to a few; poverty remains
+Q: HDI combines income, education and | health | weather | exports | military
+@W 18
+C: Development in Cameroon is guided by Vision 2035 (to become an emerging, democratic and united country) and the National Development Strategy 2020–2030 (NDS30), focusing on structural transformation, industrialisation (import substitution), human capital, employment, and governance. Projects: dams (Lom Pangar, Nachtigal), Kribi port, roads.
+E: NDS30 promotes local processing of cocoa and cotton instead of raw exports.
+M: Vision 2035: emerging country.
+M: NDS30: industrialisation and jobs.
+M: Big infrastructure projects.
+X: What is Vision 2035? >> Cameroon's plan to become an emerging country by 2035
+X: Name one focus of NDS30. >> Industrialisation / human capital / employment
+X: Name one major infrastructure project. >> Kribi port / Lom Pangar dam / Nachtigal
+Q: NDS30 covers the period | 2020–2030 | 2010–2020 | 1990–2000 | 2035–2045
+@W 19
+C: Government revenue comes from taxes (income, company, VAT, customs duties, excise), non-tax revenue (oil royalties, fees, fines, profits of public enterprises), loans and grants. Customs and oil revenue are significant in Cameroon; the Directorate General of Taxation collects taxes.
+E: Petrol prices include excise duties collected by the state.
+M: Tax and non-tax revenue.
+M: Oil royalties and customs important.
+M: Loans and grants also used.
+X: Name two sources of tax revenue. >> VAT and income tax
+X: Give one non-tax source of revenue. >> Oil royalties / fines / fees
+X: Why do governments need revenue? >> To pay for public services and investment
+Q: A tax on imports is a | customs duty | income tax | VAT only | royalty
+@W 20
+C: Direct taxes are paid directly to government by the person taxed (income tax, company tax, property tax); the burden cannot be shifted. Indirect taxes are levied on goods and services (VAT – 19.25% in Cameroon, excise, customs); sellers pass them to consumers. Progressive tax takes a higher % from higher incomes; regressive takes a higher % from lower incomes; proportional takes the same %.
+E: VAT on a 10 000 FCFA item adds 1 925 FCFA.
+M: Direct: on income/wealth.
+M: Indirect: on spending (VAT).
+M: Progressive, regressive, proportional.
+X: Classify VAT. >> Indirect tax
+X: Give one advantage of direct taxes. >> Can be progressive / fair
+X: Why are indirect taxes often regressive? >> The poor spend a larger share of income
+Q: A tax taking a higher percentage from the rich is | progressive | regressive | proportional | indirect
+@W 21
+C: Adam Smith's canons (principles) of a good tax: equity (according to ability to pay), certainty (amount and timing clear), convenience (easy to pay), economy (cheap to collect). Modern additions: flexibility, productivity (raises enough revenue), neutrality (doesn't distort choices).
+E: PAYE income tax deducted from salaries is convenient and certain.
+M: Equity, certainty, convenience, economy.
+M: Adam Smith's canons.
+M: Flexibility and productivity.
+X: Name Adam Smith's four canons of taxation. >> Equity, certainty, convenience, economy
+X: What does "economy" mean as a tax principle? >> Low cost of collection
+X: Give an example of a convenient tax. >> PAYE deducted at source
+Q: Taxing according to ability to pay is the principle of | equity | certainty | economy | convenience
+@W 22
+C: Government expenditure: recurrent (salaries, running costs, debt interest, transfers) and capital/investment (roads, dams, schools, hospitals). Spending provides public goods, merit goods, infrastructure, defence, redistributes income and stabilises the economy.
+E: Building a new hospital is capital expenditure; paying nurses is recurrent.
+M: Recurrent: day-to-day.
+M: Capital: long-term assets.
+M: Reasons: services, infrastructure, redistribution.
+X: Classify teachers' salaries. >> Recurrent expenditure
+X: Classify building a bridge. >> Capital expenditure
+X: Give one reason for government spending. >> Provide public goods / infrastructure
+Q: Building a dam is | capital expenditure | recurrent expenditure | revenue | tax
+@W 23
+C: The national budget (finance law) is the government's annual plan of revenue and expenditure, prepared by the Ministry of Finance and voted by Parliament (November session). Balanced: revenue = spending; surplus: revenue > spending; deficit: spending > revenue, financed by borrowing.
+E: Revenue 6 trillion, spending 6.5 trillion → deficit of 0.5 trillion FCFA.
+M: Budget: annual revenue and spending plan.
+M: Deficit: spending > revenue.
+M: Voted by Parliament.
+X: Revenue 5, spending 4.5 (trillion). Surplus or deficit? >> Surplus of 0.5 trillion
+X: How is a deficit financed? >> Borrowing
+X: Who votes the budget in Cameroon? >> Parliament
+Q: When expenditure exceeds revenue the budget is in | deficit | surplus | balance | equilibrium
+@W 25
+C: Inflation is a sustained rise in the general price level, reducing money's purchasing power. Measured by the Consumer Price Index (CPI) – a weighted basket of goods compared to a base year (= 100). Inflation rate = (CPI this year − CPI last year) ÷ CPI last year × 100.
+E: CPI rises from 120 to 126: inflation = 6/120 × 100 = 5%.
+M: Inflation: general rise in prices.
+M: CPI: basket vs base year.
+M: Rate = ΔCPI ÷ old CPI × 100.
+X: CPI rises from 200 to 210. Inflation rate? >> 5%
+X: What is a base year? >> Year with index 100 used for comparison
+X: What happens to purchasing power during inflation? >> It falls
+Q: The CPI measures changes in | the price level | employment | exports | interest only
+@W 26
+C: Causes of inflation: demand-pull (aggregate demand exceeds supply – excess money, government spending, credit), cost-push (higher production costs – fuel, wages, imported inputs, taxes), imported inflation (rising world prices, weak currency) and expectations.
+E: Higher fuel prices raise transport costs and the price of food (cost-push).
+M: Demand-pull: too much spending.
+M: Cost-push: rising costs.
+M: Imported inflation.
+X: What type of inflation is caused by a wage rise? >> Cost-push
+X: Give one cause of demand-pull inflation. >> Excess money supply / government spending
+X: What is imported inflation? >> Price rises from more expensive imports
+Q: "Too much money chasing too few goods" describes | demand-pull inflation | cost-push | deflation | recession
+@W 27
+C: Effects of inflation: fixed-income earners (pensioners, salaried workers) lose purchasing power; savers lose if interest is below inflation; borrowers gain; uncertainty discourages investment; exports become less competitive; menu and shoe-leather costs. Control: tight monetary policy (BEAC raises interest rates), fiscal policy (cut spending, raise taxes), price controls, boost supply.
+E: A pensioner with a fixed 100 000 FCFA pension can buy less each year.
+M: Hurts fixed incomes and savers.
+M: Helps borrowers.
+M: Control: monetary and fiscal policy.
+X: Who loses from inflation? >> Fixed-income earners / savers
+X: Who gains from inflation? >> Borrowers
+X: Give one policy to control inflation. >> Raise interest rates / reduce government spending
+Q: The institution setting interest rates for Cameroon is | BEAC | CDC | ELECAM | SONARA
+@W 28
+C: Unemployment: people able and willing to work who cannot find jobs. Types: frictional (between jobs), structural (mismatch of skills or decline of industries), seasonal (farming, tourism off-seasons), cyclical (recession), disguised/underemployment (working below capacity, common in agriculture and informal sector). Unemployment rate = unemployed ÷ labour force × 100.
+E: A graduate searching for her first job is frictionally unemployed.
+M: Frictional, structural, seasonal, cyclical.
+M: Underemployment common in Cameroon.
+M: Rate = unemployed ÷ labour force × 100.
+X: Labour force 10 million, unemployed 0.8 million. Rate? >> 8%
+X: What type is unemployment due to lack of required skills? >> Structural
+X: Define underemployment. >> Working fewer hours or below one's skills
+Q: Farm workers without work after harvest experience | seasonal unemployment | structural | frictional | cyclical
+@W 29
+C: Causes of unemployment: rapid population growth, education mismatched with the job market, slow industrial growth, recession, technology replacing workers, rural–urban migration. Solutions: vocational and technical training, support for small businesses and self-employment, investment in agriculture and industry, public works, job-matching services.
+E: Vocational centres train youths in welding, plumbing and ICT.
+M: Causes: mismatch, slow growth, population.
+M: Solutions: training, self-employment, investment.
+M: Job-matching services.
+X: Give two causes of unemployment in Cameroon. >> Skills mismatch and slow industrial growth
+X: Give two solutions. >> Vocational training and support for self-employment
+X: How can agriculture reduce unemployment? >> Modern farming creates jobs and agro-processing
+Q: Training youths for practical trades is | vocational training | taxation | inflation | barter
+@W 30
+C: Youth unemployment in Cameroon is high, with many youths in the informal sector (petty trading, bike taxis, hawking) and underemployment. Programmes: FNE (National Employment Fund) – job placement and training; PIASSI and youth funds for small projects; civic service; agro-pastoral programmes; promotion of entrepreneurship and digital jobs.
+E: The FNE helps young people find jobs and funds micro-projects.
+M: Informal sector absorbs many youths.
+M: FNE: National Employment Fund.
+M: Entrepreneurship and training.
+X: What does FNE stand for? >> Fonds National de l'Emploi (National Employment Fund)
+X: Give one informal sector job. >> Bike taxi / hawking / petty trading
+X: Suggest one way youths can create employment. >> Start small businesses / agriculture / digital services
+Q: The informal sector is | unregistered small-scale activity | government ministries | large banks | the army
+@W 31
+C: Paper 1 practice: objective questions on elasticity, costs and revenue, market structures, national income, public finance, inflation and unemployment. Use definitions and simple calculations; eliminate options.
+E: PED = 0.5 → inelastic.
+M: Know definitions.
+M: Quick calculations.
+M: Eliminate options.
+X: PED = 1.8. Elastic or inelastic? >> Elastic
+X: Find AC if TC = 900 and Q = 30. >> 30
+X: Name a direct tax. >> Income tax
+Q: VAT is an example of | an indirect tax | a direct tax | a subsidy | a grant
+@W 32
+C: Paper 2 practice: essays with diagrams (elasticity, cost curves, market equilibrium). Define terms, draw labelled diagrams, explain with examples and evaluate (it depends on…).
+E: "Discuss the effects of inflation on different groups" – losers, gainers, overall evaluation.
+M: Define, diagram, explain, evaluate.
+M: Use Cameroon examples.
+M: Balanced conclusions.
+X: Give one reason why a monopoly may be harmful. >> Higher prices / less choice
+X: Give one reason a monopoly may be beneficial. >> Economies of scale / research funding
+X: What does "evaluate" require? >> Weighing up and reaching a judgement
+Q: A good economics essay includes | definitions, diagrams and evaluation | only opinions | no examples | copied notes
+@W 33
+C: Data response: read tables and charts, quote figures, calculate percentages, elasticities and per capita values, describe trends and explain using theory.
+E: Unemployment rose from 6% to 8%: a 2 percentage point rise (33% increase).
+M: Quote figures with units.
+M: Percentage vs percentage point.
+M: Explain with theory.
+X: Price 200 → 250, quantity 100 → 80. Find PED. >> 0.8
+X: A rate rises from 5% to 6%. Percentage point change? >> 1 percentage point
+X: Why explain data with theory? >> To show understanding of causes
+Q: A rise from 4% to 6% is | 2 percentage points | 2% | 50 percentage points | 6%
+@W 34
+C: Error analysis: common mistakes – confusing elasticity types, mislabelled diagrams, mixing GDP and GNP, wrong tax classifications. Keep an error log and practise corrections.
+E: Error: "VAT is a direct tax." Correction: VAT is indirect.
+M: Label diagrams correctly.
+M: Learn precise definitions.
+M: Error log.
+X: Correct: "Inferior goods have positive YED." >> Inferior goods have negative YED
+X: Correct: "Rent is a variable cost." >> Rent is a fixed cost
+X: Correct: "GDP includes net income from abroad." >> GNP includes it, not GDP
+Q: Complements have XED that is | negative | positive | zero | above 1
+@W 35
+C: Year review and GCE plan: identify weak topics, set targets, practise diagrams, calculations and essays weekly, and follow economic news in Cameroon.
+E: Target: one essay and one data response per week.
+M: Weekly practice.
+M: Follow economic news.
+M: Learn diagrams.
+X: Give one Economics target for Form 5. >> Any specific target
+X: State the profit-maximising rule. >> MC = MR
+X: Give the formula for PED. >> %ΔQd ÷ %ΔP
+Q: Following economic news helps | provide current examples | waste time | avoid study | lower marks

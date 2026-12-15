@@ -1,0 +1,331 @@
+# Form 4 History
+@W 1
+C: Political parties in Southern Cameroons grew in the 1950s. The Kamerun National Congress (KNC, 1953, E.M.L. Endeley) first sought a separate region within Nigeria. The Kamerun National Democratic Party (KNDP, 1955, J.N. Foncha) broke away to demand secession from Nigeria and later reunification. The Kamerun People's Party (KPP, P.M. Kale and N.N. Mbile) favoured Nigeria; KNC and KPP merged into the CPNC (1960). The One Kamerun party (Ndeh Ntumazah) supported the UPC's ideas.
+E: The KNDP won the January 1959 election, making Foncha Premier.
+M: KNC 1953 (Endeley).
+M: KNDP 1955 (Foncha) – reunification.
+M: CPNC 1960 = KNC + KPP.
+X: Who founded the KNDP? >> John Ngu Foncha
+X: What did the CPNC favour? >> Integration with Nigeria
+X: Which two parties merged to form the CPNC? >> KNC and KPP
+Q: The KNC was led by | E.M.L. Endeley | J.N. Foncha | Ahidjo | Um Nyobè
+@W 2
+C: Dr Emmanuel Mbela Lifafe Endeley, a medical doctor and trade unionist, led the KNC. After the 1953 Eastern House crisis, he pushed for Southern Cameroons to have its own government. In 1954 it became a quasi-region with Endeley as Leader of Government Business; in 1958 he became Premier. He gradually favoured close ties with Nigeria and lost the 1959 election.
+E: Endeley also founded the Cameroons Development Corporation Workers' Union.
+M: Endeley: doctor, trade unionist, KNC leader.
+M: Leader of Government Business 1954; Premier 1958.
+M: Lost to Foncha in 1959.
+X: What was Endeley's profession? >> Medical doctor
+X: What office did Endeley hold in 1958? >> Premier of Southern Cameroons
+X: Why did Endeley lose support? >> He favoured ties with Nigeria when many wanted separation/reunification
+Q: The first Premier of Southern Cameroons was | Endeley | Foncha | Muna | Jua
+@W 3
+C: John Ngu Foncha, a teacher from Bamenda, left the KNC and founded the KNDP in 1955 to campaign for secession from Nigeria and reunification with French Cameroun. He became Premier in 1959, negotiated at the UN, campaigned for the plebiscite, attended the Foumban Conference and became Vice President of the Federal Republic and Prime Minister of West Cameroon.
+E: Foncha's KNDP won the 1961 plebiscite campaign for reunification.
+M: Foncha: teacher, KNDP founder.
+M: Premier 1959.
+M: Vice President of the Federation.
+X: Where did Foncha come from? >> Bamenda
+X: What was the KNDP's main aim? >> Secession from Nigeria and reunification
+X: Name one post Foncha held after 1961. >> Vice President / Prime Minister of West Cameroon
+Q: The leader who championed reunification in Southern Cameroons was | Foncha | Endeley | Kale | Mbile
+@W 4
+C: In French Cameroun, the UPC (1948, Ruben Um Nyobè, Félix Moumié, Ernest Ouandié) demanded immediate independence and reunification. France banned it in 1955 after riots; it waged an armed struggle (maquis). Um Nyobè was killed in 1958. France worked with moderate leaders: André-Marie Mbida (PM 1957), then Ahmadou Ahidjo (PM 1958), who led the country to independence.
+E: UPC leaders fled to British Southern Cameroons (Kumba) and abroad after the ban.
+M: UPC: independence + reunification.
+M: Banned 1955; armed struggle.
+M: Um Nyobè killed 1958.
+X: Name two UPC leaders. >> Um Nyobè and Félix Moumié (also Ouandié)
+X: When was the UPC banned? >> 1955
+X: Who became Prime Minister of French Cameroun in 1958? >> Ahmadou Ahidjo
+Q: Ruben Um Nyobè died in | 1958 | 1948 | 1960 | 1972
+@W 5
+C: In 1954 Southern Cameroons became a quasi-federal region of Nigeria with its own House of Assembly and Executive Council at Buea, after Cameroonian members withdrew from the Eastern House of Assembly in the 1953 crisis. Endeley became Leader of Government Business. In 1958 it gained full regional status with a Premier and a House of Chiefs.
+E: The Buea House of Assembly began making local laws for Southern Cameroons.
+M: 1954: quasi-region, own Assembly at Buea.
+M: Caused by 1953 Eastern House crisis.
+M: 1958: full regional status, Premier.
+X: What caused Southern Cameroons to gain its own Assembly? >> The 1953 Eastern House crisis
+X: Where did the House of Assembly sit? >> Buea
+X: What status did Southern Cameroons gain in 1958? >> Full self-governing region with a Premier
+Q: Southern Cameroons became a quasi-region in | 1954 | 1961 | 1946 | 1972
+@W 6
+C: French Cameroun became independent on 1 January 1960 as La République du Cameroun, with Ahmadou Ahidjo as President (elected May 1960). A constitution was adopted by referendum in February 1960. The UPC rebellion continued. Cameroon joined the UN in September 1960 and signed cooperation agreements with France.
+E: 1 January is celebrated as the date French Cameroun gained independence.
+M: 1 January 1960: independence.
+M: Ahidjo first President.
+M: UPC rebellion continued.
+X: When did French Cameroun gain independence? >> 1 January 1960
+X: Who was its first President? >> Ahmadou Ahidjo
+X: Name one problem after independence. >> UPC rebellion / dependence on France
+Q: La République du Cameroun became independent in | 1960 | 1961 | 1957 | 1972
+@W 7
+C: The UN decided the future of the British Cameroons. Resolution 1350 (1959) ordered a plebiscite in Northern Cameroons; Resolution 1352 (October 1959) set the Southern Cameroons plebiscite with two options: independence by joining Nigeria or by joining the Republic of Cameroon. Independence alone was not an option. Resolution 1608 (April 1961) endorsed the results.
+E: Many in Southern Cameroons wanted a third option – separate independence – but the UN refused.
+M: UN decided by plebiscite.
+M: Two options only: Nigeria or Cameroon.
+M: Resolution 1608 endorsed results.
+X: What two options were offered in the plebiscite? >> Join Nigeria or join the Republic of Cameroon
+X: Which option was not offered? >> Separate independence
+X: Which resolution endorsed the plebiscite results? >> Resolution 1608
+Q: The UN's way of letting people choose their future was a | plebiscite | coup | census | treaty
+@W 8
+C: The plebiscite of 11 February 1961: Southern Cameroons voted to join the Republic of Cameroon (about 233 571 votes to 97 741); Northern Cameroons voted to join Nigeria (about 146 296 to 97 659) and became part of Nigeria on 1 June 1961. Reasons for the southern vote: fear of Igbo domination, ethnic links across the Mungo, KNDP campaign.
+E: Cameroon protested the northern result at the International Court of Justice, but lost.
+M: 11 February 1961.
+M: South → Cameroon; North → Nigeria.
+M: Fear of Nigerian domination.
+X: When was the plebiscite held? >> 11 February 1961
+X: Which part joined Nigeria? >> Northern Cameroons
+X: Give one reason Southern Cameroons chose Cameroon. >> Fear of Igbo domination / ethnic ties / KNDP campaign
+Q: Northern Cameroons voted to join | Nigeria | Cameroon | Chad | independence
+@W 9
+C: The Foumban Conference (17–21 July 1961) brought delegates of La République du Cameroun (led by Ahidjo) and Southern Cameroons (led by Foncha, with Endeley and others) to agree a federal constitution. Ahidjo's draft largely prevailed; Southern Cameroons delegates had limited preparation and time. The result: a federation of two states.
+E: The conference met in Foumban, in the Bamoun kingdom of the West Region.
+M: July 1961, Foumban.
+M: Federal constitution drafted.
+M: Ahidjo's draft largely adopted.
+X: When was the Foumban Conference? >> 17–21 July 1961
+X: Who led the Southern Cameroons delegation? >> J.N. Foncha
+X: Give one criticism of the conference. >> Southern Cameroons had little time; Ahidjo's draft dominated
+Q: The Foumban Conference produced a | federal constitution | unitary state | military government | colonial charter
+@W 10
+C: The Federal Republic of Cameroon came into being on 1 October 1961, uniting East Cameroon (former French) and West Cameroon (former British Southern Cameroons). Ahidjo was President, Foncha Vice President. English and French were official languages; each state kept its own government, legal and education traditions.
+E: 1 October is remembered as Reunification Day.
+M: 1 October 1961: Federal Republic.
+M: East and West Cameroon.
+M: Two official languages.
+X: Name the two federated states. >> East Cameroon and West Cameroon
+X: Who was Vice President of the Federation? >> John Ngu Foncha
+X: Name the official languages. >> English and French
+Q: Reunification took place on | 1 October 1961 | 1 January 1960 | 20 May 1972 | 11 February 1961
+@W 11
+C: Federal institutions: President (head of state and government, elected for 5 years), Vice President, Federal Assembly (50 members: 40 East, 10 West), federal ministers, Federal Court of Justice. Each state had a Prime Minister, a House of Assembly; West Cameroon also had a House of Chiefs. Federal powers (defence, foreign affairs, finance) grew stronger over time.
+E: West Cameroon Prime Ministers: Foncha, then Augustine Jua (1965), then Salomon Tandeng Muna (1968).
+M: Federal Assembly: 40 East, 10 West.
+M: Each state: PM and House of Assembly.
+M: Federal power grew.
+X: How many members did the Federal Assembly have? >> 50
+X: Name two West Cameroon Prime Ministers. >> Foncha and Jua (also Muna)
+X: Name one federal power. >> Defence / foreign affairs / finance
+Q: West Cameroon also had a | House of Chiefs | Senate | monarchy | military council
+@W 13
+C: Ahidjo pursued nation building: unity among ethnic groups, a strong central government and a single party. In 1966 the parties merged into the Cameroon National Union (CNU). Opposition and the UPC rebellion were suppressed (Ouandié executed 1971). Bilingualism and national symbols were promoted. Critics point to authoritarianism and limited freedoms.
+E: The CNU became the only legal party from 1 September 1966.
+M: CNU: single party (1966).
+M: Centralisation of power.
+M: Unity but limited freedoms.
+X: When was the CNU formed? >> 1966
+X: Give one aim of nation building. >> National unity
+X: Give one criticism of Ahidjo's rule. >> Authoritarian / one-party / suppressed opposition
+Q: The single party under Ahidjo was the | CNU | CPDM | KNDP | SDF
+@W 14
+C: On 20 May 1972 a referendum approved ending the federation and creating the United Republic of Cameroon (unitary state). Reasons given: cost of federal structures, national unity, efficiency. West Cameroon lost its separate government. In 1984 the name changed to Republic of Cameroon. Many Anglophones later complained of marginalisation.
+E: 20 May is celebrated as National Day.
+M: 20 May 1972 referendum.
+M: United Republic of Cameroon.
+M: 1984: Republic of Cameroon.
+X: What did the 1972 referendum create? >> A unitary state (United Republic of Cameroon)
+X: Give one reason given for ending the federation. >> Cost / unity / efficiency
+X: When did the name become Republic of Cameroon? >> 1984
+Q: National Day in Cameroon is | 20 May | 1 October | 1 January | 11 February
+@W 15
+C: Economic development 1960–1982 followed five-year plans. Agriculture was the base (cocoa, coffee, cotton, bananas); the Green Revolution (1973) promoted farming. Infrastructure: roads, the Transcameroon railway to Ngaoundéré (1974), ports. Oil production began in the late 1970s; SONARA refinery at Limbe (1981). Agro-industries (SODECOTON, SOCAPALM, CDC) expanded.
+E: The Transcameroon railway reached Ngaoundéré in 1974.
+M: Five-year plans.
+M: Green Revolution 1973.
+M: Oil from late 1970s; SONARA 1981.
+X: What was the Green Revolution? >> A 1973 programme to boost agriculture
+X: When did the railway reach Ngaoundéré? >> 1974
+X: Name one agro-industrial corporation. >> SODECOTON / SOCAPALM / CDC
+Q: The SONARA refinery is at | Limbe | Douala | Garoua | Kribi
+@W 16
+C: On 4 November 1982 Ahidjo resigned for health reasons and Paul Biya, his Prime Minister, became President on 6 November 1982 under the constitution. Tensions between the two led to Ahidjo's exile; a failed coup attempt occurred on 6 April 1984. In 1985 the CNU became the Cameroon People's Democratic Movement (CPDM) at the Bamenda Congress. Biya promoted "New Deal" rigour and moralisation.
+E: The Bamenda Congress of March 1985 renamed the party CPDM.
+M: 1982: Ahidjo resigned; Biya President.
+M: 6 April 1984 coup attempt.
+M: 1985: CNU → CPDM.
+X: When did Paul Biya become President? >> 6 November 1982
+X: What happened on 6 April 1984? >> A failed coup attempt
+X: What was the CNU renamed in 1985? >> CPDM
+Q: Biya's slogan for his early rule was | New Deal (rigour and moralisation) | Green Revolution | Négritude | Ujamaa
+@W 17
+C: In 1990, pressure for democracy grew (end of the Cold War, economic crisis). The Social Democratic Front (SDF) was launched in Bamenda on 26 May 1990 by John Fru Ndi. Laws in December 1990 allowed freedom of association and multiparty politics. Ville morte (ghost town) protests followed in 1991. The first multiparty legislative and presidential elections were held in 1992.
+E: The SDF launch in Bamenda led to clashes in which six people died.
+M: 1990: multiparty laws.
+M: SDF launched 26 May 1990.
+M: 1992: first multiparty elections.
+X: Who founded the SDF? >> John Fru Ndi
+X: When were multiparty laws passed? >> December 1990
+X: Give one cause of liberalisation. >> End of the Cold War / economic crisis / popular pressure
+Q: The first multiparty presidential election under Biya was in | 1992 | 1982 | 1972 | 2002
+@W 18
+C: The constitution of 18 January 1996 created a decentralised unitary state with regions, a Senate (bicameral Parliament), a Constitutional Council and a 7-year presidential term (amended in 2008 to remove term limits). Regions and the Senate were implemented later (Senate 2013, regional councils 2020).
+E: The first Senate election took place in April 2013.
+M: 18 January 1996 constitution.
+M: Decentralisation, Senate, Constitutional Council.
+M: Senate 2013; regions 2020.
+X: When was the 1996 constitution adopted? >> 18 January 1996
+X: Name two new institutions it created. >> Senate and Constitutional Council (also regions)
+X: What did the 2008 amendment change? >> Removed presidential term limits
+Q: The Senate first sat in | 2013 | 1996 | 1972 | 2020
+@W 19
+C: Decolonisation in West Africa: Ghana (Gold Coast) became the first sub-Saharan colony to gain independence on 6 March 1957 under Kwame Nkrumah (CPP, "positive action"). Nigeria became independent on 1 October 1960 after constitutional conferences. French West African states gained independence in 1960; Guinea voted "No" to de Gaulle's community in 1958 and became independent under Sékou Touré.
+E: Nkrumah's slogan was "Self-government now".
+M: Ghana: 6 March 1957, Nkrumah.
+M: Nigeria: 1 October 1960.
+M: Guinea: 1958, Sékou Touré.
+X: Which was the first sub-Saharan colony to gain independence? >> Ghana
+X: Who led Ghana to independence? >> Kwame Nkrumah
+X: When did Nigeria become independent? >> 1 October 1960
+Q: Guinea became independent in 1958 under | Sékou Touré | Nkrumah | Senghor | Azikiwe
+@W 20
+C: East and Southern Africa: Kenya's Mau Mau uprising (1952–1960) fought land seizure; Jomo Kenyatta led Kenya to independence in 1963. Tanganyika (1961, Nyerere). In Rhodesia, Ian Smith's white minority declared UDI (1965); a guerrilla war led to Zimbabwe's independence in 1980 (Mugabe). Angola and Mozambique won independence from Portugal in 1975 after armed struggles.
+E: The Lancaster House agreement (1979) ended the Rhodesian war.
+M: Kenya: Mau Mau; independence 1963.
+M: Zimbabwe: 1980 after war.
+M: Angola, Mozambique: 1975.
+X: What was the Mau Mau? >> An anti-colonial uprising in Kenya
+X: What was UDI? >> Unilateral Declaration of Independence by Rhodesia's white minority (1965)
+X: When did Zimbabwe become independent? >> 1980
+Q: Kenya's first President was | Jomo Kenyatta | Julius Nyerere | Robert Mugabe | Kenneth Kaunda
+@W 21
+C: Apartheid ("separateness") was legalised racial segregation in South Africa from 1948 under the National Party: pass laws, separate areas, Bantustans, no vote for Black people. Resistance: ANC, Sharpeville (1960), Soweto uprising (1976), international sanctions. Nelson Mandela was jailed (1964–1990), released on 11 February 1990, and became President after the 1994 elections.
+E: At Sharpeville in 1960, police killed 69 peaceful protesters.
+M: Apartheid from 1948.
+M: Resistance: ANC, Sharpeville, Soweto.
+M: Mandela President in 1994.
+X: What was apartheid? >> Legal racial segregation in South Africa
+X: When was Mandela released? >> 11 February 1990
+X: Give one form of international pressure against apartheid. >> Sanctions / sports boycotts
+Q: Nelson Mandela led the | ANC | KNDP | UPC | OAU
+@W 22
+C: The OAU was founded on 25 May 1963 in Addis Ababa to promote unity, end colonialism and apartheid, and defend sovereignty. It supported liberation movements but was criticised for non-interference in members' affairs. The African Union replaced it in 2002 with stronger aims: peace and security, democracy, human rights and integration. Pan-Africanism inspired both.
+E: 25 May is celebrated as Africa Day.
+M: OAU 1963; AU 2002.
+M: Pan-Africanism: African unity.
+M: AU can intervene in grave crises.
+X: When was the OAU founded? >> 25 May 1963
+X: Give one achievement of the OAU. >> Supported liberation / end of apartheid
+X: Give one weakness of the OAU. >> Non-interference allowed dictators / lack of funds
+Q: The OAU was replaced by the AU in | 2002 | 1963 | 1990 | 2010
+@W 23
+C: Problems of independent Africa: military coups and dictatorships, civil wars (Nigeria–Biafra 1967–70, Congo), ethnic conflicts, border disputes, debt and dependence on primary exports, corruption, poverty and disease (HIV), brain drain. Causes include colonial borders, weak institutions and Cold War interference.
+E: The Nigerian Civil War (Biafra) killed over a million people.
+M: Coups, civil wars, debt.
+M: Colonial borders caused conflicts.
+M: Corruption and poverty.
+X: Name one civil war in independent Africa. >> Nigeria–Biafra / Congo / Angola
+X: Give one economic problem of African states. >> Debt / dependence on primary exports
+X: How did colonial borders cause problems? >> Split or merged ethnic groups, causing disputes
+Q: A seizure of power by the army is a | coup d'état | referendum | plebiscite | federation
+@W 25
+C: The Cold War (about 1947–1991) was rivalry between the USA (capitalism, democracy, NATO 1949) and the USSR (communism, Warsaw Pact 1955) without direct war between them. Features: arms race and nuclear weapons, space race, propaganda, proxy wars (Korea, Vietnam), crises (Berlin Blockade 1948, Cuban Missile Crisis 1962).
+E: The Berlin Wall (1961) divided East and West Berlin.
+M: USA vs USSR.
+M: NATO vs Warsaw Pact.
+M: Arms race, proxy wars, crises.
+X: Name the two superpowers. >> USA and USSR
+X: What is a proxy war? >> A war where superpowers support opposing sides without fighting directly
+X: Name one Cold War crisis. >> Cuban Missile Crisis / Berlin Blockade
+Q: NATO was formed in | 1949 | 1955 | 1945 | 1962
+@W 26
+C: Africa in the Cold War: superpowers sought allies with aid, arms and advisers. The Congo crisis (1960–65) saw Lumumba killed and Mobutu backed by the West. Angola's civil war had USSR/Cuba vs USA/South Africa backing. Ethiopia and Somalia switched sides. Effects: prolonged wars, support for dictators, debt.
+E: Cuba sent troops to support the MPLA government in Angola.
+M: Superpowers backed rival sides.
+M: Congo crisis; Lumumba.
+M: Angola civil war.
+X: Who was Congo's first Prime Minister, killed in 1961? >> Patrice Lumumba
+X: Give one effect of the Cold War on Africa. >> Longer wars / support for dictators
+X: Which country sent troops to Angola for the MPLA? >> Cuba
+Q: The Congo leader backed by the West after 1965 was | Mobutu | Lumumba | Nkrumah | Nasser
+@W 27
+C: The UN at work: the Security Council authorises peacekeeping missions (e.g. Congo 1960, Central African Republic MINUSCA); agencies run development and humanitarian programmes (WHO eradicated smallpox, UNICEF vaccinations, WFP food aid, UNHCR refugees). Weaknesses: veto power blocks action, lack of funds and troops.
+E: WHO led the eradication of smallpox, declared in 1980.
+M: Peacekeeping by Security Council.
+M: Agencies: WHO, UNICEF, WFP, UNHCR.
+M: Veto can block action.
+X: Give one UN success. >> Smallpox eradication / peacekeeping
+X: Give one weakness of the UN. >> Veto blocks action / lack of funds
+X: Name a UN peacekeeping mission in Africa. >> MINUSCA (CAR) / Congo
+Q: The disease eradicated with WHO leadership is | smallpox | malaria | HIV | cholera
+@W 28
+C: The Non-Aligned Movement (NAM) was formed by states refusing to join either Cold War bloc. The Bandung Conference (1955) of Asian and African states inspired it; it was founded in Belgrade in 1961 by leaders like Tito (Yugoslavia), Nehru (India), Nasser (Egypt), Sukarno (Indonesia) and Nkrumah (Ghana). Aims: independence, peace, anti-colonialism, development.
+E: Many newly independent African states joined NAM to avoid superpower control.
+M: Neutral in the Cold War.
+M: Bandung 1955; Belgrade 1961.
+M: Leaders: Nehru, Nasser, Tito, Nkrumah.
+X: What does non-aligned mean? >> Not joining either Cold War bloc
+X: Name two NAM founders. >> Nehru and Nasser (also Tito, Sukarno, Nkrumah)
+X: Where was NAM founded? >> Belgrade (1961)
+Q: The 1955 Asian-African conference was at | Bandung | Yalta | Potsdam | Geneva
+@W 29
+C: The Cold War ended as the USSR weakened: economic stagnation, the costly Afghan war, and Gorbachev's reforms (glasnost – openness; perestroika – restructuring). Eastern European revolutions followed; the Berlin Wall fell on 9 November 1989; Germany reunified in 1990; the USSR dissolved in December 1991. Effects in Africa: less superpower aid, pressure for democracy.
+E: The fall of the Berlin Wall became the symbol of the end of the Cold War.
+M: Gorbachev: glasnost, perestroika.
+M: Berlin Wall fell 1989.
+M: USSR dissolved 1991.
+X: What were glasnost and perestroika? >> Openness and restructuring reforms
+X: When did the Berlin Wall fall? >> 9 November 1989
+X: How did the end of the Cold War affect Africa? >> Pressure for multiparty democracy, less aid
+Q: The USSR dissolved in | 1991 | 1989 | 1985 | 1961
+@W 30
+C: Since the 1990s globalisation has grown through free trade, the internet, mobile phones and international migration. Africa sees new partners (China, India, Gulf states), the AfCFTA, and challenges: terrorism, climate change, pandemics, youth unemployment. History helps explain these trends.
+E: Mobile money spread rapidly across Africa after 2007.
+M: Globalisation: trade, technology, migration.
+M: New partners like China.
+M: New challenges: terrorism, climate.
+X: Give one feature of globalisation today. >> Internet / global trade / migration
+X: Name a new major trading partner for Africa. >> China
+X: Name one current challenge in Africa. >> Terrorism / climate change / unemployment
+Q: The AfCFTA aims at | an African free trade area | a single army | one religion | ending languages
+@W 31
+C: Paper 1 practice: objective questions covering Cameroon 1945–1996, African decolonisation and world affairs. Know key dates, names and events; read stems carefully and eliminate options.
+E: Key dates: 1954, 1960, 1961, 1966, 1972, 1982, 1990, 1996.
+M: Learn key dates and names.
+M: Eliminate options.
+M: Manage time.
+X: When was the Foumban Conference? >> July 1961
+X: Who founded the SDF? >> John Fru Ndi
+X: When did Ghana gain independence? >> 1957
+Q: The CPDM was created in | 1985 | 1966 | 1990 | 1972
+@W 32
+C: Paper 2 practice: essays such as "Explain the causes of…", "Assess the achievements of…". Plan an introduction with a clear thesis, paragraphs with point, evidence and explanation, and a conclusion with a judgement.
+E: "Assess the achievements of the OAU" – successes, failures, judgement.
+M: Thesis in introduction.
+M: Point – evidence – explanation.
+M: Judgement in conclusion.
+X: Give two causes of the 1972 referendum (as stated by the government). >> National unity and reducing costs
+X: Give one achievement and one failure of the OAU. >> Supported liberation; failed to stop coups/conflicts
+X: What should an "assess" essay end with? >> A balanced judgement
+Q: An essay judgement should be | supported by evidence | a guess | unrelated | omitted
+@W 33
+C: Source practice: examine provenance, content, purpose and reliability; compare sources; use own knowledge to test their claims. Answer source-based questions concisely with references to the source.
+E: A KNDP campaign poster from 1961 is useful for showing reunification arguments but is one-sided.
+M: Provenance, content, purpose.
+M: Compare and cross-check.
+M: Use own knowledge.
+X: Why might a party poster be biased? >> Its purpose is to persuade voters
+X: How can you test a source's reliability? >> Compare with other sources and own knowledge
+X: What is purpose in source analysis? >> Why the source was produced
+Q: A newspaper owned by a party may be | biased | always neutral | a primary key | a treaty
+@W 34
+C: Error analysis: common errors include confusing dates and names, narrating instead of analysing, and weak conclusions. Keep a list of facts you confuse and practise analytical answers.
+E: Confusion: Endeley (KNC) vs Foncha (KNDP).
+M: List confused facts.
+M: Analyse, don't narrate.
+M: Strong conclusions.
+X: Correct: "Foncha founded the KNC." >> Endeley led the KNC; Foncha founded the KNDP
+X: Correct: "Reunification took place in 1972." >> Reunification 1961; unitary state 1972
+X: What is the difference between narrating and analysing? >> Narrating tells what happened; analysing explains why and how important
+Q: Reunification of the Cameroons took place in | 1961 | 1972 | 1960 | 1984
+@W 35
+C: Year review and GCE plan: list weak areas, set targets, build a timeline of Cameroon 1945–1996 and Africa/world events, and practise essays and sources regularly.
+E: Wall timeline linking Cameroon, Africa and world events.
+M: Timeline revision.
+M: Essay practice.
+M: Past papers.
+X: Give one History target for Form 5. >> Any specific target
+X: Name Cameroon's President from 1960 to 1982. >> Ahmadou Ahidjo
+X: When did the Cold War end? >> 1989–1991
+Q: A timeline helps you | remember the order of events | forget dates | avoid essays | skip sources
