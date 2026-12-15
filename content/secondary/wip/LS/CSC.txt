@@ -1,0 +1,331 @@
+# Lower Sixth Computer Science
+@W 1
+C: Number systems: binary (base 2), octal (base 8), denary (base 10), hexadecimal (base 16). Binary arithmetic: addition with carries; overflow when a result exceeds the available bits. Negative integers use two's complement (invert bits and add 1; the MSB has negative weight). Binary-coded decimal (BCD) stores each denary digit in 4 bits.
+E: −5 in 8-bit two's complement: 5 = 00000101 → invert 11111010 → add 1 → 11111011.
+M: Two's complement: invert and add 1.
+M: MSB is negative in two's complement.
+M: Overflow: result too large for the bits.
+X: Convert 3F (hex) to denary. >> 63
+X: −1 in 8-bit two's complement. >> 11111111
+X: Range of 8-bit two's complement. >> −128 to 127
+Q: In 8-bit two's complement, 10000000 represents | −128 | 128 | 0 | −1
+@W 2
+C: Data representation: characters with ASCII (7/8 bits) and Unicode (more symbols, any language). Real numbers use floating point: mantissa × 2^exponent; more mantissa bits give precision, more exponent bits give range; normalisation maximises precision. Images: bitmap (resolution, colour depth, file size = width × height × depth) vs vector (objects and properties). Sound: sampling rate and resolution. Compression: lossy and lossless (run-length encoding, dictionary).
+E: A 1024 × 768 image at 24-bit colour needs 1024 × 768 × 3 bytes ≈ 2.25 MiB.
+M: Mantissa: precision; exponent: range.
+M: Bitmap size = W × H × colour depth.
+M: Lossless vs lossy compression.
+X: Bytes for 100 × 100 pixels at 8-bit. >> 10 000 bytes
+X: Why is Unicode used? >> To represent characters from all languages
+X: Run-length encode AAAABBB. >> 4A3B
+Q: Increasing the number of exponent bits increases the | range | precision | colour depth | sampling rate
+@W 3
+C: Von Neumann architecture: stored program in shared memory, CPU with ALU, control unit and registers (PC, MAR, MDR, CIR, ACC). Buses: address (one-way), data and control. Fetch–decode–execute cycle with register transfer notation: MAR ← [PC]; PC ← [PC] + 1; MDR ← [[MAR]]; CIR ← [MDR]. Performance: clock speed, cores, cache, bus width. Interrupts are checked at the end of each cycle.
+E: The address bus width sets the maximum addressable memory: 32 bits → 2³² locations.
+M: PC holds the next instruction's address.
+M: MAR/MDR link CPU and memory.
+M: Interrupts checked after each cycle.
+X: Register holding the current instruction. >> CIR
+X: Addressable locations with a 16-bit address bus. >> 65 536
+X: Give one factor affecting CPU performance. >> Clock speed, cores or cache
+Q: The bus that is one-directional from CPU to memory is the | address bus | data bus | control bus | USB
+@W 4
+C: Assembly language uses mnemonics (LDA, STO, ADD, SUB, JMP, CMP, JPE) translated by an assembler to machine code. Addressing modes: immediate (#5: the value itself), direct (address of the operand), indirect (address of the address), indexed (address + index register). Labels mark jump destinations.
+E: LDD 200 loads the contents of address 200; LDM #200 loads the number 200.
+M: Mnemonics map to opcodes.
+M: Immediate vs direct addressing.
+M: Indexed uses an index register.
+X: Which addressing mode uses the value in the instruction? >> Immediate
+X: What does an assembler do? >> Translates assembly to machine code
+X: Instruction to jump unconditionally (generic). >> JMP
+Q: In indirect addressing the instruction holds | the address of the address | the value | a label only | the opcode only
+@W 5
+C: Logic gates AND, OR, NOT, NAND, NOR, XOR. Construct truth tables and logic circuits from expressions and problem statements. Boolean algebra laws simplify expressions: A·1 = A, A + 0 = A, A·A' = 0, A + A' = 1, De Morgan: (A·B)' = A' + B', (A + B)' = A'·B'. Karnaugh maps simplify up to four variables. Half adder (XOR + AND) and full adder.
+E: Half adder: sum = A XOR B; carry = A AND B.
+M: De Morgan's laws.
+M: Karnaugh maps group 1s in powers of 2.
+M: Half adder: XOR and AND.
+X: Simplify A + A·B. >> A
+X: Apply De Morgan to (A + B)'. >> A'·B'
+X: Carry out of a half adder for A = 1, B = 1. >> 1
+Q: NAND and NOR are called universal gates because they | can build any other gate | are fastest | use no power | have three inputs
+@W 6
+C: An operating system manages memory (paging, segmentation, virtual memory), processes (scheduling: round robin, first come first served, shortest job first, priority; states ready, running, blocked), files, devices (drivers), security and the user interface. Interrupts and the interrupt service routine let the OS respond to events.
+E: Virtual memory uses disk space as an extension of RAM; too much swapping causes disk thrashing.
+M: OS manages memory, processes, files, I/O.
+M: Scheduling algorithms.
+M: Virtual memory and thrashing.
+X: Process state waiting for I/O. >> Blocked
+X: Scheduling that gives each process a fixed time slice. >> Round robin
+X: What is paging? >> Dividing memory into fixed-size pages
+Q: Excessive swapping between RAM and disk is | thrashing | caching | paging only | booting
+@W 7
+C: Programming paradigms: procedural (sequence of procedures, e.g. C, Pascal), object-oriented (classes, objects, encapsulation, inheritance, polymorphism, e.g. Java, Python), declarative/logic (facts and rules, e.g. Prolog), functional (functions without side effects), and low-level (assembly). Choose a paradigm to suit the problem.
+E: A class Student with attributes name and marks and a method average() is object-oriented.
+M: OOP: encapsulation, inheritance, polymorphism.
+M: Declarative: state what, not how.
+M: Procedural: steps and procedures.
+X: Define inheritance. >> A class acquires attributes and methods of a parent class
+X: Define encapsulation. >> Bundling data with methods and hiding internal details
+X: Which paradigm is Prolog? >> Declarative (logic)
+Q: Using the same method name with different behaviour in subclasses is | polymorphism | encapsulation | recursion | iteration
+@W 8
+C: Data types: integer, real, char, string, Boolean, date. Composite data structures: arrays (fixed size, indexed, 1D and 2D), records (fields of different types), lists, sets and files (text and binary, serial, sequential, random access). User-defined types (enumerated, pointer) give flexibility. Static structures have fixed size; dynamic structures grow and shrink.
+E: TYPE Student = RECORD Name: STRING; Age: INTEGER ENDRECORD.
+M: Arrays: same type, indexed.
+M: Records: fields of different types.
+M: Static vs dynamic structures.
+X: Number of elements in ARRAY[1:5, 1:4]. >> 20
+X: Which file access suits a large indexed database? >> Random (direct) access
+X: Give an example of a dynamic structure. >> Linked list
+Q: A data structure whose size is fixed at compile time is | static | dynamic | recursive | linked
+@W 9
+C: Modular programming breaks code into procedures and functions. Parameters can be passed by value (a copy) or by reference (the address, so changes affect the original). Local variables have limited scope; global variables can be accessed everywhere but make debugging harder. Libraries provide reusable modules.
+E: PROCEDURE Swap(BYREF a, BYREF b) swaps the caller's variables.
+M: By value: copy.
+M: By reference: original changes.
+M: Prefer local scope.
+X: Which passing method lets a procedure change the caller's variable? >> By reference
+X: Give one benefit of modules. >> Reuse, easier testing or teamwork
+X: What is scope? >> The part of a program where a variable can be used
+Q: Passing a parameter by value sends | a copy of the data | the memory address | nothing | a global
+@W 10
+C: A recursive subprogram calls itself. It needs a base case (stops recursion) and a general case that moves towards the base case. Each call is placed on the call stack; too many calls cause stack overflow. Recursion suits problems like factorial, Fibonacci, tree traversal and divide-and-conquer.
+E: FUNCTION Fact(n): IF n = 0 THEN RETURN 1 ELSE RETURN n × Fact(n − 1).
+M: Base case is essential.
+M: Uses the call stack.
+M: Can be rewritten iteratively.
+X: Fact(4). >> 24
+X: What happens without a base case? >> Infinite recursion and stack overflow
+X: Fib(6) with Fib(1) = Fib(2) = 1. >> 8
+Q: The condition that stops recursion is the | base case | general case | loop | stack
+@W 11
+C: Errors: syntax, logic, run-time. Error handling (exception handling, TRY…EXCEPT) lets programs recover from run-time errors. Testing strategies: white-box (tests paths in the code), black-box (tests inputs against outputs), alpha and beta testing, acceptance testing; test data: normal, boundary/extreme and erroneous. Dry runs use trace tables.
+E: TRY x ← 10 / y EXCEPT print "Division by zero" ENDTRY.
+M: White-box vs black-box testing.
+M: Normal, boundary, erroneous data.
+M: Exception handling prevents crashes.
+X: Testing by users outside the company before release. >> Beta testing
+X: Boundary data for input 1–100. >> 1 and 100 (and 0, 101 just outside)
+X: Testing that checks every path through code. >> White-box testing
+Q: Black-box testing checks | outputs for given inputs | internal code paths | hardware only | syntax only
+@W 13
+C: Linear search checks each item in turn: O(n). Binary search on a sorted list compares with the middle item and halves the search space: O(log n). Hash tables give near O(1) lookup using a hash function; collisions are handled by chaining or open addressing.
+E: Binary search for 40 in [10, 20, 30, 40, 50]: middle 30 → right half → 40 found.
+M: Linear search: O(n).
+M: Binary search: O(log n), sorted data.
+M: Hashing: near O(1).
+X: Max comparisons for binary search on 1000 items. >> 10
+X: Which search works on unsorted data? >> Linear search
+X: What is a collision in hashing? >> Two keys mapping to the same location
+Q: Binary search has time complexity | O(log n) | O(n) | O(n²) | O(1)
+@W 14
+C: Sorting algorithms: bubble sort (swap adjacent, O(n²)), insertion sort (insert each item into the sorted part, O(n²), good for nearly sorted data), merge sort (divide, sort, merge, O(n log n)), quicksort (partition around a pivot, average O(n log n)). Compare time and space efficiency.
+E: Insertion sort on [5, 2, 4]: insert 2 → [2, 5, 4]; insert 4 → [2, 4, 5].
+M: Bubble and insertion: O(n²).
+M: Merge sort: O(n log n).
+M: Quicksort uses a pivot.
+X: Which sort is best for nearly sorted data? >> Insertion sort
+X: Complexity of merge sort. >> O(n log n)
+X: After one bubble-sort pass on [4, 3, 2, 1]. >> [3, 2, 1, 4]
+Q: Merge sort works by | dividing, sorting and merging | swapping neighbours only | random choice | hashing
+@W 15
+C: A stack is LIFO (last in, first out): push, pop, peek; uses a top pointer; applications include the call stack, undo and expression evaluation. A queue is FIFO (first in, first out): enqueue, dequeue with front and rear pointers; circular queues reuse space; applications include print queues and scheduling. Check for overflow and underflow.
+E: Push 3, push 5, pop → returns 5.
+M: Stack: LIFO.
+M: Queue: FIFO.
+M: Check overflow and underflow.
+X: Push A, B, C then pop twice. Item left? >> A
+X: Enqueue A, B, C then dequeue. Item removed? >> A
+X: Give a use of a stack. >> Function calls or undo
+Q: A queue is a | first in first out structure | last in first out structure | tree | hash table
+@W 16
+C: A linked list stores nodes containing data and a pointer to the next node; a start pointer locates the first node and a null pointer ends the list. Insert and delete by changing pointers, without moving data. A free list tracks unused nodes. Linked lists are dynamic but need sequential access.
+E: To delete node B from A → B → C, set A's pointer to C.
+M: Node = data + pointer.
+M: Null pointer marks the end.
+M: Insert/delete by changing pointers.
+X: What marks the end of a linked list? >> A null pointer
+X: Advantage of linked lists over arrays. >> Dynamic size; easy insertion and deletion
+X: Disadvantage. >> No direct access; sequential search
+Q: Each node of a linked list contains data and | a pointer | an index only | a hash | a stack
+@W 17
+C: A tree is a hierarchical structure with a root, nodes, branches and leaves. A binary search tree keeps smaller values in the left subtree and larger in the right. Traversals: pre-order (root, left, right), in-order (left, root, right; gives sorted output for a BST), post-order (left, right, root). Searching a balanced BST is O(log n).
+E: Insert 50, 30, 70, 20: 30 left of 50, 70 right, 20 left of 30.
+M: BST: left smaller, right larger.
+M: In-order gives sorted output.
+M: Three traversals.
+X: In-order traversal of BST with 50, 30, 70, 20. >> 20, 30, 50, 70
+X: Pre-order of the same tree. >> 50, 30, 20, 70
+X: Name a node with no children. >> Leaf
+Q: In-order traversal of a binary search tree gives | sorted order | reverse order | random order | root only
+@W 18
+C: Algorithm complexity describes how time or space grows with input size n, using Big-O notation: O(1) constant, O(log n) logarithmic, O(n) linear, O(n log n), O(n²) polynomial, O(2ⁿ) exponential. Ignore constants and lower-order terms. Intractable problems have no polynomial-time solution known.
+E: Two nested loops over n items: O(n²).
+M: Big-O shows growth rate.
+M: Drop constants and lower terms.
+M: Exponential is intractable for large n.
+X: Big-O of 3n² + 5n + 2. >> O(n²)
+X: Big-O of a single loop over n items. >> O(n)
+X: Which grows faster: O(n log n) or O(n²)? >> O(n²)
+Q: O(1) complexity means time is | constant | linear | quadratic | exponential
+@W 19
+C: A relational database stores data in tables (relations) with rows (tuples) and columns (attributes). A primary key uniquely identifies a tuple; a foreign key references another table's primary key; composite keys combine attributes. A DBMS provides data independence, integrity, security, concurrency control and reduces redundancy compared with flat files.
+E: Students(StudentID, Name, ClassID) with ClassID a foreign key to Classes(ClassID, Teacher).
+M: Primary key: unique.
+M: Foreign key links tables.
+M: DBMS reduces redundancy.
+X: What is a tuple? >> A row in a relation
+X: What is referential integrity? >> Foreign keys must match existing primary keys
+X: Give one problem of flat files. >> Data redundancy or inconsistency
+Q: A key made of two or more attributes is | a composite key | a foreign key | a secondary key | a null key
+@W 20
+C: Entity-relationship (E-R) modelling shows entities, attributes and relationships (one-to-one, one-to-many, many-to-many). Many-to-many relationships are resolved with a link (junction) table. E-R diagrams guide table design before implementation.
+E: Student–Subject is many-to-many; resolve with Enrolment(StudentID, SubjectCode).
+M: Entities, attributes, relationships.
+M: 1:1, 1:M, M:M.
+M: Resolve M:M with a link table.
+X: Relationship between Class and Student. >> One-to-many
+X: How is many-to-many implemented? >> With a link table
+X: What is an entity? >> A thing about which data is stored
+Q: A many-to-many relationship is resolved by | a link table | deleting a table | a primary key only | a view
+@W 21
+C: Normalisation removes redundancy and anomalies. 1NF: no repeating groups, atomic values. 2NF: 1NF and no partial dependency on part of a composite key. 3NF: 2NF and no transitive (non-key) dependencies. Normalised tables avoid insertion, update and deletion anomalies.
+E: Moving TeacherName out of an Enrolment table (which depends on ClassID, not the key) gives 3NF.
+M: 1NF: atomic, no repeating groups.
+M: 2NF: no partial dependencies.
+M: 3NF: no transitive dependencies.
+X: Which normal form removes repeating groups? >> 1NF
+X: What is a partial dependency? >> Attribute depends on part of a composite key
+X: Give one anomaly avoided by normalisation. >> Update anomaly
+Q: A table with no transitive dependencies is at least in | 3NF | 1NF only | 2NF only | 0NF
+@W 22
+C: SQL data manipulation: SELECT columns FROM tables WHERE conditions ORDER BY column; joins (INNER JOIN … ON); aggregate functions COUNT, SUM, AVG, MIN, MAX with GROUP BY and HAVING; INSERT INTO, UPDATE … SET, DELETE FROM.
+E: SELECT ClassID, COUNT(*) FROM Students GROUP BY ClassID;
+M: SELECT … FROM … WHERE.
+M: JOIN combines tables.
+M: GROUP BY with aggregates.
+X: SQL to delete students in class F5A. >> DELETE FROM Students WHERE ClassID = 'F5A';
+X: Keyword to filter groups. >> HAVING
+X: Function for the average. >> AVG
+Q: The SQL command to change existing data is | UPDATE | SELECT | CREATE | DROP
+@W 23
+C: SQL data definition: CREATE DATABASE, CREATE TABLE with columns, data types (INTEGER, VARCHAR(n), DATE, BOOLEAN), PRIMARY KEY and FOREIGN KEY … REFERENCES; ALTER TABLE to add columns; DROP TABLE to remove. Constraints (NOT NULL, UNIQUE, CHECK) enforce integrity.
+E: CREATE TABLE Class (ClassID VARCHAR(5) PRIMARY KEY, Teacher VARCHAR(40) NOT NULL);
+M: CREATE TABLE defines structure.
+M: Constraints enforce integrity.
+M: ALTER and DROP change or remove.
+X: SQL to add a column Email to Students. >> ALTER TABLE Students ADD Email VARCHAR(60);
+X: Constraint that forbids empty values. >> NOT NULL
+X: Command to remove a table. >> DROP TABLE
+Q: FOREIGN KEY … REFERENCES is used to | link to another table | delete data | sort rows | count rows
+@W 25
+C: Network models: the OSI model has seven layers (physical, data link, network, transport, session, presentation, application); the TCP/IP model has four (link, internet, transport, application). Layering separates concerns and allows interoperability. Protocols: HTTP, FTP, SMTP, POP3/IMAP at application; TCP/UDP at transport; IP at internet.
+E: A web request: HTTP (application) → TCP (transport) → IP (internet) → Ethernet/Wi-Fi (link).
+M: OSI: 7 layers; TCP/IP: 4 layers.
+M: TCP reliable; UDP fast, connectionless.
+M: Layers allow interoperability.
+X: Layer where IP works. >> Internet (network) layer
+X: Protocol suited to live video streaming. >> UDP
+X: Name the OSI layer for routing. >> Network layer
+Q: TCP provides | reliable ordered delivery | no error checking | only routing | electrical signals
+@W 26
+C: IPv4 addresses are 32 bits written as four denary octets; IPv6 uses 128 bits in hexadecimal. Addresses have network and host parts; subnet masks separate them (e.g. /24 = 255.255.255.0). Private addresses (192.168.x.x, 10.x.x.x) are used inside LANs with NAT. DHCP assigns addresses; DNS resolves names to IP addresses.
+E: 192.168.1.20/24: network 192.168.1.0, 254 usable hosts.
+M: IPv4: 32 bits; IPv6: 128 bits.
+M: Subnet mask separates network and host.
+M: DHCP assigns; DNS resolves.
+X: Usable hosts on a /24 network. >> 254
+X: Bits in an IPv6 address. >> 128
+X: Service that converts names to IP addresses. >> DNS
+Q: The subnet mask 255.255.255.0 is written as | /24 | /16 | /8 | /32
+@W 27
+C: Transmission media: twisted pair copper (cheap, interference), coaxial, fibre optic (light, high bandwidth, long distance, no electromagnetic interference) and wireless (Wi-Fi, microwave, satellite, mobile networks 4G/5G). Bandwidth, latency, attenuation and cost guide choice. Serial vs parallel, simplex/half-duplex/full-duplex transmission.
+E: Fibre links connect Douala and Yaoundé because of high bandwidth over long distance.
+M: Fibre: high bandwidth, no EM interference.
+M: Wireless: mobility, interference.
+M: Simplex, half-duplex, full-duplex.
+X: Medium immune to electromagnetic interference. >> Fibre optic
+X: Transmission in both directions at once. >> Full-duplex
+X: What is latency? >> Delay before data transfer begins
+Q: Walkie-talkies use | half-duplex | full-duplex | simplex | parallel
+@W 28
+C: Network security threats: malware, phishing, denial of service, man-in-the-middle, SQL injection, brute force. Measures: firewalls, encryption (symmetric and asymmetric public/private keys), digital signatures and certificates (TLS/HTTPS), authentication (passwords, 2FA, biometrics), access control, anti-malware, updates and user training.
+E: In asymmetric encryption, data encrypted with the recipient's public key can be decrypted only with their private key.
+M: Symmetric: one shared key.
+M: Asymmetric: public and private keys.
+M: Digital signatures prove origin and integrity.
+X: Which key decrypts data encrypted with a public key? >> The matching private key
+X: Attack that floods a server with requests. >> Denial of service
+X: How does SQL injection work? >> Malicious SQL entered into input fields
+Q: HTTPS uses | TLS encryption | no encryption | plain FTP | UDP only
+@W 29
+C: Client–server model: clients request, servers provide services (web, file, mail, database). Peer-to-peer: each node can be client and server. The web: browsers request pages via HTTP(S) using URLs; servers return HTML, CSS and JavaScript; server-side scripts (PHP, Python) access databases; client-side scripts run in the browser.
+E: The ELIYSCHOOL app calls a PHP API on a web server that reads a MySQL database.
+M: Client requests; server responds.
+M: Server-side vs client-side scripts.
+M: URLs locate resources.
+X: Give an example of server-side language. >> PHP or Python
+X: Where does JavaScript usually run? >> In the browser (client-side)
+X: Give an advantage of peer-to-peer. >> No central server needed
+Q: A model where central computers provide services to others is | client–server | peer-to-peer | standalone | ring
+@W 30
+C: Mobile computing uses smartphones and tablets with wireless networks, GPS and sensors; apps must manage battery, screen size and intermittent connectivity (offline-first design). Cloud computing provides services over the internet: SaaS, PaaS, IaaS. Benefits: scalability, no hardware maintenance, access anywhere; risks: dependency on connectivity, security and privacy.
+E: An offline-first app downloads lessons once and works without network until it syncs again.
+M: Offline-first design.
+M: SaaS, PaaS, IaaS.
+M: Cloud: scalable but needs connectivity.
+X: Give an example of SaaS. >> Online email or office suites
+X: Give one risk of cloud computing. >> Data privacy or loss of connectivity
+X: What is offline-first? >> App works without network and syncs later
+Q: Renting virtual servers is | IaaS | SaaS | PaaS | P2P
+@W 31
+C: Programming project review: analysis (requirements), design (data structures, algorithms, UI), implementation (modular, commented code), testing (test plan with evidence) and evaluation (against objectives, user feedback). Use version control and back up work.
+E: Test plan entry: input mark 101; expected "Invalid"; actual "Invalid"; pass.
+M: Clear requirements.
+M: Test plan with evidence.
+M: Evaluate against objectives.
+X: What is version control? >> Tracking changes to code over time
+X: Why evaluate with users? >> To see whether it meets their needs
+X: What should a test plan include? >> Test data, expected and actual results
+Q: Evaluation compares the final system with | the original objectives | other students | the teacher's code | nothing
+@W 32
+C: Theory review: number systems, data representation, architecture, assembly, logic, operating systems, paradigms, data structures, algorithms and complexity, databases and SQL, networks and security. Practise definitions and short calculations.
+E: Combine: file size of a sound clip = sample rate × bit depth × seconds × channels.
+M: Definitions.
+M: Calculations.
+M: Past questions.
+X: Size of 10 s mono at 8 kHz, 8-bit. >> 80 000 bytes
+X: Hex of 1111 0000. >> F0
+X: LIFO structure. >> Stack
+Q: A structure where the first item added is the first removed is a | queue | stack | tree | graph
+@W 33
+C: Practical review: writing and tracing programs with arrays, records, files, procedures and recursion; implementing searches, sorts, stacks, queues and linked lists; writing SQL queries. Test with suitable data.
+E: Implement a stack with an array and a top pointer; test push on a full stack (overflow).
+M: Implement standard structures.
+M: Test edge cases.
+M: Comment code.
+X: Output of Fact(5). >> 120
+X: SQL to count all rows in Students. >> SELECT COUNT(*) FROM Students;
+X: What should a pop on an empty stack report? >> Underflow
+Q: Testing a full stack checks for | overflow | underflow | syntax | recursion
+@W 34
+C: Error analysis of common mistakes: confusing LIFO and FIFO, wrong two's complement, missing base case, forgetting GROUP BY with aggregates, confusing MAR and MDR. Keep an error log and redo questions.
+E: Error: "MDR holds addresses." Correction: MAR holds addresses; MDR holds data.
+M: Check definitions.
+M: Trace code carefully.
+M: Keep an error log.
+X: Correct: "A queue is LIFO." >> A queue is FIFO
+X: Correct: "Binary search works on any list." >> It needs a sorted list
+X: Correct: "UDP guarantees delivery." >> TCP guarantees delivery; UDP does not
+Q: The register holding the address to access memory is the | MAR | MDR | ACC | CIR
+@W 35
+C: Year review: representation, architecture, logic, OS, programming, data structures, algorithms, databases, networks, security and project skills. Build a glossary and practise past papers.
+E: Glossary: overflow, interrupt, recursion, normalisation, subnet mask.
+M: Glossary.
+M: Past papers.
+M: Practise code.
+X: Define an interrupt. >> A signal requesting the CPU's attention
+X: Define normalisation. >> Organising tables to reduce redundancy
+X: Define recursion. >> A subprogram that calls itself
+Q: A signal that makes the CPU pause its current task is | an interrupt | a register | a bus | a pointer
