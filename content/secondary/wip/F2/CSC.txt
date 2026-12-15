@@ -1,0 +1,331 @@
+# Form 2 Computer Science
+@W 1
+C: A computer system has hardware, software, data, users (people) and procedures working together. The system follows the input–process–output–storage cycle.
+E: A school results system: teachers (users) enter marks (data) into a program (software) on a computer (hardware) to print report cards.
+M: Hardware, software, data, users, procedures.
+M: Input–process–output–storage.
+M: All parts work together.
+X: List the five components of a computer system. >> Hardware, software, data, users, procedures
+X: Give an example of a procedure. >> Steps for entering marks / backing up data
+X: Who are users? >> People who operate the computer
+Q: People who use a computer system are | users | hardware | data | utilities
+@W 2
+C: The CPU (Central Processing Unit) executes instructions. Parts: ALU (Arithmetic and Logic Unit: calculations and comparisons), Control Unit (directs operations, fetch–decode–execute), registers (fast storage). Speed is measured in hertz (GHz).
+E: A 3.2 GHz processor performs about 3.2 billion cycles per second.
+M: ALU: calculations and logic.
+M: Control unit: directs and coordinates.
+M: Speed in GHz.
+X: What does ALU stand for? >> Arithmetic and Logic Unit
+X: Give the function of the control unit. >> Directs and coordinates the computer's operations
+X: Name the three steps of the machine cycle. >> Fetch, decode, execute
+Q: Calculations are done by the | ALU | control unit | monitor | hard disk
+@W 3
+C: Main memory: RAM (Random Access Memory) holds programs and data in use; it is volatile (lost when power goes off). ROM (Read Only Memory) holds start-up instructions (BIOS); it is non-volatile. Cache is very fast memory near the CPU.
+E: Unsaved work disappears after a power cut because RAM is volatile.
+M: RAM: volatile, read/write.
+M: ROM: non-volatile, read only.
+M: More RAM → faster multitasking.
+X: Define volatile memory. >> Memory that loses data when power is off
+X: Give two differences between RAM and ROM. >> RAM is volatile and writable; ROM is non-volatile and read-only
+X: What does ROM usually store? >> Start-up instructions (BIOS)
+Q: Memory that loses its data when switched off is | RAM | ROM | hard disk | flash drive
+@W 4
+C: Secondary storage keeps data permanently: magnetic (hard disk drive), solid state (SSD, flash drive, memory card), optical (CD, DVD, Blu-ray) and cloud storage. Compare by capacity, speed, cost and portability.
+E: An SSD makes a laptop start faster than an HDD because it has no moving parts.
+M: Magnetic, optical, solid state.
+M: SSDs are fast and have no moving parts.
+M: Cloud storage is online.
+X: Give one advantage of SSD over HDD. >> Faster / no moving parts
+X: Give an example of optical storage. >> DVD
+X: Give one disadvantage of cloud storage. >> Needs internet access
+Q: A DVD is a(n) | optical storage device | magnetic disk | RAM | processor
+@W 5
+C: Data units: bit (0 or 1) is the smallest; 8 bits = 1 byte (one character); 1 KB = 1 024 bytes; 1 MB = 1 024 KB; 1 GB = 1 024 MB; 1 TB = 1 024 GB.
+E: A 4 GB flash drive holds about 4 × 1 024 = 4 096 MB.
+M: 8 bits = 1 byte.
+M: ×1 024 for each step up.
+M: Bit < byte < KB < MB < GB < TB.
+X: How many bits are in 3 bytes? >> 24
+X: Convert 2 GB to MB. >> 2 048 MB
+X: Which is larger: 1 TB or 900 GB? >> 1 TB
+Q: One byte equals | 8 bits | 4 bits | 1 024 bits | 10 bits
+@W 6
+C: Computers use binary (base 2). Convert binary to decimal by place values (…8, 4, 2, 1). Convert decimal to binary by repeated division by 2. Hexadecimal (base 16) uses 0–9 and A–F.
+E: 1101₂ = 8 + 4 + 0 + 1 = 13. 25 = 11001₂.
+M: Binary place values: 1, 2, 4, 8, 16…
+M: Divide by 2, read remainders upwards.
+M: Hex: A = 10 … F = 15.
+X: Convert 1010₂ to decimal. >> 10
+X: Convert 19 to binary. >> 10011₂
+X: What is F in hexadecimal? >> 15
+Q: 111₂ equals | 7 | 3 | 111 | 8
+@W 7
+C: An operating system (OS) manages hardware and software: it manages memory and processor (resource management), files, input/output devices, security (user accounts) and provides a user interface (GUI or command line).
+E: When you plug in a printer, the OS loads its driver so applications can print.
+M: OS manages resources.
+M: Provides the user interface.
+M: Manages files and security.
+X: Give three functions of an OS. >> Memory management, file management, user interface
+X: What is a GUI? >> Graphical User Interface (icons, windows, mouse)
+X: Give one advantage of a GUI over command line. >> Easier for beginners
+Q: Software that manages computer resources is the | operating system | word processor | browser | game
+@W 8
+C: Types of OS: desktop (Windows, macOS, Linux), mobile (Android, iOS), server. Also classified as single-user/multi-user, multitasking, real-time. Linux is open source (free to change).
+E: Most phones in Cameroon run Android; many servers run Linux.
+M: Desktop: Windows, macOS, Linux.
+M: Mobile: Android, iOS.
+M: Open source: code available to all.
+X: Name two mobile operating systems. >> Android and iOS
+X: What is open-source software? >> Software whose source code is free to view and modify
+X: What is multitasking? >> Running several programs at once
+Q: An open-source operating system is | Linux | Windows | macOS | iOS
+@W 9
+C: File management: name files clearly, use folders and subfolders, know file extensions (.docx, .xlsx, .pptx, .pdf, .jpg, .mp3), copy, move, rename, delete and search for files. A path shows the location.
+E: D:\School\Form2\ICT\project.pptx is a path to a presentation.
+M: Use meaningful names and folders.
+M: Extensions show file type.
+M: Path = file location.
+X: What type of file is .xlsx? >> Spreadsheet (Excel)
+X: Difference between copy and move? >> Copy keeps the original; move removes it from the old place
+X: Why use subfolders? >> To organise files
+Q: A file ending in .jpg is | an image | a spreadsheet | a song | a program
+@W 10
+C: Utility programs maintain the computer: antivirus (detects and removes malware), backup software, disk cleanup, defragmenter (for HDD), compression tools (zip), firewall.
+E: Running an antivirus scan removed a virus from a flash drive.
+M: Utilities maintain the system.
+M: Antivirus removes malware.
+M: Back up important files.
+X: Name three utility programs. >> Antivirus, backup, disk cleanup
+X: What does compression do? >> Reduces file size
+X: Why update antivirus regularly? >> To detect new viruses
+Q: A program that detects viruses is | antivirus | spreadsheet | browser | compiler
+@W 11
+C: Installing software: check system requirements, get it from a trusted source, run the installer, accept the licence, choose location. Uninstall via settings/control panel. Licences: proprietary (paid), freeware, open source, shareware.
+E: Installing LibreOffice (free) instead of using cracked copies avoids viruses and illegality.
+M: Use trusted sources.
+M: Check requirements.
+M: Respect software licences.
+X: Give two types of software licences. >> Freeware and proprietary (open source, shareware)
+X: Why avoid pirated software? >> Illegal and may contain viruses
+X: Where do you uninstall a program in Windows? >> Settings/Control Panel → Apps
+Q: Software that is free to use is | freeware | proprietary | malware | firmware
+@W 13
+C: A spreadsheet (Excel, LibreOffice Calc) organises data in a grid. Columns are letters, rows are numbers; a cell is where they meet (B3). A range is a group of cells (A1:A10). A workbook has worksheets.
+E: Cell C5 is in column C, row 5.
+M: Cell = column + row (B3).
+M: Range: A1:A10.
+M: Workbook contains sheets.
+X: Name a spreadsheet program. >> Microsoft Excel / LibreOffice Calc
+X: How many cells are in A1:B5? >> 10
+X: What is the active cell? >> The selected cell where data is entered
+Q: In a spreadsheet, "D7" is a | cell reference | formula | chart | sheet name
+@W 14
+C: Formulas start with = and use cell references and operators: + − * / ^. Example: =B2+C2. Relative references change when copied; absolute references ($A$1) stay fixed.
+E: =B2*C2 calculates price × quantity; copied down it becomes =B3*C3.
+M: Formulas begin with =.
+M: Operators: + − * / ^.
+M: $ makes a reference absolute.
+X: Write a formula to add A1 and A2. >> =A1+A2
+X: What does =B2^2 do? >> Squares the value in B2
+X: What is an absolute reference? >> A reference that doesn't change when copied ($A$1)
+Q: All spreadsheet formulas start with | = | + | # | @
+@W 15
+C: Functions are built-in formulas: =SUM(A1:A10), =AVERAGE(), =MAX(), =MIN(), =COUNT(), =IF(B2>=10,"Pass","Fail").
+E: =AVERAGE(B2:B6) gives a student's mean mark over five subjects.
+M: SUM, AVERAGE, MAX, MIN, COUNT.
+M: IF makes decisions.
+M: Use ranges inside brackets.
+X: Write a function to find the highest in C2:C30. >> =MAX(C2:C30)
+X: Write an IF for pass at 10. >> =IF(B2>=10,"Pass","Fail")
+X: What does COUNT do? >> Counts cells containing numbers
+Q: =SUM(A1:A4) | adds A1 to A4 | averages A1 to A4 | counts A1 to A4 | multiplies them
+@W 16
+C: Formatting improves readability: bold headings, borders, fill colour, number formats (currency FCFA, decimal places, percentage), alignment, merge and centre, column width, wrap text.
+E: Formatting the Price column as currency shows 2 500 F instead of 2500.
+M: Format numbers correctly.
+M: Borders and shading for tables.
+M: Merge & centre for titles.
+X: How can you show numbers as money? >> Use the currency format
+X: What does "wrap text" do? >> Shows long text on several lines in one cell
+X: Why format a spreadsheet? >> To make it clear and readable
+Q: Combining cells for a title is | merge and centre | wrap text | sort | filter
+@W 17
+C: Charts present data visually: column/bar (compare), line (trends), pie (parts of a whole). Select the data, insert chart, add a title, axis labels and legend.
+E: A pie chart shows how a family budget is divided.
+M: Bar: compare; line: trends.
+M: Pie: parts of a whole.
+M: Add title and labels.
+X: Which chart shows parts of a whole? >> Pie chart
+X: Which chart shows change over time? >> Line chart
+X: What is a legend? >> A key explaining colours in the chart
+Q: To show monthly rainfall trends use a | line chart | pie chart | table only | text box
+@W 18
+C: Project: a class marks sheet with names, subject marks, total (SUM), average (AVERAGE), rank (RANK), remark (IF), formatting and a chart of averages.
+E: =RANK(G2,$G$2:$G$40) gives a student's position.
+M: Use SUM, AVERAGE, RANK, IF.
+M: Use absolute references in RANK.
+M: Format and chart the results.
+X: Which function gives positions? >> RANK
+X: Why use $G$2:$G$40 in RANK? >> So the range doesn't change when copied
+X: Write a remark formula for average ≥ 10. >> =IF(H2>=10,"Pass","Fail")
+Q: The function to find position in a list is | RANK | SUM | COUNT | MIN
+@W 19
+C: Presentation software (PowerPoint, Impress) creates slide shows. A slide holds text, images and media. Choose a layout (title, title and content) and a theme (design). Keep slides simple: few words, large font.
+E: A 6-slide presentation on "Healthy Eating" with a title slide and bullet points.
+M: Slides, layouts, themes.
+M: Few words, large font.
+M: Title slide first.
+X: Name a presentation program. >> Microsoft PowerPoint / LibreOffice Impress
+X: Give two rules for good slides. >> Few words and large readable font
+X: What is a theme? >> A design with colours and fonts for all slides
+Q: Each page in a presentation is a | slide | cell | sheet | frame only
+@W 20
+C: Media makes presentations engaging: insert pictures, icons, audio, video and charts. Respect copyright: use your own or free-licensed images and credit sources.
+E: Inserting a short video of Mount Cameroon in a geography presentation.
+M: Insert → Pictures/Audio/Video.
+M: Use relevant media.
+M: Respect copyright.
+X: How do you insert an image? >> Insert → Pictures → choose file
+X: Why credit image sources? >> To respect copyright
+X: Give one disadvantage of too many media. >> Distraction / large file size
+Q: Using someone's work without permission can break | copyright | grammar | formulas | RAM
+@W 21
+C: Transitions are effects between slides; animations are effects on objects within a slide (entrance, emphasis, exit). Use them sparingly so they don't distract.
+E: A "fade" transition between slides and bullet points appearing one at a time.
+M: Transition: between slides.
+M: Animation: objects on a slide.
+M: Use effects sparingly.
+X: Distinguish transition and animation. >> Transition is between slides; animation is on objects within a slide
+X: Give one animation type. >> Entrance / emphasis / exit
+X: Why avoid too many effects? >> They distract the audience
+Q: An effect when moving from one slide to the next is a | transition | animation | theme | layout
+@W 22
+C: Presenting: rehearse, use slides as prompts (don't read them), face the audience, speak clearly, use presenter view and keyboard shortcuts (F5 to start, arrow keys, Esc to end).
+E: Pressing F5 starts the slide show from the beginning.
+M: Rehearse beforehand.
+M: Don't read slides word for word.
+M: F5 starts, Esc ends.
+X: Which key starts a slide show? >> F5
+X: Give two tips for presenting. >> Face the audience; speak clearly
+X: Why not read slides word for word? >> It is boring; slides are prompts
+Q: To end a slide show press | Esc | F5 | Enter | Ctrl+S
+@W 23
+C: Digital images are made of pixels. Resolution is the number of pixels (e.g. 1920 × 1080); higher resolution = more detail and larger file size. Editing: crop (remove edges), resize, rotate, adjust brightness. Formats: JPG (photos), PNG (graphics, transparency), GIF.
+E: Cropping a group photo to show just one person.
+M: Pixel = smallest dot of an image.
+M: Higher resolution = more detail.
+M: Crop, resize, rotate.
+X: Define pixel. >> The smallest element of a digital image
+X: What does cropping do? >> Removes unwanted outer parts of an image
+X: Which format supports transparency? >> PNG
+Q: Removing the edges of a picture is | cropping | resizing | rotating | zooming
+@W 25
+C: A variable is a named storage location whose value can change during a program. It has a name and a value (number, text, true/false). Assignment stores a value: score = 0.
+E: In Scratch, "set score to 0" then "change score by 1" when an answer is correct.
+M: Variable = named storage.
+M: Assignment sets its value.
+M: Choose meaningful names.
+X: Define a variable. >> A named storage location whose value can change
+X: What is stored after: x = 5; x = x + 3? >> 8
+X: Give a good variable name for a student's age. >> age / studentAge
+Q: A named storage location in a program is a | variable | loop | flowchart | condition
+@W 26
+C: Input takes data from the user (ask/INPUT); output shows results (say/PRINT). A prompt tells the user what to enter. Programs process input to produce output.
+E: Pseudocode: INPUT name; PRINT "Hello " + name.
+M: Input: get data.
+M: Output: show results.
+M: Prompts guide the user.
+X: Write pseudocode to input two numbers and output their sum. >> INPUT a, b; PRINT a + b
+X: What is a prompt? >> A message asking the user for input
+X: In Scratch, which block gets input? >> "ask … and wait"
+Q: Displaying a result to the user is | output | input | storage | processing
+@W 27
+C: Selection chooses between paths with IF…THEN…ELSE based on a condition. Conditions use comparison operators (=, <>, <, >, <=, >=) and logical operators (AND, OR, NOT).
+E: IF age >= 18 THEN PRINT "Adult" ELSE PRINT "Minor".
+M: IF condition THEN … ELSE …
+M: Comparison operators.
+M: AND, OR, NOT combine conditions.
+X: Write selection for mark ≥ 50 → "Pass". >> IF mark >= 50 THEN PRINT "Pass" ELSE PRINT "Fail"
+X: When is "A AND B" true? >> When both A and B are true
+X: What does <> mean? >> Not equal to
+Q: "IF … THEN … ELSE" is | selection | iteration | input | a variable
+@W 28
+C: Iteration repeats code. Count-controlled loop (FOR i = 1 TO 10) runs a set number of times. Condition-controlled loop (WHILE / REPEAT UNTIL) runs until a condition changes. A counter variable tracks repetitions.
+E: FOR i = 1 TO 5: PRINT i prints 1 to 5.
+M: FOR: fixed number of times.
+M: WHILE: until condition false.
+M: Counters track loops.
+X: Write a loop to print "Hello" 3 times. >> FOR i = 1 TO 3: PRINT "Hello"
+X: What is an infinite loop? >> A loop that never ends
+X: Which loop suits an unknown number of repetitions? >> WHILE (condition-controlled)
+Q: Repeating a set of instructions is | iteration | selection | debugging | output
+@W 29
+C: Debugging finds and fixes errors. Syntax errors break language rules (program won't run). Logic errors give wrong results. Runtime errors occur while running (e.g. division by zero). Test with normal, boundary and erroneous data.
+E: Using + instead of * gives a wrong total — a logic error.
+M: Syntax, logic, runtime errors.
+M: Test with different data.
+M: Trace through code step by step.
+X: What is a syntax error? >> An error in the rules of the programming language
+X: Give an example of a runtime error. >> Dividing by zero
+X: What is boundary data? >> Values at the edge of the allowed range
+Q: A program that runs but gives wrong answers has a | logic error | syntax error | virus | hardware fault
+@W 30
+C: Mini project: a quiz game using variables (score), input (answers), selection (check correct), iteration (loop through questions) and output (feedback and final score). Plan, code, test, debug.
+E: IF answer = "Yaoundé" THEN score = score + 1, PRINT "Correct!" ELSE PRINT "Wrong".
+M: Use all programming structures.
+M: Give feedback to the user.
+M: Test every question.
+X: Which variable tracks points? >> score
+X: What structure checks if an answer is correct? >> Selection (IF)
+X: How can the game repeat for 5 questions? >> Use a loop
+Q: A quiz program adds 1 to score when | the answer is correct | it starts | it ends | it crashes
+@W 31
+C: Theory review: computer system, CPU, memory, storage, data units, number systems, operating systems, utilities and software licences.
+E: Question: "Distinguish RAM and ROM and give a use of each."
+M: Know definitions and differences.
+M: Convert units and binary.
+M: Know OS functions.
+X: Convert 1 KB to bytes. >> 1 024 bytes
+X: Convert 6 to binary. >> 110₂
+X: Give two functions of an OS. >> File management and user interface
+Q: The "brain" of a computer is the | CPU | RAM | monitor | keyboard
+@W 32
+C: Practical review: file management, spreadsheets (formulas, functions, charts), presentations (slides, media, transitions), image editing and simple programs.
+E: Task: create a sheet of 5 prices and quantities, compute totals with formulas and draw a chart.
+M: Practise formulas and functions.
+M: Practise presentation features.
+M: Save work properly.
+X: Write a formula for price in B2 × quantity in C2. >> =B2*C2
+X: How do you add a new slide? >> Home → New Slide (Ctrl+M)
+X: How do you insert a chart in a spreadsheet? >> Select data → Insert → Chart
+Q: Ctrl + M in presentation software | adds a new slide | saves | prints | closes
+@W 33
+C: Spreadsheet test practice: enter data, use SUM, AVERAGE, MAX, MIN, IF, RANK, absolute references, format cells and create a labelled chart within a time limit.
+E: Compute each student's total and average, rank them and highlight averages below 10.
+M: Read each task carefully.
+M: Check formulas by copying down.
+M: Label charts fully.
+X: Function for the lowest value in B2:B20? >> =MIN(B2:B20)
+X: How do you copy a formula down quickly? >> Drag the fill handle
+X: How can you highlight averages below 10? >> Conditional formatting
+Q: Highlighting cells by rule is | conditional formatting | merge | sort | wrap
+@W 34
+C: Project presentation: present the quiz game or marks sheet, explain the design, show how it works, describe testing and bugs fixed, and suggest improvements.
+E: Demonstrating the quiz and explaining how the IF statement checks answers.
+M: Explain design and structures used.
+M: Show testing evidence.
+M: Suggest improvements.
+X: Why describe testing? >> To show the program works correctly
+X: Suggest one improvement to a quiz game. >> Add a timer / more questions
+X: What should a demo show? >> The program working step by step
+Q: Explaining how your program works shows | understanding | hardware | storage | a virus
+@W 35
+C: Year review: hardware (CPU, memory, storage), data and number systems, operating systems and utilities, spreadsheets, presentations, digital images and programming (variables, I/O, selection, iteration, debugging).
+E: Self-check: write a short program that inputs 3 marks and outputs their average.
+M: Revise theory definitions.
+M: Practise spreadsheets and slides.
+M: Practise simple programs.
+X: Name the three programming constructs. >> Sequence, selection, iteration
+X: What is 1 GB in MB? >> 1 024 MB
+X: What function averages a range? >> AVERAGE
+Q: =AVERAGE(B1:B3) with 4, 6, 8 gives | 6 | 18 | 8 | 4

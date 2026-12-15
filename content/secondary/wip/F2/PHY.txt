@@ -1,0 +1,331 @@
+# Form 2 Physics
+@W 1
+C: Distance is the total length travelled (a scalar: size only). Displacement is the straight-line distance in a stated direction from start to finish (a vector: size and direction). Both are measured in metres.
+E: Walking 3 m east then 4 m north: distance 7 m; displacement 5 m north-east (approx).
+M: Scalar: magnitude only.
+M: Vector: magnitude and direction.
+M: Displacement is a vector.
+X: Give two scalar quantities. >> Distance and speed (mass, time)
+X: Give two vector quantities. >> Displacement and velocity (force)
+X: A runner does one full lap of a 400 m track. Find distance and displacement. >> 400 m; 0 m
+Q: Displacement is a | vector | scalar | unit | force only
+@W 2
+C: Speed = distance ÷ time (scalar). Velocity = displacement ÷ time (vector, speed in a stated direction). Unit: m/s. Average speed = total distance ÷ total time. 1 m/s = 3.6 km/h.
+E: A taxi covers 120 km in 2 h: average speed 60 km/h ≈ 16.7 m/s.
+M: Speed = distance ÷ time.
+M: Velocity has direction.
+M: km/h ÷ 3.6 = m/s.
+X: A boy runs 100 m in 20 s. Find his speed. >> 5 m/s
+X: Convert 72 km/h to m/s. >> 20 m/s
+X: How far does a car at 15 m/s go in 10 s? >> 150 m
+Q: The SI unit of speed is | m/s | km | s/m | N
+@W 3
+C: Acceleration is the rate of change of velocity: a = (v − u) ÷ t, unit m/s². Positive acceleration speeds up; negative acceleration (deceleration) slows down.
+E: A bus goes from 0 to 20 m/s in 10 s: a = 20 ÷ 10 = 2 m/s².
+M: a = (v − u)/t.
+M: Unit m/s².
+M: Deceleration = negative acceleration.
+X: A car goes from 10 m/s to 30 m/s in 5 s. Find a. >> 4 m/s²
+X: A bike slows from 12 m/s to 0 in 4 s. Find a. >> −3 m/s² (deceleration 3 m/s²)
+X: What is the unit of acceleration? >> m/s²
+Q: Rate of change of velocity is | acceleration | speed | displacement | momentum
+@W 4
+C: On a distance–time graph, the gradient (slope) = speed. A straight sloping line means constant speed; a horizontal line means the object is stationary; a curve means changing speed.
+E: A line rising 100 m in 20 s has gradient 5 m/s.
+M: Gradient = speed.
+M: Horizontal line = at rest.
+M: Steeper line = faster.
+X: What does a horizontal line on a d–t graph show? >> The object is at rest
+X: Distance rises 60 m in 12 s. Find speed. >> 5 m/s
+X: What does a curved d–t graph show? >> Changing speed (acceleration)
+Q: The gradient of a distance–time graph gives | speed | acceleration | distance | time
+@W 5
+C: On a velocity–time graph, gradient = acceleration and the area under the graph = distance travelled. A horizontal line shows constant velocity; a downward slope shows deceleration.
+E: A car accelerates uniformly from 0 to 10 m/s in 5 s: area = ½ × 5 × 10 = 25 m.
+M: Gradient = acceleration.
+M: Area = distance.
+M: Downward slope = deceleration.
+X: From 0 to 20 m/s in 4 s. Find acceleration. >> 5 m/s²
+X: Constant 8 m/s for 10 s. Distance? >> 80 m
+X: What does area under a v–t graph give? >> Distance travelled
+Q: The area under a velocity–time graph is | distance | acceleration | speed | force
+@W 6
+C: Stopping distance = thinking distance (during reaction time) + braking distance. It increases with speed, tiredness, alcohol, phone use, wet roads and worn tyres or brakes.
+E: At 20 m/s with a 0.7 s reaction time, thinking distance = 14 m before braking even starts.
+M: Stopping = thinking + braking distance.
+M: Speed increases both.
+M: Alcohol and phones increase reaction time.
+X: Thinking distance at 15 m/s with 0.6 s reaction time? >> 9 m
+X: Give two factors that increase braking distance. >> Wet roads and worn tyres
+X: Why must drivers not use phones? >> It increases reaction time
+Q: Stopping distance = thinking distance + | braking distance | speed | reaction time | mass
+@W 7
+C: Newton's first law: a body stays at rest or moves with constant velocity unless a resultant (unbalanced) force acts on it. Inertia is the tendency to resist change in motion; more mass means more inertia. Balanced forces give zero resultant.
+E: Passengers jerk forward when a bus brakes suddenly — inertia. Seat belts protect them.
+M: No resultant force → no change in motion.
+M: Inertia depends on mass.
+M: Seat belts counter inertia.
+X: State Newton's first law. >> A body remains at rest or in uniform motion unless acted on by a resultant force
+X: Why do passengers lurch forward when a bus stops? >> Inertia keeps them moving
+X: Forces of 10 N left and 10 N right act. Resultant? >> 0 N
+Q: Resistance to change in motion is | inertia | friction | pressure | power
+@W 8
+C: The moment of a force = force × perpendicular distance from the pivot (N m). Principle of moments: for equilibrium, sum of clockwise moments = sum of anticlockwise moments.
+E: A 300 N child 2 m from a see-saw pivot balances a 600 N adult 1 m on the other side.
+M: Moment = F × d.
+M: Unit: N m.
+M: Clockwise = anticlockwise in equilibrium.
+X: Find the moment of 20 N at 3 m. >> 60 N m
+X: 40 N at 1.5 m balances F at 2 m. Find F. >> 30 N
+X: Why is a long spanner easier to use? >> Larger distance gives a bigger moment
+Q: The unit of moment is | N m | N/m | J/s | kg m
+@W 9
+C: The centre of gravity is the point where the whole weight seems to act. Stability increases with a low centre of gravity and a wide base. An object topples when its centre of gravity moves outside its base.
+E: Loading heavy goods high on a pickup raises the centre of gravity and risks overturning.
+M: Weight acts through the centre of gravity.
+M: Low C.G. + wide base = stable.
+M: Topples when C.G. passes outside base.
+X: Define centre of gravity. >> The point through which the whole weight acts
+X: Give two ways to increase stability. >> Lower the centre of gravity; widen the base
+X: Why are racing cars low and wide? >> For stability
+Q: An object is most stable with a | low centre of gravity and wide base | high centre of gravity | narrow base | small mass
+@W 10
+C: Pressure = force ÷ area, unit pascal (Pa) = N/m². Small area → high pressure (knife, nail); large area → low pressure (wide tyres, snowshoes, building foundations).
+E: A 600 N girl on 0.03 m² of shoe soles exerts 20 000 Pa.
+M: P = F ÷ A.
+M: 1 Pa = 1 N/m².
+M: Small area, large pressure.
+X: 500 N on 2 m². Find pressure. >> 250 Pa
+X: Why is a knife sharp? >> Small area gives high pressure to cut
+X: Why do tractors have wide tyres? >> To reduce pressure on soft ground
+Q: Pressure = | force ÷ area | force × area | area ÷ force | mass × area
+@W 11
+C: Liquid pressure increases with depth and density: p = hρg. It acts equally in all directions at a given depth. Dams are thicker at the base; water storage tanks are placed high to give pressure.
+E: At 10 m in water (ρ = 1000 kg/m³, g = 10): p = 10 × 1000 × 10 = 100 000 Pa.
+M: p = hρg.
+M: Pressure increases with depth.
+M: Acts in all directions.
+X: Find pressure at 5 m depth in water (ρ = 1000, g = 10). >> 50 000 Pa
+X: Why is a dam wall thicker at the bottom? >> Pressure is greater at depth
+X: Why are water tanks raised high? >> To increase water pressure in taps
+Q: Liquid pressure increases with | depth | area | volume of container | colour
+@W 13
+C: Work done = force × distance moved in the direction of the force (W = Fd), in joules. No work is done if there is no movement.
+E: Pushing a cart with 150 N for 20 m: W = 3 000 J.
+M: W = F × d.
+M: Unit: joule (J).
+M: No movement = no work.
+X: 50 N moves a box 6 m. Find work. >> 300 J
+X: 2 000 J of work moves a load 10 m. Find the force. >> 200 N
+X: Is work done pushing a wall that doesn't move? >> No
+Q: 1 joule = | 1 N m | 1 N/m | 1 W s² | 1 kg m
+@W 14
+C: Kinetic energy KE = ½mv² (energy of motion). Gravitational potential energy PE = mgh (energy due to height). A falling object changes PE into KE.
+E: A 2 kg stone at 5 m: PE = 2 × 10 × 5 = 100 J; just before landing KE ≈ 100 J.
+M: KE = ½mv².
+M: PE = mgh.
+M: Falling: PE → KE.
+X: Find the KE of 4 kg moving at 3 m/s. >> 18 J
+X: Find the PE of 10 kg at 2 m (g = 10). >> 200 J
+X: What energy change happens in a falling coconut? >> PE → KE
+Q: Energy due to height is | potential energy | kinetic energy | sound energy | chemical energy
+@W 15
+C: Power is the rate of doing work or transferring energy: P = W ÷ t, unit watt (W). 1 kW = 1 000 W. A more powerful machine does the same work faster.
+E: A pump lifts water doing 12 000 J in 60 s: P = 200 W.
+M: P = W ÷ t.
+M: 1 W = 1 J/s.
+M: 1 kW = 1 000 W.
+X: 900 J in 30 s. Find power. >> 30 W
+X: A 60 W bulb for 10 s uses how much energy? >> 600 J
+X: A 500 N boy climbs 4 m in 5 s. Find his power. >> 400 W
+Q: The unit of power is the | watt | joule | newton | pascal
+@W 16
+C: Simple machines make work easier: levers (crowbar, scissors), pulleys, inclined planes (ramps), wheel and axle, screws, wedges. They let a small effort move a large load.
+E: Pushing a drum up a plank into a truck needs less force than lifting it.
+M: Machines make work easier.
+M: Lever, pulley, inclined plane.
+M: Small effort, large load.
+X: Name three simple machines. >> Lever, pulley, inclined plane
+X: What type of machine is a ramp? >> Inclined plane
+X: Give an example of a wheel and axle. >> Steering wheel / door knob
+Q: A crowbar is a | lever | pulley | screw | ramp
+@W 17
+C: Mechanical advantage MA = load ÷ effort. Velocity ratio VR = distance moved by effort ÷ distance moved by load. Efficiency = MA ÷ VR × 100%. Efficiency is less than 100% because of friction and moving parts.
+E: Load 600 N, effort 200 N: MA = 3; VR = 4; efficiency = 75%.
+M: MA = load ÷ effort.
+M: VR = effort distance ÷ load distance.
+M: Efficiency = MA/VR × 100%.
+X: Load 400 N, effort 100 N. Find MA. >> 4
+X: MA = 3, VR = 5. Find efficiency. >> 60%
+X: Why is efficiency less than 100%? >> Energy lost to friction
+Q: Mechanical advantage = | load ÷ effort | effort ÷ load | load × effort | VR × 100
+@W 18
+C: Everyday machines: wheelbarrow (second-class lever), hoe and cutlass (wedge/lever), bottle opener (lever), bicycle (wheel and axle, gears), scissors (first-class lever), tweezers (third-class lever). Lever classes depend on positions of pivot, load and effort.
+E: In a wheelbarrow the load is between the pivot (wheel) and the effort (handles).
+M: 1st class: pivot in middle (scissors).
+M: 2nd class: load in middle (wheelbarrow).
+M: 3rd class: effort in middle (tweezers).
+X: Which class of lever is a wheelbarrow? >> Second class
+X: Name a third-class lever. >> Tweezers / fishing rod / human arm
+X: What is the pivot of a bottle opener? >> The edge on top of the cap
+Q: In a seesaw the pivot is | in the middle | at one end | absent | under the load only
+@W 19
+C: A plane mirror image is the same size, upright, virtual (cannot be shown on a screen), laterally inverted and as far behind the mirror as the object is in front. Two mirrors at an angle θ give 360/θ − 1 images.
+E: Two mirrors at 60° give 360/60 − 1 = 5 images.
+M: Image: virtual, upright, same size.
+M: Laterally inverted.
+M: Images = 360/θ − 1.
+X: How many images with mirrors at 90°? >> 3
+X: Define a virtual image. >> An image that cannot be formed on a screen
+X: Give one use of plane mirrors. >> Periscope / dressing mirror
+Q: A plane mirror image is | virtual | real | inverted | magnified
+@W 20
+C: Curved mirrors: concave (curves inwards, converging) can form real or virtual images — used in torches, shaving mirrors, solar cookers. Convex (curves outwards, diverging) always form small, upright, virtual images with a wide field of view — used as driving mirrors and in shops.
+E: Mirrors at sharp road bends are convex to show more of the road.
+M: Concave: converging.
+M: Convex: diverging, wide view.
+M: Principal focus F.
+X: Give one use of a concave mirror. >> Torch reflector / shaving mirror
+X: Why are convex mirrors used in cars? >> They give a wide field of view
+X: Describe the image in a convex mirror. >> Upright, diminished, virtual
+Q: Driving mirrors are | convex | concave | plane only | lenses
+@W 21
+C: Refraction is the bending of light when it passes from one medium to another because its speed changes. Light bends towards the normal entering a denser medium (glass, water) and away from the normal leaving it.
+E: A pool looks shallower than it is; a straw looks bent in water.
+M: Refraction = bending due to speed change.
+M: Into denser: towards normal.
+M: Out of denser: away from normal.
+X: Define refraction. >> Bending of light as it passes between media
+X: Why does a pool look shallow? >> Refraction of light leaving the water
+X: Which way does light bend entering glass from air? >> Towards the normal
+Q: Light bends because its | speed changes | colour changes | mass changes | source changes
+@W 22
+C: Lenses refract light. A converging (convex) lens is thicker in the middle and brings parallel rays to a principal focus. A diverging (concave) lens is thinner in the middle and spreads rays out. Focal length f = distance from lens to focus.
+E: A magnifying glass is a converging lens; short-sighted people wear diverging lenses.
+M: Convex = converging.
+M: Concave = diverging.
+M: Focal length = lens to focus.
+X: Which lens is used as a magnifying glass? >> Converging (convex) lens
+X: Define focal length. >> Distance from the centre of the lens to the principal focus
+X: Which lens corrects short sight? >> Diverging (concave) lens
+Q: A lens thicker in the middle is | converging | diverging | plane | opaque
+@W 23
+C: Dispersion is the splitting of white light into its colours (spectrum) by a prism, because each colour refracts by a different amount. Colours: red, orange, yellow, green, blue, indigo, violet (ROYGBIV). Violet bends most.
+E: A rainbow forms when raindrops disperse sunlight.
+M: White light = mixture of colours.
+M: ROYGBIV.
+M: Violet bends most, red least.
+X: Define dispersion. >> Splitting white light into its colours
+X: Which colour is refracted most? >> Violet
+X: Explain a rainbow. >> Raindrops refract and disperse sunlight
+Q: The colour bent least by a prism is | red | violet | blue | green
+@W 25
+C: Static electricity: rubbing transfers electrons between materials. The one gaining electrons becomes negative; the one losing becomes positive. Like charges repel; unlike charges attract.
+E: A plastic comb rubbed in dry hair attracts small pieces of paper.
+M: Rubbing transfers electrons.
+M: Like charges repel; unlike attract.
+M: Charges cause sparks and lightning.
+X: What is transferred when a rod is charged by rubbing? >> Electrons
+X: Two negatively charged balloons will ___ >> Repel
+X: Give one example of static electricity in nature. >> Lightning
+Q: Unlike charges | attract | repel | cancel always | do nothing
+@W 26
+C: A circuit needs a source (cell), conductors (wires), a load (bulb) and a switch. Series: one path, same current, one bulb out → all out. Parallel: several paths, each branch has full voltage, one bulb out → others stay on.
+E: House lights are wired in parallel so each can be switched separately.
+M: Series: one path.
+M: Parallel: several branches.
+M: Homes use parallel wiring.
+X: What happens in series if one bulb blows? >> All go out
+X: Give one advantage of parallel circuits. >> Each lamp works independently
+X: Name four parts of a simple circuit. >> Cell, wire, switch, bulb
+Q: House wiring uses | parallel circuits | series only | no switches | open circuits
+@W 27
+C: Current (I) is the flow of charge, measured in amperes with an ammeter connected in series. Voltage (potential difference, V) is the energy per charge, measured in volts with a voltmeter connected in parallel. Resistance R = V ÷ I (ohms).
+E: A bulb with 6 V across it and 0.5 A through it has R = 12 Ω.
+M: Ammeter in series (A).
+M: Voltmeter in parallel (V).
+M: R = V ÷ I (Ω).
+X: How is an ammeter connected? >> In series
+X: V = 12 V, I = 3 A. Find R. >> 4 Ω
+X: What is the unit of voltage? >> Volt
+Q: A voltmeter is connected in | parallel | series | the cell | the switch only
+@W 28
+C: Conductors let current flow (metals, graphite, salty water); insulators don't (plastic, rubber, glass, dry wood). Test by putting the material in a circuit gap: the bulb lights for conductors.
+E: Wires are copper (conductor) coated with plastic (insulator).
+M: Metals conduct.
+M: Plastic, rubber insulate.
+M: Test with a bulb circuit.
+X: Give two conductors. >> Copper and graphite (aluminium)
+X: Give two insulators. >> Rubber and plastic
+X: Why is wire coated with plastic? >> To prevent shocks/short circuits
+Q: A good insulator is | rubber | copper | iron | graphite
+@W 29
+C: Magnets have north and south poles; like poles repel, unlike attract. A magnetic field surrounds a magnet (lines from N to S). Magnetic materials: iron, steel, nickel, cobalt. Magnetise by stroking or with a current (electromagnet).
+E: Iron filings show the field pattern around a bar magnet.
+M: Like poles repel.
+M: Field lines go N → S.
+M: Iron, nickel, cobalt are magnetic.
+X: Name three magnetic materials. >> Iron, nickel, cobalt
+X: What do iron filings show? >> The magnetic field pattern
+X: How can an electromagnet be made stronger? >> More coils / more current / iron core
+Q: A north pole and a south pole | attract | repel | cancel | heat up
+@W 30
+C: Electrical safety: fuses melt and break the circuit if current is too high; the earth wire takes fault current safely to the ground; circuit breakers trip. Avoid overloading sockets, wet hands and damaged cables.
+E: A 13 A fuse protects a kettle; using a 30 A fuse could let wires overheat.
+M: Fuse melts when current too high.
+M: Earth wire protects users.
+M: No water near electricity.
+X: What is the function of a fuse? >> To break the circuit if current is too high
+X: What does the earth wire do? >> Carries fault current safely to the ground
+X: Give two electrical safety rules. >> Don't touch with wet hands; don't overload sockets
+Q: A fuse protects by | melting | glowing | storing charge | cooling wires
+@W 31
+C: Practical review: timing motion, plotting graphs, balancing moments on a metre rule, measuring pressure, ray tracing with mirrors and prisms, building circuits and using meters.
+E: Balancing a metre rule with masses to verify the principle of moments.
+M: Record readings with units.
+M: Plot graphs with labelled axes.
+M: Repeat readings.
+X: How should an ammeter be connected in a practical? >> In series
+X: Why use pins in ray-tracing experiments? >> To mark ray paths
+X: Give one source of error in timing. >> Reaction time
+Q: To verify moments you balance a | metre rule | thermometer | prism | magnet
+@W 32
+C: Calculation review: speed, acceleration, moments, pressure (F/A and hρg), work, KE, PE, power, MA, VR, efficiency, resistance.
+E: A 50 kg box lifted 2 m in 4 s: work = 50 × 10 × 2 = 1 000 J; power = 250 W.
+M: Write formula, substitute, unit.
+M: Convert units first.
+M: Check answer is reasonable.
+X: A car accelerates from 5 to 25 m/s in 4 s. Find a. >> 5 m/s²
+X: Find the pressure of 300 N on 0.5 m². >> 600 Pa
+X: Find KE of 1 000 kg at 10 m/s. >> 50 000 J
+Q: Pressure at 2 m depth in water (ρ = 1000, g = 10) | 20 000 Pa | 2 000 Pa | 200 Pa | 20 Pa
+@W 33
+C: Theory review: motion, Newton's first law, moments, stability, pressure, work, energy, power, machines, light (mirrors, refraction, lenses, dispersion), static, circuits, magnets and safety.
+E: Explain why a passenger without a seatbelt is thrown forward in a crash (inertia).
+M: Learn laws and definitions.
+M: Explain with physics terms.
+M: Use diagrams.
+X: State the principle of moments. >> In equilibrium, clockwise moments equal anticlockwise moments
+X: Define power. >> Rate of doing work
+X: What is dispersion? >> Splitting white light into colours
+Q: Inertia depends on | mass | colour | speed only | temperature
+@W 34
+C: Physics project: design and build a simple device such as a periscope, a pulley system, an electromagnet, a burglar alarm circuit or a model see-saw, and explain the physics.
+E: A periscope made from cardboard and two plane mirrors at 45°.
+M: Plan the design.
+M: Test and improve.
+M: Explain the principle.
+X: At what angle are mirrors placed in a periscope? >> 45°
+X: Suggest an electricity project. >> Simple alarm circuit / electromagnet
+X: Why test a model? >> To check it works and improve it
+Q: A periscope uses | plane mirrors | lenses only | magnets | fuses
+@W 35
+C: Year review: motion and graphs, forces and Newton's first law, moments, pressure, energy, work, power and machines, light, electricity and magnetism.
+E: Self-check: write all formulas with units from memory.
+M: Revise formulas and units.
+M: Practise graph questions.
+M: Revise safety.
+X: Give the formula for acceleration. >> a = (v − u)/t
+X: Give the formula for efficiency. >> MA ÷ VR × 100%
+X: How is current measured? >> With an ammeter in series
+Q: The area under a v–t graph gives | distance | acceleration | force | power
