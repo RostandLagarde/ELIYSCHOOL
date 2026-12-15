@@ -1,0 +1,331 @@
+# Form 1 Religious Studies
+@W 1
+C: Religion is a system of beliefs and practices about God or the sacred, which guides how people worship and live. Elements: belief in a Supreme Being, worship, sacred places, sacred writings, leaders, moral rules and festivals.
+E: Christians worship in churches on Sundays; Muslims pray five times a day.
+M: Religion = belief + worship + morals.
+M: Elements: God, worship, sacred texts, leaders.
+M: Religion guides moral life.
+X: Define religion. >> A system of belief in and worship of God or the sacred
+X: Give three elements of religion. >> Belief, worship, sacred texts
+X: Give one importance of religion. >> It guides morals / gives hope
+Q: Praying and praising God is | worship | trading | farming | voting
+@W 2
+C: The main religions in Cameroon are Christianity (Catholic, Protestant, Pentecostal), Islam (strong in the north) and African Traditional Religion. Cameroon is a secular state: no official religion and freedom of worship for all.
+E: In Bamenda there are churches; in Maroua many mosques; in villages, traditional shrines.
+M: Christianity, Islam, Traditional Religion.
+M: Cameroon is a secular state.
+M: Freedom of worship is guaranteed.
+X: Name the three main religions in Cameroon. >> Christianity, Islam, African Traditional Religion
+X: What is a secular state? >> A state with no official religion
+X: Where is Islam most practised in Cameroon? >> In the northern regions
+Q: A Muslim place of worship is a | mosque | church | shrine | temple of Rome
+@W 3
+C: Religious tolerance is respecting people of other faiths and their right to worship. It promotes peace and unity. Intolerance leads to discrimination and conflict. Freedom of religion is a human right.
+E: Christian and Muslim neighbours greeting each other at Christmas and Eid shows tolerance.
+M: Tolerance = respect for other faiths.
+M: Freedom of religion is a right.
+M: Tolerance promotes peace.
+X: Define religious tolerance. >> Respecting people of other religions
+X: Give two ways to show tolerance. >> Respect their festivals; don't insult their faith
+X: Give one effect of intolerance. >> Conflict / violence
+Q: Respecting other people's religion is | tolerance | discrimination | idolatry | blasphemy
+@W 4
+C: The Bible is the sacred book of Christians, a collection of 66 books (Protestant) written over many centuries. The Old Testament (39 books) covers creation, the patriarchs, law and prophets; the New Testament (27) covers Jesus, the early Church and the letters.
+E: Genesis is the first book of the Old Testament; Matthew is the first of the New Testament.
+M: Bible = 66 books (39 OT + 27 NT).
+M: OT: before Jesus; NT: Jesus and the Church.
+M: First book: Genesis; last: Revelation.
+X: How many books are in the Old Testament? >> 39
+X: Name the four Gospels. >> Matthew, Mark, Luke, John
+X: What is the first book of the Bible? >> Genesis
+Q: The New Testament has | 27 books | 39 books | 66 books | 12 books
+@W 5
+C: A Bible reference gives the book, chapter and verse: Genesis 1:27 means the book of Genesis, chapter 1, verse 27. A range: John 3:16-18. Use the contents page to find books.
+E: "John 3:16" = John, chapter 3, verse 16 ("For God so loved the world…").
+M: Book – chapter – verse.
+M: Colon separates chapter and verse.
+M: Use the contents page.
+X: In Matthew 5:9, what is the chapter? >> 5
+X: Write the reference: Exodus, chapter 20, verses 1 to 17. >> Exodus 20:1-17
+X: Where do you find the list of books? >> The contents page
+Q: In "Luke 2:41", 41 is the | verse | chapter | book | page
+@W 6
+C: Sacred texts guide believers: the Bible (Christianity), the Qur'an (Islam, revealed to Prophet Muhammad, 114 surahs, in Arabic), the Torah (Judaism). African Traditional Religion relies on oral tradition, myths and proverbs.
+E: Muslims recite the Qur'an in prayer; Christians read the Bible in church.
+M: Bible: Christianity.
+M: Qur'an: Islam, 114 surahs.
+M: Traditional religion: oral teachings.
+X: Name the holy book of Islam. >> The Qur'an
+X: How many surahs are in the Qur'an? >> 114
+X: How are teachings of traditional religion passed on? >> Orally (myths, proverbs, elders)
+Q: The holy book of Muslims is the | Qur'an | Bible | Torah | Vedas
+@W 7
+C: Genesis has two creation accounts. Genesis 1: God created the world in six days by His word and rested on the seventh; humans were made in God's image. Genesis 2: God formed man (Adam) from dust, breathed life into him, planted Eden, and made woman (Eve) from Adam's rib.
+E: "God created man in his own image … male and female he created them" (Genesis 1:27).
+M: God is the Creator of all.
+M: Humans are made in God's image.
+M: The seventh day was the day of rest.
+X: In how many days did God create the world (Gen 1)? >> Six days, resting on the seventh
+X: What does "image of God" teach? >> Humans have dignity and special value
+X: From what was Adam formed? >> Dust of the ground
+Q: According to Genesis 1, humans were created | in God's image | from water | on the first day | as animals
+@W 8
+C: God gave humans dominion over creation to care for it (Genesis 1:28; 2:15). Stewardship means managing creation responsibly. Today: avoid pollution, plant trees, protect animals and use resources wisely.
+E: Adam was put in the garden "to till it and keep it" (Genesis 2:15).
+M: Stewardship = responsible care of creation.
+M: Humans must protect the environment.
+M: Misuse of creation is irresponsible.
+X: Define stewardship. >> Responsible care of what God entrusted to us
+X: Give two ways to be good stewards. >> Plant trees, avoid pollution
+X: What task did God give Adam in Eden? >> To till and keep the garden
+Q: Caring for God's creation is | stewardship | idolatry | sacrifice | covenant
+@W 9
+C: The Fall (Genesis 3): the serpent tempted Eve to eat the forbidden fruit; Adam also ate. Sin entered the world. Consequences: shame, fear, blame, pain in childbirth, hard labour, death and expulsion from Eden. God still cared for them (clothes of skin).
+E: Adam blamed Eve and Eve blamed the serpent — refusing to take responsibility.
+M: Sin = disobedience to God.
+M: Temptation led to the Fall.
+M: Sin brings consequences.
+X: Who tempted Eve? >> The serpent
+X: Give two consequences of the Fall. >> Expulsion from Eden and death (pain, hard work)
+X: What lesson do we learn? >> Disobedience brings consequences; resist temptation
+Q: Adam and Eve's disobedience is called | the Fall | the Exodus | the Flood | the covenant
+@W 10
+C: Cain (farmer) and Abel (shepherd) offered sacrifices. God accepted Abel's offering but not Cain's. Cain became jealous and killed Abel. Asked "Where is your brother?", Cain replied "Am I my brother's keeper?" God punished him but protected his life with a mark (Genesis 4).
+E: Jealousy between siblings today can lead to quarrels and violence.
+M: Jealousy leads to sin.
+M: We are our brother's keeper.
+M: God punishes sin but shows mercy.
+X: Why did Cain kill Abel? >> Out of jealousy
+X: What did Cain answer God? >> Am I my brother's keeper?
+X: Give one lesson from the story. >> Control jealousy / care for others
+Q: Abel was a | shepherd | farmer | fisherman | king
+@W 11
+C: Because of human wickedness, God sent a flood but saved righteous Noah, his family and pairs of animals in the ark. After the flood God made a covenant (agreement) never to destroy the earth by flood again; the rainbow is its sign (Genesis 6–9).
+E: Noah obeyed God and built the ark even when others laughed.
+M: Noah was righteous and obedient.
+M: Covenant = agreement with God.
+M: Rainbow = sign of the covenant.
+X: Why did God send the flood? >> Because of human wickedness
+X: What was the sign of God's covenant with Noah? >> The rainbow
+X: Give one quality of Noah. >> Obedience / righteousness
+Q: The sign of God's covenant with Noah is the | rainbow | dove | ark | olive tree
+@W 13
+C: God called Abram (later Abraham) to leave his country Haran and go to a land He would show him (Genesis 12). Abraham obeyed in faith, trusting God's promises of land, many descendants and blessing.
+E: Abraham left his home at 75 without knowing where he was going.
+M: Abraham answered God's call in faith.
+M: Promises: land, descendants, blessing.
+M: Faith means trusting God.
+X: Where did Abraham live when God called him? >> Haran
+X: Give two promises God made to Abraham. >> Land and many descendants
+X: What quality did Abraham show? >> Faith / obedience
+Q: Abraham is called the father of | faith | music | farming | law
+@W 14
+C: God made a covenant with Abraham (Genesis 15, 17): many descendants, the land of Canaan, and a special relationship. His name changed from Abram to Abraham ("father of many") and Sarai to Sarah. The sign was circumcision. Isaac was the promised son.
+E: God told Abraham to count the stars: so would his descendants be.
+M: Covenant promises: descendants and land.
+M: Sign: circumcision.
+M: Isaac = son of the promise.
+X: What was the sign of God's covenant with Abraham? >> Circumcision
+X: What does "Abraham" mean? >> Father of many (nations)
+X: Who was the son of the promise? >> Isaac
+Q: Abraham's promised son was | Isaac | Ishmael | Jacob | Joseph
+@W 15
+C: God tested Abraham by asking him to sacrifice Isaac on Mount Moriah (Genesis 22). Abraham obeyed; God stopped him and provided a ram. God renewed His promises. Lesson: obedience and trust that God provides ("Jehovah Jireh").
+E: Abraham told Isaac, "God will provide the lamb."
+M: God tested Abraham's faith.
+M: Abraham obeyed completely.
+M: God provides (Jehovah Jireh).
+X: Where was Isaac to be sacrificed? >> Mount Moriah
+X: What did God provide instead of Isaac? >> A ram
+X: Give one lesson from the story. >> Obey God / God provides
+Q: Instead of Isaac, Abraham sacrificed a | ram | goat | dove | lamb from home
+@W 16
+C: Jacob and Esau were twins of Isaac and Rebekah. Esau sold his birthright for a meal. Later Jacob, helped by Rebekah, deceived blind Isaac to receive Esau's blessing. Esau was angry and Jacob fled to Haran. Years later they reconciled (Genesis 25–33).
+E: Jacob wore goat skins to feel hairy like Esau.
+M: Esau despised his birthright.
+M: Jacob obtained the blessing by deceit.
+M: Deception brings trouble; reconciliation heals.
+X: For what did Esau sell his birthright? >> A meal (bread and lentil stew)
+X: Who helped Jacob deceive Isaac? >> Rebekah
+X: Give one lesson from the story. >> Deceit causes conflict / value what you have
+Q: Esau sold his birthright for | a meal | gold | land | a camel
+@W 17
+C: Joseph, Jacob's favourite son, had dreams and received a special coat. His jealous brothers sold him to traders; he became a slave in Egypt, was falsely imprisoned, interpreted Pharaoh's dreams and became governor. During famine he forgave his brothers (Genesis 37–45).
+E: Joseph said: "You meant evil against me, but God meant it for good" (Genesis 50:20).
+M: Jealousy led to Joseph's suffering.
+M: Joseph stayed faithful and honest.
+M: Joseph forgave his brothers.
+X: Why were Joseph's brothers jealous? >> He was favoured and had dreams
+X: How did Joseph become governor in Egypt? >> By interpreting Pharaoh's dreams
+X: What virtue did Joseph show his brothers? >> Forgiveness
+Q: Joseph became governor of | Egypt | Canaan | Babylon | Haran
+@W 18
+C: Lessons from the patriarchs for today: faith (Abraham), obedience (Noah, Abraham), patience (waiting for promises), honesty (avoid Jacob's deceit), forgiveness (Joseph), resisting jealousy (Cain, Joseph's brothers).
+E: A student who forgives a classmate who wronged him follows Joseph's example.
+M: Faith and obedience please God.
+M: Patience in waiting.
+M: Forgive like Joseph.
+X: Which patriarch is an example of forgiveness? >> Joseph
+X: Which story warns against jealousy? >> Cain and Abel / Joseph and his brothers
+X: Give one way to show patience today. >> Wait calmly for results / work steadily
+Q: Joseph is a good example of | forgiveness | jealousy | deceit | laziness
+@W 19
+C: The angel Gabriel announced to Mary in Nazareth that she would conceive by the Holy Spirit and bear Jesus (the Annunciation, Luke 1). Jesus was born in Bethlehem in a manger because there was no room in the inn. Shepherds and wise men (Magi) came to worship him.
+E: The Magi brought gold, frankincense and myrrh (Matthew 2).
+M: Annunciation by angel Gabriel.
+M: Jesus born in Bethlehem.
+M: Shepherds and Magi worshipped him.
+X: Who announced the birth of Jesus to Mary? >> The angel Gabriel
+X: Where was Jesus born? >> Bethlehem
+X: Name the gifts of the Magi. >> Gold, frankincense, myrrh
+Q: Jesus was born in | Bethlehem | Nazareth | Jerusalem | Egypt
+@W 20
+C: At 12, Jesus went with his parents to Jerusalem for the Passover. He stayed behind in the Temple, listening to and questioning teachers, who were amazed at his wisdom. He said, "I must be in my Father's house." He returned to Nazareth and obeyed his parents, growing in wisdom and stature (Luke 2:41-52).
+E: Mary and Joseph searched for three days before finding Jesus in the Temple.
+M: Jesus at 12 in the Temple.
+M: He showed great wisdom.
+M: He obeyed his parents.
+X: How old was Jesus when he stayed in the Temple? >> Twelve
+X: For which feast did they go to Jerusalem? >> The Passover
+X: Give one lesson for young people. >> Love God's word and obey parents
+Q: The boy Jesus was found in the | Temple | market | synagogue of Nazareth | desert
+@W 21
+C: John the Baptist, son of Zechariah and Elizabeth, was a prophet who prepared the way for Jesus. He lived in the wilderness, wore camel's hair, ate locusts and honey, preached repentance and baptised people in the Jordan River.
+E: John said, "Repent, for the kingdom of heaven is at hand" (Matthew 3:2).
+M: John prepared the way for Jesus.
+M: He preached repentance.
+M: He baptised in the Jordan.
+X: Who were John's parents? >> Zechariah and Elizabeth
+X: What did John preach? >> Repentance
+X: Where did John baptise? >> In the Jordan River
+Q: John the Baptist baptised in the River | Jordan | Nile | Sanaga | Euphrates
+@W 22
+C: Jesus was baptised by John in the Jordan; the Spirit came down like a dove and a voice said, "This is my beloved Son." Then the Spirit led him into the wilderness where he fasted 40 days and was tempted three times by the devil; he resisted with Scripture.
+E: Jesus answered, "Man shall not live by bread alone" (Matthew 4:4).
+M: At baptism: dove and voice from heaven.
+M: 40 days of fasting in the wilderness.
+M: Jesus resisted temptation with Scripture.
+X: What appeared at Jesus' baptism? >> The Holy Spirit like a dove
+X: How long did Jesus fast? >> 40 days and nights
+X: How did Jesus resist temptation? >> By quoting Scripture
+Q: Jesus was tempted in the | wilderness | Temple only | sea | city of Rome
+@W 23
+C: Jesus called disciples to follow him. The first were fishermen: Simon Peter and Andrew, James and John (Mark 1:16-20); later Matthew the tax collector. He chose twelve apostles. They left everything to follow him.
+E: Jesus said, "Follow me, and I will make you fishers of men."
+M: A disciple is a follower and learner.
+M: First disciples were fishermen.
+M: Jesus chose twelve apostles.
+X: Name four first disciples. >> Peter, Andrew, James, John
+X: What was Matthew's job? >> Tax collector
+X: What does "fishers of men" mean? >> Bringing people to God
+Q: Peter and Andrew were | fishermen | tax collectors | carpenters | soldiers
+@W 25
+C: Moral values are principles of right behaviour: honesty, kindness, justice, respect, responsibility, humility, love, generosity. All religions teach them. They build good character and peaceful communities.
+E: Returning extra change to a trader is honesty; helping a sick classmate is kindness.
+M: Values guide right behaviour.
+M: Honesty, kindness, justice.
+M: All religions teach moral values.
+X: Define moral values. >> Principles that guide right behaviour
+X: Give four moral values. >> Honesty, kindness, justice, respect
+X: Give an example of justice. >> Treating everyone fairly
+Q: Telling the truth is | honesty | pride | jealousy | greed
+@W 26
+C: God gave the Ten Commandments to Moses on Mount Sinai (Exodus 20). The first four concern our duty to God (no other gods, no idols, not misusing God's name, keeping the Sabbath); the last six concern our neighbours (honour parents, do not kill, commit adultery, steal, lie, or covet).
+E: "You shall not steal" protects people's property.
+M: Given to Moses on Mount Sinai.
+M: First four: duty to God.
+M: Last six: duty to others.
+X: On which mountain were the Commandments given? >> Mount Sinai
+X: State the fifth commandment. >> Honour your father and mother
+X: Give two commandments about neighbours. >> Do not steal; do not lie (kill, covet)
+Q: The Ten Commandments were given to | Moses | Abraham | Noah | David
+@W 27
+C: The fifth commandment says "Honour your father and your mother, that your days may be long" (Exodus 20:12). Children show respect by obeying, helping, speaking politely and caring for parents in old age. Elders also deserve respect.
+E: Greeting elders politely and helping a grandmother carry her load are signs of respect.
+M: Honour parents (5th commandment).
+M: Obey, help and speak politely.
+M: Care for parents in old age.
+X: Which commandment teaches respect for parents? >> The fifth
+X: Give three ways to honour parents. >> Obey, help with chores, speak politely
+X: What promise comes with this commandment? >> Long life
+Q: Honouring parents brings the promise of | long life | riches only | fame | power
+@W 28
+C: True friendship is built on love, loyalty, trust, honesty and sacrifice. Example: David and Jonathan (1 Samuel 18–20) — Jonathan protected David even against his father Saul. Choose friends who lead you to good.
+E: "A friend loves at all times" (Proverbs 17:17).
+M: Friends are loyal and trustworthy.
+M: David and Jonathan: model friendship.
+M: Choose good friends.
+X: Name two biblical friends. >> David and Jonathan
+X: Give three qualities of a good friend. >> Loyal, honest, trustworthy
+X: Why choose friends carefully? >> Friends influence our behaviour
+Q: David's loyal friend was | Jonathan | Saul | Goliath | Absalom
+@W 29
+C: Peer pressure is influence from people of your age to behave in a certain way. It can be positive (study, sports) or negative (drugs, smoking, cheating, skipping class). Resist with courage: say no firmly, choose good friends, think of consequences, seek help.
+E: Daniel and his friends refused the king's food and stayed faithful (Daniel 1).
+M: Peer pressure can be good or bad.
+M: Say no to wrong choices.
+M: Daniel resisted pressure.
+X: Define peer pressure. >> Influence from people of the same age
+X: Give two negative effects of peer pressure. >> Drug use and cheating (smoking)
+X: Give two ways to resist it. >> Say no firmly; choose good friends
+Q: Refusing to join friends who smoke shows | courage | weakness | pride | laziness
+@W 30
+C: Work is part of God's plan (Genesis 2:15). Diligence means working hard and carefully. The Bible condemns laziness: "Go to the ant, you sluggard" (Proverbs 6:6). Hard work brings reward, self-reliance and helps others.
+E: A student who studies daily, not only before exams, shows diligence.
+M: Work is God's will.
+M: Diligence brings reward.
+M: Laziness brings poverty.
+X: Define diligence. >> Careful and persistent hard work
+X: Which insect does Proverbs use as an example? >> The ant
+X: Give two rewards of hard work. >> Success and self-reliance
+Q: The opposite of diligence is | laziness | honesty | patience | kindness
+@W 31
+C: Old Testament review: creation and stewardship, the Fall, Cain and Abel, Noah and the covenant, the call and covenant of Abraham, the sacrifice of Isaac, Jacob and Esau, Joseph.
+E: Question: "Narrate the story of Joseph and state two lessons."
+M: Know the stories in order.
+M: Know key characters.
+M: Draw lessons for today.
+X: Who built the ark? >> Noah
+X: Who was sold by his brothers? >> Joseph
+X: Who sold his birthright? >> Esau
+Q: The rainbow is linked to | Noah | Joseph | Jacob | Cain
+@W 32
+C: New Testament review: the annunciation and birth of Jesus, the boy Jesus in the Temple, John the Baptist, the baptism and temptation of Jesus, and the call of the disciples.
+E: Question: "Describe the baptism of Jesus and its importance."
+M: Birth: Bethlehem; Annunciation by Gabriel.
+M: John baptised in the Jordan.
+M: Disciples: Peter, Andrew, James, John.
+X: Who baptised Jesus? >> John the Baptist
+X: How long did Jesus fast? >> 40 days
+X: What did Jesus say to the fishermen? >> Follow me and I will make you fishers of men
+Q: The angel of the Annunciation was | Gabriel | Michael | Raphael | Lucifer
+@W 33
+C: Ethics review: moral values, the Ten Commandments, respect for parents, friendship, peer pressure, work and diligence, tolerance and stewardship.
+E: Question: "Explain three ways a student can resist negative peer pressure."
+M: Ten Commandments: God and neighbour.
+M: Respect, friendship, diligence.
+M: Courage against peer pressure.
+X: State the eighth commandment. >> You shall not steal
+X: Give an example of positive peer pressure. >> Friends encouraging you to study
+X: Give one moral value and explain it. >> Honesty: telling the truth
+Q: The commandment "Do not steal" protects | property | the Sabbath | God's name | idols
+@W 34
+C: A values project: choose a moral value (honesty, kindness, environment care), find Bible stories and real-life examples, plan an activity (campaign, drama, poster) and present it.
+E: A drama on the Good Samaritan followed by a class visit to help at an orphanage.
+M: Choose a value.
+M: Link it to scripture and life.
+M: Present clearly.
+X: Suggest a values project. >> Kindness campaign / clean-up as stewardship
+X: Give a Bible story about kindness. >> The Good Samaritan
+X: Why link projects to real life? >> To put values into practice
+Q: A story about helping a stranger is | the Good Samaritan | Cain and Abel | the Fall | the Flood
+@W 35
+C: Year review: religion and tolerance, the Bible and sacred texts, Genesis stories, the patriarchs, the early life of Jesus and moral values for daily life.
+E: Self-check: Can you find a Bible reference and narrate three stories with their lessons?
+M: Revise stories and lessons.
+M: Practise Bible references.
+M: Live the values learned.
+X: What is a covenant? >> An agreement between God and people
+X: Name the first book of the Bible. >> Genesis
+X: Give one lesson from the temptation of Jesus. >> Resist temptation with God's word
+Q: Abraham is known for his | faith | deceit | jealousy | laziness

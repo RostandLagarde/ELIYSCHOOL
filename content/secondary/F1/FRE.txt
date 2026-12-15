@@ -1,0 +1,331 @@
+# Form 1 French
+@W 1
+C: Les salutations (greetings): Bonjour (good morning/day), Bonsoir (good evening), Salut (hi, entre amis), Comment allez-vous ? (formel) / Comment ça va ? (familier). Réponses: Je vais bien, merci. Pour partir: Au revoir, À demain, Bonne nuit.
+E: — Bonjour Madame, comment allez-vous ? — Je vais bien, merci. Et toi ?
+M: Bonjour le jour, bonsoir le soir.
+M: « Vous » pour être poli, « tu » entre amis.
+M: Au revoir = goodbye; à demain = see you tomorrow.
+X: Comment saluer ton professeur le matin ? >> Bonjour Monsieur / Madame
+X: Que dit-on avant de dormir ? >> Bonne nuit
+X: Réponds: « Comment ça va ? » >> Ça va bien, merci
+Q: Le soir, on dit | bonsoir | bonjour seulement | bonne année | merci
+@W 2
+C: Se présenter (introduce yourself): Je m'appelle… (my name is), J'ai … ans (I am … years old), Je suis camerounais / camerounaise, J'habite à … (I live in), Je suis en Form One. Pour demander: Comment tu t'appelles ? Quel âge as-tu ?
+E: Je m'appelle Nfor. J'ai onze ans. Je suis camerounais. J'habite à Bamenda.
+M: Je m'appelle + nom.
+M: J'ai + âge + ans (avec avoir !).
+M: Camerounais (m) / camerounaise (f).
+X: Traduis: "I am twelve years old." >> J'ai douze ans
+X: Pose la question pour le nom. >> Comment tu t'appelles ?
+X: Une fille dit: Je suis ___ (Cameroonian). >> camerounaise
+Q: Pour dire l'âge on utilise le verbe | avoir | être | aller | faire
+@W 3
+C: L'alphabet a 26 lettres; on épelle (spell) les mots. Les nombres: un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix, onze, douze… vingt (20), trente (30), quarante (40), cinquante (50), soixante (60), cent (100).
+E: « Comment ça s'écrit ? » — « B-U-E-A, Buea ».
+M: Épeler = dire les lettres d'un mot.
+M: 11 onze, 12 douze, 13 treize, 20 vingt.
+M: 70 = soixante-dix; 80 = quatre-vingts.
+X: Écris en lettres: 15 >> quinze
+X: Écris en lettres: 42 >> quarante-deux
+X: Comment dit-on 100 ? >> cent
+Q: « Vingt-cinq » c'est | 25 | 15 | 52 | 35
+@W 4
+C: Les jours: lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche. Les mois: janvier, février, mars, avril, mai, juin, juillet, août, septembre, octobre, novembre, décembre. Pas de majuscule en français. La date: Aujourd'hui, c'est lundi 15 décembre.
+E: Mon anniversaire est le 20 mai. Aujourd'hui, c'est mardi.
+M: 7 jours, 12 mois, sans majuscule.
+M: La date: le + nombre + mois.
+M: Aujourd'hui = today; demain = tomorrow; hier = yesterday.
+X: Quel jour vient après mercredi ? >> jeudi
+X: Quel est le premier mois de l'année ? >> janvier
+X: Écris la date: Monday 1st May. >> lundi 1er mai
+Q: Le jour après samedi est | dimanche | lundi | vendredi | mardi
+@W 5
+C: La salle de classe (classroom): un cahier (exercise book), un livre, un stylo (pen), un crayon, une règle (ruler), une gomme (eraser), un sac, une table, une chaise, le tableau (board), la craie. Il y a = there is/are.
+E: Dans mon sac, il y a un cahier, deux stylos et une règle.
+M: Un (masculin), une (féminin).
+M: Il y a = there is / there are.
+M: Pluriel: souvent + s (des cahiers).
+X: Traduis: a ruler >> une règle
+X: Traduis: "There is a board." >> Il y a un tableau
+X: Mets au pluriel: un livre >> des livres
+Q: « A pen » en français c'est | un stylo | une gomme | un cahier | une chaise
+@W 6
+C: Les consignes (classroom instructions): Écoutez (listen), Lisez (read), Écrivez (write), Répétez (repeat), Regardez (look), Ouvrez vos livres, Fermez la porte, Levez la main, Asseyez-vous (sit down), Levez-vous (stand up).
+E: Le professeur dit: « Ouvrez vos cahiers et écrivez la date. »
+M: Écoutez, lisez, écrivez, répétez.
+M: Asseyez-vous = sit down.
+M: Levez la main = raise your hand.
+X: Traduis: "Listen!" >> Écoutez !
+X: Que veut dire « Fermez la porte » ? >> Close the door
+X: Comment dire "Stand up" ? >> Levez-vous
+Q: « Lisez » veut dire | read | write | listen | sit down
+@W 7
+C: La famille: le père, la mère, les parents, le frère, la sœur, le grand-père, la grand-mère, l'oncle, la tante, le cousin, la cousine, le fils, la fille. J'ai deux frères et une sœur.
+E: Mon père s'appelle Paul. Ma mère est enseignante. J'ai un frère et deux sœurs.
+M: Père / mère, frère / sœur.
+M: Oncle / tante, cousin / cousine.
+M: Grands-parents = grandparents.
+X: Traduis: uncle >> l'oncle
+X: La mère de ma mère est ma ___ >> grand-mère
+X: Traduis: "I have two sisters." >> J'ai deux sœurs
+Q: Le frère de mon père est mon | oncle | cousin | grand-père | fils
+@W 8
+C: Les articles: définis le (m), la (f), l' (devant voyelle), les (pluriel); indéfinis un (m), une (f), des (pluriel). Les noms ont un genre: masculin ou féminin.
+E: le livre, la table, l'école, les élèves; un garçon, une fille, des amis.
+M: le/la/l'/les = the.
+M: un/une/des = a/some.
+M: L' devant une voyelle (l'arbre).
+X: Mets l'article défini: ___ école >> l'école
+X: Mets l'article indéfini: ___ chaise >> une chaise
+X: Mets au pluriel: le stylo >> les stylos
+Q: Quel article va avec « arbre » ? | l' | la | le | une
+@W 9
+C: Les adjectifs possessifs: mon / ma / mes (my), ton / ta / tes (your), son / sa / ses (his/her), notre / nos, votre / vos, leur / leurs. Ils s'accordent avec le nom possédé. Devant une voyelle on dit mon (mon école).
+E: mon frère, ma sœur, mes parents; son livre (his/her book).
+M: Mon (m), ma (f), mes (pl).
+M: Son/sa = his ou her.
+M: Mon amie, mon école (voyelle).
+X: Complète: ___ (my) mère >> ma
+X: Complète: ___ (your, tu) cahiers >> tes
+X: Complète: ___ (our) école >> notre
+Q: « My parents » se dit | mes parents | mon parents | ma parents | me parents
+@W 10
+C: Décrire une personne: Il / Elle est grand(e), petit(e), mince, gros(se), gentil(le), sympathique, intelligent(e). Il a les cheveux courts / longs, les yeux noirs. L'adjectif s'accorde: + e au féminin.
+E: Ma sœur est grande et gentille. Elle a les cheveux longs et les yeux marron.
+M: Féminin: souvent + e (grand → grande).
+M: Être + adjectif; avoir + cheveux/yeux.
+M: Gentil → gentille.
+X: Mets au féminin: petit >> petite
+X: Traduis: "He is tall." >> Il est grand
+X: Complète: Elle ___ les yeux noirs. >> a
+Q: Le féminin de « grand » est | grande | grand | grands | grandes
+@W 11
+C: Être (to be): je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont. Avoir (to have): j'ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont.
+E: Nous sommes élèves. Ils ont un ballon. Tu es camerounais.
+M: Être: suis, es, est, sommes, êtes, sont.
+M: Avoir: ai, as, a, avons, avez, ont.
+M: L'âge avec avoir: j'ai 12 ans.
+X: Complète: Nous ___ (être) en classe. >> sommes
+X: Complète: Ils ___ (avoir) faim. >> ont
+X: Complète: Vous ___ (être) gentils. >> êtes
+Q: « Elles ___ des livres » (avoir) | ont | sont | avons | a
+@W 13
+C: L'heure: Quelle heure est-il ? Il est une heure, deux heures… midi (12h jour), minuit (12h nuit). Et quart (15), et demie (30), moins le quart (45). Le soir on utilise aussi 18h, 20h.
+E: Il est sept heures et demie: je vais à l'école.
+M: Il est + heure(s).
+M: Et quart, et demie, moins le quart.
+M: Midi / minuit.
+X: Écris: 3:30 >> Il est trois heures et demie
+X: Écris: 5:45 >> Il est six heures moins le quart
+X: Comment dit-on 12:00 le jour ? >> Il est midi
+Q: 8:15 se dit | huit heures et quart | huit heures et demie | huit heures moins le quart | quinze heures
+@W 14
+C: Ma journée (daily routine): je me lève (I get up), je me lave, je m'habille, je prends le petit-déjeuner, je vais à l'école, je rentre, je fais mes devoirs, je mange, je me couche, je dors. Utilise d'abord, ensuite, puis, enfin.
+E: Je me lève à cinq heures et demie, ensuite je me lave, puis je vais à l'école.
+M: Verbes pronominaux: je me lève, je me couche.
+M: Connecteurs: d'abord, ensuite, puis, enfin.
+M: À + heure (à six heures).
+X: Traduis: "I go to bed at nine." >> Je me couche à neuf heures
+X: Mets en ordre: me lave / me lève >> Je me lève, puis je me lave
+X: Donne un connecteur de fin. >> Enfin
+Q: « I get up » se dit | je me lève | je me couche | je mange | je dors
+@W 15
+C: Les verbes en -ER au présent: enlever -er et ajouter -e, -es, -e, -ons, -ez, -ent. Parler: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent. Autres: aimer, chanter, danser, jouer, manger (nous mangeons).
+E: Nous jouons au football. Elle chante bien.
+M: Terminaisons: e, es, e, ons, ez, ent.
+M: -ent ne se prononce pas.
+M: Manger → nous mangeons.
+X: Conjugue: tu (danser) >> tu danses
+X: Conjugue: nous (aimer) >> nous aimons
+X: Conjugue: ils (jouer) >> ils jouent
+Q: « Vous ___ français » (parler) | parlez | parlons | parlent | parle
+@W 16
+C: La négation: ne … pas autour du verbe. Je ne parle pas. Devant une voyelle: n' (je n'aime pas). Autres: ne … jamais (never), ne … plus (no longer), ne … rien (nothing). Après la négation: un/une/des → de (je n'ai pas de stylo).
+E: Je ne mange pas de viande. Il n'est jamais en retard.
+M: Ne + verbe + pas.
+M: N' devant une voyelle.
+M: Pas de après la négation.
+X: Mets à la négation: Je chante. >> Je ne chante pas
+X: Mets à la négation: Il aime le riz. >> Il n'aime pas le riz
+X: Mets à la négation: J'ai un livre. >> Je n'ai pas de livre
+Q: « I never eat » se dit | je ne mange jamais | je mange jamais pas | je ne mange plus | je mange ne pas
+@W 17
+C: Les loisirs (hobbies): jouer au football / au basket, faire du vélo, écouter de la musique, lire, danser, nager, regarder la télé. J'aime / je n'aime pas / j'adore / je déteste + verbe à l'infinitif.
+E: J'aime jouer au football et écouter de la musique. Je n'aime pas nager.
+M: Jouer au + sport.
+M: J'aime + infinitif.
+M: J'adore > j'aime > je déteste.
+X: Traduis: "I like to read." >> J'aime lire
+X: Complète: Il joue ___ basket. >> au
+X: Exprime que tu détestes danser. >> Je déteste danser
+Q: « I love music » se dit | j'adore la musique | je déteste la musique | je joue la musique | j'ai musique
+@W 18
+C: Les mots interrogatifs: qui (who), quoi / que (what), où (where), quand (when), comment (how), pourquoi (why), combien (how much/many), quel/quelle (which). Est-ce que transforme une phrase en question.
+E: Où habites-tu ? Est-ce que tu aimes le riz ? Pourquoi es-tu en retard ?
+M: Qui, où, quand, comment, pourquoi.
+M: Combien = how much / how many.
+M: Est-ce que + phrase = question.
+X: Traduis: where? >> où ?
+X: Pose une question avec est-ce que: Tu as un frère. >> Est-ce que tu as un frère ?
+X: Quel mot pour demander la raison ? >> Pourquoi
+Q: « When » en français est | quand | qui | où | comment
+@W 19
+C: La maison: la cuisine (kitchen), le salon (living room), la chambre (bedroom), la salle de bains, les toilettes, la cour (yard), le jardin. Meubles: le lit, la table, la chaise, l'armoire.
+E: Dans ma maison il y a trois chambres, un salon et une cuisine.
+M: Cuisine, salon, chambre.
+M: Salle de bains = bathroom.
+M: Il y a + pièces.
+X: Traduis: bedroom >> la chambre
+X: Où prépare-t-on la nourriture ? >> Dans la cuisine
+X: Traduis: "There are two bedrooms." >> Il y a deux chambres
+Q: On dort dans | la chambre | la cuisine | la cour | le marché
+@W 20
+C: Les prépositions de lieu: sur (on), sous (under), dans (in), devant (in front of), derrière (behind), à côté de (beside), entre (between), en face de (opposite), près de (near), loin de (far from).
+E: Le livre est sur la table. Le chat est sous le lit. L'école est à côté de l'église.
+M: Sur ≠ sous.
+M: Devant ≠ derrière.
+M: À côté de + le = à côté du.
+X: Traduis: "under the chair" >> sous la chaise
+X: Complète: Le sac est ___ (in) la classe. >> dans
+X: Traduis: "opposite the market" >> en face du marché
+Q: « Behind » se dit | derrière | devant | sur | entre
+@W 21
+C: La ville: le marché, l'école, l'hôpital, la pharmacie, la banque, la poste, l'église, la mosquée, la gare routière, le commissariat, la boulangerie, le stade, la rue.
+E: À Douala il y a un grand marché, des hôpitaux et un stade.
+M: Lieux de la ville.
+M: Hôpital → hôpitaux (pluriel).
+M: Je vais au marché / à l'école / à la banque.
+X: Traduis: hospital >> l'hôpital
+X: Où achète-t-on du pain ? >> À la boulangerie
+X: Complète: Je vais ___ marché. >> au
+Q: On achète des médicaments à | la pharmacie | la poste | la banque | la gare
+@W 22
+C: Demander son chemin: Excusez-moi, où est … ? Pour aller à … s'il vous plaît ? Réponses: allez tout droit (straight on), tournez à gauche / à droite, traversez la rue, c'est à côté de…, prenez la première rue.
+E: — Excusez-moi, où est la poste ? — Allez tout droit, puis tournez à gauche.
+M: Tout droit = straight ahead.
+M: À gauche (left) / à droite (right).
+M: Excusez-moi / s'il vous plaît = poli.
+X: Traduis: "Turn right." >> Tournez à droite
+X: Demande poliment où est l'hôpital. >> Excusez-moi, où est l'hôpital ?
+X: Que veut dire « traversez la rue » ? >> Cross the street
+Q: « Tout droit » veut dire | straight on | turn left | turn right | go back
+@W 23
+C: Les transports: en taxi, en bus, en voiture, en moto (bendskin), en train, en avion, en bateau, à pied (on foot), à vélo. Je vais à l'école à pied.
+E: Je vais de Douala à Yaoundé en bus; mon frère va au travail en moto.
+M: En + véhicule (en taxi).
+M: À pied, à vélo.
+M: Prendre le bus/le train.
+X: Traduis: "on foot" >> à pied
+X: Complète: Il voyage ___ avion. >> en
+X: Comment vas-tu à l'école ? (bus) >> Je vais à l'école en bus
+Q: « By plane » se dit | en avion | à avion | par pied | en pied
+@W 25
+C: Les aliments: le pain, le riz, la viande, le poisson, le poulet, les œufs, le lait, l'eau, les fruits (la banane, la mangue, l'ananas, l'orange), les légumes (la tomate, l'oignon), le plantain, le manioc.
+E: J'aime le riz avec du poisson. Les mangues sont délicieuses.
+M: Viande, poisson, poulet.
+M: Fruits: banane, mangue, ananas.
+M: Légumes: tomate, oignon.
+X: Traduis: fish >> le poisson
+X: Donne deux fruits en français. >> la mangue, l'ananas
+X: Traduis: "I like rice." >> J'aime le riz
+Q: « Pineapple » se dit | l'ananas | la mangue | la pomme | l'orange
+@W 26
+C: Au marché: Combien coûte … ? C'est combien ? Ça coûte 500 francs. Un kilo de…, un tas de… (a heap), C'est trop cher ! Pouvez-vous diminuer ? Je prends…
+E: — Combien coûte le tas de tomates ? — Cinq cents francs. — C'est trop cher, trois cents francs ?
+M: Combien coûte… ? = How much is… ?
+M: C'est trop cher = it's too expensive.
+M: Un kilo de, un tas de.
+X: Demande le prix des bananes. >> Combien coûtent les bananes ?
+X: Traduis: "It's too expensive." >> C'est trop cher
+X: Écris: 1 500 F en lettres. >> mille cinq cents francs
+Q: Pour demander le prix on dit | combien ça coûte ? | où est-ce ? | quelle heure est-il ? | comment ça va ?
+@W 27
+C: Les articles partitifs expriment une quantité non précise: du (m), de la (f), de l' (voyelle), des (pl). Je mange du pain, de la viande, de l'eau, des fruits. Après une quantité ou une négation: de (un kilo de riz, pas de riz).
+E: Le matin je bois du thé et je mange du pain avec de la margarine.
+M: Du, de la, de l', des.
+M: Après négation: pas de.
+M: Après quantité: un kilo de.
+X: Complète: Je bois ___ eau. >> de l'
+X: Complète: Elle mange ___ viande. >> de la
+X: Mets à la négation: Je mange du riz. >> Je ne mange pas de riz
+Q: « Some bread » se dit | du pain | de la pain | des pain | le pain
+@W 28
+C: Les repas: le petit-déjeuner (breakfast), le déjeuner (lunch), le goûter (snack), le dîner (supper). Plats camerounais: le ndolé, l'eru, le koki, le achu, le poulet DG, le couscous, la sauce d'arachide.
+E: Le dimanche, ma mère prépare du ndolé avec du plantain mûr.
+M: Petit-déjeuner, déjeuner, dîner.
+M: Plats camerounais: ndolé, eru, koki.
+M: Prendre le petit-déjeuner.
+X: Traduis: breakfast >> le petit-déjeuner
+X: Nomme deux plats camerounais. >> le ndolé, l'eru
+X: Quel repas prend-on le soir ? >> le dîner
+Q: Le repas du soir est | le dîner | le petit-déjeuner | le goûter | le déjeuner
+@W 29
+C: Aller (to go): je vais, tu vas, il va, nous allons, vous allez, ils vont. Venir (to come): je viens, tu viens, il vient, nous venons, vous venez, ils viennent. Aller à (au, à la, aux); venir de (du, de la, des).
+E: Je vais au marché. Il vient de Buea. Nous allons à l'école.
+M: Aller: vais, vas, va, allons, allez, vont.
+M: Venir: viens, viens, vient, venons, venez, viennent.
+M: À + le = au; de + le = du.
+X: Conjugue: nous (aller) >> nous allons
+X: Conjugue: ils (venir) >> ils viennent
+X: Complète: Je viens ___ marché. >> du
+Q: « Tu ___ à l'école » (aller) | vas | va | vais | allez
+@W 30
+C: Lire un menu: les entrées (starters), les plats principaux (main courses), les desserts, les boissons (drinks) et les prix. Pour commander: Je voudrais…, s'il vous plaît. L'addition, s'il vous plaît (the bill).
+E: Menu: Entrée: salade 500 F. Plat: poulet DG 2 500 F. Boisson: jus 300 F. Total: 3 300 F.
+M: Entrée, plat, dessert, boisson.
+M: Je voudrais… = I would like…
+M: L'addition = the bill.
+X: Commande poliment du riz. >> Je voudrais du riz, s'il vous plaît
+X: Traduis: "the bill, please" >> L'addition, s'il vous plaît
+X: Salade 500 F + jus 300 F = ? >> 800 francs (huit cents francs)
+Q: « Je voudrais » veut dire | I would like | I go | I have | I am
+@W 31
+C: Révision orale: saluer, se présenter, parler de sa famille, décrire une personne, dire l'heure, parler de sa journée, de ses loisirs, demander son chemin et acheter au marché.
+E: Dialogue: — Bonjour ! Je m'appelle Ayuk, j'ai 12 ans. J'aime le football. Et toi ?
+M: Pratique des dialogues simples.
+M: Utilise des phrases complètes.
+M: Pose et réponds aux questions.
+X: Présente-toi en une phrase. >> Je m'appelle …, j'ai … ans
+X: Dis ce que tu aimes faire. >> J'aime jouer au football
+X: Demande où est la banque. >> Excusez-moi, où est la banque ?
+Q: Pour se présenter on dit | Je m'appelle… | Combien ça coûte ? | Tournez à droite | Il est midi
+@W 32
+C: Révision grammaire: articles (le, la, les, un, une, des), partitifs (du, de la), possessifs (mon, ma, mes), être, avoir, verbes en -er, aller, venir, la négation et les questions.
+E: Nous n'avons pas de voiture, mais nous allons au marché à pied.
+M: Être et avoir par cœur.
+M: Terminaisons -er: e, es, e, ons, ez, ent.
+M: Ne … pas / pas de.
+X: Conjugue: vous (avoir) >> vous avez
+X: Complète: ___ (my) sœur >> ma
+X: Mets à la négation: Il va à l'école. >> Il ne va pas à l'école
+Q: « Nous ___ contents » (être) | sommes | avons | êtes | sont
+@W 33
+C: Compréhension écrite: lire le texte deux fois, chercher les mots-clés, lire les questions, trouver la réponse dans le texte, répondre par une phrase complète.
+E: Texte: « Marie a treize ans. Elle habite à Limbé avec sa tante. » Question: Où habite Marie ? Réponse: Elle habite à Limbé.
+M: Lis d'abord le texte en entier.
+M: Cherche les mots-clés.
+M: Réponds par une phrase complète.
+X: « Paul va au marché le samedi. » Quand Paul va-t-il au marché ? >> Il va au marché le samedi
+X: « Aïcha aime la mangue. » Qu'aime Aïcha ? >> Elle aime la mangue
+X: Pourquoi répondre par une phrase complète ? >> Pour être clair et correct
+Q: Pour répondre à une question de texte, il faut | chercher dans le texte | inventer | copier tout | ignorer le texte
+@W 34
+C: Production écrite: écrire des phrases simples et correctes (sujet + verbe + complément), utiliser des connecteurs (et, mais, ensuite, enfin), relire pour corriger l'orthographe et les accords.
+E: Paragraphe: Je m'appelle Ngozi. J'ai douze ans. J'habite à Kumba avec mes parents. J'aime lire et danser.
+M: Sujet + verbe + complément.
+M: Connecteurs: et, mais, ensuite.
+M: Relis pour corriger.
+X: Écris une phrase sur ta famille. >> J'ai deux frères et une sœur
+X: Relie avec « mais »: J'aime le riz. Je n'aime pas le poisson. >> J'aime le riz mais je n'aime pas le poisson
+X: Corrige: « Elle est grand. » >> Elle est grande
+Q: « Mais » sert à | opposer deux idées | compter | saluer | demander l'heure
+@W 35
+C: Bilan de l'année: salutations, présentation, famille, école, heure, journée, loisirs, maison, ville, transports, aliments et marché; grammaire de base (articles, possessifs, présent, négation, questions).
+E: Fixe un objectif: lire un petit texte en français chaque semaine pendant les vacances.
+M: Révise le vocabulaire par thème.
+M: Révise être, avoir, aller, -er.
+M: Parle français chaque jour un peu.
+X: Conjugue: je (être) >> je suis
+X: Traduis: "I go to the market." >> Je vais au marché
+X: Dis l'heure: 10:30 >> Il est dix heures et demie
+Q: « Thank you » se dit | merci | bonjour | pardon | salut

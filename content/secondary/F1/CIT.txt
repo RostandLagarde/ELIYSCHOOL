@@ -1,0 +1,331 @@
+# Form 1 Citizenship Education
+@W 1
+C: Identity is who you are: your name, family, origin, culture, beliefs and values. Values are principles that guide behaviour (honesty, respect, hard work). Self-esteem is a positive opinion of yourself, which helps you make good choices.
+E: A student proud of being Cameroonian and of her village, who works hard and respects others, shows a strong identity and good values.
+M: Identity = who you are.
+M: Values guide behaviour.
+M: Self-esteem means valuing yourself.
+X: Define identity. >> The characteristics that make a person who they are
+X: Give three good values. >> Honesty, respect, hard work
+X: Give one way to build self-esteem. >> Set and achieve small goals / positive self-talk
+Q: Principles that guide behaviour are | values | rules of football | hobbies | laws of physics
+@W 2
+C: A family is a group of people related by blood, marriage or adoption. A nuclear family is parents and children; an extended family also includes grandparents, uncles, aunts and cousins. Other types: single-parent and polygamous families.
+E: A child living with parents, grandmother and cousins belongs to an extended family.
+M: Nuclear: parents and children.
+M: Extended: includes other relatives.
+M: The family is the basic unit of society.
+X: Define a nuclear family. >> Father, mother and their children
+X: Give two members of an extended family. >> Grandparents and cousins (uncles, aunts)
+X: Give one function of the family. >> Caring for and educating children
+Q: Parents and their children form a | nuclear family | extended family | clan | community
+@W 3
+C: Each family member has roles and duties. Parents provide food, shelter, education, love and discipline. Children respect parents, help with chores, study hard and care for siblings. Responsibility means doing your duty well.
+E: Fetching water, washing dishes and doing homework are a child's responsibilities.
+M: Parents provide and protect.
+M: Children obey and help.
+M: Everyone shares responsibilities.
+X: Give two duties of parents. >> Provide food and pay school fees (protect, love)
+X: Give two duties of children. >> Obey parents and help with chores
+X: Define responsibility. >> Being accountable for your duties
+Q: Paying school fees is a duty of | parents | children | neighbours | the mayor
+@W 4
+C: Family values include respect, honesty, love, solidarity (helping one another), hard work, sharing and forgiveness. They keep the family united and prepare children for life in society.
+E: Family members contributing money for a sick relative's treatment show solidarity.
+M: Respect and honesty build trust.
+M: Solidarity = helping one another.
+M: Values make families strong.
+X: Define solidarity. >> Unity and support among people
+X: Give three family values. >> Love, respect, honesty
+X: Why are family values important? >> They keep the family united and guide behaviour
+Q: Helping one another in difficulty is | solidarity | selfishness | corruption | vandalism
+@W 5
+C: Family conflicts arise from misunderstanding, inheritance, money, jealousy or disobedience. Resolve them peacefully by dialogue (talking calmly), listening, compromise, apology, forgiveness and mediation by elders.
+E: Two brothers quarrelling over a phone agree to share it after talking with their father.
+M: Conflicts are normal but must be managed.
+M: Use dialogue and listening.
+M: Elders can mediate.
+X: Give two causes of family conflict. >> Inheritance and jealousy (money, disobedience)
+X: Give two ways to resolve conflict. >> Dialogue and forgiveness (mediation)
+X: What is mediation? >> A neutral person helping two sides agree
+Q: Talking calmly to solve a problem is | dialogue | violence | revenge | silence
+@W 6
+C: The UN Convention on the Rights of the Child (1989) protects children's rights: life, name and nationality, education, health, protection from abuse and exploitation, play and expression. Children also have duties: respect, study, obey laws.
+E: Child labour that stops a child from attending school violates the right to education.
+M: Children have rights and duties.
+M: Rights: education, health, protection, play.
+M: Convention on the Rights of the Child, 1989.
+X: Give three rights of the child. >> Education, health, protection
+X: Give two duties of a child. >> Respect parents and study
+X: Name one form of child abuse. >> Child labour / beating / early marriage
+Q: The right to go to school is the right to | education | vote | drive | marry
+@W 7
+C: The school is a community: students, teachers, the principal, vice-principals, discipline masters, bursar, support staff and parents (PTA). Each has a role in helping students learn.
+E: The principal manages the school; the PTA helps build classrooms.
+M: The school is a community.
+M: Principal leads; teachers teach.
+M: PTA links parents and school.
+X: Who heads a secondary school? >> The principal
+X: What does PTA stand for? >> Parent-Teacher Association
+X: Give one role of the discipline master. >> Enforcing school rules
+Q: The head of a secondary school is the | principal | mayor | Fon | bursar only
+@W 8
+C: School rules guide behaviour, ensure safety and create a good learning environment: punctuality, proper uniform, respect for teachers, no fighting, no cheating, care for property. Breaking rules leads to sanctions (punishments).
+E: Arriving late may lead to manual labour; cheating in exams may lead to suspension.
+M: Rules ensure order and safety.
+M: Discipline = obeying rules.
+M: Breaking rules brings sanctions.
+X: Give three school rules. >> Be punctual, wear uniform, respect teachers
+X: Define a sanction. >> A punishment for breaking a rule
+X: Why are school rules important? >> They keep order and safety
+Q: A punishment for breaking a rule is a | sanction | reward | privilege | holiday
+@W 9
+C: Prefects are student leaders who help maintain discipline and organise activities. A good leader is honest, responsible, fair, a good example and a good listener. Prefects may be elected or appointed.
+E: The senior prefect organises students for assembly and reports problems to the administration.
+M: Prefects help maintain order.
+M: Good leaders are honest and fair.
+M: Leaders serve others.
+X: Give two duties of prefects. >> Keep order and organise activities
+X: Give three qualities of a good leader. >> Honesty, fairness, responsibility
+X: How can prefects be chosen? >> By election or appointment
+Q: A good leader should be | fair | selfish | rude | lazy
+@W 10
+C: Clubs and associations bring together students with common interests: debate, health, environment, journalism, sports, cultural clubs. They develop talents, teamwork, leadership and friendship.
+E: The environment club plants trees around the school campus.
+M: Clubs develop talents and skills.
+M: Members cooperate for a common goal.
+M: Clubs serve the school and community.
+X: Name three school clubs. >> Debate, health, environment clubs
+X: Give two benefits of joining a club. >> Develop talents and make friends
+X: Give one activity of a health club. >> Hygiene campaigns
+Q: A group of students with a common interest is a | club | class council only | family | market
+@W 11
+C: Bullying is repeated hurtful behaviour towards someone weaker: hitting, insults, threats, exclusion or online abuse. A bystander sees it happen. Stop bullying by reporting to teachers, supporting victims and refusing to join in.
+E: Taking younger students' snacks every day by force is bullying.
+M: Bullying is repeated harm.
+M: Report bullying to an adult.
+M: Bystanders should help, not watch.
+X: Define bullying. >> Repeated harmful behaviour towards a weaker person
+X: Give two forms of bullying. >> Physical and verbal (cyber)
+X: What should a bystander do? >> Report it and support the victim
+Q: Bullying should be | reported | ignored | encouraged | filmed for fun
+@W 13
+C: A community is a group of people living in the same area and sharing common interests. Neighbours help each other; communities organise meetings, njangis, development associations and quarter heads.
+E: Neighbours in a quarter come together to clean the gutters before the rainy season.
+M: Community = people sharing a place and interests.
+M: Good neighbours help each other.
+M: Quarters have quarter heads.
+X: Define a community. >> People living together and sharing common interests
+X: Give two ways neighbours help each other. >> In sickness and at funerals (security)
+X: Who leads a quarter? >> A quarter head
+Q: People living in the same area form a | community | club | family | ministry
+@W 14
+C: Traditional authorities are chiefs, Fons, Lamidos and sultans, assisted by councils of notables and traditional societies. They maintain customs, settle disputes, link the government and the people, and lead cultural events. Chiefdoms are 1st, 2nd and 3rd class.
+E: The Fon of Bafut settles land disputes and leads the annual Abin-Mfor festival.
+M: Traditional rulers keep customs.
+M: They settle disputes.
+M: They link government and people.
+X: Give three titles of traditional rulers. >> Chief, Fon, Lamido (sultan)
+X: Give two roles of traditional rulers. >> Settle disputes and preserve culture
+X: How many classes of chiefdoms are there? >> Three
+Q: A traditional ruler in the North West is often called | Fon | mayor | senator | governor
+@W 15
+C: A council (commune) is a local government unit led by an elected mayor and councillors. It provides markets, local roads, water, civil status registration (birth, marriage and death certificates), sanitation and local development.
+E: A birth certificate is issued at the council's civil status centre.
+M: Council = local government.
+M: Led by a mayor and councillors.
+M: Issues birth and marriage certificates.
+X: Who heads a council? >> The mayor
+X: Give two services of a council. >> Markets and birth certificates (roads, water)
+X: How are councillors chosen? >> By election
+Q: Birth certificates are issued by the | council | school | church only | hospital only
+@W 16
+C: Community services meet people's needs: health centres, schools, water supply, electricity, roads, markets, police and fire services. Citizens must use them well and pay taxes and bills.
+E: A community pays for a water point and forms a committee to maintain it.
+M: Services: health, water, roads, schools.
+M: Government and communities provide them.
+M: Citizens must protect and pay for them.
+X: Give four community services. >> Health centre, school, water, roads
+X: Why pay taxes? >> To fund public services
+X: How can citizens protect a water point? >> Keep it clean and report damage
+Q: A health centre is a | community service | private toy | traditional society | club
+@W 17
+C: Community development is improving living conditions through projects: roads, bridges, schools, water, electricity. People contribute money, labour and ideas. Volunteers work without pay for the common good.
+E: Villagers build a footbridge through community labour ("manual labour day").
+M: Development improves living conditions.
+M: Self-reliant projects need contributions.
+M: Volunteers serve without pay.
+X: Define community development. >> Improving living conditions through common projects
+X: Give two community development projects. >> Building a bridge and a water point
+X: How can students contribute? >> Volunteering in clean-ups / labour
+Q: Working for free to help the community is | volunteering | stealing | bribery | trading
+@W 18
+C: The environment is our surroundings. Protect it by proper waste disposal (bins, recycling), tree planting, not burning bushes, saving water, avoiding plastic litter and keeping gutters clean.
+E: Plastic bags blocking gutters in Douala cause floods during rains.
+M: Do not litter; use bins.
+M: Plant trees.
+M: Keep gutters clean.
+X: Give three ways to protect the environment. >> Plant trees, use bins, avoid bush fires
+X: What problem do plastics cause? >> Block gutters / pollute soil and water
+X: What is recycling? >> Reusing waste materials to make new products
+Q: Throwing rubbish in a bin helps to | protect the environment | cause floods | spread disease | waste money
+@W 19
+C: National symbols represent Cameroon: the flag (green, red, yellow vertical stripes with a gold star), the national anthem ("O Cameroon, Cradle of our Fathers"), the motto ("Peace – Work – Fatherland"), the coat of arms and the national seal.
+E: The flag is raised and the anthem sung at school assembly on Mondays.
+M: Flag: green, red, yellow with a star.
+M: Motto: Peace – Work – Fatherland.
+M: Respect national symbols.
+X: State the national motto. >> Peace – Work – Fatherland
+X: Give the colours of the flag. >> Green, red, yellow
+X: How should you behave during the anthem? >> Stand still and respect it
+Q: Cameroon's motto is | Peace – Work – Fatherland | Unity – Faith – Hope | Liberty – Equality | Work – Wealth – Peace
+@W 20
+C: National days unite Cameroonians: Youth Day (11 February), Labour Day (1 May), National Day (20 May, the 1972 unitary state), Women's Day (8 March) and Independence (1 January 1960). Celebrations include march-pasts and speeches.
+E: Students march on 11 February to celebrate Youth Day.
+M: Youth Day: 11 February.
+M: National Day: 20 May.
+M: Independence: 1 January 1960.
+X: When is Youth Day? >> 11 February
+X: What does 20 May celebrate? >> National Day (unitary state, 1972)
+X: Give one importance of national days. >> They promote unity and patriotism
+Q: National Day in Cameroon is on | 20 May | 11 February | 1 May | 25 December
+@W 21
+C: Cameroon's official languages are English and French, of equal status (Constitution). Bilingualism is the ability to use both. It promotes national unity, communication and opportunities. Cameroon also has over 250 national languages.
+E: A bilingual student can follow lessons and news in both English and French.
+M: Official languages: English and French.
+M: Equal status in the Constitution.
+M: Bilingualism promotes unity.
+X: Name Cameroon's official languages. >> English and French
+X: Define bilingualism. >> Ability to use two languages
+X: Give one advantage of bilingualism. >> More job opportunities / national unity
+Q: Cameroon's official languages are | English and French | English and Duala | French and Arabic | Fulfulde and English
+@W 22
+C: Cameroon has over 250 ethnic groups with different languages, foods, dress and customs — "Africa in miniature". Cultural diversity is a richness. Tolerance means respecting people who are different.
+E: Eating ndolé, eru and koki and enjoying different dances during a cultural week.
+M: Cameroon has many ethnic groups.
+M: Diversity is a richness.
+M: Tolerance = respect for differences.
+X: Why is Cameroon called "Africa in miniature"? >> It has the diversity of Africa (people, climate, relief)
+X: Define tolerance. >> Respecting people who are different from you
+X: Give one way to promote cultural diversity. >> Cultural weeks / learning other languages
+Q: Respecting people who are different is | tolerance | tribalism | discrimination | bullying
+@W 23
+C: National unity means Cameroonians living together in peace as one nation despite differences. Threats: tribalism, hate speech, corruption, violence. Promoters: bilingualism, national symbols, sports, intermarriage, national integration policies.
+E: The national football team brings all Cameroonians together in support.
+M: Unity = living as one nation.
+M: Tribalism threatens unity.
+M: Sports, symbols and dialogue promote unity.
+X: Define national unity. >> Living together as one nation despite differences
+X: Give two threats to national unity. >> Tribalism and hate speech
+X: Give two factors of national unity. >> Bilingualism and sports (national symbols)
+Q: Favouring only your own tribe is | tribalism | patriotism | tolerance | unity
+@W 25
+C: A good citizen is patriotic (loves the country), honest, law-abiding, responsible, pays taxes, votes when of age, respects others and public property, and participates in community development.
+E: Reporting a broken water pipe to the council instead of ignoring it shows good citizenship.
+M: Patriotism = love for one's country.
+M: Good citizens obey laws and pay taxes.
+M: Good citizens participate in development.
+X: Define patriotism. >> Love for one's country
+X: Give four qualities of a good citizen. >> Honest, patriotic, law-abiding, responsible
+X: Give one way a student can be a good citizen. >> Obey school rules / protect public property
+Q: A good citizen | obeys the law | destroys property | takes bribes | avoids taxes
+@W 26
+C: Citizens have rights (life, education, health, freedom of expression and religion, property, vote at 20 in Cameroon) and duties (obey laws, pay taxes, defend the country, respect others' rights, vote). Rights go with duties.
+E: You have the right to free speech but the duty not to insult others.
+M: Rights: life, education, expression.
+M: Duties: obey laws, pay taxes.
+M: Rights go with duties.
+X: Give three rights of citizens. >> Life, education, freedom of expression
+X: Give three duties of citizens. >> Obey laws, pay taxes, defend the country
+X: Why must rights go with duties? >> To protect the rights of others too
+Q: Paying taxes is a | duty | right | crime | privilege only
+@W 27
+C: Road safety: walk on the left facing traffic where there is no pavement, cross at zebra crossings, look left–right–left, obey traffic lights, wear helmets on motorbikes, never overload, and don't play on roads.
+E: A student waits for the green man at a traffic light before crossing.
+M: Look left, right, left before crossing.
+M: Use zebra crossings.
+M: Wear a helmet on a bike.
+X: Give three road safety rules for pedestrians. >> Use zebra crossing, look both ways, don't play on roads
+X: Why wear a helmet? >> To protect the head in an accident
+X: What does a red traffic light mean? >> Stop
+Q: Pedestrians should cross at a | zebra crossing | bend | roundabout centre | bridge edge
+@W 28
+C: Public property belongs to everyone: schools, roads, hospitals, street lights, parks, water points. Vandalism is deliberate damage of property. Protect public property by using it well and reporting damage.
+E: Writing on school desks and breaking windows are vandalism.
+M: Public property belongs to all.
+M: Vandalism is a crime.
+M: Report damage.
+X: Give three examples of public property. >> School, road, hospital
+X: Define vandalism. >> Deliberate destruction of property
+X: Give one way to protect public property. >> Use it carefully / report damage
+Q: Breaking street lights is | vandalism | patriotism | volunteering | recycling
+@W 29
+C: Corruption is the dishonest use of power for personal gain: bribery, embezzlement, favouritism, fraud, exam malpractice. Integrity is being honest and having strong moral principles. Corruption slows development; report it.
+E: Paying money to get marks or admission is bribery.
+M: Corruption = dishonest gain from power.
+M: Bribery is a form of corruption.
+M: Integrity = honesty even when unseen.
+X: Define corruption. >> Dishonest use of power for personal gain
+X: Give two forms of corruption. >> Bribery and embezzlement (fraud)
+X: Give one effect of corruption. >> Poor development / injustice
+Q: Giving money to get an unfair favour is | bribery | charity | taxation | saving
+@W 30
+C: Volunteering is offering time and skills freely for the good of others: clean-ups, helping the elderly, tutoring, blood donation (adults), Red Cross activities.
+E: Students volunteer to clean the local health centre on Saturday.
+M: Volunteers work without pay.
+M: Volunteering builds communities.
+M: It develops skills and character.
+X: Define volunteering. >> Freely offering time and work to help others
+X: Give two volunteer activities for students. >> Clean-up campaigns and helping the elderly
+X: Give one benefit of volunteering. >> Develops skills / builds community spirit
+Q: The Red Cross relies largely on | volunteers | soldiers | taxes only | bankers
+@W 31
+C: Review: identity and values, family types, roles and values, conflict resolution, rights of the child, the school community, rules, prefects, clubs and bullying.
+E: Question: "Distinguish a nuclear and an extended family and give two duties of children."
+M: Family types and roles.
+M: Conflict resolution by dialogue.
+M: School rules and leadership.
+X: Give two rights of the child. >> Education and protection
+X: Give two ways to resolve conflict. >> Dialogue and mediation
+X: What should you do if bullied? >> Report to a teacher or parent
+Q: The basic unit of society is the | family | council | school | nation
+@W 32
+C: Review: community, traditional authorities, the council, community services and development, environment, national symbols, national days, bilingualism, diversity and national unity.
+E: Question: "State the national motto and explain how bilingualism promotes unity."
+M: Council led by a mayor.
+M: Symbols: flag, anthem, motto.
+M: Unity through tolerance.
+X: Who heads a council? >> The mayor
+X: When is Youth Day? >> 11 February
+X: Give one threat to national unity. >> Tribalism
+Q: The national anthem is a | national symbol | council service | school rule | club
+@W 33
+C: A citizenship project identifies a community problem (litter, road safety, water), plans action, carries it out with others and presents results.
+E: A class organises an anti-litter campaign and presents before-and-after photos.
+M: Identify a problem.
+M: Plan and act together.
+M: Present results with evidence.
+X: Suggest a citizenship project. >> Clean-up campaign / road safety awareness
+X: List the steps of a project. >> Identify problem, plan, act, evaluate, present
+X: Why work in groups? >> Teamwork shares tasks and ideas
+Q: The first step in a project is to | identify a problem | present results | celebrate | pay money
+@W 34
+C: A debate is a formal discussion where two sides argue for (proposers) and against (opposers) a motion. Rules: respect the chair, speak in turn, use facts, be polite and don't attack people personally.
+E: Motion: "School uniforms should be abolished."
+M: Motion = topic of debate.
+M: Proposers support; opposers oppose.
+M: Argue with facts, respectfully.
+X: What is a motion? >> The topic being debated
+X: Who controls a debate? >> The chairperson
+X: Give two rules of debating. >> Speak in turn and be respectful
+Q: The side that supports a motion are the | proposers | opposers | judges | audience
+@W 35
+C: Year review: self and family, school life, community and local government, nation and its symbols, unity and diversity, good citizenship, road safety, public property, integrity and volunteering.
+E: Self-check: Can you list five qualities of a good citizen and five national symbols/days?
+M: Revise rights and duties.
+M: Revise national symbols and days.
+M: Live the values you learned.
+X: Give two qualities of a good citizen. >> Honesty and patriotism
+X: When is National Day? >> 20 May
+X: Define integrity. >> Being honest and having strong moral principles
+Q: Love for one's country is | patriotism | tribalism | corruption | vandalism
